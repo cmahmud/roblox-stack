@@ -1,0 +1,124 @@
+{
+  "Cistern": {
+    "dials": [],
+    "block": "Prompt not counted 1",
+    "bridge": [],
+    "pass": false,
+    "walk": {
+      "1": {
+        "at": "-82.16244506835938, 11.37999153137207, -706.3367919921875",
+        "d": 0.6828127503395081,
+        "ground": "Cobblestone"
+      },
+      "2": {
+        "at": "-78.37857055664062, 11.379999160766602, -716.2575073242188",
+        "d": 1.0622416734695435,
+        "ground": "Cobblestone"
+      }
+    }
+  },
+  "Dry roofs": {
+    "vault": {
+      "streaks": 0,
+      "sheltered": true,
+      "sky": "Magical storm",
+      "drops": 0,
+      "rain": 0.94,
+      "distance": 71.97742462158203,
+      "motes": 0,
+      "outdoors": false
+    },
+    "village": {
+      "streaks": 0,
+      "sheltered": true,
+      "sky": "Magical storm",
+      "drops": 0,
+      "rain": 0.94,
+      "distance": 64.62431335449219,
+      "motes": 0,
+      "outdoors": false
+    },
+    "outside": {
+      "streaks": 0,
+      "sheltered": true,
+      "sky": "Magical storm",
+      "drops": 0,
+      "rain": 0.94,
+      "distance": "open",
+      "motes": 0,
+      "outdoors": false
+    },
+    "crystal": {
+      "streaks": 0,
+      "sheltered": true,
+      "sky": "Magical storm",
+      "drops": 0,
+      "rain": 0.94,
+      "distance": 70.38380432128906,
+      "motes": 0,
+      "outdoors": false
+    }
+  },
+  "Brood live": {
+    "ok": true,
+    "probes": {
+      "N\u00e9v\u00e9": {
+        "sleep": "Dozing",
+        "warning": "Warning",
+        "noUnderside": true,
+        "lift": 1.014434814453125,
+        "released": true,
+        "feet": 0.8752708435058594,
+        "check": "Egg check",
+        "hysteresis": true,
+        "hop": "First flight",
+        "eye": 0.9920953512191772,
+        "closed": 1,
+        "puff": 7,
+        "posture": "Guarding"
+      },
+      "Chime": {
+        "sleep": "Dozing",
+        "warning": "Warning",
+        "noUnderside": true,
+        "lift": 1.014434814453125,
+        "released": true,
+        "feet": 1.7392699718475342,
+        "check": "Egg check",
+        "hysteresis": true,
+        "hop": "First flight",
+        "eye": 0.992095410823822,
+        "closed": 1,
+        "puff": 6,
+        "posture": "Guarding"
+      },
+      "Flint": {
+        "sleep": "Dozing",
+        "warning": "Warning",
+        "noUnderside": true,
+        "lift": 1.014434814453125,
+        "released": true,
+        "feet": 1.7392728328704834,
+        "check": "Egg check",
+        "hysteresis": true,
+        "hop": "First flight",
+        "eye": 0.9920991659164429,
+        "closed": 1,
+        "puff": 7,
+        "posture": "Guarding"
+      }
+    },
+    "active": 156,
+    "unsafe": 0,
+    "recurrence": 156,
+    "flare": 14,
+    "y": 291,
+    "glide": "Sailing",
+    "retired": 0,
+    "cross": "Crossing",
+    "shift": 319.856201171875,
+    "hidden": 0,
+    "parts": 476,
+    "eggs": 6
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "S2 - Gamepasses after reopen.jpg",
+    "source": "2026-12-16 11-46-11.mov",
+    "rawSeconds": 9.2,
+    "sourceCrop": [
+      574,
+      460,
+      2442,
+      1230
+    ],
+    "sha256": "3878ca7e0ed71cbe792c39238df2fc3dfc7ea9d78d63d120b97a6d45c534e9ac"
+  },
+  {
+    "file": "S2 - Cases SOLD.jpg",
+    "source": "2026-12-16 11-46-11.mov",
+    "rawSeconds": 48.0,
+    "sourceCrop": [
+      574,
+      460,
+      2442,
+      1230
+    ],
+    "sha256": "58b6f2a62f80876cb635bfc176e8af3f34ed2a23886268953bd3d16a039c4977"
+  },
+  {
+    "file": "S2 - Portrait Custom Tag.jpg",
+    "source": "2026-12-16 11-47-42.mov",
+    "rawSeconds": 24.2,
+    "sourceCrop": [
+      1506,
+      487,
+      575,
+      1170
+    ],
+    "sha256": "fda243e4beb413c338e40e3ad21f5749f3ede65353fd4bbb90cf8f9882473391"
+  },
+  {
+    "file": "S2 - Landscape Custom Tag.jpg",
+    "source": "2026-12-16 11-48-39.mov",
+    "rawSeconds": 4.35,
+    "sourceCrop": [
+      621,
+      512,
+      2314,
+      1131
+    ],
+    "sha256": "5b1bc12b6280136c615ffdcca790ba1bbff502066d055719bbf93c4a7e68a5e6"
+  }
+]

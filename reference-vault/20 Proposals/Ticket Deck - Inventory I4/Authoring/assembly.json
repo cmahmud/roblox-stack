@@ -1,0 +1,13 @@
+{
+  "backup": "3ca5edef1821bdac775a11dea4fb8807a1ff21f2f3e69ae681e4b28812cc28a1",
+  "place": "0837a500425b23284750dc73e0546ce3b79ccaedd47bddd679cefc274fcad6ec",
+  "zip": "6b19fa7e757550d511dd4a37c0b0ffa0d47edd1bb2e27b27162707cf3a6716c7",
+  "client": "e688c5fb7e652493264696ea3a7e5f4c11f39bd3b45982e3b478dedf863c4452",
+  "patches": {
+    "style/style.py": "50ba936fd7bc2459864ed243a09d323bb4db31fd729e4aa2d6ee0c62ae17181d",
+    "filters/filters.py": "bc93480534eca549bf0ed64c128c017bdb495b581ff6bfa10149cb04b55e7a6b",
+    "overlay/overlay.py": "07353ac2e903f7ffc8c6f2051f3d37d3549533e1f12b1ecf36ec18cde62a5e81",
+    "artcache/artcache.py": "aad9a03cdb78163a80e7f397e4d69ff4b6aa399a4197a00353b68852ad4c13e8"
+  },
+  "changed_xml_sources": 1
+}

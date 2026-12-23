@@ -1,0 +1,52 @@
+[
+  {
+    "mode": "P",
+    "description": "Register \u2192 level-8-capped quantity picker in iPhone 17 Pro portrait",
+    "sourceStartSec": 16.65,
+    "outputStartSec": 0.0,
+    "originalPeakdB": -28.971763610839844,
+    "exportPeakdB": -28.971763610839844,
+    "audioEnvelopeCorr": 1.0,
+    "audioBlocksAbove45dBRMS": 5
+  },
+  {
+    "mode": "P",
+    "description": "Quantity plus \u2192 instant Skip opening, one \u00d72 reward (110 combined RAP)",
+    "sourceStartSec": 25.5,
+    "outputStartSec": 1.65,
+    "originalPeakdB": -24.007030487060547,
+    "exportPeakdB": -24.007030487060547,
+    "audioEnvelopeCorr": 1.0,
+    "audioBlocksAbove45dBRMS": 8
+  },
+  {
+    "mode": "P",
+    "description": "Whole-stack sale and repeated instant Open Again at \u00d72",
+    "sourceStartSec": 34.2,
+    "outputStartSec": 4.8,
+    "originalPeakdB": -20.971569061279297,
+    "exportPeakdB": -20.971572875976562,
+    "audioEnvelopeCorr": 0.9999999999999977,
+    "audioBlocksAbove45dBRMS": 28
+  },
+  {
+    "mode": "L",
+    "description": "Switch to landscape; same receipt remains",
+    "sourceStartSec": 40.2,
+    "outputStartSec": 9.4,
+    "originalPeakdB": -57.144073486328125,
+    "exportPeakdB": -57.144073486328125,
+    "audioEnvelopeCorr": null,
+    "audioBlocksAbove45dBRMS": 0
+  },
+  {
+    "mode": "L",
+    "description": "Landscape Open Again at \u00d72 and whole-stack sale",
+    "sourceStartSec": 47.8,
+    "outputStartSec": 11.15,
+    "originalPeakdB": -20.994525909423828,
+    "exportPeakdB": -20.994525909423828,
+    "audioEnvelopeCorr": 0.9999999999999947,
+    "audioBlocksAbove45dBRMS": 17
+  }
+]

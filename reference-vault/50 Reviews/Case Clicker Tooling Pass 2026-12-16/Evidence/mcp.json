@@ -1,0 +1,63 @@
+{
+  "tool_count": 17,
+  "protocol": "2024-11-05",
+  "quotes": [
+    [
+      {
+        "datastore": {
+          "attempts": 0,
+          "injected": 0,
+          "outage": 0,
+          "succeeded": 0,
+          "throttled": 0
+        },
+        "log": "",
+        "messages": 0,
+        "players": 2,
+        "time": 0,
+        "value": {
+          "id": 1,
+          "total": 21
+        }
+      },
+      0.606
+    ],
+    [
+      {
+        "datastore": {
+          "attempts": 0,
+          "injected": 0,
+          "outage": 0,
+          "succeeded": 0,
+          "throttled": 0
+        },
+        "log": "",
+        "messages": 0,
+        "players": 2,
+        "time": 0,
+        "value": {
+          "id": 2,
+          "total": 21
+        }
+      },
+      0.518
+    ]
+  ],
+  "outage": {
+    "datastore": {
+      "attempts": 1,
+      "injected": 0,
+      "outage": 1,
+      "succeeded": 0,
+      "throttled": 0
+    },
+    "log": "",
+    "messages": 0,
+    "players": 2,
+    "time": 0.1,
+    "value": false
+  },
+  "cleanup": {
+    "sessions": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "D": [
+    {
+      "file": "Upgrades U1 - Desktop Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 3.0,
+      "matches": [
+        {
+          "timeSec": 1.3319,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99968
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U1 - Desktop Gameplay.mp4",
+      "fromSec": 3.0,
+      "toSec": 6.1,
+      "matches": [
+        {
+          "timeSec": 4.3729,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99827
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U1 - Desktop Gameplay.mp4",
+      "fromSec": 6.1,
+      "toSec": 9.15,
+      "matches": [
+        {
+          "timeSec": 7.3762,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99861
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U1 - Desktop Gameplay.mp4",
+      "fromSec": 9.15,
+      "toSec": 12.45,
+      "matches": [
+        {
+          "timeSec": 10.4382,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99897
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U1 - Desktop Gameplay.mp4",
+      "fromSec": 12.45,
+      "toSec": 18.9,
+      "matches": [
+        {
+          "timeSec": 13.4706,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99906
+        },
+        {
+          "timeSec": 14.6226,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99806
+        },
+        {
+          "timeSec": 15.6893,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.9992
+        },
+        {
+          "timeSec": 16.7962,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.74,
+          "correlation": 0.99986
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U1 - Desktop Gameplay.mp4",
+      "fromSec": 18.9,
+      "toSec": 23.45,
+      "matches": [
+        {
+          "timeSec": 21.1838,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.0,
+          "correlation": 0.97559
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U1 - Desktop Gameplay.mp4",
+      "fromSec": 23.45,
+      "toSec": 29.75,
+      "matches": [
+        {
+          "timeSec": 24.2493,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.12,
+          "correlation": 0.97578
+        },
+        {
+          "timeSec": 25.1449,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.25,
+          "correlation": 0.97501
+        },
+        {
+          "timeSec": 26.2561,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99969
+        }
+      ]
+    }
+  ]
+}

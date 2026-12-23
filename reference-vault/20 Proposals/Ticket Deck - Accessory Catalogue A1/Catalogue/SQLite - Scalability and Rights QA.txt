@@ -1,0 +1,3 @@
+Curated fixture + eight synthetic originals: {"playable": 8, "rapObservations": 9, "reference": 31, "sourceLinks": 81}
+Caught all three known defects: external ID, unverified rights, duplicate ID.
+{"build_s": 0.823, "file_bytes": 21401600, "median_ms": 0.0165, "p95_ms": 0.0185, "scope": "SQLite-only, warm cache, 1000 indexed 24-row reads, no Roblox", "synthetic_rows": 12000}

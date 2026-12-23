@@ -1,0 +1,104 @@
+{
+  "scope": "Build10 Living XML only. XZ guard distances to centerline of final 09 routes, 10 entrance reserves and 09 carrier tracks. Physics, water and animation require separate native tests.",
+  "parts": 714,
+  "groves": {
+    "Pinion hollow": 16,
+    "The redcaps": 15,
+    "South fork": 5,
+    "Sable saddle": 11,
+    "Rillgate": 8,
+    "Glacial lake": 11,
+    "Pass windbreak": 12,
+    "East slope": 6,
+    "Tamarack ford": 10,
+    "Hushpine": 2,
+    "Reedglass nursery": 0
+  },
+  "submergedParts": 86,
+  "nativeTrees": 96,
+  "treeSpecies": {
+    "maple": 30,
+    "aspen": 27,
+    "fir": 39
+  },
+  "lowestRootPenetrationRelativeToSavedRay": 3.7999880039062646,
+  "livingScriptVerified": "0f8d5d26529de147d2d584e0b88b8c60ce64eea741c9accce11802849d022fe3",
+  "types": {
+    "Stipe": 18,
+    "Gill": 18,
+    "Saffron cap": 18,
+    "Ivory freckle": 40,
+    "Thorax": 10,
+    "Left": 10,
+    "Right": 10,
+    "Heartwood": 96,
+    "Crook": 30,
+    "Blackthorn": 90,
+    "Bracken": 51,
+    "Catkin": 81,
+    "Silver needle": 156,
+    "Clam bed": 6,
+    "Grotto fan": 30,
+    "Flank": 10,
+    "Lateral stripe": 10,
+    "Crest": 10,
+    "Mask": 10,
+    "Scull": 10
+  },
+  "nearestFootpathEdge": 16.35235355034044,
+  "nearestPortalReserveEdge": 40.68173455851973,
+  "nearestCarrierEdge": 28.566908754978,
+  "upperFirContainsLowerAt2700WindSamples": 0.7222363896606665,
+  "heroCaps": {
+    "Pinion hollow": [
+      -211.51,
+      88.37,
+      -425.66
+    ],
+    "The redcaps": [
+      -259.47,
+      236.88,
+      -387.18
+    ],
+    "South fork": [
+      -276.31,
+      112.89,
+      -508.01
+    ],
+    "Sable saddle": [
+      -343.74,
+      281.32,
+      -725.09
+    ],
+    "Rillgate": [
+      -112.57,
+      246.28,
+      -421.68
+    ],
+    "Glacial lake": [
+      186.4,
+      283.26,
+      -741.83
+    ],
+    "Pass windbreak": [
+      281.57,
+      181.2,
+      -671.99
+    ],
+    "East slope": [
+      455.46,
+      205.0,
+      -467.66
+    ],
+    "Tamarack ford": [
+      240.09,
+      244.57,
+      -431.87
+    ],
+    "Hushpine": [
+      421.19,
+      147.16,
+      -597.33
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "wallSeconds": 16.57,
+  "variants": [
+    [
+      "Q4",
+      "graded_earned_d18"
+    ],
+    [
+      "Q3",
+      "graded_earned_d18_q3"
+    ],
+    [
+      "Q1",
+      "graded_earned_d18_q1"
+    ],
+    [
+      "Q4or60",
+      "graded_earned_d18_q4or60"
+    ]
+  ],
+  "seedSets": {
+    "fresh_905": [
+      905000,
+      905047
+    ],
+    "fresh_906": [
+      906000,
+      906047
+    ]
+  },
+  "tasks": 312,
+  "totalTrials": 14976,
+  "summaryRows": 312,
+  "shortcutRows": 160,
+  "itemTableCheck": {
+    "buildSha256": "7ed090bf64a3ac18cbf317d6c56cb5884ea5054942f735f15b42c24fe79c0c31",
+    "sourceSha256": "a59b73089be87b42972969d24554ec7ad5b2191a5a16278f57c781580d989e8e",
+    "tableSha256": "0e96fde1c502890f516d492f85e0e3001f2f54d9e3c8e4486f02b89eeb699edc",
+    "manifestRows": 1949,
+    "caseConfigurations": 7,
+    "characterThresholds": [
+      0,
+      20,
+      60,
+      120,
+      220,
+      400,
+      650,
+      950,
+      1400,
+      2000,
+      2800,
+      3500,
+      5000,
+      7500,
+      12000,
+      18000,
+      25000,
+      35000,
+      50000,
+      75000,
+      100000,
+      250000
+    ]
+  }
+}

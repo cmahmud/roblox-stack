@@ -1,0 +1,15 @@
+{
+  "baselineSha256": "284b0785910de9cbe5f1273461dd96b8943b4ac09de94b3af83ccb7893933b5d",
+  "candidateSha256": "27eeae391fe2f27930ac0af0192cb3a422fa878f88d99d4ab15bff26e2503280",
+  "sourceSha256": "8c7c74c17e05eff383a09cd4b7b4518b08a193db68f4771139c189dfdb8b8fd2",
+  "unchangedOutsideExactClientCData": true,
+  "backupPath": "/private/tmp/caseclicker-thumbnail-speed/Balanced 284b - verified backup.rbxlx",
+  "candidatePath": "/private/tmp/caseclicker-thumbnail-speed/Case Clicker - Main Native Thumbnail and Speed Review 2.rbxlx",
+  "maxQueuedDecoySelection": 16,
+  "maxActiveDecoyBatch": 4,
+  "maxActiveWinnerBatch": 1,
+  "normalSeconds": 8,
+  "fastestSeconds": 3,
+  "speedLevels": 10,
+  "reducedMotionSeconds": 0.2
+}

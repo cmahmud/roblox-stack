@@ -1,0 +1,116 @@
+{
+  "file": "Upgrades U3 - Mobile Gameplay.mp4",
+  "size": 8149204,
+  "sha256": "b09690652ee5277be2c8e347b0d5139a0af560776a960a87775f7067af0d7e02",
+  "frames": 509,
+  "decoded": 509,
+  "decodedCadence": "Every decoded PTS matched sequence 0..N-1 in 1/60s units",
+  "stream": {
+    "duration": 8.483333333333333,
+    "soun": {
+      "channels": 2,
+      "end": 8.483333333333333,
+      "format": "aac ",
+      "rate": 48000,
+      "samples": 52,
+      "start": 0,
+      "uniquePTS": 52
+    },
+    "vide": {
+      "end": 8.483333333333333,
+      "format": "avc1",
+      "fps": 60.000003814697266,
+      "height": 1080,
+      "maxStepErrorMs": 16.666666666666668,
+      "samples": 513,
+      "start": 0,
+      "uniquePTS": 511,
+      "width": 1920
+    }
+  },
+  "sourceVsExportFrameMAE": [
+    [
+      5,
+      0.791
+    ],
+    [
+      32,
+      0.65
+    ],
+    [
+      65,
+      0.649
+    ],
+    [
+      97,
+      0.623
+    ],
+    [
+      124,
+      0.63
+    ],
+    [
+      135,
+      0.642
+    ],
+    [
+      175,
+      0.611
+    ],
+    [
+      221,
+      0.619
+    ],
+    [
+      266,
+      0.609
+    ],
+    [
+      306,
+      0.61
+    ],
+    [
+      317,
+      0.663
+    ],
+    [
+      361,
+      0.692
+    ],
+    [
+      410,
+      0.692
+    ],
+    [
+      459,
+      0.703
+    ],
+    [
+      503,
+      0.689
+    ]
+  ],
+  "audioLevels": [
+    {
+      "mode": "P",
+      "fromSec": 0.0,
+      "toSec": 2.1666666666666665,
+      "peakdB": -24.04,
+      "rmsdB": -50.21
+    },
+    {
+      "mode": "P",
+      "fromSec": 2.1666666666666665,
+      "toSec": 5.2,
+      "peakdB": -20.98,
+      "rmsdB": -41.8
+    },
+    {
+      "mode": "L",
+      "fromSec": 5.2,
+      "toSec": 8.483333333333333,
+      "peakdB": -58.23,
+      "rmsdB": -85.1
+    }
+  ]
+}

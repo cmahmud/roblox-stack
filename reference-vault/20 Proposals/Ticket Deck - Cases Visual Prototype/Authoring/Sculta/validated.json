@@ -1,0 +1,29 @@
+{
+  "Common": {
+    "bytes": 17828,
+    "meshes": 3,
+    "materialNames": [
+      "body",
+      "lid",
+      "rim"
+    ]
+  },
+  "Legendary": {
+    "bytes": 18040,
+    "meshes": 3,
+    "materialNames": [
+      "body",
+      "lid",
+      "rim"
+    ]
+  },
+  "Ultimate": {
+    "bytes": 22028,
+    "meshes": 3,
+    "materialNames": [
+      "body",
+      "lid",
+      "rim"
+    ]
+  }
+}

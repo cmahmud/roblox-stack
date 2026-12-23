@@ -1,0 +1,1932 @@
+{
+  "candidates": [
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -0.36000001430511475,
+          -0.2150000035762787,
+          -0.4050000011920929
+        ],
+        [
+          0.36000001430511475,
+          0.2150000035762787,
+          0.4050000011920929
+        ]
+      ],
+      "bytes": 3456,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Dock prop|69442E",
+      "cframe_row_major": [
+        -20.3500004,
+        1.01999998,
+        7.13999987,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 1,
+      "color_hex": "69442E",
+      "export_file": "Geometry/SP_Dock_prop_69442E.glb",
+      "instance": "Dock prop | 69442E",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 0.23611779,
+      "old_geometry_center_before_studio_translation": [
+        -20.35,
+        1.02,
+        7.14
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | dock rope and berth hardware",
+      "platform_mesh_id": null,
+      "raw_vertices": 96,
+      "sha256": "1a2e952a6b0cf5c2bc6c07be380fcd9edeb90d41764c730cf6888166c47d1ebc",
+      "size_studs": [
+        0.720000029,
+        0.430000007,
+        0.810000002
+      ],
+      "source_objects": [
+        "Dark ferry landing timber block"
+      ],
+      "triangles": 44,
+      "vertices": 24
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -0.5799999833106995,
+          -0.18700000643730164,
+          -0.5799999833106995
+        ],
+        [
+          0.5799999833106995,
+          0.18700000643730164,
+          0.5799999833106995
+        ]
+      ],
+      "bytes": 47552,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Dock prop|AA895A",
+      "cframe_row_major": [
+        -19.6000004,
+        0.986999989,
+        6.42999983,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "AA895A",
+      "export_file": "Geometry/SP_Dock_prop_AA895A.glb",
+      "instance": "Dock prop | AA895A",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 0.09477112,
+      "old_geometry_center_before_studio_translation": [
+        -19.6,
+        0.987,
+        6.43
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | dock rope and berth hardware",
+      "platform_mesh_id": null,
+      "raw_vertices": 1776,
+      "sha256": "45e56ab16e9d9e039a788b0d71a76ba7fccc2ec8bd219a34ede7bc439361b3c3",
+      "size_studs": [
+        1.15999997,
+        0.374000013,
+        1.15999997
+      ],
+      "source_objects": [
+        "Low coil of natural dock rope",
+        "Low coil of natural dock rope.001",
+        "Low coil of natural dock rope.002"
+      ],
+      "triangles": 672,
+      "vertices": 336
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -3.140000104904175,
+          -0.019999999552965164,
+          -3.140000104904175
+        ],
+        [
+          3.140000104904175,
+          0.019999999552965164,
+          3.140000104904175
+        ]
+      ],
+      "bytes": 12768,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Landmark|246E98",
+      "cframe_row_major": [
+        -9.39999962,
+        1.5,
+        -23.6000004,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 1,
+      "color_hex": "246E98",
+      "export_file": "Geometry/SP_Landmark_246E98.glb",
+      "instance": "Landmark | 246E98",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 1.22318845,
+      "old_geometry_center_before_studio_translation": [
+        -6.2,
+        1.5,
+        -24.9
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | Fountain Runabout - original Heritage landmark",
+      "platform_mesh_id": null,
+      "raw_vertices": 448,
+      "sha256": "6c08387272ce169964dce93ca426c38235848015dfff1a274f825da01fe62851",
+      "size_studs": [
+        6.28000021,
+        0.0399999991,
+        6.28000021
+      ],
+      "source_objects": [
+        "Static enamel fountain water"
+      ],
+      "triangles": 188,
+      "vertices": 96
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -3.372499942779541,
+          -0.009499999694526196,
+          -3.444999933242798
+        ],
+        [
+          3.372499942779541,
+          0.009499999694526196,
+          3.444999933242798
+        ]
+      ],
+      "bytes": 41984,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Landmark|757C74",
+      "cframe_row_major": [
+        -9.39999962,
+        1.91999996,
+        -23.6000004,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 16,
+      "color_hex": "757C74",
+      "export_file": "Geometry/SP_Landmark_757C74.glb",
+      "instance": "Landmark | 757C74",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 0.00014531,
+      "old_geometry_center_before_studio_translation": [
+        -6.2,
+        1.92,
+        -24.9
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | Fountain Runabout - original Heritage landmark",
+      "platform_mesh_id": null,
+      "raw_vertices": 1536,
+      "sha256": "572ed87b7d62f827fe054ac618607c091afc5d68c73c5bc48cea6bf5b5d88e5a",
+      "size_studs": [
+        6.74499989,
+        0.0189999994,
+        6.88999987
+      ],
+      "source_objects": [
+        "Radial rim joint",
+        "Radial rim joint.001",
+        "Radial rim joint.002",
+        "Radial rim joint.003",
+        "Radial rim joint.004",
+        "Radial rim joint.005",
+        "Radial rim joint.006",
+        "Radial rim joint.007",
+        "Radial rim joint.008",
+        "Radial rim joint.009",
+        "Radial rim joint.010",
+        "Radial rim joint.011",
+        "Radial rim joint.012",
+        "Radial rim joint.013",
+        "Radial rim joint.014",
+        "Radial rim joint.015"
+      ],
+      "triangles": 704,
+      "vertices": 384
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -3.4382500648498535,
+          -0.06499999761581421,
+          -4.030300140380859
+        ],
+        [
+          3.4382500648498535,
+          0.06499999761581421,
+          4.030300140380859
+        ]
+      ],
+      "bytes": 7700,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Landmark|827E73",
+      "cframe_row_major": [
+        -9.97574997,
+        0.814999998,
+        -24.0007,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 4,
+      "color_hex": "827E73",
+      "export_file": "Geometry/SP_Landmark_827E73.glb",
+      "instance": "Landmark | 827E73",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 0.04426717,
+      "old_geometry_center_before_studio_translation": [
+        -6.77575,
+        0.815,
+        -25.3007
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | Fountain Runabout - original Heritage landmark",
+      "platform_mesh_id": null,
+      "raw_vertices": 256,
+      "sha256": "d165ec371d4c11f638175a80bb71c6a66d22ca0256287d4577c5149a0503b4d4",
+      "size_studs": [
+        6.87659979,
+        0.129999995,
+        8.06060028
+      ],
+      "source_objects": [
+        "Low stone plinth chip.002",
+        "Low stone plinth chip.005",
+        "Low stone plinth chip.008",
+        "Low stone plinth chip.011"
+      ],
+      "triangles": 112,
+      "vertices": 64
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -3.7100000381469727,
+          -0.5550000071525574,
+          -3.7100000381469727
+        ],
+        [
+          3.7100000381469727,
+          0.5550000071525574,
+          3.7100000381469727
+        ]
+      ],
+      "bytes": 48224,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Landmark|8E9086",
+      "cframe_row_major": [
+        -9.39999962,
+        1.35500002,
+        -23.6000004,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 1,
+      "color_hex": "8E9086",
+      "export_file": "Geometry/SP_Landmark_8E9086.glb",
+      "instance": "Landmark | 8E9086",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 10.65191709,
+      "old_geometry_center_before_studio_translation": [
+        -6.2,
+        1.355,
+        -24.9
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | Fountain Runabout - original Heritage landmark",
+      "platform_mesh_id": null,
+      "raw_vertices": 1796,
+      "sha256": "f1a1f8567f14051ffcd05d4b7fb6c7f9593ce88b7b0d6f36e1d5f6467a2edcf3",
+      "size_studs": [
+        7.42000008,
+        1.11000001,
+        7.42000008
+      ],
+      "source_objects": [
+        "Round fountain stone pool with rolled rim"
+      ],
+      "triangles": 704,
+      "vertices": 352
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -4.2195000648498535,
+          -0.06499999761581421,
+          -4.030300140380859
+        ],
+        [
+          4.2195000648498535,
+          0.06499999761581421,
+          4.030300140380859
+        ]
+      ],
+      "bytes": 9404,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Landmark|8F877A",
+      "cframe_row_major": [
+        -9.19449997,
+        0.814999998,
+        -23.1993008,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 5,
+      "color_hex": "8F877A",
+      "export_file": "Geometry/SP_Landmark_8F877A.glb",
+      "instance": "Landmark | 8F877A",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 0.04426717,
+      "old_geometry_center_before_studio_translation": [
+        -5.9945,
+        0.815,
+        -24.4993
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | Fountain Runabout - original Heritage landmark",
+      "platform_mesh_id": null,
+      "raw_vertices": 320,
+      "sha256": "002eb93d283a54d0c9ab1ffcd3c20075efda672ee1fc90aab6dc304d05f15586",
+      "size_studs": [
+        8.43900013,
+        0.129999995,
+        8.06060028
+      ],
+      "source_objects": [
+        "Low stone plinth chip",
+        "Low stone plinth chip.003",
+        "Low stone plinth chip.006",
+        "Low stone plinth chip.009",
+        "Low stone plinth chip.012"
+      ],
+      "triangles": 140,
+      "vertices": 80
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -4.2195000648498535,
+          -0.06499999761581421,
+          -4.431000232696533
+        ],
+        [
+          4.2195000648498535,
+          0.06499999761581421,
+          4.431000232696533
+        ]
+      ],
+      "bytes": 9404,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Landmark|A09583",
+      "cframe_row_major": [
+        -9.60550022,
+        0.814999998,
+        -23.6000004,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 5,
+      "color_hex": "A09583",
+      "export_file": "Geometry/SP_Landmark_A09583.glb",
+      "instance": "Landmark | A09583",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 0.04426717,
+      "old_geometry_center_before_studio_translation": [
+        -6.4055,
+        0.815,
+        -24.9
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | Fountain Runabout - original Heritage landmark",
+      "platform_mesh_id": null,
+      "raw_vertices": 320,
+      "sha256": "cf73f1c3445f5074f68267a6b6442d44b759813717e7a17dd142002f08e50458",
+      "size_studs": [
+        8.43900013,
+        0.129999995,
+        8.86200047
+      ],
+      "source_objects": [
+        "Low stone plinth chip.001",
+        "Low stone plinth chip.004",
+        "Low stone plinth chip.007",
+        "Low stone plinth chip.010",
+        "Low stone plinth chip.013"
+      ],
+      "triangles": 140,
+      "vertices": 80
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -0.4300000071525574,
+          -0.03500000014901161,
+          -0.7225000262260437
+        ],
+        [
+          0.4300000071525574,
+          0.03500000014901161,
+          0.7225000262260437
+        ]
+      ],
+      "bytes": 8592,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Landmark|A4764E",
+      "cframe_row_major": [
+        -8.14324379,
+        1.80499995,
+        -24.9101543,
+        0.906307757,
+        0.0,
+        -0.42261827,
+        0.0,
+        1.0,
+        0.0,
+        0.42261827,
+        0.0,
+        0.906307757
+      ],
+      "closed_components": 3,
+      "color_hex": "A4764E",
+      "export_file": "Geometry/SP_Landmark_A4764E.glb",
+      "instance": "Landmark | A4764E",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 0.00785405,
+      "old_geometry_center_before_studio_translation": [
+        -6.2,
+        1.805,
+        -24.845
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | Fountain Runabout - original Heritage landmark",
+      "platform_mesh_id": null,
+      "raw_vertices": 288,
+      "sha256": "d0c4263ce1372cf4a6c866800f833585fdc859f337fd7924baa3d001aaa168a7",
+      "size_studs": [
+        0.860000014,
+        0.0700000003,
+        1.44500005
+      ],
+      "source_objects": [
+        "Warm timber thwart",
+        "Warm timber thwart.001",
+        "Warm timber thwart.002"
+      ],
+      "triangles": 132,
+      "vertices": 72
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -3.700000047683716,
+          -0.07999999821186066,
+          -3.700000047683716
+        ],
+        [
+          3.700000047683716,
+          0.07999999821186066,
+          3.700000047683716
+        ]
+      ],
+      "bytes": 18936,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Landmark|A7AAA2",
+      "cframe_row_major": [
+        -9.39999962,
+        1.16999996,
+        -23.6000004,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 1,
+      "color_hex": "A7AAA2",
+      "export_file": "Geometry/SP_Landmark_A7AAA2.glb",
+      "instance": "Landmark | A7AAA2",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 0.30934301,
+      "old_geometry_center_before_studio_translation": [
+        -6.2,
+        1.17,
+        -24.9
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | Fountain Runabout - original Heritage landmark",
+      "platform_mesh_id": null,
+      "raw_vertices": 688,
+      "sha256": "76b09ab30ff295d54b56d12f6dfefda833f772351ea2efce4d0facc6ada6f1d3",
+      "size_studs": [
+        7.4000001,
+        0.159999996,
+        7.4000001
+      ],
+      "source_objects": [
+        "Muted stone rim slip"
+      ],
+      "triangles": 256,
+      "vertices": 128
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -0.5550000071525574,
+          -0.1343500018119812,
+          -1.2180500030517578
+        ],
+        [
+          0.5550000071525574,
+          0.1343500018119812,
+          1.2180500030517578
+        ]
+      ],
+      "bytes": 14448,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Landmark|E9E9DC",
+      "cframe_row_major": [
+        -8.04302025,
+        1.69435,
+        -25.1250858,
+        0.906307757,
+        0.0,
+        -0.42261827,
+        0.0,
+        1.0,
+        0.0,
+        0.42261827,
+        0.0,
+        0.906307757
+      ],
+      "closed_components": 1,
+      "color_hex": "E9E9DC",
+      "export_file": "Geometry/SP_Landmark_E9E9DC.glb",
+      "instance": "Landmark | E9E9DC",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 0.32974984,
+      "old_geometry_center_before_studio_translation": [
+        -6.2,
+        1.69435,
+        -25.08215
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | Fountain Runabout - original Heritage landmark",
+      "platform_mesh_id": null,
+      "raw_vertices": 518,
+      "sha256": "21c2fbd471331ad8ab68369b30e1a3907ed7089931eb372e46c460b8bd03d3c5",
+      "size_studs": [
+        1.11000001,
+        0.268599987,
+        2.43610001
+      ],
+      "source_objects": [
+        "Original miniature white punt — fountain ornament"
+      ],
+      "triangles": 188,
+      "vertices": 96
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -59.92525100708008,
+          -1.6483500003814697,
+          -15.442700386047363
+        ],
+        [
+          59.92525100708008,
+          1.6483500003814697,
+          15.442700386047363
+        ]
+      ],
+      "bytes": 9136,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|4D7147",
+      "cframe_row_major": [
+        -46.1003494,
+        6.93235016,
+        -114.121902,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 4,
+      "color_hex": "4D7147",
+      "export_file": "Geometry/SP_Shore_4D7147.glb",
+      "instance": "Shore | 4D7147",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 44.72992208,
+      "old_geometry_center_before_studio_translation": [
+        -46.10035,
+        6.93235,
+        -114.1219
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 312,
+      "sha256": "2f2fa791dfddc0b7dc99860d2d426b717b043a4db5102b16029612d1691107d6",
+      "size_studs": [
+        119.850403,
+        3.2967,
+        30.8854008
+      ],
+      "source_objects": [
+        "Grassy brow • Sea-cut buttress 01",
+        "Grassy brow • Sea-cut buttress 04",
+        "Grassy brow • Sea-cut buttress 07",
+        "Grassy brow • Sea-cut buttress 10"
+      ],
+      "triangles": 128,
+      "vertices": 72
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -60.828800201416016,
+          -2.3904500007629395,
+          -15.688850402832031
+        ],
+        [
+          60.828800201416016,
+          2.3904500007629395,
+          15.688850402832031
+        ]
+      ],
+      "bytes": 9140,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|537649",
+      "cframe_row_major": [
+        -57.1594009,
+        6.3267498,
+        -114.591049,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 4,
+      "color_hex": "537649",
+      "export_file": "Geometry/SP_Shore_537649.glb",
+      "instance": "Shore | 537649",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 30.15138932,
+      "old_geometry_center_before_studio_translation": [
+        -57.1594,
+        6.32675,
+        -114.59105
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 312,
+      "sha256": "bf49b4bc3c23cad30f67e7da6eae621ce3904b8efff4ce361edff4643bfc9b9b",
+      "size_studs": [
+        121.6576,
+        4.7809,
+        31.3778
+      ],
+      "source_objects": [
+        "Grassy brow • Sea-cut buttress 00",
+        "Grassy brow • Sea-cut buttress 03",
+        "Grassy brow • Sea-cut buttress 06",
+        "Grassy brow • Sea-cut buttress 09"
+      ],
+      "triangles": 128,
+      "vertices": 72
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -47.74919891357422,
+          -3.3303000926971436,
+          -16.487699508666992
+        ],
+        [
+          47.74919891357422,
+          3.3303000926971436,
+          16.487699508666992
+        ]
+      ],
+      "bytes": 7072,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|547A46",
+      "cframe_row_major": [
+        -51.9217987,
+        12.9735003,
+        -132.090393,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "547A46",
+      "export_file": "Geometry/SP_Shore_547A46.glb",
+      "instance": "Shore | 547A46",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 6.33407439,
+      "old_geometry_center_before_studio_translation": [
+        -51.9218,
+        12.9735,
+        -132.0904
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 234,
+      "sha256": "edd3b26ad285374f0c5fdb079d4fb62c6e2eb4925d63f2a22931c53e0ae343c9",
+      "size_studs": [
+        95.4983978,
+        6.66060019,
+        32.975399
+      ],
+      "source_objects": [
+        "Grassy brow • Higher bluff 01",
+        "Grassy brow • Higher bluff 04",
+        "Grassy brow • Higher bluff 07"
+      ],
+      "triangles": 96,
+      "vertices": 54
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -58.64550018310547,
+          -5.046500205993652,
+          -11.333600044250488
+        ],
+        [
+          58.64550018310547,
+          5.046500205993652,
+          11.333600044250488
+        ]
+      ],
+      "bytes": 38712,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|555E63",
+      "cframe_row_major": [
+        -61.7114983,
+        2.94650006,
+        -121.157898,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "555E63",
+      "export_file": "Geometry/SP_Shore_555E63.glb",
+      "instance": "Shore | 555E63",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 1776.13851109,
+      "old_geometry_center_before_studio_translation": [
+        -61.7115,
+        2.9465,
+        -121.1579
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1452,
+      "sha256": "e83be7633915c159a0cd71d3bbaf5853927e7e8e3d9be2276744031ec4155eaa",
+      "size_studs": [
+        117.291,
+        10.0930004,
+        22.6672001
+      ],
+      "source_objects": [
+        "Sea-cut buttress 00",
+        "Sea-cut buttress 04",
+        "Sea-cut buttress 08"
+      ],
+      "triangles": 496,
+      "vertices": 254
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -52.67369842529297,
+          -9.256500244140625,
+          -20.056949615478516
+        ],
+        [
+          52.67369842529297,
+          9.256500244140625,
+          20.056949615478516
+        ]
+      ],
+      "bytes": 39960,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|56685B",
+      "cframe_row_major": [
+        -38.8082008,
+        7.35650015,
+        -132.253647,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "56685B",
+      "export_file": "Geometry/SP_Shore_56685B.glb",
+      "instance": "Shore | 56685B",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 6446.13015421,
+      "old_geometry_center_before_studio_translation": [
+        -38.8082,
+        7.3565,
+        -132.25365
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1500,
+      "sha256": "54136c82aed8f5484ed16f592778dc4f63928e7da4b59933e3a6dde54d360f34",
+      "size_studs": [
+        105.347397,
+        18.5130005,
+        40.1138992
+      ],
+      "source_objects": [
+        "Higher bluff 02",
+        "Higher bluff 05",
+        "Higher bluff 08"
+      ],
+      "triangles": 512,
+      "vertices": 262
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -10.160149574279785,
+          -1.7513999938964844,
+          -9.637200355529785
+        ],
+        [
+          10.160149574279785,
+          1.7513999938964844,
+          9.637200355529785
+        ]
+      ],
+      "bytes": 40080,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|586870",
+      "cframe_row_major": [
+        -47.3561516,
+        0.131400004,
+        -47.5946007,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "586870",
+      "export_file": "Geometry/SP_Shore_586870.glb",
+      "instance": "Shore | 586870",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 45.11952796,
+      "old_geometry_center_before_studio_translation": [
+        -47.35615,
+        0.1314,
+        -47.5946
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1504,
+      "sha256": "337078ab7155c5abe930d8bd59370576e031bdb8af777e8d231cee65c87e2450",
+      "size_studs": [
+        20.3204002,
+        3.50279999,
+        19.2744007
+      ],
+      "source_objects": [
+        "Beacon shore rubble 01",
+        "Beacon shore rubble 04",
+        "Beacon shore rubble 07"
+      ],
+      "triangles": 516,
+      "vertices": 264
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -57.13454818725586,
+          -5.172850131988525,
+          -14.883700370788574
+        ],
+        [
+          57.13454818725586,
+          5.172850131988525,
+          14.883700370788574
+        ]
+      ],
+      "bytes": 39024,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|59666B",
+      "cframe_row_major": [
+        -28.6951504,
+        3.07284999,
+        -110.410698,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "59666B",
+      "export_file": "Geometry/SP_Shore_59666B.glb",
+      "instance": "Shore | 59666B",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 3303.74285144,
+      "old_geometry_center_before_studio_translation": [
+        -28.69515,
+        3.07285,
+        -110.4107
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1464,
+      "sha256": "e155762e5690c000fa6df4fe96ad1f0702f45ff8ca38dceab14b42fff6ac7bf4",
+      "size_studs": [
+        114.269203,
+        10.3457003,
+        29.7674007
+      ],
+      "source_objects": [
+        "Sea-cut buttress 03",
+        "Sea-cut buttress 07",
+        "Sea-cut buttress 11"
+      ],
+      "triangles": 500,
+      "vertices": 256
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -60.5620002746582,
+          -1.0566500425338745,
+          -15.336899757385254
+        ],
+        [
+          60.5620002746582,
+          1.0566500425338745,
+          15.336899757385254
+        ]
+      ],
+      "bytes": 9136,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|5B7E4E",
+      "cframe_row_major": [
+        -34.4712982,
+        7.11845016,
+        -113.754799,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 4,
+      "color_hex": "5B7E4E",
+      "export_file": "Geometry/SP_Shore_5B7E4E.glb",
+      "instance": "Shore | 5B7E4E",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 34.3850147,
+      "old_geometry_center_before_studio_translation": [
+        -34.4713,
+        7.11845,
+        -113.7548
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 312,
+      "sha256": "f1616de6d3fd3fabd66804909730a2684b7b4c268fa621f2709fcee4db9db7a4",
+      "size_studs": [
+        121.124001,
+        2.11339998,
+        30.6737995
+      ],
+      "source_objects": [
+        "Grassy brow • Sea-cut buttress 02",
+        "Grassy brow • Sea-cut buttress 05",
+        "Grassy brow • Sea-cut buttress 08",
+        "Grassy brow • Sea-cut buttress 11"
+      ],
+      "triangles": 128,
+      "vertices": 72
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -49.84095001220703,
+          -4.135350227355957,
+          -16.91054916381836
+        ],
+        [
+          49.84095001220703,
+          4.135350227355957,
+          16.91054916381836
+        ]
+      ],
+      "bytes": 7068,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|5B824B",
+      "cframe_row_major": [
+        -38.9391518,
+        12.8606501,
+        -132.372757,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "5B824B",
+      "export_file": "Geometry/SP_Shore_5B824B.glb",
+      "instance": "Shore | 5B824B",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 57.95246125,
+      "old_geometry_center_before_studio_translation": [
+        -38.93915,
+        12.86065,
+        -132.37275
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 234,
+      "sha256": "13242d248c6f118377fcb6df12a1628906a3dce9b51ca38912061c0213717222",
+      "size_studs": [
+        99.6819,
+        8.27060032,
+        33.8212013
+      ],
+      "source_objects": [
+        "Grassy brow • Higher bluff 02",
+        "Grassy brow • Higher bluff 05",
+        "Grassy brow • Higher bluff 08"
+      ],
+      "triangles": 96,
+      "vertices": 54
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -52.39469909667969,
+          -9.113750457763672,
+          -20.416799545288086
+        ],
+        [
+          52.39469909667969,
+          9.113750457763672,
+          20.416799545288086
+        ]
+      ],
+      "bytes": 39336,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|606B64",
+      "cframe_row_major": [
+        -64.3416977,
+        7.21374989,
+        -134.5952,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "606B64",
+      "export_file": "Geometry/SP_Shore_606B64.glb",
+      "instance": "Shore | 606B64",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 7552.09071745,
+      "old_geometry_center_before_studio_translation": [
+        -64.3417,
+        7.21375,
+        -134.5952
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1476,
+      "sha256": "c94d739deb32f5aeec9170d6f5c31ead21f39813f98ca8e0ae68013d2fc44b52",
+      "size_studs": [
+        104.789398,
+        18.2273998,
+        40.8335991
+      ],
+      "source_objects": [
+        "Higher bluff 00",
+        "Higher bluff 03",
+        "Higher bluff 06"
+      ],
+      "triangles": 504,
+      "vertices": 258
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -50.07490158081055,
+          -8.909799575805664,
+          -19.779600143432617
+        ],
+        [
+          50.07490158081055,
+          8.909799575805664,
+          19.779600143432617
+        ]
+      ],
+      "bytes": 37152,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|617067",
+      "cframe_row_major": [
+        -51.8557014,
+        7.00979996,
+        -132.019104,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "617067",
+      "export_file": "Geometry/SP_Shore_617067.glb",
+      "instance": "Shore | 617067",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 6101.2932622,
+      "old_geometry_center_before_studio_translation": [
+        -51.8557,
+        7.0098,
+        -132.0191
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1392,
+      "sha256": "670ad324291d4f770056643f9e3f8419ed8e599b319c7dbf2e1324f7a95a6759",
+      "size_studs": [
+        100.149803,
+        17.8195992,
+        39.5592003
+      ],
+      "source_objects": [
+        "Higher bluff 01",
+        "Higher bluff 04",
+        "Higher bluff 07"
+      ],
+      "triangles": 476,
+      "vertices": 244
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -57.159149169921875,
+          -5.2156500816345215,
+          -12.917900085449219
+        ],
+        [
+          57.159149169921875,
+          5.2156500816345215,
+          12.917900085449219
+        ]
+      ],
+      "bytes": 39184,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|626D71",
+      "cframe_row_major": [
+        -51.0972519,
+        3.11564994,
+        -117.081596,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "626D71",
+      "export_file": "Geometry/SP_Shore_626D71.glb",
+      "instance": "Shore | 626D71",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 3381.72178209,
+      "old_geometry_center_before_studio_translation": [
+        -51.09725,
+        3.11565,
+        -117.0816
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1470,
+      "sha256": "6ec3a5a0197ee807d5a1dee25159b93e070155ca325dc8c934bee9711398caf8",
+      "size_studs": [
+        114.318298,
+        10.4314003,
+        25.8358002
+      ],
+      "source_objects": [
+        "Sea-cut buttress 01",
+        "Sea-cut buttress 05",
+        "Sea-cut buttress 09"
+      ],
+      "triangles": 502,
+      "vertices": 257
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -49.62379837036133,
+          -2.756150007247925,
+          -17.01490020751953
+        ],
+        [
+          49.62379837036133,
+          2.756150007247925,
+          17.01490020751953
+        ]
+      ],
+      "bytes": 7116,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|628352",
+      "cframe_row_major": [
+        -64.4537964,
+        13.9525499,
+        -134.487396,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "628352",
+      "export_file": "Geometry/SP_Shore_628352.glb",
+      "instance": "Shore | 628352",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 88.07914829,
+      "old_geometry_center_before_studio_translation": [
+        -64.4538,
+        13.95255,
+        -134.4874
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 236,
+      "sha256": "a0f02783ce29d3804fad72433288f774f7c50715027b35f78a3920ed3d3f31b6",
+      "size_studs": [
+        99.2475967,
+        5.51219988,
+        34.0298004
+      ],
+      "source_objects": [
+        "Grassy brow • Higher bluff 00",
+        "Grassy brow • Higher bluff 03",
+        "Grassy brow • Higher bluff 06"
+      ],
+      "triangles": 96,
+      "vertices": 54
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -44.45669937133789,
+          -2.479300022125244,
+          -10.135100364685059
+        ],
+        [
+          44.45669937133789,
+          2.479300022125244,
+          10.135100364685059
+        ]
+      ],
+      "bytes": 40116,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|676E70",
+      "cframe_row_major": [
+        -55.1096001,
+        0.579299986,
+        -109.882698,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "676E70",
+      "export_file": "Geometry/SP_Shore_676E70.glb",
+      "instance": "Shore | 676E70",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 253.68819605,
+      "old_geometry_center_before_studio_translation": [
+        -55.1096,
+        0.5793,
+        -109.8827
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1506,
+      "sha256": "ba516f65fcb8dbef6671319ad05c5cceb5b0c6b54b3a543d66fefa8e11bf66aa",
+      "size_studs": [
+        88.9133987,
+        4.95860004,
+        20.2702007
+      ],
+      "source_objects": [
+        "Pale intertidal spur 01",
+        "Pale intertidal spur 04",
+        "Pale intertidal spur 07"
+      ],
+      "triangles": 514,
+      "vertices": 263
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -10.939749717712402,
+          -1.6265000104904175,
+          -9.889599800109863
+        ],
+        [
+          10.939749717712402,
+          1.6265000104904175,
+          9.889599800109863
+        ]
+      ],
+      "bytes": 37368,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|677376",
+      "cframe_row_major": [
+        -47.2021484,
+        0.00650000013,
+        -44.3728981,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "677376",
+      "export_file": "Geometry/SP_Shore_677376.glb",
+      "instance": "Shore | 677376",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 58.10657437,
+      "old_geometry_center_before_studio_translation": [
+        -47.20215,
+        0.0065,
+        -44.3729
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1400,
+      "sha256": "aa99eeef1c121842eb81d195f599c5b831a103cbaf7b7241b1b1cd388275235c",
+      "size_studs": [
+        21.8795013,
+        3.25300002,
+        19.7791996
+      ],
+      "source_objects": [
+        "Beacon shore rubble 02",
+        "Beacon shore rubble 05",
+        "Beacon shore rubble 08"
+      ],
+      "triangles": 480,
+      "vertices": 246
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -56.64099884033203,
+          -5.138700008392334,
+          -11.119600296020508
+        ],
+        [
+          56.64099884033203,
+          5.138700008392334,
+          11.119600296020508
+        ]
+      ],
+      "bytes": 38976,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|6C7476",
+      "cframe_row_major": [
+        -40.6911011,
+        3.0387001,
+        -114.2873,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "6C7476",
+      "export_file": "Geometry/SP_Shore_6C7476.glb",
+      "instance": "Shore | 6C7476",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 2072.2792144,
+      "old_geometry_center_before_studio_translation": [
+        -40.6911,
+        3.0387,
+        -114.2873
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1462,
+      "sha256": "6b9364d9fa4bfc413106148038153483d1338d0f6a85845e1f1c8a76a2cfea22",
+      "size_studs": [
+        113.281998,
+        10.2774,
+        22.2392006
+      ],
+      "source_objects": [
+        "Sea-cut buttress 02",
+        "Sea-cut buttress 06",
+        "Sea-cut buttress 10"
+      ],
+      "triangles": 500,
+      "vertices": 256
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -8.98015022277832,
+          -1.733199954032898,
+          -9.486300468444824
+        ],
+        [
+          8.98015022277832,
+          1.733199954032898,
+          9.486300468444824
+        ]
+      ],
+      "bytes": 40640,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|6E7478",
+      "cframe_row_major": [
+        -45.0213509,
+        0.113200001,
+        -45.8950996,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "6E7478",
+      "export_file": "Geometry/SP_Shore_6E7478.glb",
+      "instance": "Shore | 6E7478",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 43.85106765,
+      "old_geometry_center_before_studio_translation": [
+        -45.02135,
+        0.1132,
+        -45.8951
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1526,
+      "sha256": "0460c1fa0f0d52d58e69893ba52076a1e297a9123ea07a33ab8ae65b99c7f6c6",
+      "size_studs": [
+        17.9603004,
+        3.46639991,
+        18.9726009
+      ],
+      "source_objects": [
+        "Beacon shore rubble 00",
+        "Beacon shore rubble 03",
+        "Beacon shore rubble 06"
+      ],
+      "triangles": 522,
+      "vertices": 267
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -62.6037483215332,
+          -2.1196000576019287,
+          -10.708900451660156
+        ],
+        [
+          62.6037483215332,
+          2.1196000576019287,
+          10.708900451660156
+        ]
+      ],
+      "bytes": 49452,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|72787B",
+      "cframe_row_major": [
+        -48.2436485,
+        0.219600007,
+        -109.166901,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 4,
+      "color_hex": "72787B",
+      "export_file": "Geometry/SP_Shore_72787B.glb",
+      "instance": "Shore | 72787B",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 187.52482936,
+      "old_geometry_center_before_studio_translation": [
+        -48.24365,
+        0.2196,
+        -109.1669
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1864,
+      "sha256": "612fb5436b8e75430086a444ee757f98cbae4e3aae9ac6b052a814214fb4692d",
+      "size_studs": [
+        125.207504,
+        4.23920012,
+        21.4178009
+      ],
+      "source_objects": [
+        "Pale intertidal spur 00",
+        "Pale intertidal spur 03",
+        "Pale intertidal spur 06",
+        "Pale intertidal spur 09"
+      ],
+      "triangles": 638,
+      "vertices": 327
+    },
+    {
+      "anchored": true,
+      "bounds": [
+        [
+          -44.70225143432617,
+          -2.790250062942505,
+          -8.994600296020508
+        ],
+        [
+          44.70225143432617,
+          2.790250062942505,
+          8.994600296020508
+        ]
+      ],
+      "bytes": 39332,
+      "can_collide": false,
+      "can_query": true,
+      "can_touch": false,
+      "candidate": "Shore|7B807C",
+      "cframe_row_major": [
+        -42.1048508,
+        0.890250027,
+        -107.714104,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_components": 3,
+      "color_hex": "7B807C",
+      "export_file": "Geometry/SP_Shore_7B807C.glb",
+      "instance": "Shore | 7B807C",
+      "material": "SmoothPlastic",
+      "material_elements": 0,
+      "mesh_content_expected_today": "null (local placeholder)",
+      "min_volume": 337.00586596,
+      "old_geometry_center_before_studio_translation": [
+        -42.10485,
+        0.89025,
+        -107.7141
+      ],
+      "parent_path": "Workspace / Signal Pier | Separate Environment Art Test / Craft mesh | far headland, intertidal rocks and beacon bank",
+      "platform_mesh_id": null,
+      "raw_vertices": 1476,
+      "sha256": "bcad619884342bb8c5fd2a518fba4dbd96f242fcd93100f26a19855b80542d68",
+      "size_studs": [
+        89.4045029,
+        5.58039999,
+        17.9892006
+      ],
+      "source_objects": [
+        "Pale intertidal spur 02",
+        "Pale intertidal spur 05",
+        "Pale intertidal spur 08"
+      ],
+      "triangles": 504,
+      "vertices": 258
+    }
+  ],
+  "input_hashes": {
+    "Case Clicker - Signal Pier Perimeter Review.rbxlx": "a97fccfdc89984c2b35e1d19120d78ac0d87f3d8e2d1cf9e220665f204d06761",
+    "Crafted meshes.json": "ff2383cce443ced0d721550ec578ca57c540ece55c7b023780b617ab6c784881",
+    "Signal Pier - Handcrafted Environment Props.blend": "1a3bcb77ab049eea6e8db5279cbccab38ce5a38498ca502ffd48e9aff7643870"
+  },
+  "settings": {
+    "axis": "Roblox XYZ via Blender GLB Y-up",
+    "collision": "native colliders untouched",
+    "color": "match engine MeshPart.Color not Blender",
+    "units": "numeric studs; check import scale before confirmation"
+  },
+  "status": "OFFLINE_EXPORT_CANDIDATES_ONLY_NOT_IMPORT_APPROVAL",
+  "totals": {
+    "added_cap_triangles": 147,
+    "asset_uploads": 0,
+    "candidate_bytes": 790468,
+    "candidate_glbs": 30,
+    "max_group_studs": 125.207504,
+    "max_group_triangles": 704,
+    "removed_collapsed_triangles": 288,
+    "sealed_grass_caps": 21,
+    "source_objects": 102,
+    "source_triangles": 10757,
+    "triangulated_total": 10616
+  },
+  "version": "5.2.3 LTS"
+}

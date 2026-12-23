@@ -1,0 +1,28 @@
+{
+  "sha256": "c20ed30e11d2e8da04c73cc2062708ef2acbdfa10a24ba63675c0c781570cf51",
+  "bytes": 80768429,
+  "baseSha256": "7b536e40ccfb1d098b81111544eb1f61854435bbf82ec41a7197f442390a7b28",
+  "build": 10,
+  "localOnly": true,
+  "modules": [
+    "event",
+    "rail",
+    "living",
+    "railSpan",
+    "brood",
+    "depth",
+    "village",
+    "cistern"
+  ],
+  "runtimeScripts": [
+    "CC10 Living",
+    "CC10Brood",
+    "CC10Deepways",
+    "CC10Earthsong",
+    "CC10StoneAir",
+    "Cistern10",
+    "Transit08",
+    "Village10Client",
+    "Village10Server"
+  ]
+}

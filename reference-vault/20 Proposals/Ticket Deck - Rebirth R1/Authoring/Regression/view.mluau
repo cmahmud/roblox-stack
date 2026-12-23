@@ -1,0 +1,180 @@
+
+-- Real Rebirth view callbacks against deterministic fake Instances/viewport/service host.
+local state={AbsoluteSize={X=1280,Y=668},children={}}
+local sf={}
+local deck={Position={Y={Offset=586}}}
+local slot={active=false,walletBottom=40}
+local checks=0
+local function eq(a,b,why) checks+=1;assert(a==b,(why or "").." expected "..tostring(b).." got "..tostring(a)) end
+local function T(a,why) checks+=1;assert(a,why) end
+function sf:SetAttribute(k,v) self[k]=v end
+local F={}
+F.__index=F
+local function signal()
+    return {Connect=function(self,fn) self.fn=fn end}
+end
+local function frame(parent,name)
+    local f=setmetatable({Name=name,Parent=parent,children={},Visible=true,MouseEnter=signal(),MouseLeave=signal(),
+        InputBegan=signal(),InputEnded=signal(),Activated=signal(),box={0,0,0,0}},F)
+    if parent then table.insert(parent.children,f) end
+    return f
+end
+function F:ClearAllChildren()
+    for _,v in ipairs(self.children) do v.Parent=nil;v:ClearAllChildren() end
+    self.children={}
+end
+function F:IsDescendantOf(ancestor)
+    local p=self.Parent
+    while p and p~=ancestor do p=p.Parent end
+    return p==ancestor
+end
+function F:Destroy()
+    self:ClearAllChildren()
+    if self.Parent then table.remove(self.Parent.children,table.find(self.Parent.children,self));self.Parent=nil end
+end
+local function node(search,parent)
+    for _,v in ipairs(parent.children) do
+        if v.Name==search then return v end
+        local q=node(search,v)
+        if q then return q end
+    end
+end
+local function absolute(o)
+    local u=o.box
+    local x,y=u[1],u[2]
+    local p=o.Parent
+    while p and p.box do x+=p.box[1];y+=p.box[2];p=p.Parent end
+    return x,y,u[3],u[4]
+end
+local function box(o,x,y,w,h) o.box={x,y,w,h} end
+local function label(p,n,t)
+    local o=frame(p,n);o.Text=t;return o
+end
+local function hit(n)
+    local f=node(n,state);T(f and f.Active and f.Activated.fn,n.." can't activate")
+    f.Activated.fn()
+end
+local function item(n)
+    return assert(node(n,state),n.." missing")
+end
+local Instance={new=function() return frame(nil,"Anonymous") end}
+local Enum={TextXAlignment={},Font={},UserInputType={}}
+local UDim={new=function() return {} end}
+local UDim2={fromOffset=function(x,y) return {x,y} end}
+local C=function(text) return {rgb=text,Lerp=function(self) return self end} end
+local function scale() end
+local clock={}
+local task={delay=function(_,f) table.insert(clock,f) end}
+local function drain()
+    local switched=clock;clock={}
+    for _,f in ipairs(switched) do f() end
+end
+local function noop() end
+local function tween(o,ts) for k,v in pairs(ts) do o[k]=v end end
+-- View source inserted here.
+#VIEW_SOURCE#
+local q={wealth=999999999,eligible=false,spendable=true,shortfall=1,earnedWhole=0,nextWhole=6,progress=.999999999}
+local count, paid, cues, recalc, renders, stale, simulatedScale, reduceMode, initialFocus=0,0,0,0,0,0,100,false,nil
+local function commit(x)
+    if x~=q or not x.eligible or not x.spendable then stale+=1;return end
+    count+=1;paid+=x.earnedWhole
+    q={wealth=0,eligible=false,spendable=true,shortfall=1000000000,earnedWhole=0,nextWhole=6+paid,progress=0}
+    return x
+end
+mountRebirth({
+    root=state,sf=sf,deck=deck,slot=slot,color=C,frame=frame,label=label,button=frame,box=box,scale=scale,tween=tween,
+    reduced=function() return reduceMode end,short=tostring,exact=noop,wallet={},
+    paper=function(p,w,h) local f=frame(p,"Paper");box(f,0,0,w,h);return f end,
+    ticket=noop,requestLayout=function() recalc+=1 end,preference=function() return simulatedScale end,
+    wholeTix=function() return 6+paid end,count=function() return count end,
+    snapshot=function() return q end,commit=commit,
+    gamepadActive=function() return true end,select=function(o) initialFocus=o end,
+    close=function() slot.hide() end,cue=noop,rewardCue=function() cues+=1 end,
+})
+local minW,minH=math.huge,math.huge
+local function bounds(names)
+    local p=item("RebirthPanel")
+    local xp,yp,wp,hp=absolute(p)
+    T(xp>=0 and yp>=0 and xp+wp<=state.AbsoluteSize.X and yp+hp<=state.AbsoluteSize.Y,"panel bounds")
+    for _,name in ipairs(names) do
+        local it=item(name)
+        local x,y,w,h=absolute(it)
+        T(y>=yp and w>=0 and h>=0 and y+h<=yp+hp+2,"control vertical bounds "..name)
+        T(x>=xp and x+w<=xp+wp+2,"control horizontal bounds "..name)
+        if it.Active then
+            minW,minH=math.min(minW,w),math.min(minH,h)
+            T(w>=48 and h>=48,"touch target "..name)
+        end
+    end
+    renders+=1
+end
+for _,device in ipairs({
+    {1280,720},{1920,1080},{2560,1440},{3840,2160},{3440,1440},{1024,768},{768,1024},
+    {320,568},{568,320},{375,667},{667,375},{390,844},{844,390},{430,932},{932,430},{280,653},{653,280}
+}) do
+    state.AbsoluteSize.X,state.AbsoluteSize.Y=device[1],device[2]-52
+    deck.Position.Y.Offset=state.AbsoluteSize.Y-82
+    for _,scale in ipairs({90,100,115}) do
+        simulatedScale=scale
+        for _,motion in ipairs({true,false}) do
+            reduceMode=motion
+            q={wealth=999999999,eligible=false,spendable=true,shortfall=1,earnedWhole=0,nextWhole=6+paid,progress=.999999999}
+            slot.show()
+            eq(sf.RebirthState,"Preview")
+            eq(item("PreviewRebirth").Active,false)
+            eq(item("PreviewRebirth").Activated.fn,nil)
+            eq(sf.RebirthEligible,false)
+            eq(sf.RebirthWealth,999999999)
+            bounds({"CloseRebirth","RebirthTixExactHit","PreviewRebirth","ProjectedTicket"})
+            local wealth=1500000000
+            q={wealth=wealth,eligible=true,spendable=true,shortfall=0,earnedWhole=1,nextWhole=7+paid,progress=1}
+            slot.refresh()
+            local pre=item("PreviewRebirth").Activated.fn
+            local oldCount=count
+            hit("PreviewRebirth")
+            eq(sf.RebirthState,"Confirm")
+            eq(count,oldCount,"not committed yet")
+            eq(initialFocus,item("CancelRebirth"),"safe default gamepad focus")
+            bounds({"CloseRebirth","CancelRebirth","ConfirmRebirth","KeepLevels","ResetLevels"})
+            local callback=item("ConfirmRebirth").Activated.fn
+            hit("CancelRebirth")
+            callback()
+            eq(sf.RebirthState,"Preview")
+            eq(count,oldCount,"stale callback blocked")
+            pre()
+            eq(sf.RebirthState,"Preview")
+            hit("PreviewRebirth")
+            -- If local wallet changes while confirming, no commit, new quote.
+            local previous=q
+            q={wealth=1499999999,eligible=true,spendable=true,shortfall=0,earnedWhole=1,nextWhole=7+paid,progress=1}
+            hit("ConfirmRebirth")
+            eq(sf.RebirthState,"Preview")
+            eq(count,oldCount,"stale transaction unchanged")
+            local msg=item("ProgressLabel").Text
+            T(string.lower(msg):find("changed",1,true),"stale quote feedback")
+            q=previous;slot.refresh()
+            hit("PreviewRebirth")
+            local confirm=item("ConfirmRebirth").Activated.fn
+            local cueBefore=cues
+            confirm();confirm()
+            eq(sf.RebirthState,"Reward")
+            eq(count,oldCount+1)
+            eq(cues,cueBefore+1,"one confirmation cue")
+            bounds({"CloseRebirth","ContinueRebirth","RewardDetail"})
+            if reduceMode then eq(node("TicketSpark",state),nil,"reduced-motion particles")
+            else T(node("TicketSpark",state),"ordinary particles missing") end
+            drain()
+            eq(node("TicketSpark",state),nil,"particles disposed")
+            hit("ContinueRebirth")
+            eq(item("PreviewRebirth").Active,false)
+            slot.hide()
+            eq(sf.RebirthState,"Closed")
+            confirm()
+            eq(count,oldCount+1)
+        end
+    end
+end
+eq(renders,306);eq(count,102);eq(stale,102)
+eq(paid,102);eq(cues,102);eq(recalc,102)
+print("PASS: checks="..checks.." renders="..renders.." transactions="..count.." stale_detected="..stale.." min_touch="..minW.."x"..minH)
+

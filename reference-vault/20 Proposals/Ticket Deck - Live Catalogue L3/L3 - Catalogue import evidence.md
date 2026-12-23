@@ -1,0 +1,21 @@
+# L3 · Official catalogue import
+18 December 2026 · Owner authorized catalogue expansion, independent of RAP and playable drops.
+
+- Verified baseline: the L2 Final Review place and AGENTS.md have unchanged, byte-matched copies under Backups. Do not modify the running Studio session or overwrite any baseline.
+- One bounded, private selection of five documented Roblox public search pages. The queries used Roblox creator User/1, Included Off Sale, supported asset types, and a second page for the same classic Limited query. Classic Limited, all-sale neutral accessories, gear, and Crown searches were separate. No credentials, retries, raw art/model export, player ownership, mirrored third-party data or RAP. The attached JSON is normalized provenance for this project, not a relayed API or full mirror. Each row retains the fetch time and source response hash. The provider advertised more results; this is not complete coverage.
+- Source returned 292 distinct admitted IDs: 213 Limited, 40 Limited U, and 39 non-classic explicitly off-sale records. Of those, nine were already in L2 and 283 are new. Combining with L2 gives 335 distinct saved catalogue IDs. 201 of 292 provider records have asset creation dates through 2020; do not call those dates publication dates or tag them as original Case Clicker appearances. Preserve the 25 separately curated Legacy items with their evidence.
+- All 292 admitted rows report primary off-sale status. This is distinct from “no active resellers.” Zero price is not evidence. The gear query did not identify any additional qualifying gear; previous verified Ban Hammer, contest tablets and other legacy gear remain metadata references. Not all official gear is admin, not all old accessories are rare, and the public search exposes no authoritative historic staff roster.
+- Loads native thumbnail only on demand after exact Roblox ID/type/creator verification. No imported models in bulk or stock awarded; the six existing vetted character-wear IDs remain separate from the catalogue. RAP, Marketplace, Trading and public release remain out of scope.
+- [Roblox catalogue query docs](https://create.roblox.com/docs/projects/assets/api) · [Public v2 search contract](https://create.roblox.com/docs/cloud/reference/domains/catalog#catalog_get_v2_search_items_details) · [Runtime catalogue API](https://create.roblox.com/docs/reference/engine/classes/AvatarEditorService)
+
+## Test build
+- [Open L3 Final Review in Studio](Studio%20Test%20Build/Ticket%20Deck%20v4%20-%20Live%20Catalogue%20L3%20Final%20Review.rbxlx). SHA-256: `c87255449c274239abe86410bd2e4afa0f9942bebecfea7b396df002a43eaba6`. Select Catalogue to see the Local Index. Live Roblox remains available for records beyond the saved snapshot.
+- Byte-exact inverse identifies one client Source edit, with no server/catalogue wear change. The existing L1 Review 2 Studio Play session was left untouched. Actual L3 Roblox Studio verification is pending.
+
+- Detached QA: all 46 scripts compiled. The final index fixture passed exact ID, case-insensitive search, class filters, 12 pages of at most 30 rows, zero provider calls for local browsing, and the existing no-media gates. This is not a native rendering test.
+
+## Live desktop QA · 18 December 2026, 23:07 UTC
+- Mahmud explicitly authorized switching. Stopped the disposable L1 Review 2 Play session, opened the exact L3 checksum in the same window, and ran official Roblox Studio Play. No places saved or published.
+- Local Index default: 335 matches across 12 pages, 30 first-page rows; forward/back returned the correct distinct pages. Limited/U 276, Off Sale 304, Gear 6. Native verification of Ban Hammer #10468797 produced metadata only, no thumbnail or Wear. Exact Bighead #1048037 loaded its actual native thumbnail and hid its fallback. RAP unavailable is intentional.
+- Valkyrie Helm #1365767 native thumbnail loaded. Wear changed a clean R6 from zero to one actual head-welded accessory, with matching authoritative server HatAccessory ID. Remove restored zero accessories, empty slot and no leftover marker or mesh. No account changes.
+- Returned to All · blank query · 335 matches · page 1/12, Client Play, one Studio instance. Handed current session back to Mahmud. Mobile not retested in this pass.

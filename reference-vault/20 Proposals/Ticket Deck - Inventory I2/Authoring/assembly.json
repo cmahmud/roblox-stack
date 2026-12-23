@@ -1,0 +1,14 @@
+{
+  "backup": "1aee968d72fa2581309439e1377576f46383781ba593a148f08246b6abd50679",
+  "place": "3bee5a4e809aefa9bccb11885cee683f12b9fa15cf493f92ec29e8680ff8db4e",
+  "zip": "025fb3d55d26bd954f30556367efca404b19144c541785f5ce029cf5fbe9bf26",
+  "client": "15c59495de6c09022e1d82f51211bda5476cf471772c00ab8170d36aad7d59e7",
+  "patches": {
+    "model/model.py": "9adc9995fbe531db185a67dece054a0a22a08cf2c87c0f40cc146e15bff70080",
+    "root.py": "335942157d7cd8d8c8bbbc4d0769aaa9fc8c0044f8fc1e22ca909cc8d7ac7ec6",
+    "gallery/gallery.py": "5cfd5437a8ba5b7da08755221f4f77990e1320d7a5489e22ae943ca0fe5a6619",
+    "sale/sale.py": "151901ac7e6580fba65074b1c990938eb6344c7e92636f67fc1f5edb121f910a",
+    "rarity/rarity.py": "a101ce09d95a32d19df23918ddda3df119640522ca42658e2e224d7a1646b03e"
+  },
+  "changed_xml_sources": 1
+}

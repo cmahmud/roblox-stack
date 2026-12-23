@@ -1,0 +1,193 @@
+{
+  "dimensions": [
+    614,
+    584
+  ],
+  "rgba_sha256": "0a7eacdb9d5fa44d3573ec94756f960ce07ff60ac8da4d785bc5a19ea8c4c47b",
+  "module_sha256": "cecf21d47000b09960d4febc20ec9d1be95908300234795cb6850094bb0becce",
+  "module_bytes": 465533,
+  "texture_bytes": 1434304,
+  "zstd_bytes": 337255,
+  "gutter": 4,
+  "base64_chunks": 28,
+  "products": 13,
+  "distinct_rects_verified": 16,
+  "icons": {
+    "skip": {
+      "rect": [
+        4,
+        4,
+        180,
+        152
+      ],
+      "sha256": "c3918b4d00dd9a989494fdc2b737e3dd2f895846abcfdfb561c4600cc8a37916",
+      "solid_pixels": 19505,
+      "coverage": 0.7129
+    },
+    "unobtainables": {
+      "rect": [
+        192,
+        4,
+        134,
+        132
+      ],
+      "sha256": "1cb697e80c7aeab19d9af3ca468ec277cc42e42b14a305c346d0d726188e1f08",
+      "solid_pixels": 11117,
+      "coverage": 0.6285
+    },
+    "vip": {
+      "rect": [
+        334,
+        4,
+        134,
+        115
+      ],
+      "sha256": "cc608ea7783d5ff0f6b52428565234d7751834ac5356c046dbf42662e50db7fb",
+      "solid_pixels": 8833,
+      "coverage": 0.5732
+    },
+    "double": {
+      "rect": [
+        476,
+        4,
+        134,
+        120
+      ],
+      "sha256": "404d6d7f2fa6d2bea93e7a68459ecbff61d7c43d87d3812d6670bc9a1ba43b9c",
+      "solid_pixels": 10977,
+      "coverage": 0.6826
+    },
+    "radio": {
+      "rect": [
+        4,
+        164,
+        129,
+        134
+      ],
+      "sha256": "60e593ab28ac1f6e0f531f40fc5ce92e8af63297ec6fba9754e8beb387fcb79a",
+      "solid_pixels": 10374,
+      "coverage": 0.6001
+    },
+    "tag": {
+      "rect": [
+        141,
+        164,
+        134,
+        103
+      ],
+      "sha256": "92fbcb37089984bc57e839800c056d8357963c488a3b920688b9c2c0ebba0e51",
+      "solid_pixels": 8453,
+      "coverage": 0.6124
+    },
+    "luck15": {
+      "rect": [
+        283,
+        164,
+        111,
+        134
+      ],
+      "sha256": "531a09123251bbea2580044507db67e120d5e4946eff64f8947da3138440d32a",
+      "solid_pixels": 9520,
+      "coverage": 0.64
+    },
+    "luck30": {
+      "rect": [
+        402,
+        164,
+        124,
+        134
+      ],
+      "sha256": "8c6c791c3dbe0f305cf599353af5fb6640de6600c4a4bcaba50fb25a6ab9facb",
+      "solid_pixels": 11026,
+      "coverage": 0.6636
+    },
+    "bux19": {
+      "rect": [
+        4,
+        306,
+        134,
+        122
+      ],
+      "sha256": "e18e08385ecfcd60338544162789893f84668130ab55faa68e73fe3232b98152",
+      "solid_pixels": 10629,
+      "coverage": 0.6502
+    },
+    "bux49": {
+      "rect": [
+        146,
+        306,
+        134,
+        106
+      ],
+      "sha256": "70d3cf3d5e0da6a634f67e5512163713d19cb29304ada528939fa007395358fa",
+      "solid_pixels": 9347,
+      "coverage": 0.6581
+    },
+    "bux99": {
+      "rect": [
+        288,
+        306,
+        134,
+        132
+      ],
+      "sha256": "e3b2a918e7a561173c07d0c5bc7937c165367db7e631c9a6105a4f7538680076",
+      "solid_pixels": 12369,
+      "coverage": 0.6993
+    },
+    "bux249": {
+      "rect": [
+        430,
+        306,
+        134,
+        124
+      ],
+      "sha256": "7a0b8ca3e8428477d42e078aaad31df693ac9963b803c069954f28bcae6ce83a",
+      "solid_pixels": 11944,
+      "coverage": 0.7188
+    },
+    "bux499": {
+      "rect": [
+        4,
+        446,
+        134,
+        128
+      ],
+      "sha256": "28c1d46e6bdd0d4b64ff821f5b3756a980febd5fac939cdac20f1969bd565cb1",
+      "solid_pixels": 13632,
+      "coverage": 0.7948
+    },
+    "redeem": {
+      "rect": [
+        146,
+        446,
+        134,
+        86
+      ],
+      "sha256": "3be979b32fed6ea799e188106fe0d1b83c6186223812641aee9ce33645cefb77",
+      "solid_pixels": 9697,
+      "coverage": 0.8415
+    },
+    "gift": {
+      "rect": [
+        288,
+        446,
+        134,
+        134
+      ],
+      "sha256": "184657bd446662a95748e70226da238b6307df49d0149c92bc8d4fe8bb48512a",
+      "solid_pixels": 13253,
+      "coverage": 0.7381
+    },
+    "owned": {
+      "rect": [
+        430,
+        446,
+        134,
+        134
+      ],
+      "sha256": "b5d8cfb04fdb3ecfb2239aba913fd005ddcaee7ff87f057a7c16d0d4fa0de000",
+      "solid_pixels": 13122,
+      "coverage": 0.7308
+    }
+  }
+}

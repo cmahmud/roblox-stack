@@ -1,0 +1,119 @@
+[
+  [
+    "D",
+    0.9,
+    3.45,
+    "Open the mock Upgrades menu and show the permanent Multi-Open row",
+    [
+      574,
+      460,
+      2442,
+      1230
+    ],
+    "2026-12-16 13-51-35.mov"
+  ],
+  [
+    "D",
+    12.1,
+    17.95,
+    "Purchase Multi-Open twice with mock Tix, then open Cases with ×3 shown",
+    [
+      574,
+      460,
+      2442,
+      1230
+    ],
+    "2026-12-16 13-51-35.mov"
+  ],
+  [
+    "D",
+    26.0,
+    34.1,
+    "Select Rare and show the normal physical unlock, reel and ×3 result grouped into 2 Harbor Caps + 1 Bayside Shades",
+    [
+      574,
+      460,
+      2442,
+      1230
+    ],
+    "2026-12-16 13-51-35.mov"
+  ],
+  [
+    "D",
+    46.55,
+    52.1,
+    "Equip Harbor Cap and then open the Sell 1 confirmation",
+    [
+      574,
+      460,
+      2442,
+      1230
+    ],
+    "2026-12-16 13-51-35.mov"
+  ],
+  [
+    "D",
+    61.35,
+    68.2,
+    "Use Don’t ask again, sell one for +35, then Sell All and leave the panel open with SOLD and +125 total",
+    [
+      574,
+      460,
+      2442,
+      1230
+    ],
+    "2026-12-16 13-51-35.mov"
+  ],
+  [
+    "D",
+    76.65,
+    84.5,
+    "Reopen Cases, turn on mock Skip Animation and open a new ×3 batch immediately",
+    [
+      574,
+      460,
+      2442,
+      1230
+    ],
+    "2026-12-16 13-51-35.mov"
+  ],
+  [
+    "D",
+    92.85,
+    101.2,
+    "Sell All, Open Again and Keep through successive skipped batches without closing the reward window",
+    [
+      574,
+      460,
+      2442,
+      1230
+    ],
+    "2026-12-16 13-51-35.mov"
+  ],
+  [
+    "P",
+    0.3,
+    6.75,
+    "Studio phone emulation portrait: ×3 of one accessory grouped, sell one, show a mixed batch, Sell All and Open Again",
+    [
+      1506,
+      487,
+      575,
+      1170
+    ],
+    "2026-12-16 13-55-38.mov"
+  ],
+  [
+    "L",
+    26.7,
+    35.1,
+    "Studio phone emulation landscape: select and equip Bayside Shades, Sell 1, Sell All for +170 total and Open Again",
+    [
+      621,
+      512,
+      2314,
+      1131
+    ],
+    "2026-12-16 13-55-38.mov"
+  ]
+]

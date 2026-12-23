@@ -1,0 +1,177 @@
+{
+  "D": [
+    {
+      "file": "Inventory I3 - Desktop Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 18.05,
+      "matches": [
+        {
+          "timeSec": 2.4224,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.5232,
+          "correlation": 0.9972
+        },
+        {
+          "timeSec": 4.0354,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.4144,
+          "correlation": 0.99969
+        },
+        {
+          "timeSec": 5.6224,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.5232,
+          "correlation": 0.99951
+        },
+        {
+          "timeSec": 6.4994,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.4144,
+          "correlation": 0.99892
+        },
+        {
+          "timeSec": 7.8967,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.4144,
+          "correlation": 0.99724
+        },
+        {
+          "timeSec": 9.0274,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.4144,
+          "correlation": 0.99893
+        },
+        {
+          "timeSec": 10.1557,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.5232,
+          "correlation": 0.99948
+        },
+        {
+          "timeSec": 12.8224,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.5232,
+          "correlation": 0.99861
+        }
+      ]
+    },
+    {
+      "file": "Inventory I3 - Desktop Gameplay.mp4",
+      "fromSec": 18.05,
+      "toSec": 21.45,
+      "matches": []
+    },
+    {
+      "file": "Inventory I3 - Desktop Gameplay.mp4",
+      "fromSec": 21.45,
+      "toSec": 26.25,
+      "matches": [
+        {
+          "timeSec": 22.1108,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.5232,
+          "correlation": 0.99931
+        }
+      ]
+    }
+  ],
+  "P": [
+    {
+      "file": "Inventory I3 - Mobile Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 3.65,
+      "matches": [
+        {
+          "timeSec": 1.1184,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.5232,
+          "correlation": 0.99928
+        }
+      ]
+    },
+    {
+      "file": "Inventory I3 - Mobile Gameplay.mp4",
+      "fromSec": 3.65,
+      "toSec": 8.75,
+      "matches": [
+        {
+          "timeSec": 5.681,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.5232,
+          "correlation": 0.99884
+        }
+      ]
+    },
+    {
+      "file": "Inventory I3 - Mobile Gameplay.mp4",
+      "fromSec": 8.75,
+      "toSec": 11.5,
+      "matches": [
+        {
+          "timeSec": 9.4631,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.7,
+          "correlation": 0.99769
+        },
+        {
+          "timeSec": 10.1565,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.7,
+          "correlation": 0.99641
+        }
+      ]
+    },
+    {
+      "file": "Inventory I3 - Mobile Gameplay.mp4",
+      "fromSec": 11.5,
+      "toSec": 15.6,
+      "matches": []
+    },
+    {
+      "file": "Inventory I3 - Mobile Gameplay.mp4",
+      "fromSec": 15.6,
+      "toSec": 19.95,
+      "matches": []
+    }
+  ],
+  "L": [
+    {
+      "file": "Inventory I3 - Mobile Gameplay.mp4",
+      "fromSec": 19.95,
+      "toSec": 26.45,
+      "matches": [
+        {
+          "timeSec": 21.6004,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.5232,
+          "correlation": 0.99779
+        },
+        {
+          "timeSec": 23.1364,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.5232,
+          "correlation": 0.99936
+        }
+      ]
+    },
+    {
+      "file": "Inventory I3 - Mobile Gameplay.mp4",
+      "fromSec": 26.45,
+      "toSec": 30.15,
+      "matches": [
+        {
+          "timeSec": 27.672,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.4144,
+          "correlation": 0.99852
+        }
+      ]
+    },
+    {
+      "file": "Inventory I3 - Mobile Gameplay.mp4",
+      "fromSec": 30.15,
+      "toSec": 34.95,
+      "matches": []
+    }
+  ]
+}

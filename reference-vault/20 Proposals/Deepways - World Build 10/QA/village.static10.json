@@ -1,0 +1,29 @@
+{
+ "parts": 936,
+ "solid": 311,
+ "otherGeometry": {},
+ "interSite": {
+  "('/village/Copper Kettle/First step', '/village/Lampwick Lanes/Haul stone', True)": 1,
+  "('/village/Copper Kettle/Public walkway', '/village/Lamplighters Rest/Masonry footing', True)": 1,
+  "('/village/Copper Kettle/Public walkway', '/village/Lamplighters Rest/Floorboards', True)": 1,
+  "('/village/Lamplighters Rest/First step', '/village/Lampwick Lanes/Haul stone', True)": 1,
+  "('/village/Glassworks/First step', '/village/Lampwick Lanes/Haul stone', True)": 1,
+  "('/village/Lampwick Lanes/Haul stone', '/village/Tide Mill/First step', True)": 1,
+  "('/village/Lampwick Lanes/Haul stone', '/village/Pilgrim Hall/First step', True)": 2
+ },
+ "orphanCandidates": [],
+ "crossroad": [],
+ "rotorVsSolid120": {},
+ "bellX": {},
+ "openPassage": {
+  "samples": 141,
+  "intersections": {}
+ },
+ "testLimits": "Local saved BasePart envelope sweep (no Terrain); inter-site records include intended road/door threshold joins; check native Studio reports for walking.",
+ "wheelSamples": 120,
+ "bellSamples": 25,
+ "sources": {
+  "Village10Client": true,
+  "Village10Server": true
+ }
+}

@@ -1,0 +1,15 @@
+case,strategy,starts,limitOpens,stallsByLimit,censored,p10OpensBeforeStopOrCap,medianOpensBeforeStopOrCap,p90OpensBeforeStopOrCap,medianSecondsBeforeStopOrCap,medianCashAtStop,medianLockedValueAtStop
+Common,sell every stack,512,200,0,512,200,200.0,200,1600.0,9589.0,0.0
+Common,retain tier 6–7 as locked trophies,512,200,0,512,200,200.0,200,1600.0,9589.0,0.0
+Uncommon,sell every stack,512,200,0,512,200,200.0,200,1600.0,8414.5,0.0
+Uncommon,retain tier 6–7 as locked trophies,512,200,0,512,200,200.0,200,1600.0,8414.5,0.0
+Rare,sell every stack,512,200,0,512,200,200.0,200,1600.0,7291.0,0.0
+Rare,retain tier 6–7 as locked trophies,512,200,0,512,200,200.0,200,1600.0,7291.0,0.0
+Epic,sell every stack,512,200,49,463,200,200.0,200,1600.0,3293.0,0.0
+Epic,retain tier 6–7 as locked trophies,512,200,49,463,200,200.0,200,1600.0,3293.0,0.0
+Legendary,sell every stack,512,200,506,6,74,104.0,149,832.0,632.5,0.0
+Legendary,retain tier 6–7 as locked trophies,512,200,512,0,47,60.0,78,480.0,575.0,4134.0
+Mythical,sell every stack,512,200,499,13,27,52.0,135,416.0,1282.5,0.0
+Mythical,retain tier 6–7 as locked trophies,512,200,512,0,6,7.0,8,56.0,820.0,8046.0
+Ultimate,sell every stack,512,200,511,1,5,15.0,47,120.0,2644.5,0.0
+Ultimate,retain tier 6–7 as locked trophies,512,200,512,0,2,2.0,3,16.0,3000.0,6545.5

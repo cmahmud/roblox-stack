@@ -1,0 +1,13 @@
+local rebirth={active=true,count=0,fraction=0,arith=RebirthModel}
+local balance,tickets,pref=10000,36,100
+local MAX=9007199254740991
+local tval,vv,sf,credit,upgrade={},{},{},{},{model=nil}
+local creditEpoch=0
+function sf:SetAttribute(name,v) self[name]=v end
+function sf:GetAttribute(name) return self[name] end
+local function tween(o,t) for k,v in pairs(t) do o[k]=v end end
+local task={defer=function(fn) if fn then fn() end end}
+local function layout() end
+local data
+local inventorySurface={rebirthData=function() return data end,rebirthChanged=function() end}
+

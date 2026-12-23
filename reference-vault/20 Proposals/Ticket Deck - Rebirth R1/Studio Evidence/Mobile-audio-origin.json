@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "P",
+    "description": "Final V3 iPhone 13 Studio portrait: exactly 1B eligible threshold, open reset-and-keep confirmation, confirm +1 Tix to 40 and play original Rebirth cue",
+    "sourceStartSec": 11.45,
+    "outputStartSec": 0.0,
+    "originalPeakdB": -19.13617706298828,
+    "exportPeakdB": -19.13617706298828,
+    "audioEnvelopeCorr": 0.9999999999999999,
+    "audioBlocksAbove45dBRMS": 34
+  },
+  {
+    "mode": "L",
+    "description": "Final V3 iPhone 13 Studio landscape: same newly rendered ticket and +1 reward retain state during rotation, then close back to character and game controls",
+    "sourceStartSec": 18.1,
+    "outputStartSec": 6.616666666666666,
+    "originalPeakdB": -68.83218383789062,
+    "exportPeakdB": -68.83218383789062,
+    "audioEnvelopeCorr": null,
+    "audioBlocksAbove45dBRMS": 0
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "client_sha256": "e51d2e3c4e65b8c13de8e38d466f79da2d2c591c4a4876dcc933386b090b7a19",
+  "fixtures": {
+    "Casepay": {
+      "fixture_sha256": "cfb8d54b9edcc7fcb4e79124ebc567df0ef9f10a60dafff8e49c7eb9b2af118e",
+      "ms": 2857,
+      "log": "PASS\t78\tCases preference sets\t468\texpired quote and quicksell replays blocked\t78\tno-prompt sales after option\t78\treinstated prompts from Settings\n"
+    },
+    "Contrast": {
+      "fixture_sha256": "c19860b4cfae44ec7e97876807c6779405cdad085583082b8570037962a955cc",
+      "ms": 45,
+      "log": "nominal\tCases\t08141e\t6bc0ed\t9.17\nnominal\tInventory\t08141e\t869fed\t7.26\nnominal\tTrade\t08141e\t72dced\t11.71\nnominal\tShop\t08141e\ted8a7e\t7.55\nnominal\tMarketplace\t08141e\teda064\t8.69\nnominal\tRebirth\t08141e\tbc95ed\t7.66\nnominal\tUpgrades\t08141e\tceb899\t9.71\nnominal\tCaseBux\t10382d\te0e0e0\t9.82\nnominal\tTix\t64390a\td6d6d6\t6.79\nnominal\tOpenAgain\t08141e\t7ebeff\t9.47\nnominal\tOpenAgain hover\t08141e\t93c8ff\t10.61\nnominal\tOpenAgain pressed\t08141e\t74b0ec\t8.08\nnominal\tQuicksell\t08141e\tff8c86\t8.28\nnominal\tQuicksell hover\t08141e\tff9e99\t9.42\nnominal\tQuicksell pressed\t08141e\tea827d\t7.07\nnominal\tEquip\t08141e\t92d29d\t10.56\nnominal\tEquip hover\t08141e\ta3d9ad\t11.61\nnominal\tEquip pressed\t08141e\t86c292\t8.98\nnominal\tKeep\t08141e\tcfbbf6\t10.71\nnominal\tKeep hover\t08141e\td7c6f7\t11.77\nnominal\tKeep pressed\t08141e\tbeade4\t9.1\nnominal\tCancelSale\t142e42\td1e0ec\t10.4\nnominal\tConfirmSale\t08141e\tff7977\t7.31\nPASS nominal sample capture, not rendered text proof. Min\t6.792023997715792\n"
+    },
+    "Crop": {
+      "fixture_sha256": "8fcf87c2ef15c86af5df6737ab2c085ff46938f6b98c5b6babca460451abe6c4",
+      "ms": 657,
+      "log": "PROJECT Harbor Cap width 24.7-34.3% height 89.7-90.2% max XY error 0.6 0.5px min clip clearance 3.26px\nPROJECT Bayside Shades width 39.6-54.9% height 89.8-90.1% max XY error 1.0 0.5px min clip clearance 3.13px\nPROJECT Coral Headphones width 19.4-26.9% height 89.6-90.2% max XY error 0.6 0.5px min clip clearance 3.47px\nPROJECT Solar Crown width 21.2-29.3% height 89.7-90.3% max XY error 0.5 0.5px min clip clearance 3.30px\nPROJECT Frostband Visor width 37.6-52.2% height 89.9-90.1% max XY error 0.9 0.5px min clip clearance 3.19px\nPROJECT Brasswing Mantle width 43.3-59.9% height 89.9-90.2% max XY error 0.5 0.4px min clip clearance 3.53px\nPROJECT Signal Lantern width 12.4-17.3% height 89.6-90.3% max XY error 0.5 0.5px min clip clearance 3.51px\nCLIP\t0\nPASS\t273\treward projective geometry checks\n"
+    },
+    "Cropboth": {
+      "fixture_sha256": "3541dd81e78f22b923dd3499f122fedca737799ebfb845791a159f70c85419ee",
+      "ms": 7866,
+      "log": "WINDOW\t1638\tclipped\t0\toverlap\t0\toff-center\t0\tunder 86%\t0\nRANGE\t0.8961078974657481\t0.9031399489624927\tmax deviation\t0.962382743886792\t0.98530454648062\tmin frame margin\t3.1336045767489225\tmin toggle gap\t10.710849950159599\nPASS\t1638\tnormal, auto-skip openings + confirm and cancellation sample projections\n"
+    },
+    "Desk": {
+      "fixture_sha256": "ccdcf694cc096252ee47a91478740dbe7532578f1c9dfc1b97e11990fed814ac",
+      "ms": 152,
+      "log": "PASS\tstudio-regular\tquery, sort, filter, equip, lock, quantity + direct + mixed + empty bulk sales, stale callbacks, shared Cases / Settings opt-out\n"
+    },
+    "Format": {
+      "fixture_sha256": "688367fed355d6d4eebfed4b8fac6185ff67ae721dc9bd9bb35c318c389650e1",
+      "ms": 467,
+      "log": "amount\t0\t0\namount\t9\t9\namount\t100\t100\namount\t999\t999\namount\t1000\t1,000\namount\t9999\t9,999\namount\t10000\t10,000\namount\t99999\t99,999\namount\t100000\t100,000\namount\t999999\t999,999\namount\t1000000\t1M\namount\t1251000\t1.25M\namount\t999999999\t999.99M\namount\t1000000000\t1B\namount\t1000000000000\t1T\namount\t1000000000000000\t1QD\namount\t1000000000000000000\t1QN\namount\t1e+21\t1SX\namount\t1e+24\t1SP\namount\t1e+27\t1OC\namount\t1e+30\t1NO\namount\t1e+33\t1DC\namount\t9.999999e+23\t999.99SX\namount\t1e+99\t1e99\namount\t1e+303\t1e303\namount\t1e+308\t1e308\namount\t1.7976931348623157e+308\t1.79e308\nPASS\t2106\tamount layouts\t27\tfixed examples\t0.5\tmax horizontal error\t8\twidest glyph count\n"
+    },
+    "Gallery": {
+      "fixture_sha256": "0e6124540a88e11b6fc567f0a513b633feab05093a2e3952501cf348e3c28d14",
+      "ms": 5292,
+      "log": "TILE\t1638\tmin search\t78\tmin tile\t88\tmin accessory slot\t42\tmin first-row clip gap\t1.7764107982595192\tmin quote height\t50\tguarded\t78\toverlap slots before guard\t0\nAUDIO\t26\toff\t52\ton\tdefects\t0\nPASS\t78\tvariants\t78\tlast tile scrolls\t1638\ttile projections\n"
+    },
+    "Instant": {
+      "fixture_sha256": "c3053e6757e5f71691ca42262bfd7fcabecf5195e37afd4705f5ddc2e6c903ff",
+      "ms": 4704,
+      "log": "rapid\t101\tlast\tCoral Headphones\t2\t160\t418,93,442,230\tsimulated time\t0\nrapid\t10\tlast\tSolar Crown\t1\t150\t418,93,442,230\tsimulated time\t0\nPASS\t78\tprofile-scale-wallet sets\t871\tsynchronous initial/rapid rewards\t793\tzero-clock inline repeats\t150\tmuted transitions\t0\tunmuted without immediate voice\t78\tquantity quotes and protected sales\t78\tnormal restores\t78\tfittings\t1190\ttotal receipts\n"
+    },
+    "Jump": {
+      "fixture_sha256": "83077eae91690a867985465d3604121634c731cfbae5bd19a85a9655b3e44590",
+      "ms": 187,
+      "log": "720p\t189,139,900,372\t6\t132\t364\tsafe\t\n1080p\t509,319,900,372\t6\t132\t364\tsafe\t\n1440p\t829,499,900,372\t6\t132\t364\tsafe\t\n4K\t1468,859,900,372\t6\t132\t364\tsafe\t\nultrawide\t1270,499,900,372\t6\t132\t364\tsafe\t\ntablet-P\t6,245,755,333\t6\t111\t207\tsafe\t\ntablet-L\t210,224,603,323\t5\t106\t80\tsafe\t\nphone-P\t6,110,377,443\t3\t110\t80\tsafe\t\nphone-L\t105,68,539,257\t5\t94\t95\tsafe\t\ncompact-P\t6,68,307,252\t3\t89\t78\tsafe\t\ncompact-L\t104,45,265,210\t2\t105\t91\tsafe\t\nstudio-regular\t112,93,870,362\t6\t127\t334\tsafe\t\nstudio-short\t150,68,794,342\t6\t115\t246\tsafe\t\nPASS jump\n"
+    },
+    "Land": {
+      "fixture_sha256": "3101814cc492f5e85854209326a59e5bd8d7d891232199be5910d9f775ff53e9",
+      "ms": 137,
+      "log": "PASS\tphone-L\tquery, sort, filter, equip, lock, quantity + direct + mixed + empty bulk sales, stale callbacks, shared Cases / Settings opt-out\n"
+    },
+    "Model": {
+      "fixture_sha256": "61e9dba64137e72b2ef4e591f6763a0ee289cb836f9c6c5854a8d0a1fbc2ea7f",
+      "ms": 48,
+      "log": "PASS\t441\tpair sales incl duplicates\t126\tprotected rows\t2205\treplays/invalid quotes\t189\tamount boundaries\n"
+    },
+    "Nav": {
+      "fixture_sha256": "c881c322b6ff6d6b66abd67213de567485c09465eace87d78dcf7231f7d62254",
+      "ms": 194,
+      "log": "WLT\t720p\t541\t1\t123\t33\t668\t2\t70\t30\t134\t580\nWLT\t1080p\t860\t1\t123\t33\t987\t2\t70\t30\t454\t940\nWLT\t1440p\t1180\t1\t123\t33\t1307\t2\t70\t30\t774\t1300\nWLT\t4K\t1820\t1\t123\t33\t1947\t2\t70\t30\t1413\t2020\nWLT\tultrawide\t1621\t1\t123\t33\t1748\t2\t70\t30\t1215\t1299\nWLT\ttablet-P\t306\t1\t97\t26\t407\t2\t53\t23\t121\t551\nWLT\ttablet-L\t434\t1\t97\t26\t535\t2\t53\t23\t119\t368\nWLT\tphone-P\t117\t1\t97\t26\t218\t2\t53\t23\t13\t357\nWLT\tphone-L\t297\t1\t97\t26\t398\t2\t53\t23\t107\t111\nWLT\tcompact-P\t84\t1\t89\t26\t177\t2\t58\t23\t13\t111\nWLT\tcompact-L\t159\t1\t97\t26\t260\t2\t53\t23\t27\t41\nWLT\tstudio-regular\t448\t1\t123\t33\t575\t2\t70\t30\t42\t477\nWLT\tstudio-short\t470\t1\t97\t26\t571\t2\t53\t23\t155\t176\nPASS\t78\tprofile sets\t624\tnavigation positions\t546\tsettings neighbors\t156\tsettings toggles\n"
+    },
+    "Normal": {
+      "fixture_sha256": "bdbd97ea7218145176b02b82e64eb4b3e3be222c9a5f296b82b88c028485a15c",
+      "ms": 10727,
+      "log": "WLT\t720p\t541\t1\t123\t33\t668\t2\t70\t30\t134\t580\nGEO\t720p\t158,122,89,164,1100,110\t393,76,492,256,393,158,492,122,578,158,122,122\nWLT\t1080p\t860\t1\t123\t33\t987\t2\t70\t30\t454\t940\nGEO\t1080p\t286,142,319,293,1280,128\t692,201,534,278,692,287,534,141,889,286.5,141,141\nWLT\t1440p\t1180\t1\t123\t33\t1307\t2\t70\t30\t774\t1300\nGEO\t1440p\t423,142,639,430,1280,128\t1012,338,534,278,1012,424,534,141,1209,423.5,141,141\nWLT\t4K\t1820\t1\t123\t33\t1947\t2\t70\t30\t1413\t2020\nGEO\t4K\t697,142,1278,704,1280,128\t1651,612,534,278,1651,698,534,141,1848,697.5,141,141\nWLT\tultrawide\t1621\t1\t123\t33\t1748\t2\t70\t30\t1215\t1299\nGEO\tultrawide\t423,142,1080,430,1280,128\t1453,338,534,278,1453,424,534,141,1650,423.5,141,141\nWLT\ttablet-P\t306\t1\t97\t26\t407\t2\t53\t23\t121\t551\nGEO\ttablet-P\t284,100,8,289,750,90\t168,212,430,224,168,284,430,100,333,284,100,100\nWLT\ttablet-L\t434\t1\t97\t26\t535\t2\t53\t23\t119\t368\nGEO\ttablet-L\t194,86,210,198,602,78\t296,115,430,224,296,187,430,100,461,187,100,100\nWLT\tphone-P\t117\t1\t97\t26\t218\t2\t53\t23\t13\t357\nGEO\tphone-P\t195,80,8,199,372,72\t8,133,372,194,8,195,372,80,154,195,80,80\nWLT\tphone-L\t297\t1\t97\t26\t398\t2\t53\t23\t107\t111\nGEO\tphone-L\t155,78,106,159,536,70\t159,72,430,224,159,144,430,100,324,144,100,100\nWLT\tcompact-P\t84\t1\t89\t26\t177\t2\t58\t23\t13\t111\nGEO\tcompact-P\t131,72,8,135,302,64\t8,72,302,183,8,131,302,72,123,131,72,72\nWLT\tcompact-L\t159\t1\t97\t26\t260\t2\t53\t23\t27\t41\nGEO\tcompact-L\t127,66,106,130,260,60\t106,65,260,183,106,124,260,72,200,124,72,72\nWLT\tstudio-regular\t448\t1\t123\t33\t575\t2\t70\t30\t42\t477\nGEO\tstudio-regular\t130,100,97,135,900,90\t332,58,430,224,332,130,430,100,497,130,100,100\nWLT\tstudio-short\t470\t1\t97\t26\t571\t2\t53\t23\t155\t176\nGEO\tstudio-short\t144,100,106,149,882,90\t332,72,430,224,332,144,430,100,497,144,100,100\nPASS\t78\tsize-scale-wallet sets\t78\ttimed hero reveals\t7749\tsplit marker samples\t0\tmarker edge crossings\t78\tpremature confirmations blocked\t156\tstale confirmations held\t78\tsales\t234\tnormal completes w/o Skip\t78\tmotion switches\t78\tequips\t312\treflows\t78\tOpen Again\t78\tearly cancellations\t78\tdelayed keep-callback suppressions\t468\tmock receipts\t51845\tvirtual frames\nFIT\t1326\tthin checks\t9\t9\tmax border\t0.5\tmax winning X error\n"
+    },
+    "Phone": {
+      "fixture_sha256": "98b26d8f902ebe121564872a51711d2d867301ac49d4e29418bc1c494560b537",
+      "ms": 118,
+      "log": "PASS\tphone-P\tquery, sort, filter, equip, lock, quantity + direct + mixed + empty bulk sales, stale callbacks, shared Cases / Settings opt-out\n"
+    },
+    "Settle": {
+      "fixture_sha256": "eae9b8f3a144639edb296010332dc0acb960f45c031feed4c75f0cf0bcc82e27",
+      "ms": 9403,
+      "log": "SETTLE\t189\t4374\tframes, clipped\t0\tmin clearance\t2.4456107777883176\tcompact-L Uncommon\tdrift\t1.0003715001651017\nPASS\t4374\tsettle-frame projections\n"
+    }
+  }
+}

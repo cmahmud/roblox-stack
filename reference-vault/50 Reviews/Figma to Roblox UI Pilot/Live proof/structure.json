@@ -1,0 +1,177 @@
+{
+  "method": "Static .rbxlx property evaluation with native list spacing and size constraint applied; not rendered measurements.",
+  "sha256": "2ad2729f030aacf724ba3bf961ed2d1ab796d2086defde9a053410466f68cc0c",
+  "colors_and_radii": "Match declared reference",
+  "text_styles": {
+    "Kicker": [
+      "FIELD NOTE / 01",
+      12,
+      700,
+      "526052"
+    ],
+    "Title": [
+      "Signal Sample",
+      30,
+      700,
+      "1F322B"
+    ],
+    "Message": [
+      "Waiting for a signal.",
+      16,
+      400,
+      "526052"
+    ],
+    "Caption": [
+      "Test signal",
+      16,
+      700,
+      "FFF5E4"
+    ]
+  },
+  "layouts": {
+    "1440x900": {
+      "reference": "Figma handoff",
+      "absolute_card": [
+        510,
+        340,
+        420,
+        220
+      ],
+      "card_relative_bounds": {
+        "Kicker": [
+          20,
+          20,
+          380,
+          20
+        ],
+        "Title": [
+          20,
+          49,
+          380,
+          36
+        ],
+        "Message": [
+          20,
+          94,
+          380,
+          24
+        ],
+        "Button": [
+          20,
+          127,
+          380,
+          48
+        ]
+      },
+      "max_declared_delta_px": 0
+    },
+    "768x1024": {
+      "reference": "Figma handoff",
+      "absolute_card": [
+        174,
+        402,
+        420,
+        220
+      ],
+      "card_relative_bounds": {
+        "Kicker": [
+          20,
+          20,
+          380,
+          20
+        ],
+        "Title": [
+          20,
+          49,
+          380,
+          36
+        ],
+        "Message": [
+          20,
+          94,
+          380,
+          24
+        ],
+        "Button": [
+          20,
+          127,
+          380,
+          48
+        ]
+      },
+      "max_declared_delta_px": 0
+    },
+    "390x844": {
+      "reference": "Figma handoff",
+      "absolute_card": [
+        20,
+        312,
+        350,
+        220
+      ],
+      "card_relative_bounds": {
+        "Kicker": [
+          20,
+          20,
+          310,
+          20
+        ],
+        "Title": [
+          20,
+          49,
+          310,
+          36
+        ],
+        "Message": [
+          20,
+          94,
+          310,
+          24
+        ],
+        "Button": [
+          20,
+          127,
+          310,
+          48
+        ]
+      },
+      "max_declared_delta_px": 0
+    },
+    "320x568": {
+      "reference": "narrow-layout guard only",
+      "absolute_card": [
+        20,
+        174,
+        280,
+        220
+      ],
+      "card_relative_bounds": {
+        "Kicker": [
+          20,
+          20,
+          240,
+          20
+        ],
+        "Title": [
+          20,
+          49,
+          240,
+          36
+        ],
+        "Message": [
+          20,
+          94,
+          240,
+          24
+        ],
+        "Button": [
+          20,
+          127,
+          240,
+          48
+        ]
+      },
+      "max_declared_delta_px": 0
+    }
+  }
+}

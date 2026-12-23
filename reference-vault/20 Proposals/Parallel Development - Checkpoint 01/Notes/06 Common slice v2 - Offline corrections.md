@@ -1,0 +1,10 @@
+# T06 follow-up | Common-slice offline corrections (v2)
+
+This supplements Track6-Common-Slice.md. The original source, research note, Studio prototype and approved Visual Contract v1.0 are unchanged. No new runtime authority, art or device verification is claimed.
+
+- **630×265 short landscape:** the in-game central lane is x112–518, y12–197. Confirmation spans exactly y12–197; its body has a separate scroll viewport above two sticky 48px-high actions. Inventory now gives 53px grid height, sufficient for one complete ≥48px row plus scrolling; normal 750×323 landscape keeps two complete rows. Compact footer reserves two short readable context/status lines and the 48px action row. Use multi-line content/scroll where needed rather than clipping the serial/state/payout. Actual native thumbstick/jump interaction, content-height measurement and focus restore are still required.
+- **One absolute reel band:** the result's larger header/footer determine maximum pitch at runtime. Opening and Reward maintain exactly the same vertical band y and pitch and matching horizontal center (≤0.5 px rounding). 630×265 uses 73px; only the width of the mask shrinks. An impossible untested safe rectangle raises a precise offline fixture error rather than returning offscreen controls. That's a test guard, not a product fallback.
+- **Intent conflict and exact affordability:** the same canonical Common open intent with the same count returns the original receipt without charging again, even after Keep/sale; a differing count under that ID rejects, rather than reporting the original as success for new parameters. At exactly 25 Case-Bux, the valid 25 cost leaves 0, grants D01#02 and 13 copies across 12 stacks, and keeps 7 Tix. At 24 the original no-mutation test still passes.
+
+Separate runner: node common-slice-oracle-v2.mjs. It passed **156 assertions** across eight viewport targets and deterministic transaction fixtures. The new assertions prove arithmetic, not real text fitting, pointer/input performance, Luau code, a Studio playtest or physical-device accessibility. Native confirmation scroll and focus tests remain open.
+

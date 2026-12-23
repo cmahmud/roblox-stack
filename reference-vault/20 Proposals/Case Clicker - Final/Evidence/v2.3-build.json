@@ -1,0 +1,18 @@
+{
+  "base": "de4b555ac47b73382dbc75e7e923ba55ecee989d4337c7761d523eda6b4d6ecd",
+  "sha": "d6a4337528809ae8598ed54438b5ee1a2f68bbcd15245769e082a836919e8930",
+  "scripts": 92,
+  "changed": [
+    "ReplicatedStorage/Shared/Protocol",
+    "ServerScriptService/Config/LootRng",
+    "ServerScriptService/Config/PassConfig",
+    "ServerScriptService/Services/Bootstrap",
+    "ServerScriptService/Services/EconomyService",
+    "ServerScriptService/Services/GlobalRankService",
+    "ServerScriptService/Services/InventoryService",
+    "ServerScriptService/Services/NetRouter",
+    "ServerScriptService/Services/PlayerDataService",
+    "StarterPlayer/StarterPlayerScripts/GlobalRankFaces",
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4"
+  ]
+}

@@ -1,0 +1,29 @@
+AvalancheDebris        | meshes= 1 | tris=  146 | mats=1 | imgs=['Mountain'] | span=16.80x10.78x5.25 | OK
+AvalancheShed_Bay      | meshes= 2 | tris= 1336 | mats=3 | imgs=['Mountain'] | span=39.01x40.80x39.71 | OK
+AvalancheShed_End      | meshes= 2 | tris=  572 | mats=3 | imgs=['Mountain'] | span=36.80x7.57x32.35 | OK
+BuriedPole             | meshes= 1 | tris=   96 | mats=1 | imgs=['Mountain'] | span=6.85x7.20x11.15 | OK
+CableCar               | meshes= 2 | tris=  292 | mats=2 | imgs=['Mountain'] | span=8.20x10.80x16.05 | OK
+CableCarStation        | meshes= 4 | tris= 3448 | mats=4 | imgs=['Mountain'] | span=37.06x51.59x23.60 | OK
+Cairn                  | meshes= 1 | tris=  210 | mats=1 | imgs=['Mountain'] | span=5.17x4.96x4.95 | OK
+CliffHut               | meshes= 4 | tris= 3390 | mats=4 | imgs=['Mountain'] | span=24.53x24.71x19.85 | OK
+CliffRock_A            | meshes= 1 | tris=  174 | mats=1 | imgs=['Mountain'] | span=52.87x35.94x35.65 | OK
+CliffRock_B            | meshes= 1 | tris=  174 | mats=1 | imgs=['Mountain'] | span=67.95x49.95x50.56 | OK
+CliffRock_C            | meshes= 1 | tris=  174 | mats=1 | imgs=['Mountain'] | span=87.72x59.66x65.84 | OK
+IceCave                | meshes= 1 | tris=  512 | mats=2 | imgs=['Mountain'] | span=47.66x38.87x25.00 | OK
+IcePillar              | meshes= 1 | tris=   52 | mats=2 | imgs=['Mountain'] | span=7.39x6.40x18.00 | OK
+IcicleRow              | meshes= 1 | tris=  140 | mats=2 | imgs=['Mountain'] | span=18.00x1.60x6.19 | OK
+RaiderLookout          | meshes= 3 | tris= 2462 | mats=5 | imgs=['Mountain'] | span=23.01x20.37x20.38 | OK
+RailTunnel_Portal      | meshes= 2 | tris= 1574 | mats=3 | imgs=['Mountain'] | span=114.69x29.89x51.72 | OK
+RailTunnel_Straight    | meshes= 2 | tris=  756 | mats=2 | imgs=['Mountain'] | span=38.20x40.00x30.45 | OK
+RopeRailing            | meshes= 1 | tris=  216 | mats=1 | imgs=['Mountain'] | span=20.73x0.84x4.85 | OK
+SignalHouse            | meshes= 4 | tris= 3196 | mats=4 | imgs=['Mountain'] | span=27.85x19.93x27.00 | OK
+SignalLamp             | meshes= 2 | tris=   96 | mats=2 | imgs=['Mountain'] | span=2.08x3.60x16.10 | OK
+SnowCornice            | meshes= 1 | tris=  136 | mats=2 | imgs=['Mountain'] | span=22.60x9.15x4.77 | OK
+SnowFence              | meshes= 1 | tris=  216 | mats=1 | imgs=['Mountain'] | span=18.00x10.40x6.91 | OK
+SteelBridge_Span       | meshes= 2 | tris= 1796 | mats=2 | imgs=['Mountain'] | span=81.40x36.50x32.15 | OK
+SummitRefuge           | meshes= 8 | tris=18932 | mats=6 | imgs=['Mountain'] | span=93.31x44.90x73.10 | OK
+Viaduct_Pier           | meshes= 1 | tris=  156 | mats=1 | imgs=['Mountain'] | span=16.40x37.60x60.10 | OK
+Viaduct_Span           | meshes= 1 | tris= 1536 | mats=1 | imgs=['Mountain'] | span=80.40x36.00x66.15 | OK
+WeatherStation         | meshes= 3 | tris= 4650 | mats=4 | imgs=['Mountain'] | span=44.56x33.71x50.50 | OK
+WindFlag               | meshes= 1 | tris=   64 | mats=1 | imgs=['Mountain'] | span=7.34x2.40x16.40 | OK
+TOTAL GLBs: 28 | FAIL: 0

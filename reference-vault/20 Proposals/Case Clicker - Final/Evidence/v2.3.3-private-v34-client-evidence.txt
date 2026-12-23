@@ -1,0 +1,7 @@
+Creator Dashboard, with Show published only checked: version 34 at 6:54 PM EST; previous published version 27 at 6:16 AM EST, Dec 20 2026.
+23:51:40Z Open Cloud before: PRIVATE, universe 10791243107, root 133744165255328, Skip 399, VIP 399, Radio 149, Custom Tag 99, all isForSale=false.
+23:55:30Z Open Cloud after: same privacy and passes; hosted Edit revision 35, separate from published version 34. 92/92 matching script paths, byte lengths and CRC32.
+Hosted Player F9 before purchase-free gameplay checks: client errors 0, warnings 0. Server tab was not exposed. There are no captured save_ok or load_lock_conflict server lines.
+2026-12-20T23:58:34.090Z Player warning: Wrap-deformer fetching meshes resulted in error. Skipping follow-on stages.
+2026-12-20T23:58:34.178Z Player warning: Wrap-deformer fetching meshes resulted in error. Skipping follow-on stages.
+2026-12-20T23:58:56.055Z [GameJoinUtil] Game join succeeded (rejoin). Player view was not available to automation for save comparison; transport acceptance does not prove persistence.

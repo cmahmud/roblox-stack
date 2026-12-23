@@ -1,0 +1,23 @@
+{
+  "desktop": {
+    "inventory": true,
+    "tix": 0,
+    "admin": false,
+    "viewport": "1919, 1079",
+    "cash": 10000
+  },
+  "portrait": {
+    "inventory": true,
+    "tix": 0,
+    "admin": false,
+    "viewport": "401, 778",
+    "cash": 10000
+  },
+  "landscape": {
+    "inventory": true,
+    "tix": 0,
+    "admin": false,
+    "viewport": "750, 381",
+    "cash": 10000
+  }
+}

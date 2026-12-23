@@ -1,0 +1,19 @@
+{
+  "exit": 0,
+  "wall_ms": 386.3,
+  "module_sha256": "1127b8c55c7b4c854f8b91605bc04536e99d42ce70c63171225eb61e063d7889",
+  "report": {
+    "elapsed_ms": 380,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "U2_CTL_OK\t252\t6408\t756\t1764\t684\t1260\n",
+        "ms": 380,
+        "passed": true,
+        "seed": 117,
+        "test": "/tmp/cc-u2-view/BatchController.spec.generated.luau"
+      }
+    ]
+  }
+}

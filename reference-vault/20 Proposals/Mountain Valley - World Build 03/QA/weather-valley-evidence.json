@@ -1,0 +1,154 @@
+{
+  "lake": {
+    "visible": true,
+    "Shelter": false,
+    "reflectance": 0.23999999463558197,
+    "waterHex": "215661",
+    "lens": true,
+    "actualHour": 20.593334197998047,
+    "banks": 2,
+    "water": 0.06499999761581421,
+    "practicals": 8,
+    "Weather": "Lost Signal",
+    "haze": 1.2424999475479126,
+    "HUD": "Lost Signal  \u00b7  Reduce FX",
+    "alt": 7,
+    "sweep": true,
+    "Phase": 221,
+    "rate": 0,
+    "Quiet": false,
+    "density": 0.351500004529953,
+    "ClockHour": 20.593333333333334,
+    "sweepReach": 82.15229797363281,
+    "clockCount": 1,
+    "fits": true,
+    "rain": false,
+    "polar": 0,
+    "plumes": {
+      "1": {
+        "enabled": true,
+        "distance": 216.82644653320312,
+        "rate": 0.3115394115447998
+      },
+      "2": {
+        "enabled": false,
+        "distance": 224.61228942871094,
+        "rate": 0
+      }
+    }
+  },
+  "ridge": {
+    "visible": true,
+    "Shelter": false,
+    "reflectance": 0.23999999463558197,
+    "waterHex": "215661",
+    "lens": true,
+    "actualHour": 20.593334197998047,
+    "banks": 2,
+    "water": 0.06499999761581421,
+    "practicals": 1,
+    "Weather": "Lost Signal",
+    "haze": 0.3825500011444092,
+    "HUD": "Lost Signal  \u00b7  Reduce FX",
+    "alt": 100,
+    "sweep": true,
+    "Phase": 221,
+    "rate": 0,
+    "Quiet": false,
+    "density": 0.18185000121593475,
+    "ClockHour": 20.593333333333334,
+    "sweepReach": 82.15229797363281,
+    "clockCount": 1,
+    "fits": true,
+    "rain": false,
+    "polar": 0,
+    "plumes": {
+      "1": {
+        "enabled": false,
+        "distance": 233.87969970703125,
+        "rate": 0
+      },
+      "2": {
+        "enabled": false,
+        "distance": 229.61184692382812,
+        "rate": 0
+      }
+    }
+  },
+  "openRain": {
+    "visible": true,
+    "Shelter": false,
+    "reflectance": 0.23999999463558197,
+    "waterHex": "2d5e71",
+    "lens": false,
+    "actualHour": 16.99333381652832,
+    "banks": 0,
+    "water": 0.16699999570846558,
+    "practicals": 1,
+    "Weather": "Rain",
+    "haze": 0.9268566966056824,
+    "HUD": "Rain  \u00b7  Reduce FX",
+    "alt": 34,
+    "sweep": false,
+    "Phase": 86,
+    "rate": 245,
+    "Quiet": false,
+    "density": 0.30000001192092896,
+    "ClockHour": 16.993333333333332,
+    "sweepReach": 0,
+    "clockCount": 1,
+    "fits": true,
+    "rain": true,
+    "polar": 0,
+    "plumes": {
+      "1": {
+        "enabled": false,
+        "distance": 283.2349853515625,
+        "rate": 0
+      },
+      "2": {
+        "enabled": false,
+        "distance": 292.2707824707031,
+        "rate": 0
+      }
+    }
+  },
+  "coveredBridge": {
+    "visible": true,
+    "Shelter": true,
+    "reflectance": 0.23999999463558197,
+    "waterHex": "2d5e71",
+    "lens": false,
+    "actualHour": 16.99333381652832,
+    "banks": 0,
+    "water": 0.16699999570846558,
+    "practicals": 3,
+    "Weather": "Rain",
+    "haze": 0.9268566966056824,
+    "HUD": "Rain  \u00b7  Reduce FX",
+    "alt": 5.699999809265137,
+    "sweep": false,
+    "Phase": 86,
+    "rate": 0,
+    "Quiet": false,
+    "density": 0.30000001192092896,
+    "ClockHour": 16.993333333333332,
+    "sweepReach": 0,
+    "clockCount": 1,
+    "fits": true,
+    "rain": false,
+    "polar": 0,
+    "plumes": {
+      "1": {
+        "enabled": false,
+        "distance": 253.8593292236328,
+        "rate": 0
+      },
+      "2": {
+        "enabled": false,
+        "distance": 265.00091552734375,
+        "rate": 0
+      }
+    }
+  }
+}

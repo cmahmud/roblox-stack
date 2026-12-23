@@ -1,0 +1,87 @@
+
+local normal=InventoryModel.new(false)
+local stressed=InventoryModel.new(true)
+local stockCount=#Catalogue.originals
+local overall=#Catalogue.query("")
+local known={}
+local byTier=table.create(8,0)
+local ids={}
+expect(stockCount>=22,"originals include separate Unobtainable")
+expect(overall==stockCount+#Catalogue.research,"complete catalogue incl research")
+for i,entry in ipairs(Catalogue.originals) do
+    expect(type(entry.id)=="string" and entry.id:match("^original:")~=nil,"stable original namespace")
+    expect(ids[entry.id]==nil,"unique canonical item ID")
+    ids[entry.id]=entry
+    eq(Catalogue.find(entry.id),entry,"registry identity")
+    eq(Catalogue.isPlayable(entry),true,"registered originals only")
+    local forged=table.clone(entry)
+    eq(Catalogue.isPlayable(forged),false,"forged original does not carry registry identity")
+    expect(entry.robloxAssetId==nil,"native originals no remote ID")
+    expect(entry.rarity>=1 and entry.rarity<=8 and entry.rarity%1==0,"seven tiers plus unobtainable")
+    byTier[entry.rarity]+=1
+    local row=normal:get(i)
+    expect(row~=nil,"canonical inventory row")
+    eq(row.catalogueId,entry.id,"inventory canonical cross-view ID")
+    eq(row.name,entry.name,"inventory canonical name")
+    eq(row.rarity,entry.rarity,"inventory canonical rarity")
+    eq(row.art,entry.art,"inventory canonical rendition")
+    eq(row.value,entry.inGameRap,"inventory provisional unit RAP")
+end
+for i=1,8 do
+    expect(byTier[i]>0,"fixture for every tier")
+    local matched=Catalogue.query("",i)
+    eq(#matched,byTier[i],"tier excludes research")
+end
+for _,r in ipairs(Catalogue.research) do
+    expect(ids[r.id]==nil,"research canonical ID independent")
+    ids[r.id]=r
+    eq(Catalogue.find(r.id),r,"research registry identity")
+    eq(r.playable,false,"research not playable")
+    eq(r.permission,"research-only","research permission")
+    expect(type(r.robloxAssetId)=="string" and r.robloxAssetId:match("^[1-9]%d*$")~=nil,"exact asset ID decimal")
+    eq(r.id,"roblox:"..r.robloxAssetId,"canonical reference identity")
+    eq(Catalogue.isPlayable(r),false,"fail closed, including off-sale and Limited")
+    eq(r.rarity,nil,"research not in case tiers")
+    eq(r.inGameRap,nil,"research no price")
+end
+local p=Catalogue.casePool()
+eq(#p,7,"not an eighth case")
+for i,pick in ipairs(p) do
+    local item=Catalogue.find(pick.id)
+    expect(item~=nil and Catalogue.isPlayable(item),"pool restricted to eligible identity")
+    eq(pick[2],i,"same seven distribution tiers")
+    eq(pick[1],item.name,"same canonical reward name")
+    eq(pick[3],item.inGameRap,"same original provisional reward")
+end
+expect(#stressed.rows>=330,"isolated stress fixture retained")
+for i=1,8 do
+    local rows=stressed:visible("","Value",{[i]=true})
+    expect(#rows>0,"large inventory rarity filter")
+    for j,row in ipairs(rows) do
+        eq(row.rarity,i,"large inventory filtered rarity")
+        expect(j<2 or rows[j-1].value>=row.value,"large inventory sorted after filter")
+    end
+end
+local unobtainable
+for _,row in ipairs(normal.rows) do if row.rarity==8 then unobtainable=row;break end end
+expect(unobtainable~=nil,"black original inventory stack")
+eq(unobtainable.locked,true,"initial Unobtainable protected")
+local q=normal:quote({unobtainable.id},1)
+eq(q.locked,1,"protected original cannot be sold")
+eq(normal:sell(q),false,"locked sale gate")
+local row=normal:get(1)
+eq(normal:equip(1),true,"local original equips intent")
+eq(normal:equip(1),false,"local original unequips intent")
+local startCount=row.quantity
+q=normal:quote({1,1})
+eq(q.total,row.value*row.quantity,"duplicate ids cannot double count")
+q=normal:quote({1},2)
+local accepted,payout=normal:sell(q)
+eq(accepted,true,"mock quantity sale succeeds");eq(payout,row.value*2,"mock payout")
+eq(row.quantity,startCount-2,"one quantity decrement")
+eq(normal:sell(q),false,"duplicate receipt blocked")
+eq(row.catalogueId,Catalogue.originals[1].id,"same identity across mock sale")
+local stale=normal:quote({2},1);normal:lock({2},true)
+eq(normal:sell(stale),false,"stale quote after lock cannot mutate stack")
+print("PASS:",checks,"catalogue records",overall,"research",#Catalogue.research,"inventory",stockCount,"stress",#stressed.rows)
+

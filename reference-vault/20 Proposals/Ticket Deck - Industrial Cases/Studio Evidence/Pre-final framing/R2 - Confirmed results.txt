@@ -1,0 +1,25 @@
+2026-12-16T09:33:44.286Z,1145.286499,6c87f000,6,Info [FLog::CreatorOutput] INDCASE_PREFLIGHT Common natural 1 true
+2026-12-16T09:33:48.103Z,1149.103638,6c25b000,6,Info [FLog::CreatorOutput] INDCASE_PREFLIGHT Uncommon natural 2 true
+2026-12-16T09:33:51.936Z,1152.936646,6c673000,6,Info [FLog::CreatorOutput] INDCASE_PREFLIGHT Rare natural 3 true
+2026-12-16T09:33:55.902Z,1156.902588,6c673000,6,Info [FLog::CreatorOutput] INDCASE_PREFLIGHT Epic natural 4 true
+2026-12-16T09:34:00.019Z,1161.019043,6c673000,6,Info [FLog::CreatorOutput] INDCASE_PREFLIGHT Legendary natural 5 true
+2026-12-16T09:34:04.118Z,1165.118774,6c04f000,6,Info [FLog::CreatorOutput] INDCASE_PREFLIGHT Mythical natural 6 true
+2026-12-16T09:34:08.385Z,1169.385376,6c87f000,6,Info [FLog::CreatorOutput] INDCASE_PREFLIGHT Ultimate natural 7 true
+2026-12-16T09:34:08.685Z,1169.685303,6c673000,6,Info [FLog::CreatorOutput] INDCASE_PREFLIGHT_DONE 10000
+2026-12-16T09:35:02.667Z,1223.667358,6c04f000,6,Info [FLog::CreatorOutput] INDCASE_SELECT 1797413702623 Common Authoring mesh Authored at 64×52 Side by side
+2026-12-16T09:35:06.067Z,1227.067993,6ca8b000,6,Info [FLog::CreatorOutput] INDCASE_RESULT 1797413706023 Common Coral Headphones 1 natural true
+2026-12-16T09:35:07.783Z,1228.783081,6cea3000,6,Info [FLog::CreatorOutput] INDCASE_SELECT 1797413707738 Uncommon Authoring mesh Authored at 64×52 Side by side
+2026-12-16T09:35:11.317Z,1232.317383,6ca8b000,6,Info [FLog::CreatorOutput] INDCASE_RESULT 1797413711273 Uncommon Coral Headphones 2 natural true
+2026-12-16T09:35:13.016Z,1234.016479,6c673000,6,Info [FLog::CreatorOutput] INDCASE_SELECT 1797413712972 Rare Authoring mesh Authored at 64×52 Side by side
+2026-12-16T09:35:16.550Z,1237.550171,6c467000,6,Info [FLog::CreatorOutput] INDCASE_RESULT 1797413716505 Rare Coral Headphones 3 natural true
+2026-12-16T09:35:18.267Z,1239.267334,6c04f000,6,Info [FLog::CreatorOutput] INDCASE_SELECT 1797413718223 Epic Authoring mesh Authored at 64×52 Side by side
+2026-12-16T09:35:21.949Z,1242.949463,6d0af000,6,Info [FLog::CreatorOutput] INDCASE_RESULT 1797413721905 Epic Coral Headphones 4 natural true
+2026-12-16T09:35:23.667Z,1244.667114,6cea3000,6,Info [FLog::CreatorOutput] INDCASE_SELECT 1797413723622 Legendary Authoring mesh Authored at 64×52 Side by side
+2026-12-16T09:35:27.482Z,1248.482300,6c87f000,6,Info [FLog::CreatorOutput] INDCASE_RESULT 1797413727437 Legendary Coral Headphones 5 natural true
+2026-12-16T09:35:29.182Z,1250.182251,6c673000,6,Info [FLog::CreatorOutput] INDCASE_SELECT 1797413729137 Mythical Authoring mesh Authored at 64×52 Side by side
+2026-12-16T09:35:32.949Z,1253.949463,6d2bb000,6,Info [FLog::CreatorOutput] INDCASE_RESULT 1797413732905 Mythical Coral Headphones 6 natural true
+2026-12-16T09:35:34.648Z,1255.648804,6c25b000,6,Info [FLog::CreatorOutput] INDCASE_SELECT 1797413734604 Ultimate Authoring mesh Authored at 64×52 Side by side
+2026-12-16T09:35:38.632Z,1259.632446,6c25b000,6,Info [FLog::CreatorOutput] INDCASE_RESULT 1797413738588 Ultimate Coral Headphones 7 natural true
+2026-12-16T09:35:40.882Z,1261.882568,6c04f000,6,Info [FLog::CreatorOutput] INDCASE_DONE 1797413740838 7 10000 Quicksold #7
+2026-12-16T09:36:23.414Z,1304.414795,6c87f000,6,Info [FLog::CreatorOutput] INDCASE_SKIP 1797413783370 9 Coral Headphones
+2026-12-16T09:36:26.414Z,1307.414062,6c25b000,6,Info [FLog::CreatorOutput] INDCASE_REDUCED 1797413786369 natural Coral Headphones

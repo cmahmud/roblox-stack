@@ -1,0 +1,51 @@
+{
+  "referenceSeconds": [
+    38.75,
+    38.81
+  ],
+  "normal": {
+    "search": [
+      38.35,
+      39.2
+    ],
+    "bestNormalizedCorrelation": 1.0,
+    "position": 38.75,
+    "cueGain": 1.0
+  },
+  "masterZero": {
+    "search": [
+      56.7,
+      60.35
+    ],
+    "bestNormalizedCorrelation": 0.0,
+    "position": 56.7,
+    "cueGain": 0.0
+  },
+  "masterRestored": {
+    "search": [
+      63.75,
+      64.8
+    ],
+    "bestNormalizedCorrelation": 0.96694,
+    "position": 63.9018,
+    "cueGain": 0.96711
+  },
+  "isolatedSfxZero": {
+    "search": [
+      123.25,
+      124.4
+    ],
+    "bestNormalizedCorrelation": 0.14784,
+    "position": 124.1103,
+    "cueGain": 0.20631
+  },
+  "isolatedSfxRestored": {
+    "search": [
+      127.4,
+      129.2
+    ],
+    "bestNormalizedCorrelation": 0.55679,
+    "position": 128.0188,
+    "cueGain": 1.01417
+  }
+}

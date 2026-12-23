@@ -1,0 +1,524 @@
+{
+  "purpose": "R8 real Studio app captures; zero-based source frames before final edits. The three independent pixel bands must switch together, without blank artwork or price text. This is visual continuity evidence, not hardware latency or a game server test.",
+  "method": "Each row uses measured ink bounds from the player area within the recording. Each receipt has three median reference images from consecutive settled frames midway through its on-screen duration. A normalized absolute-error classifier independently matches every title/quantity, value, and 3D accessory crop against all available stable examples. Art matches by shape, not receipt: where an identical accessory repeats with different quantities, either render of that shape is valid. Numeric bands focus on the changing digits rather than the static label on mobile. Matching indices confirm timing, not OCR; names and totals derive from local receipts. Ink coverage counts pixels with any channel <130 in the crop; transition index is the first frame with a title and art change >15 mean 8-bit levels. Window stability further cross-checked by Studio object identity.",
+  "takes": {
+    "desktop": {
+      "source": "2026-12-16 06-44-11.mov",
+      "source_sha256": "0150430196afaa490ed3f1f6bf9a65a0b95d70c46c5bb8b73898e42638ae780f",
+      "origin_xy": [
+        574,
+        460
+      ],
+      "frames_inclusive": [
+        586,
+        899
+      ],
+      "frame_count": 314,
+      "fps": 60.0,
+      "display_changes": 12,
+      "receipts": [
+        {
+          "receipt": 6,
+          "frame": 586,
+          "source_s": 9.7667,
+          "name": "Brasswing Mantle",
+          "quantity": 1,
+          "value": 750
+        },
+        {
+          "receipt": 7,
+          "frame": 646,
+          "source_s": 10.7667,
+          "name": "Signal Lantern",
+          "quantity": 2,
+          "value": 2500
+        },
+        {
+          "receipt": 8,
+          "frame": 697,
+          "source_s": 11.6167,
+          "name": "Harbor Cap",
+          "quantity": 3,
+          "value": 105
+        },
+        {
+          "receipt": 9,
+          "frame": 746,
+          "source_s": 12.4333,
+          "name": "Bayside Shades",
+          "quantity": 1,
+          "value": 55
+        },
+        {
+          "receipt": 10,
+          "frame": 758,
+          "source_s": 12.6333,
+          "name": "Coral Headphones",
+          "quantity": 2,
+          "value": 160
+        },
+        {
+          "receipt": 11,
+          "frame": 770,
+          "source_s": 12.8333,
+          "name": "Solar Crown",
+          "quantity": 3,
+          "value": 450
+        },
+        {
+          "receipt": 12,
+          "frame": 785,
+          "source_s": 13.0833,
+          "name": "Frostband Visor",
+          "quantity": 1,
+          "value": 375
+        },
+        {
+          "receipt": 13,
+          "frame": 798,
+          "source_s": 13.3,
+          "name": "Brasswing Mantle",
+          "quantity": 2,
+          "value": 1500
+        },
+        {
+          "receipt": 14,
+          "frame": 810,
+          "source_s": 13.5,
+          "name": "Signal Lantern",
+          "quantity": 3,
+          "value": 3750
+        },
+        {
+          "receipt": 15,
+          "frame": 821,
+          "source_s": 13.6833,
+          "name": "Harbor Cap",
+          "quantity": 1,
+          "value": 35
+        },
+        {
+          "receipt": 16,
+          "frame": 834,
+          "source_s": 13.9,
+          "name": "Bayside Shades",
+          "quantity": 2,
+          "value": 110
+        },
+        {
+          "receipt": 17,
+          "frame": 846,
+          "source_s": 14.1,
+          "name": "Coral Headphones",
+          "quantity": 3,
+          "value": 240
+        },
+        {
+          "receipt": 18,
+          "frame": 858,
+          "source_s": 14.3,
+          "name": "Solar Crown",
+          "quantity": 1,
+          "value": 150
+        }
+      ],
+      "bands": {
+        "name and quantity": {
+          "crop_xyxy_relative": [
+            825,
+            282,
+            1360,
+            325
+          ],
+          "min_ink_pixels": 3143,
+          "class_changes": [
+            586,
+            646,
+            697,
+            746,
+            758,
+            770,
+            785,
+            798,
+            810,
+            821,
+            834,
+            846,
+            858
+          ],
+          "missed_frames": [],
+          "minimum_match_margin": 0.955,
+          "initial_change_8bit": 38.006,
+          "min_swap_change_8bit": 37.024,
+          "independent_15_level_cuts": [
+            586,
+            646,
+            697,
+            746,
+            758,
+            770,
+            785,
+            798,
+            810,
+            821,
+            834,
+            846,
+            858
+          ]
+        },
+        "mock amount": {
+          "crop_xyxy_relative": [
+            862,
+            334,
+            1320,
+            369
+          ],
+          "min_ink_pixels": 3668,
+          "class_changes": [
+            586,
+            646,
+            697,
+            746,
+            758,
+            770,
+            785,
+            798,
+            810,
+            821,
+            834,
+            846,
+            858
+          ],
+          "missed_frames": [],
+          "minimum_match_margin": 1.975,
+          "initial_change_8bit": 49.169,
+          "min_swap_change_8bit": 4.056
+        },
+        "accessory": {
+          "crop_xyxy_relative": [
+            950,
+            381,
+            1234,
+            566
+          ],
+          "min_ink_pixels": 4480,
+          "class_changes": [
+            586,
+            646,
+            697,
+            746,
+            758,
+            770,
+            785,
+            798,
+            810,
+            821,
+            834,
+            846,
+            858
+          ],
+          "missed_frames": [],
+          "minimum_match_margin": 17.738,
+          "initial_change_8bit": 130.959,
+          "min_swap_change_8bit": 30.469,
+          "independent_15_level_cuts": [
+            586,
+            646,
+            697,
+            746,
+            758,
+            770,
+            785,
+            798,
+            810,
+            821,
+            834,
+            846,
+            858
+          ]
+        }
+      },
+      "fast_burst_median_interval_ms": 200.0
+    },
+    "portrait": {
+      "source": "2026-12-16 06-44-38.mov",
+      "source_sha256": "dbeb7be15a60cfa40aeb0ee0ef23a9f419d710c60bfe03c2e28d7cfe0b3a577e",
+      "origin_xy": [
+        1378,
+        488
+      ],
+      "frames_inclusive": [
+        984,
+        1263
+      ],
+      "frame_count": 280,
+      "fps": 60.0,
+      "display_changes": 5,
+      "receipts": [
+        {
+          "receipt": 20,
+          "frame": 984,
+          "source_s": 16.4,
+          "name": "Signal Lantern",
+          "quantity": 1,
+          "value": 1250
+        },
+        {
+          "receipt": 21,
+          "frame": 1056,
+          "source_s": 17.6,
+          "name": "Harbor Cap",
+          "quantity": 2,
+          "value": 70
+        },
+        {
+          "receipt": 22,
+          "frame": 1108,
+          "source_s": 18.4667,
+          "name": "Bayside Shades",
+          "quantity": 3,
+          "value": 165
+        },
+        {
+          "receipt": 23,
+          "frame": 1159,
+          "source_s": 19.3167,
+          "name": "Coral Headphones",
+          "quantity": 1,
+          "value": 80
+        },
+        {
+          "receipt": 24,
+          "frame": 1196,
+          "source_s": 19.9333,
+          "name": "Solar Crown",
+          "quantity": 2,
+          "value": 300
+        },
+        {
+          "receipt": 25,
+          "frame": 1227,
+          "source_s": 20.45,
+          "name": "Frostband Visor",
+          "quantity": 3,
+          "value": 1125
+        }
+      ],
+      "bands": {
+        "name and quantity": {
+          "crop_xyxy_relative": [
+            145,
+            373,
+            427,
+            399
+          ],
+          "min_ink_pixels": 976,
+          "class_changes": [
+            984,
+            1056,
+            1108,
+            1159,
+            1196,
+            1227
+          ],
+          "missed_frames": [],
+          "minimum_match_margin": 23.499,
+          "initial_change_8bit": 67.511,
+          "min_swap_change_8bit": 34.977,
+          "independent_15_level_cuts": [
+            984,
+            1056,
+            1108,
+            1159,
+            1196,
+            1227
+          ]
+        },
+        "mock amount": {
+          "crop_xyxy_relative": [
+            174,
+            402,
+            249,
+            424
+          ],
+          "min_ink_pixels": 323,
+          "class_changes": [
+            984,
+            1056,
+            1108,
+            1159,
+            1196,
+            1227
+          ],
+          "missed_frames": [],
+          "minimum_match_margin": 5.504,
+          "initial_change_8bit": 74.893,
+          "min_swap_change_8bit": 38.897
+        },
+        "accessory": {
+          "crop_xyxy_relative": [
+            206,
+            428,
+            368,
+            528
+          ],
+          "min_ink_pixels": 2649,
+          "class_changes": [
+            984,
+            1056,
+            1108,
+            1159,
+            1196,
+            1227
+          ],
+          "missed_frames": [],
+          "minimum_match_margin": 16.422,
+          "initial_change_8bit": 41.631,
+          "min_swap_change_8bit": 33.791,
+          "independent_15_level_cuts": [
+            984,
+            1056,
+            1108,
+            1159,
+            1196,
+            1227
+          ]
+        }
+      }
+    },
+    "landscape": {
+      "source": "2026-12-16 06-45-13.mov",
+      "source_sha256": "909469b17eb8163d85fba59bd13da4f1012a242b5ca792c068047fdab4ea9b2b",
+      "origin_xy": [
+        602,
+        539
+      ],
+      "frames_inclusive": [
+        990,
+        1224
+      ],
+      "frame_count": 235,
+      "fps": 60.0,
+      "display_changes": 4,
+      "receipts": [
+        {
+          "receipt": 27,
+          "frame": 990,
+          "source_s": 16.5,
+          "name": "Brasswing Mantle",
+          "quantity": 1,
+          "value": 750
+        },
+        {
+          "receipt": 28,
+          "frame": 1066,
+          "source_s": 17.7667,
+          "name": "Signal Lantern",
+          "quantity": 2,
+          "value": 2500
+        },
+        {
+          "receipt": 29,
+          "frame": 1126,
+          "source_s": 18.7667,
+          "name": "Harbor Cap",
+          "quantity": 3,
+          "value": 105
+        },
+        {
+          "receipt": 30,
+          "frame": 1162,
+          "source_s": 19.3667,
+          "name": "Bayside Shades",
+          "quantity": 1,
+          "value": 55
+        },
+        {
+          "receipt": 31,
+          "frame": 1198,
+          "source_s": 19.9667,
+          "name": "Coral Headphones",
+          "quantity": 2,
+          "value": 160
+        }
+      ],
+      "bands": {
+        "name and quantity": {
+          "crop_xyxy_relative": [
+            775,
+            426,
+            1355,
+            481
+          ],
+          "min_ink_pixels": 4513,
+          "class_changes": [
+            990,
+            1066,
+            1126,
+            1162,
+            1198
+          ],
+          "missed_frames": [],
+          "minimum_match_margin": 33.029,
+          "initial_change_8bit": 54.788,
+          "min_swap_change_8bit": 37.909,
+          "independent_15_level_cuts": [
+            990,
+            1066,
+            1126,
+            1162,
+            1198
+          ]
+        },
+        "mock amount": {
+          "crop_xyxy_relative": [
+            815,
+            489,
+            976,
+            533
+          ],
+          "min_ink_pixels": 1400,
+          "class_changes": [
+            990,
+            1066,
+            1126,
+            1162,
+            1198
+          ],
+          "missed_frames": [],
+          "minimum_match_margin": 8.367,
+          "initial_change_8bit": 42.671,
+          "min_swap_change_8bit": 39.099
+        },
+        "accessory": {
+          "crop_xyxy_relative": [
+            915,
+            544,
+            1210,
+            794
+          ],
+          "min_ink_pixels": 6400,
+          "class_changes": [
+            990,
+            1066,
+            1126,
+            1162,
+            1198
+          ],
+          "missed_frames": [],
+          "minimum_match_margin": 24.435,
+          "initial_change_8bit": 38.261,
+          "min_swap_change_8bit": 37.597,
+          "independent_15_level_cuts": [
+            990,
+            1066,
+            1126,
+            1162,
+            1198
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

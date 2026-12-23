@@ -1,0 +1,27 @@
+
+local checks=0
+local function eq(a,b,why)
+    checks+=1
+    assert(a==b,why.." expected "..tostring(b).." got "..tostring(a))
+end
+for i,v in ipairs(vectors) do
+    local price,level,balance,highest,requested,expectedCap,expectedCount,expectedCost,expectedShortfall,expectedRemaining,expectedReason=unpack(v,1,11)
+    local candidate=Qty.quote(price,level,balance,highest,requested)
+    local desc="vector "..i.." "
+    eq(candidate.cap,expectedCap,desc.."cap")
+    eq(candidate.count,expectedCount,desc.."quantity")
+    eq(candidate.cost,expectedCost,desc.."cost")
+    eq(candidate.shortfall,expectedShortfall,desc.."shortfall")
+    eq(candidate.accepted,expectedReason==nil,desc.."accepted")
+    eq(candidate.reason,expectedReason,desc.."reason")
+    eq(Qty.debit(candidate),expectedRemaining,desc.."exact debit")
+end
+for _,x in ipairs({
+    {0,0,0},{0,1250,1250},{9007199254740991,1,nil},{9007199254740990,1,9007199254740991},
+    {9007199254740990,2,nil},{9007199254740991,1250,nil},{9007199254740600,1,9007199254740601},
+    {-1,10,nil},{1,-10,nil},{0/0,1,nil},{math.huge,1,nil},{10,1.5,nil},{10,"2",nil},
+}) do
+    eq(Qty.credit(x[1],x[2]),x[3],"exact credit")
+end
+print("PASS: checks="..checks.." quotes="..#vectors.." and 13 payout boundaries")
+

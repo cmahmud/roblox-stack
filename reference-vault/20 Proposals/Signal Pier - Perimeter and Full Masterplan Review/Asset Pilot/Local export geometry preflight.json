@@ -1,0 +1,940 @@
+{
+  "sourceObjects": 102,
+  "objectsNeedingTopologyCleanup": 21,
+  "sourceObjectsAudit": [
+    {
+      "object": "Sea-cut buttress 00",
+      "materials": [
+        "555E63"
+      ],
+      "nonmanifold": 0,
+      "volume": 1775.4431976724306,
+      "triangles": 164
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 00",
+      "materials": [
+        "537649"
+      ],
+      "nonmanifold": 9,
+      "volume": 341.25860683132527,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 01",
+      "materials": [
+        "626D71"
+      ],
+      "nonmanifold": 0,
+      "volume": 3382.6766149972045,
+      "triangles": 168
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 01",
+      "materials": [
+        "4D7147"
+      ],
+      "nonmanifold": 9,
+      "volume": 560.1017058027003,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 02",
+      "materials": [
+        "6C7476"
+      ],
+      "nonmanifold": 0,
+      "volume": 2948.8998729595137,
+      "triangles": 164
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 02",
+      "materials": [
+        "5B7E4E"
+      ],
+      "nonmanifold": 9,
+      "volume": 497.29193234385343,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 03",
+      "materials": [
+        "59666B"
+      ],
+      "nonmanifold": 0,
+      "volume": 4005.5193653536858,
+      "triangles": 168
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 03",
+      "materials": [
+        "537649"
+      ],
+      "nonmanifold": 9,
+      "volume": 1065.9585860441232,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 04",
+      "materials": [
+        "555E63"
+      ],
+      "nonmanifold": 0,
+      "volume": 3177.5923584783036,
+      "triangles": 164
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 04",
+      "materials": [
+        "4D7147"
+      ],
+      "nonmanifold": 9,
+      "volume": 661.32511681249,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 05",
+      "materials": [
+        "626D71"
+      ],
+      "nonmanifold": 0,
+      "volume": 3992.731762698356,
+      "triangles": 168
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 05",
+      "materials": [
+        "5B7E4E"
+      ],
+      "nonmanifold": 9,
+      "volume": 897.5071243448924,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 06",
+      "materials": [
+        "6C7476"
+      ],
+      "nonmanifold": 0,
+      "volume": 2071.8245370385503,
+      "triangles": 168
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 06",
+      "materials": [
+        "537649"
+      ],
+      "nonmanifold": 9,
+      "volume": 322.0555710964937,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 07",
+      "materials": [
+        "59666B"
+      ],
+      "nonmanifold": 0,
+      "volume": 3303.8485205729335,
+      "triangles": 156
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 07",
+      "materials": [
+        "4D7147"
+      ],
+      "nonmanifold": 9,
+      "volume": 555.7382162403107,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 08",
+      "materials": [
+        "555E63"
+      ],
+      "nonmanifold": 0,
+      "volume": 3230.798390313494,
+      "triangles": 168
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 08",
+      "materials": [
+        "5B7E4E"
+      ],
+      "nonmanifold": 9,
+      "volume": 556.0722988697682,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 09",
+      "materials": [
+        "626D71"
+      ],
+      "nonmanifold": 0,
+      "volume": 3502.9507185599314,
+      "triangles": 166
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 09",
+      "materials": [
+        "537649"
+      ],
+      "nonmanifold": 9,
+      "volume": 825.8845140332995,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 10",
+      "materials": [
+        "6C7476"
+      ],
+      "nonmanifold": 0,
+      "volume": 3044.9503308777244,
+      "triangles": 168
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 10",
+      "materials": [
+        "4D7147"
+      ],
+      "nonmanifold": 9,
+      "volume": 531.8668201321912,
+      "triangles": 25
+    },
+    {
+      "object": "Sea-cut buttress 11",
+      "materials": [
+        "59666B"
+      ],
+      "nonmanifold": 0,
+      "volume": 3994.5880205304484,
+      "triangles": 176
+    },
+    {
+      "object": "Grassy brow \u2022 Sea-cut buttress 11",
+      "materials": [
+        "5B7E4E"
+      ],
+      "nonmanifold": 9,
+      "volume": 804.5727055211267,
+      "triangles": 25
+    },
+    {
+      "object": "Higher bluff 00",
+      "materials": [
+        "606B64"
+      ],
+      "nonmanifold": 0,
+      "volume": 8384.728270317724,
+      "triangles": 160
+    },
+    {
+      "object": "Grassy brow \u2022 Higher bluff 00",
+      "materials": [
+        "628352"
+      ],
+      "nonmanifold": 9,
+      "volume": 1692.0686301821802,
+      "triangles": 25
+    },
+    {
+      "object": "Higher bluff 01",
+      "materials": [
+        "617067"
+      ],
+      "nonmanifold": 0,
+      "volume": 9461.115411992321,
+      "triangles": 168
+    },
+    {
+      "object": "Grassy brow \u2022 Higher bluff 01",
+      "materials": [
+        "547A46"
+      ],
+      "nonmanifold": 9,
+      "volume": 2693.4085843701173,
+      "triangles": 25
+    },
+    {
+      "object": "Higher bluff 02",
+      "materials": [
+        "56685B"
+      ],
+      "nonmanifold": 0,
+      "volume": 10253.688917538962,
+      "triangles": 176
+    },
+    {
+      "object": "Grassy brow \u2022 Higher bluff 02",
+      "materials": [
+        "5B824B"
+      ],
+      "nonmanifold": 9,
+      "volume": 2274.660471818538,
+      "triangles": 25
+    },
+    {
+      "object": "Higher bluff 03",
+      "materials": [
+        "606B64"
+      ],
+      "nonmanifold": 0,
+      "volume": 10643.52146025247,
+      "triangles": 176
+    },
+    {
+      "object": "Grassy brow \u2022 Higher bluff 03",
+      "materials": [
+        "628352"
+      ],
+      "nonmanifold": 9,
+      "volume": 2394.8323007205536,
+      "triangles": 25
+    },
+    {
+      "object": "Higher bluff 04",
+      "materials": [
+        "617067"
+      ],
+      "nonmanifold": 0,
+      "volume": 8592.361597065286,
+      "triangles": 156
+    },
+    {
+      "object": "Grassy brow \u2022 Higher bluff 04",
+      "materials": [
+        "547A46"
+      ],
+      "nonmanifold": 9,
+      "volume": 1696.6523457541387,
+      "triangles": 25
+    },
+    {
+      "object": "Higher bluff 05",
+      "materials": [
+        "56685B"
+      ],
+      "nonmanifold": 0,
+      "volume": 8505.11988533155,
+      "triangles": 176
+    },
+    {
+      "object": "Grassy brow \u2022 Higher bluff 05",
+      "materials": [
+        "5B824B"
+      ],
+      "nonmanifold": 9,
+      "volume": 1900.2807343562065,
+      "triangles": 25
+    },
+    {
+      "object": "Higher bluff 06",
+      "materials": [
+        "606B64"
+      ],
+      "nonmanifold": 0,
+      "volume": 7550.976634749022,
+      "triangles": 168
+    },
+    {
+      "object": "Grassy brow \u2022 Higher bluff 06",
+      "materials": [
+        "628352"
+      ],
+      "nonmanifold": 9,
+      "volume": 1573.4851452833652,
+      "triangles": 25
+    },
+    {
+      "object": "Higher bluff 07",
+      "materials": [
+        "617067"
+      ],
+      "nonmanifold": 0,
+      "volume": 6102.218112916197,
+      "triangles": 152
+    },
+    {
+      "object": "Grassy brow \u2022 Higher bluff 07",
+      "materials": [
+        "547A46"
+      ],
+      "nonmanifold": 9,
+      "volume": 1525.117501301469,
+      "triangles": 25
+    },
+    {
+      "object": "Higher bluff 08",
+      "materials": [
+        "56685B"
+      ],
+      "nonmanifold": 0,
+      "volume": 6445.539099125039,
+      "triangles": 160
+    },
+    {
+      "object": "Grassy brow \u2022 Higher bluff 08",
+      "materials": [
+        "5B824B"
+      ],
+      "nonmanifold": 9,
+      "volume": 1554.598365001118,
+      "triangles": 25
+    },
+    {
+      "object": "Pale intertidal spur 00",
+      "materials": [
+        "72787B"
+      ],
+      "nonmanifold": 0,
+      "volume": 216.64372415043474,
+      "triangles": 164
+    },
+    {
+      "object": "Pale intertidal spur 01",
+      "materials": [
+        "676E70"
+      ],
+      "nonmanifold": 0,
+      "volume": 307.79061303247977,
+      "triangles": 172
+    },
+    {
+      "object": "Pale intertidal spur 02",
+      "materials": [
+        "7B807C"
+      ],
+      "nonmanifold": 0,
+      "volume": 431.61623270995375,
+      "triangles": 176
+    },
+    {
+      "object": "Pale intertidal spur 03",
+      "materials": [
+        "72787B"
+      ],
+      "nonmanifold": 0,
+      "volume": 187.58464643160232,
+      "triangles": 156
+    },
+    {
+      "object": "Pale intertidal spur 04",
+      "materials": [
+        "676E70"
+      ],
+      "nonmanifold": 0,
+      "volume": 253.57373400206296,
+      "triangles": 166
+    },
+    {
+      "object": "Pale intertidal spur 05",
+      "materials": [
+        "7B807C"
+      ],
+      "nonmanifold": 0,
+      "volume": 337.23562804435187,
+      "triangles": 164
+    },
+    {
+      "object": "Pale intertidal spur 06",
+      "materials": [
+        "72787B"
+      ],
+      "nonmanifold": 0,
+      "volume": 188.34278348756195,
+      "triangles": 154
+    },
+    {
+      "object": "Pale intertidal spur 07",
+      "materials": [
+        "676E70"
+      ],
+      "nonmanifold": 0,
+      "volume": 315.6601247706956,
+      "triangles": 176
+    },
+    {
+      "object": "Pale intertidal spur 08",
+      "materials": [
+        "7B807C"
+      ],
+      "nonmanifold": 0,
+      "volume": 390.3674785798248,
+      "triangles": 164
+    },
+    {
+      "object": "Pale intertidal spur 09",
+      "materials": [
+        "72787B"
+      ],
+      "nonmanifold": 0,
+      "volume": 191.93275000862457,
+      "triangles": 164
+    },
+    {
+      "object": "Beacon shore rubble 00",
+      "materials": [
+        "6E7478"
+      ],
+      "nonmanifold": 0,
+      "volume": 43.73552369197311,
+      "triangles": 162
+    },
+    {
+      "object": "Beacon shore rubble 01",
+      "materials": [
+        "586870"
+      ],
+      "nonmanifold": 0,
+      "volume": 46.61086142598235,
+      "triangles": 184
+    },
+    {
+      "object": "Beacon shore rubble 02",
+      "materials": [
+        "677376"
+      ],
+      "nonmanifold": 0,
+      "volume": 68.38344722861306,
+      "triangles": 160
+    },
+    {
+      "object": "Beacon shore rubble 03",
+      "materials": [
+        "6E7478"
+      ],
+      "nonmanifold": 0,
+      "volume": 45.4412431085266,
+      "triangles": 188
+    },
+    {
+      "object": "Beacon shore rubble 04",
+      "materials": [
+        "586870"
+      ],
+      "nonmanifold": 0,
+      "volume": 45.16369772055021,
+      "triangles": 168
+    },
+    {
+      "object": "Beacon shore rubble 05",
+      "materials": [
+        "677376"
+      ],
+      "nonmanifold": 0,
+      "volume": 60.06570366480496,
+      "triangles": 160
+    },
+    {
+      "object": "Beacon shore rubble 06",
+      "materials": [
+        "6E7478"
+      ],
+      "nonmanifold": 0,
+      "volume": 49.81057219277279,
+      "triangles": 172
+    },
+    {
+      "object": "Beacon shore rubble 07",
+      "materials": [
+        "586870"
+      ],
+      "nonmanifold": 0,
+      "volume": 61.068590763181824,
+      "triangles": 164
+    },
+    {
+      "object": "Beacon shore rubble 08",
+      "materials": [
+        "677376"
+      ],
+      "nonmanifold": 0,
+      "volume": 58.08501381592807,
+      "triangles": 160
+    },
+    {
+      "object": "Round fountain stone pool with rolled rim",
+      "materials": [
+        "8E9086"
+      ],
+      "nonmanifold": 0,
+      "volume": 10.651519233533975,
+      "triangles": 704
+    },
+    {
+      "object": "Muted stone rim slip",
+      "materials": [
+        "A7AAA2"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.3094079821542899,
+      "triangles": 256
+    },
+    {
+      "object": "Static enamel fountain water",
+      "materials": [
+        "246E98"
+      ],
+      "nonmanifold": 0,
+      "volume": 1.2231848222432298,
+      "triangles": 252
+    },
+    {
+      "object": "Radial rim joint",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531278039904387,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.001",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.0001453136239215906,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.002",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531362392175237,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.003",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531193687640498,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.004",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.0001453136239214941,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.005",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531362392154116,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.006",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531472828800728,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.007",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.0001453147282879123,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.008",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531472828749207,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.009",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.0001453132348276532,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.010",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.0001453147282876972,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.011",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531362392174955,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.012",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531213047279173,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.013",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.0001453119368762068,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.014",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531362392189093,
+      "triangles": 44
+    },
+    {
+      "object": "Radial rim joint.015",
+      "materials": [
+        "757C74"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.00014531213047260568,
+      "triangles": 44
+    },
+    {
+      "object": "Original miniature white punt \u2014 fountain ornament",
+      "materials": [
+        "E9E9DC"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.3297599217061033,
+      "triangles": 188
+    },
+    {
+      "object": "Warm timber thwart",
+      "materials": [
+        "A4764E"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.007853965602595464,
+      "triangles": 44
+    },
+    {
+      "object": "Warm timber thwart.001",
+      "materials": [
+        "A4764E"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.007853965602603374,
+      "triangles": 44
+    },
+    {
+      "object": "Warm timber thwart.002",
+      "materials": [
+        "A4764E"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.007854077644188356,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip",
+      "materials": [
+        "8F877A"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426716550890495,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.001",
+      "materials": [
+        "A09583"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.044267148952722615,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.002",
+      "materials": [
+        "827E73"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426714895272293,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.003",
+      "materials": [
+        "8F877A"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426712710166342,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.004",
+      "materials": [
+        "A09583"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.044267127101664,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.005",
+      "materials": [
+        "827E73"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426721584900395,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.006",
+      "materials": [
+        "8F877A"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.044267215849004116,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.007",
+      "materials": [
+        "A09583"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426721584900384,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.008",
+      "materials": [
+        "827E73"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426721584900384,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.009",
+      "materials": [
+        "8F877A"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426709559052586,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.010",
+      "materials": [
+        "A09583"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426712710166314,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.011",
+      "materials": [
+        "827E73"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426712710166256,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.012",
+      "materials": [
+        "8F877A"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426702869442168,
+      "triangles": 44
+    },
+    {
+      "object": "Low stone plinth chip.013",
+      "materials": [
+        "A09583"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.04426714895272267,
+      "triangles": 44
+    },
+    {
+      "object": "Low coil of natural dock rope",
+      "materials": [
+        "AA895A"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.09476895724047711,
+      "triangles": 224
+    },
+    {
+      "object": "Low coil of natural dock rope.001",
+      "materials": [
+        "AA895A"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.09476897509288615,
+      "triangles": 224
+    },
+    {
+      "object": "Low coil of natural dock rope.002",
+      "materials": [
+        "AA895A"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.09476894579305682,
+      "triangles": 224
+    },
+    {
+      "object": "Dark ferry landing timber block",
+      "materials": [
+        "69442E"
+      ],
+      "nonmanifold": 0,
+      "volume": 0.23611762936337122,
+      "triangles": 44
+    }
+  ],
+  "pilot": {
+    "name": "SP_Fountain_Punt_Hull_Pilot",
+    "bytes": 11636,
+    "meshCount": 1,
+    "primitives": 1,
+    "images": 0,
+    "textures": 0,
+    "dimensionsBlenderXYZ": [
+      1.1099610328674316,
+      2.436145782470703,
+      0.26871395111083984
+    ],
+    "nonmanifold": 0,
+    "volume": 0.32975992170610446,
+    "triangles": 188
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "buildSHA256": "e9f44cad91106dcadd3345fbe6c392ada0efccc6572a31e5dfe00bd31db05065",
+  "build01SHA256": "3be6def456971918a9ef09629db38affe8b8d5a58a6e091b035ce62ed789a070",
+  "visualContractSHA256": "8a225e892495cb1ee3e6cfafb3484f9b9854451cadea3b448e3e06ef2c212819",
+  "caseModelDescendantCounts": {
+    "Common": 221,
+    "Uncommon": 247,
+    "Rare": 257,
+    "Epic": 254,
+    "Legendary": 207,
+    "Mythical": 261,
+    "Ultimate": 450
+  },
+  "workspaceMeshParts": 0,
+  "sameGameAndSocialSource": true,
+  "localOnly": true
+}

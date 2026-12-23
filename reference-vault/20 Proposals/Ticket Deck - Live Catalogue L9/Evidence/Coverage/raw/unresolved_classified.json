@@ -1,0 +1,1310 @@
+[
+ {
+  "hist_key": "HIST-024",
+  "historical_display_name": "Dominus Infernus",
+  "query_used": "Dominus Infernus",
+  "classification": "exact_name_user1_match",
+  "pages": 1,
+  "u1_results": 24,
+  "item_candidates": [
+   {
+    "id": "31101391",
+    "name": "Dominus Infernus",
+    "assetType": 8,
+    "itemRestrictions": [
+     "LimitedUnique"
+    ],
+    "price": 26000,
+    "isOffSale": true,
+    "in_index": true,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Dominus Infernus"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-037",
+  "historical_display_name": "Hood of the Ancient Frost Mage",
+  "query_used": "Hood of the Ancient Frost Mage",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 89,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-038",
+  "historical_display_name": "Bluesteel Top Hat",
+  "query_used": "Bluesteel Top Hat",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-039",
+  "historical_display_name": "Easter Bunny Ears",
+  "query_used": "Easter Bunny Ears",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-040",
+  "historical_display_name": "Red Cola Hat",
+  "query_used": "Red Cola Hat",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 86,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-041",
+  "historical_display_name": "The Emerald Replicant",
+  "query_used": "The Emerald Replicant",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 68,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-042",
+  "historical_display_name": "The Girl on Fire",
+  "query_used": "The Girl on Fire",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 85,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-043",
+  "historical_display_name": "Rainbow Domino Crown",
+  "query_used": "Rainbow Domino Crown",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 88,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-044",
+  "historical_display_name": "Bombastic Top Hat",
+  "query_used": "Bombastic Top Hat",
+  "classification": "exact_name_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [
+   {
+    "id": "2705871022",
+    "name": "Bombastic Top Hat",
+    "assetType": 8,
+    "itemRestrictions": [],
+    "price": 800,
+    "isOffSale": null,
+    "in_index": false,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Bombastic Top Hat"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-045",
+  "historical_display_name": "Bombastic Snake Eyes",
+  "query_used": "Bombastic Snake Eyes",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 75,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-046",
+  "historical_display_name": "Rogoline Sparkle Time Sword Pack [partial read]",
+  "query_used": "Rogoline Sparkle Time Sword Pack",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 88,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-047",
+  "historical_display_name": "Dragonscale Dominus",
+  "query_used": "Dragonscale Dominus",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 26,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-048",
+  "historical_display_name": "Lucky Boi",
+  "query_used": "Lucky Boi",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 71,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-050",
+  "historical_display_name": "Pathos [partial read; selected tile]",
+  "query_used": "Pathos",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 0,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-051",
+  "historical_display_name": "Ares",
+  "query_used": "Ares",
+  "classification": "exact_name_user1_match",
+  "pages": 1,
+  "u1_results": 5,
+  "item_candidates": [
+   {
+    "id": "58261078",
+    "name": "Ares",
+    "assetType": 8,
+    "itemRestrictions": [
+     "Collectible"
+    ],
+    "price": 0,
+    "isOffSale": true,
+    "in_index": false,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Helm of Ares",
+   "Ares"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-052",
+  "historical_display_name": "Epic Face",
+  "query_used": "Epic Face",
+  "classification": "bundle_only",
+  "pages": 3,
+  "u1_results": 58,
+  "item_candidates": [],
+  "bundle_candidates": [
+   {
+    "id": "141898357473651",
+    "name": "Epic Face",
+    "price": 0,
+    "in_index": false
+   }
+  ],
+  "near_names": [
+   "Epic Face",
+   "Epic Face Tie"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-053",
+  "historical_display_name": "Dragon Ninja Mask",
+  "query_used": "Dragon Ninja Mask",
+  "classification": "exact_name_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [
+   {
+    "id": "74175019",
+    "name": "Dragon Ninja Mask",
+    "assetType": 8,
+    "itemRestrictions": [
+     "Collectible"
+    ],
+    "price": 100000,
+    "isOffSale": true,
+    "in_index": false,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Dragon Ninja Mask"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-054",
+  "historical_display_name": "Nibbles, Devourer of Worlds",
+  "query_used": "Nibbles, Devourer of Worlds",
+  "classification": "bundle_only",
+  "pages": 2,
+  "u1_results": 29,
+  "item_candidates": [],
+  "bundle_candidates": [
+   {
+    "id": "232845983397870",
+    "name": "Nibbles, Devourer of Worlds",
+    "price": 0,
+    "in_index": false
+   }
+  ],
+  "near_names": [
+   "Nibbles, Devourer of Worlds"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-055",
+  "historical_display_name": "Fake Chestnut Perfection Genome [partial read]",
+  "query_used": "Fake Chestnut Perfection Genome",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 19,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-056",
+  "historical_display_name": "c: [unknown-type tile]",
+  "query_used": "",
+  "classification": "no_user1_match",
+  "pages": 0,
+  "u1_results": 0,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": []
+ },
+ {
+  "hist_key": "HIST-059",
+  "historical_display_name": "Dominus Pullum",
+  "query_used": "Dominus Pullum",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 23,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-060",
+  "historical_display_name": "Dominus Empirium",
+  "query_used": "Dominus Empirium",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 23,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-061",
+  "historical_display_name": "Raw Bacon Hair",
+  "query_used": "Raw Bacon Hair",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 89,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-062",
+  "historical_display_name": "Midnight Fedora",
+  "query_used": "Midnight Fedora",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-063",
+  "historical_display_name": "Rainbow Sparkle Time Fedora",
+  "query_used": "Rainbow Sparkle Time Fedora",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 88,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-064",
+  "historical_display_name": "250B Skin",
+  "query_used": "250B Skin",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 23,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-065",
+  "historical_display_name": "500M Skin",
+  "query_used": "500M Skin",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 30,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-066",
+  "historical_display_name": "25M Skin",
+  "query_used": "25M Skin",
+  "classification": "no_user1_match",
+  "pages": 2,
+  "u1_results": 32,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-067",
+  "historical_display_name": "250M Skin",
+  "query_used": "250M Skin",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 29,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-068",
+  "historical_display_name": "750B Skin",
+  "query_used": "750B Skin",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 23,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-069",
+  "historical_display_name": "Half Candy Skin",
+  "query_used": "Half Candy Skin",
+  "classification": "no_user1_match",
+  "pages": 2,
+  "u1_results": 55,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-070",
+  "historical_display_name": "Ghosdeer",
+  "query_used": "Ghosdeer",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 0,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-071",
+  "historical_display_name": "Archduchess of the Federation",
+  "query_used": "Archduchess of the Federation",
+  "classification": "exact_name_user1_match",
+  "pages": 2,
+  "u1_results": 31,
+  "item_candidates": [
+   {
+    "id": "878889105",
+    "name": "Archduchess of the Federation",
+    "assetType": 8,
+    "itemRestrictions": [
+     "LimitedUnique"
+    ],
+    "price": 150000,
+    "isOffSale": true,
+    "in_index": true,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Archduchess of the Federation"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-072",
+  "historical_display_name": "Neon Rainbow Phoenix",
+  "query_used": "Neon Rainbow Phoenix",
+  "classification": "exact_name_user1_match",
+  "pages": 3,
+  "u1_results": 89,
+  "item_candidates": [
+   {
+    "id": "261827192",
+    "name": "Neon Rainbow Phoenix",
+    "assetType": 19,
+    "itemRestrictions": [
+     "Limited"
+    ],
+    "price": 500,
+    "isOffSale": true,
+    "in_index": true,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Neon Rainbow Phoenix"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-073",
+  "historical_display_name": "Bluesteel Fedora",
+  "query_used": "Bluesteel Fedora",
+  "classification": "exact_name_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [
+   {
+    "id": "98346834",
+    "name": "Bluesteel Fedora",
+    "assetType": 8,
+    "itemRestrictions": [
+     "LimitedUnique"
+    ],
+    "price": 10000,
+    "isOffSale": true,
+    "in_index": true,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Bluesteel Fedora"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-074",
+  "historical_display_name": "New Year's Crown 2012",
+  "query_used": "New Year's Crown 2012",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-075",
+  "historical_display_name": "Neon Lights Bowler and Mustache",
+  "query_used": "Neon Lights Bowler and Mustache",
+  "classification": "exact_name_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [
+   {
+    "id": "187845483",
+    "name": "Neon Lights Bowler and Mustache",
+    "assetType": 8,
+    "itemRestrictions": [
+     "LimitedUnique"
+    ],
+    "price": 250,
+    "isOffSale": true,
+    "in_index": true,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Neon Lights Bowler and Mustache"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-076",
+  "historical_display_name": "Panda",
+  "query_used": "Panda",
+  "classification": "exact_name_user1_match",
+  "pages": 1,
+  "u1_results": 16,
+  "item_candidates": [
+   {
+    "id": "27369187",
+    "name": "Panda",
+    "assetType": 8,
+    "itemRestrictions": [],
+    "price": 95,
+    "isOffSale": null,
+    "in_index": false,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Panda Friend",
+   "Red Panda",
+   "Red Panda Shoulder Buddy",
+   "Panda Knit",
+   "Panda’s Cellphone",
+   "Baby Panda"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-077",
+  "historical_display_name": "Bombastic Headphones",
+  "query_used": "Bombastic Headphones",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [
+   "Enchanted Bombastic Headphones"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-078",
+  "historical_display_name": "Clown School Dropout",
+  "query_used": "Clown School Dropout",
+  "classification": "bundle_only",
+  "pages": 2,
+  "u1_results": 50,
+  "item_candidates": [],
+  "bundle_candidates": [
+   {
+    "id": "52371470726081",
+    "name": "Clown School Dropout",
+    "price": 120,
+    "in_index": false
+   }
+  ],
+  "near_names": [
+   "Clown School Dropout"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-079",
+  "historical_display_name": "Peppermint Top Hat",
+  "query_used": "Peppermint Top Hat",
+  "classification": "exact_name_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [
+   {
+    "id": "332746408",
+    "name": "Peppermint Top Hat",
+    "assetType": 8,
+    "itemRestrictions": [
+     "Collectible"
+    ],
+    "price": 0,
+    "isOffSale": true,
+    "in_index": true,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Peppermint Top Hat"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-080",
+  "historical_display_name": "Sinister Greenbow Tie",
+  "query_used": "Sinister Greenbow Tie",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 89,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-081",
+  "historical_display_name": "Headstack",
+  "query_used": "Headstack",
+  "classification": "multiple_matches",
+  "pages": 1,
+  "u1_results": 3,
+  "item_candidates": [
+   {
+    "id": "1080950",
+    "name": "Headstack",
+    "assetType": 8,
+    "itemRestrictions": [],
+    "price": 2000,
+    "isOffSale": true,
+    "in_index": false,
+    "coverage_candidate": true
+   },
+   {
+    "id": "1080942",
+    "name": "Headstack",
+    "assetType": 8,
+    "itemRestrictions": [],
+    "price": null,
+    "isOffSale": true,
+    "in_index": false,
+    "coverage_candidate": true
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Headstack",
+   "Red Headstack",
+   "Headstack"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-082",
+  "historical_display_name": "Dedrick Edmond Darcy, V",
+  "query_used": "Dedrick Edmond Darcy, V",
+  "classification": "exact_name_user1_match",
+  "pages": 1,
+  "u1_results": 18,
+  "item_candidates": [
+   {
+    "id": "54933878",
+    "name": "Dedrick Edmond Darcy, V",
+    "assetType": 8,
+    "itemRestrictions": [
+     "Limited"
+    ],
+    "price": 0,
+    "isOffSale": true,
+    "in_index": true,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Dedrick Edmond Darcy, V"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-083",
+  "historical_display_name": "Warthulu",
+  "query_used": "Warthulu",
+  "classification": "exact_name_user1_match",
+  "pages": 1,
+  "u1_results": 1,
+  "item_candidates": [
+   {
+    "id": "17449580",
+    "name": "Warthulu",
+    "assetType": 8,
+    "itemRestrictions": [
+     "LimitedUnique"
+    ],
+    "price": 600,
+    "isOffSale": true,
+    "in_index": true,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Warthulu"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-084",
+  "historical_display_name": "Dominus Lotium",
+  "query_used": "Dominus Lotium",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 23,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-085",
+  "historical_display_name": "Pumpkin Pie",
+  "query_used": "Pumpkin Pie",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 89,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [
+   "Pumpkin Pie Pork Pie",
+   "Eco Orange Pumpkin Pie Wings",
+   "Deluxe Pumpkin Pie",
+   "Slice of Pumpkin Pie",
+   "Pumpkin Pie Beret",
+   "Pumpkin Pie Topper"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-086",
+  "historical_display_name": "Dark Matter Dominus Formus",
+  "query_used": "Dark Matter Dominus Formus",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 88,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-087",
+  "historical_display_name": "Dark Matter Platinum Fedora",
+  "query_used": "Dark Matter Platinum Fedora",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-088",
+  "historical_display_name": "Dark Matter Rainbow Cat Tail",
+  "query_used": "Dark Matter Rainbow Cat Tail",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 89,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-089",
+  "historical_display_name": "Dark Matter The Girl on Fire",
+  "query_used": "Dark Matter The Girl on Fire",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 87,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-090",
+  "historical_display_name": "Dark Matter Easter Bunny Ears",
+  "query_used": "Dark Matter Easter Bunny Ears",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-091",
+  "historical_display_name": "Dark Matter Dominus Ovum",
+  "query_used": "Dark Matter Dominus Ovum",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 88,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-092",
+  "historical_display_name": "Dark Matter Bloodoge",
+  "query_used": "Dark Matter Bloodoge",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 88,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-093",
+  "historical_display_name": "Dark Matter Carbon Fibre Headphones",
+  "query_used": "Dark Matter Carbon Fibre Headphones",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-094",
+  "historical_display_name": "Dark Matter Peppermint Top Hat",
+  "query_used": "Dark Matter Peppermint Top Hat",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-095",
+  "historical_display_name": "Dark Matter Sinister Greenbow Tie",
+  "query_used": "Dark Matter Sinister Greenbow Tie",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 89,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-096",
+  "historical_display_name": "Dark Matter 8-Bit … [partial read]",
+  "query_used": "Dark Matter 8-Bit …",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-097",
+  "historical_display_name": "Diamond Rose Sniper",
+  "query_used": "Diamond Rose Sniper",
+  "classification": "no_user1_match",
+  "pages": 2,
+  "u1_results": 51,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-098",
+  "historical_display_name": "Antlers",
+  "query_used": "Antlers",
+  "classification": "no_user1_match",
+  "pages": 2,
+  "u1_results": 59,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [
+   "Viridian Antlers",
+   "Spider Antlers",
+   "Silverthorn Antlers",
+   "Leafy Antlers of Autumn",
+   "Reindeer Antlers",
+   "Butterfly Antlers of Spring"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-099",
+  "historical_display_name": "Warrior",
+  "query_used": "Warrior",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 84,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [
+   "Jade Horned Warrior",
+   "Stonetroid Space Warrior",
+   "Ne'Kotikoz Warrior Helmet",
+   "Dragon Warrior Spear",
+   "Xolotl's Aztec Warrior Mask",
+   "Industrial Warrior Helmet"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-100",
+  "historical_display_name": "Bandana",
+  "query_used": "Bandana",
+  "classification": "exact_name_user1_match",
+  "pages": 2,
+  "u1_results": 56,
+  "item_candidates": [
+   {
+    "id": "1369338",
+    "name": "Bandana",
+    "assetType": 8,
+    "itemRestrictions": [],
+    "price": 0,
+    "isOffSale": true,
+    "in_index": false,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Renegade Bandana",
+   "Jack O' Bandana",
+   "Red Sparkle Time Bandana",
+   "Scaled and Icy Bandana - Twenty One Pilots",
+   "DDotty Bandana",
+   "Zombie Bandana"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-101",
+  "historical_display_name": "Fedora",
+  "query_used": "Fedora",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [
+   "International Fedora - Australia",
+   "International Fedora - Canada",
+   "Rockin' Fedora",
+   "Great Detective Fedora",
+   "Silver Braid Fedora",
+   "Tweedsuit's Neon Pink Fedora"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-102",
+  "historical_display_name": "Headache",
+  "query_used": "Headache",
+  "classification": "no_user1_match",
+  "pages": 1,
+  "u1_results": 0,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-103",
+  "historical_display_name": "Claws",
+  "query_used": "Claws",
+  "classification": "no_user1_match",
+  "pages": 2,
+  "u1_results": 36,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [
+   "Korblox Ice Claws",
+   "Super Slash Cat Claws",
+   "Polar Bear Attack Claws",
+   "Black Panther - Claws",
+   "Raig Snowman Claws",
+   "Cancer Crab Claws"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-104",
+  "historical_display_name": "Halloween Flame Aura",
+  "query_used": "Halloween Flame Aura",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-105",
+  "historical_display_name": "Orange Clockwork Headphones",
+  "query_used": "Orange Clockwork Headphones",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-106",
+  "historical_display_name": "Gourdphones",
+  "query_used": "Gourdphones",
+  "classification": "exact_name_user1_match",
+  "pages": 1,
+  "u1_results": 1,
+  "item_candidates": [
+   {
+    "id": "2463694214",
+    "name": "Gourdphones",
+    "assetType": 8,
+    "itemRestrictions": [],
+    "price": 300,
+    "isOffSale": null,
+    "in_index": false,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "Gourdphones"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-107",
+  "historical_display_name": "8-Bit Jack O' Lantern",
+  "query_used": "8-Bit Jack O' Lantern",
+  "classification": "exact_name_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [
+   {
+    "id": "1117743018",
+    "name": "8-Bit Jack O' Lantern",
+    "assetType": 8,
+    "itemRestrictions": [],
+    "price": 251,
+    "isOffSale": null,
+    "in_index": false,
+    "coverage_candidate": false
+   }
+  ],
+  "bundle_candidates": [],
+  "near_names": [
+   "8-Bit Jack O' Lantern"
+  ],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-108",
+  "historical_display_name": "Clout Goggles",
+  "query_used": "Clout Goggles",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 90,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ },
+ {
+  "hist_key": "HIST-109",
+  "historical_display_name": "Bat Swarm",
+  "query_used": "Bat Swarm",
+  "classification": "no_user1_match",
+  "pages": 3,
+  "u1_results": 70,
+  "item_candidates": [],
+  "bundle_candidates": [],
+  "near_names": [],
+  "statuses": [
+   200
+  ]
+ }
+]

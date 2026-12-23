@@ -1,0 +1,8 @@
+CHAPTER 0.0 47.05 Desktop Play  /  Seven natural opens, replay, try-on, protected Sell
+FINAL 47.05 (1920.0, 1080.0) 60.0 1
+CHAPTER 0.0 11.3 iPhone 13 portrait  /  Unlock to reward, replay, equip and sell
+CHAPTER 11.3 28.083333333333332 iPhone 13 portrait  /  Unlock to reward, replay, equip and sell
+CHAPTER 28.083333333333332 36.266666666666666 iPhone 13 landscape  /  Unlock to reward, replay and protected Sell
+CHAPTER 36.266666666666666 59.71666666666667 iPhone 13 landscape  /  Unlock to reward, replay and protected Sell
+FINAL 59.71666666666667 (1920.0, 1080.0) 60.0 1
+Studio-only audio; gain-adjusted with no added sounds.

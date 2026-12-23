@@ -1,0 +1,17 @@
+{
+  "sha256": "a08b0d4a8f8f490e2529126345e5b0333ec5f252828d839d73e700e7940e4caf",
+  "result": {
+    "elapsed_ms": 218,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "Default fixture\tRAP, copies, distinct\t58403260\t8506\t336\nStress fixture\tRAP, copies, distinct\t1935684823151511\t987666440557\t336\nPASS: 336 names, eight rarity filters, six sorts, literal term search, selection, equip, tamper, stale/foreign/replay, duplicate/locked, giant partial and aggregate, reset\nPASS: seeded mixed numerical stress and ordinary fixtures, 5000 sale attempts, applied, ignored\t2578\t2422\n",
+        "ms": 218,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/caseclicker-i2/model/tests/test.luau"
+      }
+    ]
+  }
+}

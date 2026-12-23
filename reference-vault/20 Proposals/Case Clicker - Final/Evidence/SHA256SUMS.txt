@@ -1,0 +1,74 @@
+62606b9f5e6690638123c338a477f55c5f7b84f906e4572300206f839e0b060f  Studio Test Build/Case Clicker - Final.rbxlx
+ef395e16e81ce9ce8010b2a915d27a63a8a4ca0dc583b279998af779b0175369  Backups/Final v1.0 - verified Main v1.1 source.rbxlx
+b17026fb61e68754f76c0fa4a68d295ae0367dae58b5fb3262c375469dd48f49  Backups/Final v1.1 - verified Shop-only rollback.rbxlx
+dd33cec2c7abbc549e67af9a379793e449fc81c59585b7bea5bab09fbffa6354  Final - Feature Inventory and Validation.md
+2130da62a76fd05ed5d544462377115a060c2d48ffd9c2bfca737bc700f346f2  Final v1.2 - Shop and Earned Equip.md
+548e15a7f34da79182de8aa0d91906e762d379c8a73f5c965468607e613fff0a  Evidence/Approved Q3 to Main v1.1 HUD pass-through.diff
+0837226e67ead35acf571bf93efd03689bc7e362e8ad49d2091f949cee1d3448  Evidence/Final exact quantity and rebirth.luau
+3ca904aa216ff6563ab7c5e909ab17d7f782c57160471c271bcac32fb9aaa657  Evidence/Final upgrade manifest.json
+7ae1cdd0cbe7417590914cffcfb42e73bc13811f4f6aa9c3e2831d2a18d8449a  Evidence/Final upgrade v1.0-to-v1.1-Shop.diff
+7cded07e85256da4f17db2d05bbb2376bd4c634e306192a9bfdde5ff06c51cbf  Evidence/Final upgrade v1.1-to-v1.2-Equip.diff
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Evidence/Main v1.1 to Final v1.0.diff
+33a167b9bfed73649cb1533c76df1481557af3f01b236da66a8b105addbef486  Evidence/Studio verification - Final v1.0.md
+
+62606b9f5e6690638123c338a477f55c5f7b84f906e4572300206f839e0b060f  Backups/Final v1.2 - verified before full Shop restore.rbxlx
+93bc67fd821317f739183c4d8e44f7b60440c3157e91d109881c79254266b5ea  Studio Test Build/Case Clicker - Final.rbxlx (v1.3)
+
+93bc67fd821317f739183c4d8e44f7b60440c3157e91d109881c79254266b5ea  Backups/Final v1.3 - verified before Shop S2 fidelity port.rbxlx
+666962564f0889c56f27197c40f857e65087d152809a2262c85491554b7ff4ed  Studio Test Build/Case Clicker - Final.rbxlx (v1.4)
+
+666962564f0889c56f27197c40f857e65087d152809a2262c85491554b7ff4ed  Backups/Final v1.4 - verified before release work.rbxlx
+df9457adddfcebe1c36bcf3ee21065107c57eaf313ae2f8bd352a8d0e507433b  Studio Test Build/Case Clicker - Final.rbxlx (v1.5-RC1)
+83d0070cab1dff222d8a60a4a46f095c3540130aeddca9a4de37afad268ab1f4  Evidence/v1.4-to-v1.5-RC1.diff
+d3a4b38aa28161a551a8a8596ddc785fab7fa2ab30e5914aff165f3d3ada4b3f  Evidence/RC1 removed QA tooling.luau
+248b52f8a561d9f9356786a31a667bc0f733d99141d69e8cea7eeb48c9ce248d  Evidence/rc1_instantcue_test.luau
+1ed974aacbbea04e36b7e3bb042ea0e1c410b6ea457a0cec089476698cab5b00  Studio Test Build/Case Clicker - Final.rbxlx (v1.5.1 RC1 fixes)
+9bdc86cba5557f2a510b16e4dc83d8662fb51137d589d1524e7385f0071bea9c  Studio Test Build/Case Clicker - Final.rbxlx (Final v1.6 RC2a)
+0bf6a3be4ea61928f3925fbaf793c5a7d0c5b5fa25433ea79b546803f22fa06c  Studio Test Build/Case Clicker - Final.rbxlx (Final v1.6.1 RC2a fixes)
+45b98624e89010d8b3b748fa3afd4eb6ab33b664ee0aeb4e1ff97da513b227fd  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Final/Studio Test Build/Case Clicker - Final.rbxlx
+ed0e66fb43116a0caf8036be083f08a7de109c394f247da79edda0230d2a2fc2  Studio Test Build/Case Clicker - Final.rbxlx  # v1.7 RC2b client presenter
+940834c0832d9b4c3993ca793fe6a547bce4905848a8f331d33b82ac1f59b9b4  Studio Test Build/Case Clicker - Final.rbxlx  # v1.7.1 RC2b fixes
+8f379be7be8c915c66a2e3a5e9380a9f7d827728c73fa3b1c384c84b09305302  Studio Test Build/Case Clicker - Final.rbxlx  # v1.7.2 single state stream
+a2d2091706ce21418f75e2a64eab7eb5cfcded1e1277a672541a56b71327b8b0  Studio Test Build/Case Clicker - Final.rbxlx (v1.7.3 - stream fixes)
+c374db9a64dc374b741557f3da7ffe18dbcc43905e2793a36ea36493c7b3c98e  Studio Test Build/Case Clicker - Final.rbxlx  # v1.7.4 events-only intents
+eec4436b1987054470b62c41ca5216d0c7c1f33d79b2f2c548db28edd7f83873  Studio Test Build/Case Clicker - Final.rbxlx (v1.7.5)
+02e916e890d0e9c368d2d93da70b22f3063a48dc37c37cfec949a732896c3dfd  Studio Test Build/Case Clicker - Final.rbxlx
+02e916e890d0e9c368d2d93da70b22f3063a48dc37c37cfec949a732896c3dfd  Backups/Final v1.8 - verified before RC3.rbxlx
+9633326420b304cdb58ebb4004fd4ab214035231436c3d00f5f225de732d3e81  Studio Test Build/Case Clicker - Final.rbxlx  # v1.9 RC3 persistence
+154b53bbf2adfb36c0d870a5a4457db9791152e166144a157379a5b75b0e66f5  Studio Test Build/Case Clicker - Final.rbxlx (v1.9.1 RC3 fixes)
+154b53bbf2adfb36c0d870a5a4457db9791152e166144a157379a5b75b0e66f5  Backups/Final v1.9.1 - verified before final RC3 fixes.rbxlx
+92fb688bf7648cad7095abfc745915e676b0d74b6993795ca104094e03d0e18a  Studio Test Build/Case Clicker - Final.rbxlx (v1.9.2 RC3 final fixes)
+92fb688bf7648cad7095abfc745915e676b0d74b6993795ca104094e03d0e18a  Backups/Final v1.9.2 - verified before boot fix.rbxlx
+b9a25f3f3f4c55fa051aa8039a592b5624d7084e60a5921a62461fa3d8bf018a  Studio Test Build/Case Clicker - Final.rbxlx (v1.9.3 boot fix)
+ec8ab43c00d86e5709d9b37a77f2e48eb28f80eb9702d313319502013a939a7f  Studio Test Build/Case Clicker - Final.rbxlx (v1.9.4 Studio fixes)
+707f64417dd3951005f84b893d28985decf75d3e02e20c4e0c088f4dc4aec7ec  Studio Test Build/Case Clicker - Final.rbxlx (v1.9.5 Studio polish + rebirth reset 10k)
+00a2cd93d3742525aba3413050dcd7bbca3afe0baeeb2c02b5fc6c783d2ae6cc  Studio Test Build/Case Clicker - Final.rbxlx (v2.0 RC6 server equip)
+cf451e3dab8219cc30332077d9c0d041c6cea7c3742b595ca76cd84a4b20ecb3  Studio Test Build/Case Clicker - Final.rbxlx (v2.0.1 equip reconcile)
+4651651d9846807b0caeeba79f97e0ff263453d6fb1e5ca839806fc3fa220754  Studio Test Build/Case Clicker - Final.rbxlx (v2.0.2 baseline reconcile)
+9fb1c6f84c33e14c9c07342f5e1b068053f17bce9ad13525311f41fb3ce8087d  Studio Test Build/Case Clicker - Final.rbxlx (v2.0.3 portrait label fit)
+d011fef7524501bfcfe3fd518f4b371e11f57bfd00faf40da2074e9edff88bce  Studio Test Build/Case Clicker - Final.rbxlx (v2.1 RC5 gamepasses)
+1e2a230bf1479712743fefc28b7ce997a5fb58b9838c15cd5835705a32420d8d  Studio Test Build/Case Clicker - Final.rbxlx (v2.1.1 RC5 fixes)
+abc4c7111bf821338cdadfe1852645dbaf7a4713b86d075ab2309e6f6a0ec8db  Studio Test Build/Case Clicker - Final.rbxlx (v2.1.2 landscape shop)
+e169b2d9c502fb0527f3b122d40bbd44b7fc7f1c1c78e7cde6dd9c150628155f  Studio Test Build/Case Clicker - Final.rbxlx (v2.1.3 R6 spawn enforcement)
+586866b59292311d2c3ad0f20fdfec92e9ec9eddb858e70f4026e3555c351660  Studio Test Build/Case Clicker - Final.rbxlx (v2.1.4 R6 spawn fixes)
+2901528ad81b8484b0962c1e16252896b9371fd0d0e51377e1231faf9dc5e864  Studio Test Build/Case Clicker - Final.rbxlx (v2.1.5 multiplayer ClassicStyle)
+72479c2b7e5fc7a09d6cd984b448b9774eb61f6b40723f31487889dbd8413b59  Studio Test Build/Case Clicker - Final.rbxlx (v2.1.6 style fixes)
+
+72479c2b7e5fc7a09d6cd984b448b9774eb61f6b40723f31487889dbd8413b59  Backups/Final v2.1.6 - verified before release pass.rbxlx
+e4eeebccfe83dae23dfdd24dd8a4b5c9452910afd91a2b2c8e0627a6ca183163  Studio Test Build/Case Clicker - Final.rbxlx (v2.2 release pass)
+
+e4eeebccfe83dae23dfdd24dd8a4b5c9452910afd91a2b2c8e0627a6ca183163  Backups/Final v2.2 - verified before Skip price.rbxlx
+de4b555ac47b73382dbc75e7e923ba55ecee989d4337c7761d523eda6b4d6ecd  Studio Test Build/Case Clicker - Final.rbxlx (v2.2.1)
+d6a4337528809ae8598ed54438b5ee1a2f68bbcd15245769e082a836919e8930  Studio Test Build/Case Clicker - v2.3 validation candidate.rbxlx
+d6a4337528809ae8598ed54438b5ee1a2f68bbcd15245769e082a836919e8930  Backups/Final v2.3 candidate - verified before v2.3.1.rbxlx
+48a87113727decd9e1aa3aa5a7fc3be8b975e0dbe1bd4437ac099f0c3ecebad6  Studio Test Build/Case Clicker - v2.3.1 validation candidate.rbxlx
+48a87113727decd9e1aa3aa5a7fc3be8b975e0dbe1bd4437ac099f0c3ecebad6  Backups/Final v2.3.1 candidate - verified before v2.3.2.rbxlx
+f5b2f28368f54dd80698be8791a50a46cab52140a4c8bd3a43454b83dcc260c0  Studio Test Build/Case Clicker - v2.3.2 validation candidate.rbxlx
+f5b2f28368f54dd80698be8791a50a46cab52140a4c8bd3a43454b83dcc260c0  Backups/Final v2.3.2 candidate - verified before v2.3.3.rbxlx
+c80e280d1ba5b772fad233771a32dd7ee647f23ae3e4d68f3e2428b308b1f9b7  Studio Test Build/Case Clicker - v2.3.3 validation candidate.rbxlx
+c80e280d1ba5b772fad233771a32dd7ee647f23ae3e4d68f3e2428b308b1f9b7  Backups/Final v2.3.3 candidate - verified before v2.3.4.rbxlx
+76053eeb8324bbcb611c4905c2a88cc1f9bcd4d780a91284b50b1ca6c900e868  Backups/Final v2.3.4 layout-only - verified before button parity.rbxlx
+e8fe9dcc56498a7645e9e5b8778028ec5309c0a32488977734f1551e954e5202  Studio Test Build/Case Clicker - v2.3.4 validation candidate.rbxlx
+bab160934e3e38b86a22be49bbfe5de95496fa86c4b36813313e980acbe72084  Studio Test Build/Case Clicker - v2.3.5 validation candidate.rbxlx
+8769fb5e082a29151f0a651e133c81391d4f0081923958185e1058f98e4dba14  Studio Test Build/Case Clicker - v2.3.6 validation candidate.rbxlx
+608180bb580248c2d5bba2cb8db0d8192f4ef1203ce76c13ccf4f7025d1effdd  Studio Test Build/Classic Case RNG - final owner admin.rbxlx

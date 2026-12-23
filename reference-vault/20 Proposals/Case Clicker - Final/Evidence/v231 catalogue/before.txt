@@ -1,0 +1,22 @@
+PASS v23_batch_test.luau (seed 1, 155 ms)
+highestUnit	49112142	maximum exact opening	183400659
+quantity	1	groups	1	CPU	0
+quantity	10	groups	9	CPU	0
+quantity	1000	groups	362	CPU	0
+quantity	183400659	groups	835	CPU	0
+case=1 luck=0 samples=3000000 expectedRTP=137.9987% simulatedRTP=137.9468% 1SE=0.0858pp
+case=1 luck=100 samples=3000000 expectedRTP=186.4356% simulatedRTP=186.3780% 1SE=0.1485pp
+case=2 luck=0 samples=3000000 expectedRTP=137.9995% simulatedRTP=137.8446% 1SE=0.0788pp
+case=2 luck=100 samples=3000000 expectedRTP=178.2544% simulatedRTP=178.3264% 1SE=0.1073pp
+case=3 luck=0 samples=3000000 expectedRTP=138.0000% simulatedRTP=137.9963% 1SE=0.0735pp
+case=3 luck=100 samples=3000000 expectedRTP=173.3959% simulatedRTP=173.5140% 1SE=0.0942pp
+case=4 luck=0 samples=3000000 expectedRTP=138.0000% simulatedRTP=138.0025% 1SE=0.0773pp
+case=4 luck=100 samples=3000000 expectedRTP=169.3895% simulatedRTP=169.2421% 1SE=0.0985pp
+case=5 luck=0 samples=3000000 expectedRTP=138.0000% simulatedRTP=138.0194% 1SE=0.0758pp
+case=5 luck=100 samples=3000000 expectedRTP=155.7698% simulatedRTP=155.6676% 1SE=0.0861pp
+case=6 luck=0 samples=3000000 expectedRTP=138.0000% simulatedRTP=137.8193% 1SE=0.2621pp
+case=6 luck=100 samples=3000000 expectedRTP=194.5971% simulatedRTP=194.7037% 1SE=0.4038pp
+case=7 luck=0 samples=3000000 expectedRTP=138.0000% simulatedRTP=138.0971% 1SE=0.2168pp
+case=7 luck=100 samples=3000000 expectedRTP=172.4805% simulatedRTP=172.1169% 1SE=0.2440pp
+PASS multi native module quantity, rarest tie-break, exact grants/debit, stale receipts, scoped sales, 42M samples and unchanged RTP
+1/1 passed in 155 ms

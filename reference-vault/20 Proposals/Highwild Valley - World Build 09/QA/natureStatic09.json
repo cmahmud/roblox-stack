@@ -1,0 +1,31 @@
+{
+  "parts": 555,
+  "allAnchoredAndSolidityCorrect": true,
+  "byName": {
+    "Burned heart": 11,
+    "Charcoal arm": 22,
+    "Rock sedge": 57,
+    "Serrated cedar": 79,
+    "Evergreen skirt": 158,
+    "Wind pennon": 158,
+    "Mineral run": 22,
+    "Whitewater": 22,
+    "Waterworn lip": 26
+  },
+  "minTrunkEdgeToTransitCenterStudsXZ": 19.423547077313735,
+  "minTrunkEdgeToTrailCenterStudsXZ": 17.30850575005709,
+  "reaches": 22,
+  "allDescending": true,
+  "headwater": [
+    1.855336023703913e-07,
+    204.10020723214237,
+    -410.0000073516008
+  ],
+  "mouth": [
+    -4.192951567061343e-06,
+    99.37997681401443,
+    -523.7142922049846
+  ],
+  "maxCenterlineSeam": 3.753230691051973e-05,
+  "scope": "XML only; not a gameplay, hull, pixel, terrain clearance or streaming test."
+}

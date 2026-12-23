@@ -1,0 +1,34 @@
+{
+  "args": [
+    "--seed",
+    "117",
+    "--timeout",
+    "15",
+    "--json",
+    "--jobs",
+    "2",
+    "--check",
+    "--project",
+    "/private/tmp/cc-u3-tests/U3-compile-only.rbxlx",
+    "--heap-mib",
+    "256"
+  ],
+  "wall_ms": 3689.7,
+  "exit": 0,
+  "report": {
+    "elapsed_ms": 3680,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "Compiled 45 scripts\n",
+        "ms": 3679,
+        "passed": true,
+        "seed": 117,
+        "test": "<check>"
+      }
+    ]
+  },
+  "intentional_failure": null,
+  "fixture_sha256": null
+}

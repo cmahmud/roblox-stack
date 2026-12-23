@@ -1,0 +1,27 @@
+{
+  "library": {
+    "CameraWakes11": 0,
+    "DrawChecks11": 21,
+    "SkippedDraws11": 5,
+    "SkippedPartWrites11": 700
+  },
+  "ok": true,
+  "pass": {
+    "CameraWakes11": 0,
+    "DrawChecks11": 24,
+    "SkippedDraws11": 9,
+    "SkippedPartWrites11": 1260
+  },
+  "ridge": {
+    "CameraWakes11": 1,
+    "DrawChecks11": 80,
+    "SkippedDraws11": 0,
+    "SkippedPartWrites11": 0
+  },
+  "sky": {
+    "CameraWakes11": 0,
+    "DrawChecks11": 48,
+    "SkippedDraws11": 15,
+    "SkippedPartWrites11": 2100
+  }
+}

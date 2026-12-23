@@ -1,0 +1,7 @@
+{
+  "scope": "Lower paired-wedge cross-section against upper crown in scale-normalized coordinates. Negative is a protrusion. Positive indicates containment above the cap base.",
+  "prePass": -0.713653638697108,
+  "revised": 0.748846361302892,
+  "windSampleMinimum": 0.6468205753788548,
+  "samples": 5400
+}

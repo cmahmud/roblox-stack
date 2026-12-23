@@ -1,0 +1,42 @@
+7ed090bf64a3ac18cbf317d6c56cb5884ea5054942f735f15b42c24fe79c0c31  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Backups/Complete Saved Catalogue - source baseline.rbxlx
+afe87b818d2b96942596589e1c62a2321582c9550abc778aafd67186a9f62b95  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Backups/Q3 Prototype rev5 - before Luck L1.rbxlx
+6b8c0a151f501b557ee72c07fdccf0ecc1ecf769fb012bbe1f137a09cae1206d  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Backups/Q3 Prototype rev7 - before L2 values.rbxlx
+2854ae6af4219b9a439c06d33992e21ddac8f41edce8e34406a3ecfd177615aa  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Backups/Q3 Prototype rev8 - before L3 luck and L4b styles.rbxlx
+8b13c7934a354c3d647902247aa8f071d6460a65d0916b9d828e3c469afe0ed7  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Studio Test Build/Case Clicker - DISPOSABLE Q3 Bonus Prototype.rbxlx
+a59b73089be87b42972969d24554ec7ad5b2191a5a16278f57c781580d989e8e  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.original.luau
+570508386ea332715cdfae009e221f73679a5fee14cbdb1cccd59f145621e363  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.q3.luau
+d8435ad248d5e6c3e6858e25d0acee5a9d4df39c3bc3f14eb7667fabcdc4260e  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.diff
+ac3c4b80709174df695a6049ef82d71e39837aab3dcf18bb2f7e389f534aac30  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.rev7-to-rev8.diff
+6d645667e9489c92451157f9c321edf5319dc9e9c0dd6ef82eb4f3d26dd13212  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.rev8-to-rev9.diff
+5dcf32136dc58829dcc5291a7fb1e5707ae8ae71c02692f1b2a24f0181db6930  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/q3_rule_test.luau
+ef99f17617b2d40b11bbcb6fb9cc6cb917808c08c138c1dfddc074f8443e7880  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/rev9_luck_style_test.luau
+aaaada5734df0f1e3a436a8621a3f8747bb5f2237710258875cbeabb819de329  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Studio Test Build/Case Clicker - DISPOSABLE Q3 Bonus Prototype.rbxlx
+c31cb68ef82e6285645809851adb68f9f2e07171d3bd9a450951a3c01008e821  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.q3.luau
+aae40ad2cc7bd885458df7eb64fec478a1126b862b5e3582fab94fde34b61189  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.rev9-to-rev10.diff
+a8f942e6229591da756b4558cf0927d79e4d9e586a74fb6c281c291eeeaa0f06  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/data_modules_rev9_to_rev10.md
+a15cbbd8ea03b042a426fbf19c90251c4e5a84e7724b6b1f33a59d69de8364fe  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/rev10_prices_click_test.luau
+b9fc881ecbdb189280380aaddf2be262a723d2364f6ec8bcab5ab30f6e29057f  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/README.md
+942abcc056872def37bcf354d1c88ecad18ee5ff21a0cb41d2696563760d5882  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Studio Test Build/Case Clicker - DISPOSABLE Q3 Bonus Prototype.rbxlx
+ceb506f1b7a74bc0c64fd226969b0c44f7b051b4ca96c784a5495d319500c276  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.q3.luau
+3a2474990fccdc58b70a83300df4c57ee7c79e16ff7e9d9f962f606f110b2839  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.rev10-to-rev10.1.diff
+3ace59c84fe3a85e68554363e00c30650123b54224159c7ef9784662bd430020  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/rev10_prices_click_test.luau
+46336d7e75415df875a125ef0fa08d56b4ae0fe9bf221270fada5649b6031e16  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/README.md
+50e0840118776c482a9dc57c171a6a75805adc0e8d43ce5725817e89acef0047  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Studio Test Build/Case Clicker - DISPOSABLE Q3 Bonus Prototype.rbxlx
+0fec81fd131360bf69d93c4c94b0262ba94259def033ab9bcda6bcdeaf1c1c00  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.q3.luau
+9dba1ac1c9db45556f54ff7ca21f28b7ff582866b13289f94658fa3f8f5869c2  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.rev10.1-to-rev11.diff
+64a7c204b829e8186eed0e6f5c0e8872b3dcda6b0f2bfe096e1a72faa4690155  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/data_modules_rev10.1_to_rev11.md
+9cc5307415cde5e89819511c51961f8abfbd01b59b4008dc557733118c99d4e2  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/q3_rule_test.luau
+b5a7d61eed29725048f8bde245d827a49a1524a57d080fc382903f29b8be8dc0  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/rev9_luck_style_test.luau
+6cfa84066749ea85d57175044edf5438331ce6c424fdcbf553bd0b18a61266e4  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/rev10_prices_click_test.luau
+0c827378af7ee3d7ee9b6a90a97a5da2f66fc8917c3bedb4b3096abd3e6ab1f1  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/rev11_profit_test.luau
+8b9423b478eea984ed98530a83760d6c3cfeeab2630d911be1ba87e558e15806  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/README.md
+19981699a2334d9edb231b9cbe8ad03c94b4417fd6e0d639893a3548b70d8b92  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Studio Test Build/Case Clicker - DISPOSABLE Q3 Bonus Prototype.rbxlx
+8e758a826c98b5bc0825f5296f0dd8ace681a1d82d3529d107012cadfa8090c0  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.q3.luau
+46bf93d7fbfcfc19ac46b42117c23f638796f7f6b540920d2a640366977f5a4f  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.rev11-to-rev11.1.diff
+ad2fb66bc65e7c34ce42cf186b4f87ee0a1515203febfd773b60e2f9150fb3dd  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/README.md
+d4e54f9bf110b76031d557c45c11502e41fe92ca236444f07a4e7a7ca4194c11  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Studio Test Build/Case Clicker - DISPOSABLE Q3 Bonus Prototype.rbxlx
+9493756a51c33a030be0c8fb7e4513adbd04193450053543460c838df51ee57b  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.q3.luau
+8dff109777c1c3c4b06df010cbc1f9b4e2bb90f01516d17a7c0e513cc84b5f54  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.rev11.1-to-rev11.2.diff
+fe221f00cf0182f41fbed6415b08f79610431d6aa01d2405fa85bd356e2a2f6a  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Studio Test Build/Case Clicker - DISPOSABLE Q3 Bonus Prototype.rbxlx
+3a9d8ee466cb48748164e3ba616098ba2c1334240b8fc093c9d2c50c4ea6912b  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.q3.luau
+23c4c47b113ec2bac69dd36165497b36d82e3f2bcfc5047b95c4dd1fa5005a6c  ~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Economy Q3 Prototype/Evidence/TicketDeckV4.rev11.2-to-rev11.3.diff

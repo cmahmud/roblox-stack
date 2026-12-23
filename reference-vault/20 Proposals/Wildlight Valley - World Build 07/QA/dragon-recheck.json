@@ -1,0 +1,39 @@
+{
+  "sampled": {
+    "Rime": {
+      "shown": 7,
+      "phases": [
+        "Flying",
+        "Gliding",
+        "TakingOff"
+      ],
+      "maxSighs": 2,
+      "maxLandings": 0
+    },
+    "Ember": {
+      "shown": 7,
+      "phases": [
+        "Flying",
+        "Gliding",
+        "Landing",
+        "Perched"
+      ],
+      "maxSighs": 3,
+      "maxLandings": 1
+    },
+    "Tempest": {
+      "shown": 6,
+      "phases": [
+        "Landing",
+        "Perched"
+      ],
+      "maxSighs": 2,
+      "maxLandings": 1
+    }
+  },
+  "shotsAtSeconds": {
+    "Ember": 8.577240943908691,
+    "Tempest": 11.57754111289978,
+    "Rime": 15.909364938735962
+  }
+}

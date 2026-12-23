@@ -1,0 +1,81 @@
+{
+  "Summer base": {
+    "season": 1,
+    "g": "0.2078431397676468, 0.3529411852359772, 0.24313725531101227",
+    "f": "Clear"
+  },
+  "Blizzard": {
+    "water": 0.3400000035762787,
+    "front": {
+      "Visible": 76,
+      "Wind": 0.5489796476566662,
+      "Outdoors": true,
+      "Grass": "0.404819518327713, 0.5012267231941223, 0.4268343150615692",
+      "Front": "Snow squall",
+      "Ash": 0,
+      "Snow": 0.9781819176427868
+    },
+    "hour": 14,
+    "season": {
+      "SeasonalTrees": 308,
+      "SnowPatches": 35,
+      "Event": "None",
+      "SeasonBlend": 1,
+      "DepthGrade": 0,
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 2,
+      "Season": "Winter",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Ashfall": {
+    "water": 0.3400000035762787,
+    "front": {
+      "Visible": 58,
+      "Wind": 0.5499995719597328,
+      "Outdoors": true,
+      "Grass": "0.355277955532074, 0.4046664237976074, 0.27868595719337463",
+      "Front": "Ashfall",
+      "Ash": 0.7485381705736426,
+      "Snow": 0.0019093610938428999
+    },
+    "hour": 14,
+    "season": {
+      "SeasonalTrees": 308,
+      "SnowPatches": 35,
+      "Event": "None",
+      "SeasonBlend": 1,
+      "DepthGrade": 0,
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 3,
+      "Season": "Autumn",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Under roof": {
+    "front": {
+      "Visible": 0,
+      "Wind": 0.5499999728020252,
+      "Outdoors": false,
+      "Grass": "0.35351651906967163, 0.40137749910354614, 0.27366673946380615",
+      "Front": "Ashfall",
+      "Ash": 0.7499071143463812,
+      "Snow": 0.00012132212554896532
+    },
+    "rain": {
+      "Veil": 0,
+      "Sheltered": true,
+      "Hour": 14,
+      "VisibleStreaks": 0,
+      "RainStrength": 0
+    }
+  },
+  "Wet-weather wildlife": {
+    "Shelter09": 0.8959387710318222,
+    "Response09": "Brace"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "source_sha256": "4c71b4d0aac677495212c83d7b82f015aff11f2d3bfe11ef42ba5e3859956da6",
+  "fixture_sha256": "81f1519efa0b716061845ae113c24ab4300e77c8213872f0961a58d93ff5732c",
+  "headless": {
+    "elapsed_ms": 8823,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "PASS\t78\tsize-scale-wallet sets\t78\ttimed hero reveals\t8239\tsplit marker samples\t0\tmarker edge crossings\t78\tpremature confirmations blocked\t156\tstale confirmations held\t78\tsales\t234\tskips\t78\tmotion switches\t78\tequips\t312\treflows\t78\tOpen Again\t78\tearly cancellations\t78\tdelayed keep-callback suppressions\t468\tmock receipts\t16121\tvirtual frames\n",
+        "ms": 8822,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/ticketcases-heritage-r6/qa/R6Detached.luau"
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "take": "2026-12-16 06-44-11.mov",
+    "screen": "D",
+    "firstFrame": 594,
+    "stopExclusive": 869,
+    "frames": 275,
+    "normalisedMarkerCount": 13,
+    "repeatCount": 12,
+    "uniquePanelBounds": [
+      [
+        662,
+        230,
+        860,
+        448
+      ]
+    ],
+    "minDarkFractions": [
+      0.16676,
+      0.07765,
+      0.71764
+    ],
+    "zeroDarkPixelsInAccessoryFrames": 0
+  },
+  {
+    "take": "2026-12-16 06-45-13.mov",
+    "screen": "L",
+    "firstFrame": 998,
+    "stopExclusive": 1209,
+    "frames": 211,
+    "normalisedMarkerCount": 5,
+    "repeatCount": 4,
+    "uniquePanelBounds": [
+      [
+        548,
+        366,
+        1030,
+        537
+      ]
+    ],
+    "minDarkFractions": [
+      0.16898,
+      0.07729,
+      0.74112
+    ],
+    "zeroDarkPixelsInAccessoryFrames": 0
+  },
+  {
+    "take": "2026-12-16 06-44-38.mov",
+    "screen": "P",
+    "firstFrame": 992,
+    "stopExclusive": 1239,
+    "frames": 247,
+    "normalisedMarkerCount": 6,
+    "repeatCount": 5,
+    "uniquePanelBounds": [
+      [
+        41,
+        344,
+        493,
+        257
+      ]
+    ],
+    "minDarkFractions": [
+      0.16272,
+      0.136,
+      0.77046
+    ],
+    "zeroDarkPixelsInAccessoryFrames": 0
+  }
+]

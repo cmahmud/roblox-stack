@@ -1,0 +1,19 @@
+{
+  "exit": 0,
+  "wall_ms": 598.3,
+  "module_sha256": "1127b8c55c7b4c854f8b91605bc04536e99d42ce70c63171225eb61e063d7889",
+  "report": {
+    "elapsed_ms": 591,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "U2_VIEW_OK\t910\t9504\t15874\t145\n",
+        "ms": 591,
+        "passed": true,
+        "seed": 117,
+        "test": "/tmp/cc-u2-view/BatchView.spec.generated.luau"
+      }
+    ]
+  }
+}

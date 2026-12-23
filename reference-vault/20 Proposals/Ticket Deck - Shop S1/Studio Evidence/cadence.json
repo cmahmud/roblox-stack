@@ -1,0 +1,144 @@
+{
+  "Desktop": {
+    "vide": {
+      "codec": "avc1",
+      "samples": 1542,
+      "scale": 600,
+      "uniquePTS": 1542,
+      "maxStepErrorMs": 0.0,
+      "duration": 25.7
+    },
+    "soun": {
+      "codec": "mp4a",
+      "samples": 1207,
+      "scale": 48000,
+      "duration": 25.749333333333333
+    },
+    "visuallyStaticWindowsGE500ms": [
+      [
+        0.62,
+        1.18
+      ],
+      [
+        2.58,
+        3.13
+      ],
+      [
+        4.62,
+        5.15
+      ],
+      [
+        5.87,
+        6.4
+      ],
+      [
+        6.62,
+        7.13
+      ],
+      [
+        7.82,
+        8.32
+      ],
+      [
+        8.53,
+        9.12
+      ],
+      [
+        10.43,
+        11.1
+      ],
+      [
+        12.48,
+        13.08
+      ],
+      [
+        16.42,
+        17.05
+      ],
+      [
+        17.57,
+        18.58
+      ],
+      [
+        19.68,
+        20.48
+      ],
+      [
+        21.47,
+        22.2
+      ],
+      [
+        22.42,
+        23.0
+      ],
+      [
+        23.42,
+        24.33
+      ],
+      [
+        24.35,
+        24.98
+      ]
+    ],
+    "note": "Container cadence only; identical-looking frames are not proof of a frame drop or an engine FPS reading.",
+    "screens": [
+      "checks-D-00.jpg",
+      "checks-D-01.jpg"
+    ]
+  },
+  "Mobile": {
+    "vide": {
+      "codec": "avc1",
+      "samples": 903,
+      "scale": 600,
+      "uniquePTS": 903,
+      "maxStepErrorMs": 0.0,
+      "duration": 15.05
+    },
+    "soun": {
+      "codec": "mp4a",
+      "samples": 708,
+      "scale": 48000,
+      "duration": 15.104
+    },
+    "visuallyStaticWindowsGE500ms": [
+      [
+        1.97,
+        2.57
+      ],
+      [
+        3.92,
+        4.7
+      ],
+      [
+        6.62,
+        7.37
+      ],
+      [
+        8.52,
+        10.43
+      ],
+      [
+        11.02,
+        11.55
+      ],
+      [
+        11.8,
+        13.33
+      ],
+      [
+        13.87,
+        14.43
+      ],
+      [
+        14.45,
+        14.98
+      ]
+    ],
+    "note": "Container cadence only; identical-looking frames are not proof of a frame drop or an engine FPS reading.",
+    "screens": [
+      "checks-P-00.jpg",
+      "checks-L-00.jpg"
+    ]
+  }
+}

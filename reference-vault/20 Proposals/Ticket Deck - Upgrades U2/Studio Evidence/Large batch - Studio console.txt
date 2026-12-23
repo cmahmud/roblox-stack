@@ -1,0 +1,4 @@
+UI scale | Case count | distinct groups | width | height | total mock payout
+90 120 6 499 277 9530
+100 120 6 554 308 9530
+115 120 6 637 354 9530

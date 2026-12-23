@@ -1,0 +1,22 @@
+{
+  "2132009742": {
+    "name": "Custom Tag",
+    "sale": true,
+    "price": 99
+  },
+  "2129035517": {
+    "name": "Radio",
+    "sale": true,
+    "price": 149
+  },
+  "2132591154": {
+    "name": "VIP",
+    "sale": true,
+    "price": 399
+  },
+  "2129963654": {
+    "name": "Skip Animation",
+    "sale": false,
+    "price": null
+  }
+}

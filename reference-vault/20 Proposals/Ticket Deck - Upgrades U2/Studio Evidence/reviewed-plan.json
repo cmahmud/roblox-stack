@@ -1,0 +1,238 @@
+{
+  "groups": {
+    "Desktop": [
+      {
+        "mode": "D",
+        "source": "2026-12-16 13-51-35.mov",
+        "start_ms": 1797447095221,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 0.9,
+        "end_sec": 3.45,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.091,
+          "rms": 0.005158,
+          "signalTenths": 3,
+          "audible": true
+        },
+        "intendedCoverage": "Open the mock Upgrades menu and show the permanent Multi-Open row"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 13-51-35.mov",
+        "start_ms": 1797447095221,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 12.1,
+        "end_sec": 17.95,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.09076,
+          "rms": 0.003566,
+          "signalTenths": 4,
+          "audible": true
+        },
+        "intendedCoverage": "Purchase Multi-Open twice with mock Tix, then open Cases with \u00d73 shown"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 13-51-35.mov",
+        "start_ms": 1797447095221,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 26.0,
+        "end_sec": 34.1,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.09186,
+          "rms": 0.005668,
+          "signalTenths": 19,
+          "audible": true
+        },
+        "intendedCoverage": "Select Rare and show the normal physical unlock, reel and \u00d73 result grouped into 2 Harbor Caps + 1 Bayside Shades"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 13-51-35.mov",
+        "start_ms": 1797447095221,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 46.55,
+        "end_sec": 52.1,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.07254,
+          "rms": 0.002023,
+          "signalTenths": 1,
+          "audible": true
+        },
+        "intendedCoverage": "Equip Harbor Cap and then open the Sell 1 confirmation"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 13-51-35.mov",
+        "start_ms": 1797447095221,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 61.35,
+        "end_sec": 68.2,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.08911,
+          "rms": 0.005064,
+          "signalTenths": 4,
+          "audible": true
+        },
+        "intendedCoverage": "Use Don\u2019t ask again, sell one for +35, then Sell All and leave the panel open with SOLD and +125 total"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 13-51-35.mov",
+        "start_ms": 1797447095221,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 76.65,
+        "end_sec": 84.5,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.09088,
+          "rms": 0.003383,
+          "signalTenths": 6,
+          "audible": true
+        },
+        "intendedCoverage": "Reopen Cases, turn on mock Skip Animation and open a new \u00d73 batch immediately"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 13-51-35.mov",
+        "start_ms": 1797447095221,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 92.85,
+        "end_sec": 101.2,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.09708,
+          "rms": 0.005519,
+          "signalTenths": 9,
+          "audible": true
+        },
+        "intendedCoverage": "Sell All, Open Again and Keep through successive skipped batches without closing the reward window"
+      }
+    ],
+    "Mobile": [
+      {
+        "mode": "P",
+        "source": "2026-12-16 13-55-38.mov",
+        "start_ms": 1797447338604,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 0.3,
+        "end_sec": 6.75,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.09665,
+          "rms": 0.00723,
+          "signalTenths": 14,
+          "audible": true
+        },
+        "intendedCoverage": "Studio phone emulation portrait: \u00d73 of one accessory grouped, sell one, show a mixed batch, Sell All and Open Again"
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 13-55-38.mov",
+        "start_ms": 1797447338604,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 26.7,
+        "end_sec": 35.1,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.09662,
+          "rms": 0.005151,
+          "signalTenths": 10,
+          "audible": true
+        },
+        "intendedCoverage": "Studio phone emulation landscape: select and equip Bayside Shades, Sell 1, Sell All for +170 total and Open Again"
+      }
+    ]
+  },
+  "sourceSha256": {
+    "2026-12-16 13-51-35.mov": "26de129de583fd4a50ded1df437c88725f0adccac2f140c6b9f0d3725f1ff114",
+    "2026-12-16 13-55-38.mov": "45865fc9a8c762f5b90a1a70bf51e577d1bda3da9152f24bc6c3a5cad1ed4826"
+  },
+  "edlSha256": "f9bbcf73f3ad768ac27df748c2efa18cf29de8a3cb76033ef5bda2221c888680"
+}

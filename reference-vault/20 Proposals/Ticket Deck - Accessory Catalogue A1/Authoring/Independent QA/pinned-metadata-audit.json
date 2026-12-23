@@ -1,0 +1,22 @@
+{
+  "official_creator_observed": 31,
+  "positive_reference_rap": 9,
+  "reference_sources": {
+    "economy.roblox.com": 9
+  },
+  "release_date_known": 0,
+  "rows": 31,
+  "sha256": "0c3b180cd35d3942adc6babb4376bb7b088d9c342a8dd5b3c65b713a7e440ebd",
+  "source": "official-reference.json",
+  "source_hashes": {
+    "CaseClicker.AccessoryA1.client.luau": "4e424210bd99afc98688184f705f51e246a2fcc2490a5363254e38f185d4ce23"
+  },
+  "status_groups": {
+    "\"Limited\"": 13,
+    "\"LimitedUnique\"": 9,
+    "\"no classical limited flag\"": 3,
+    "\"nonlimited\"": 6
+  },
+  "studio_bindings": 0,
+  "unique_decimal_asset_ids": 31
+}

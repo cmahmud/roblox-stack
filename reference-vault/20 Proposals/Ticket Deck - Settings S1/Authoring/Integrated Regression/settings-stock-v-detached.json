@@ -1,0 +1,32 @@
+{
+  "stock_sha256": "f608a6d58be5be4c41b01a9aa7441cbbd540ca52944d0de8dc52fb3fa3b759c5",
+  "detached_sha256": "5b9a938456ded237fb7754637944a1a28811349ed58e30171ab79b8110781c30",
+  "fixture_sha256": "ddc645de16e045c3c1a0a23b6a9815757310017b2c04177d7583acb13ced6682",
+  "fixture_only_difference": true,
+  "model_sha256": "282e1f0308d8d28a7f72da8b42a8a30227a0003aa88518674eb1a2de9806ba14",
+  "view_sha256": "d1d942c9271079e24821caf8c569559f03b318d4ad39a51f181480fd00615fe5",
+  "release_xml_only_client_changed": true,
+  "v2_to_v3_string_literal_changes_only": true,
+  "releases": {
+    "settings-s1-regression.json": {
+      "assertions_per_seed": 52019,
+      "suites": {
+        "settings-model": 45947,
+        "settings-view": 3743,
+        "settings-assembled-wiring": 499,
+        "settings-live-case-hooks": 1830
+      },
+      "expected_failures": 4
+    },
+    "settings-s1-detached-regression.json": {
+      "assertions_per_seed": 52019,
+      "suites": {
+        "settings-model": 45947,
+        "settings-view": 3743,
+        "settings-assembled-wiring": 499,
+        "settings-live-case-hooks": 1830
+      },
+      "expected_failures": 4
+    }
+  }
+}

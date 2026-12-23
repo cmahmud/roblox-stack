@@ -1,0 +1,197 @@
+{
+  "Desktop": {
+    "vide": {
+      "codec": "avc1",
+      "samples": 2706,
+      "scale": 600,
+      "uniquePTS": 2706,
+      "maxStepErrorMs": 0.0,
+      "duration": 45.1
+    },
+    "soun": {
+      "codec": "mp4a",
+      "samples": 2117,
+      "scale": 48000,
+      "duration": 45.16266666666667
+    },
+    "visuallyStaticWindowsGE500ms": [
+      [
+        1.97,
+        2.55
+      ],
+      [
+        4.62,
+        5.63
+      ],
+      [
+        6.53,
+        7.33
+      ],
+      [
+        8.42,
+        9.38
+      ],
+      [
+        10.42,
+        11.1
+      ],
+      [
+        15.02,
+        15.6
+      ],
+      [
+        16.52,
+        17.55
+      ],
+      [
+        17.58,
+        18.35
+      ],
+      [
+        18.8,
+        19.5
+      ],
+      [
+        20.4,
+        21.45
+      ],
+      [
+        22.68,
+        23.4
+      ],
+      [
+        24.27,
+        25.0
+      ],
+      [
+        25.47,
+        26.15
+      ],
+      [
+        26.38,
+        27.3
+      ],
+      [
+        27.38,
+        28.13
+      ],
+      [
+        28.18,
+        28.9
+      ],
+      [
+        31.63,
+        32.22
+      ],
+      [
+        32.23,
+        33.15
+      ],
+      [
+        33.72,
+        35.1
+      ],
+      [
+        35.87,
+        36.75
+      ],
+      [
+        37.15,
+        37.67
+      ],
+      [
+        38.37,
+        39.0
+      ],
+      [
+        39.65,
+        40.38
+      ],
+      [
+        40.4,
+        40.9
+      ],
+      [
+        41.65,
+        42.15
+      ],
+      [
+        42.25,
+        42.88
+      ],
+      [
+        43.52,
+        44.85
+      ]
+    ],
+    "note": "Container cadence only; identical-looking frames are not proof of a frame drop or an engine FPS reading.",
+    "screens": [
+      "checks-Desktop-D-00.jpg",
+      "checks-Desktop-D-01.jpg",
+      "checks-Desktop-D-02.jpg"
+    ]
+  },
+  "Mobile": {
+    "vide": {
+      "codec": "avc1",
+      "samples": 891,
+      "scale": 600,
+      "uniquePTS": 891,
+      "maxStepErrorMs": 0.0,
+      "duration": 14.85
+    },
+    "soun": {
+      "codec": "mp4a",
+      "samples": 699,
+      "scale": 48000,
+      "duration": 14.912
+    },
+    "visuallyStaticWindowsGE500ms": [
+      [
+        2.92,
+        3.45
+      ],
+      [
+        4.85,
+        5.55
+      ],
+      [
+        5.87,
+        6.45
+      ],
+      [
+        7.07,
+        7.85
+      ],
+      [
+        8.22,
+        9.0
+      ],
+      [
+        9.82,
+        10.55
+      ],
+      [
+        10.97,
+        11.75
+      ],
+      [
+        12.23,
+        12.9
+      ],
+      [
+        12.98,
+        13.7
+      ],
+      [
+        13.72,
+        14.85
+      ]
+    ],
+    "note": "Container cadence only; identical-looking frames are not proof of a frame drop or an engine FPS reading.",
+    "screens": [
+      "checks-Mobile-P-00.jpg",
+      "checks-Mobile-L-00.jpg"
+    ]
+  }
+}

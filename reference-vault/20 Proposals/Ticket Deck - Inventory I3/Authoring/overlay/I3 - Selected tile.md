@@ -1,0 +1,10 @@
+# I3 · Selected tile
+
+**Decision.** Videos 7 (05:16) and 8 (06:29) show dark controls directly on the selected square. In particular, the near-white inventory and the blue/charcoal/coral control band stay put. The original menu obscures much of the accessory. I3 keeps the dark local action surface but gives one corner to the same framed model in the stack's rarity color. Click that preview or the × to close. Equip/Unequip, Sell and Lock/Unlock occupy the three other corners. This intentionally avoids three thin touch strips.
+
+**Interaction.** The selected stack owns one menu in the scrolling canvas, with no per-record menu or new render loop. On touch, the menu can extend slightly beyond an 81–99px tile to keep four 48×48px or larger targets. It stays inside the gallery. The hit areas are fixed during the 130ms rise of the captions; Reduced Motion removes movement. A clipped or recycled action target is discarded, never moved to another stack. Returning to the same stack restores its menu, and a tap on a partially visible selected tile brings it back into full view in one step. The fixed controls remain available for order, visibility, selection and bulk operations. A lock prevents a sale; the existing mock quote and editable quantity flow remain authoritative.
+
+**Verification boundary.** In the detached I3 overlay harness, 12 viewport profiles at 90%, 100% and 115% gave 36 layout/scale combinations. The checks cover 252 projections of the seven stock accessory silhouettes, 144 simulated dragged releases, 144 duplicate-touch sequences on action buttons, 36 partial-scroll refits and focus returns, and 108 checks for overlaps between feedback and the menu. The least clearance from the framed art was 1.16px and the smallest dominant-axis fill about 89%. Caption/face colors in the actions tested gave at least 5.11:1 calculated contrast, including press/hover states.
+
+This harness uses synthetic signals and camera projections, not rendered pixels, physical touch hardware, or actual audio. Native Studio capture and timing/performance checks are separate. No real transaction, persistence, or Trading behavior is part of this pass.
+

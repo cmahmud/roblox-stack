@@ -1,0 +1,7 @@
+{
+  "preload": "timeout",
+  "prepareMs": 12012,
+  "mode": "normal",
+  "state": "ready",
+  "receipt": 1
+}

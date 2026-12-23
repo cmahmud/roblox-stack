@@ -1,0 +1,51 @@
+{
+  "universe": 0,
+  "metrics": {
+    "CaseMeshError": "",
+    "CaseSampleThumbnailsLoaded": 8,
+    "CaseOpeningDurationSeconds": 8,
+    "CaseAckToOpeningMs": 3,
+    "CaseClickToOpeningMs": 51,
+    "MockOutcome": "Rusty Egg of Magnetism",
+    "CaseView": "Industrial Register",
+    "CaseArtVeilEnd": "not-needed",
+    "CaseTier": "Common",
+    "CaseMeshStage": "Embedded local geometry",
+    "CaseOdds": false,
+    "CaseAckToRewardMs": 7986,
+    "CaseReelEndToRewardMs": 519,
+    "CaseWinnerThumbnailLoaded": true,
+    "CaseArtPendingAtReveal": false,
+    "CasePaper": "Local facets",
+    "CaseIconSource": "Authored at 64×52",
+    "CaseArtLoadedAfterRevealMs": 0,
+    "CaseClickToReelMs": 54,
+    "CaseArtRevealMode": "normal",
+    "CaseEndToRewardMs": 1,
+    "CaseSampleAudioLoaded": true,
+    "CaseReceipt": 2,
+    "CaseState": "Reward",
+    "CaseClickToRewardMs": 8035,
+    "CaseArtVeilMs": 0,
+    "CaseArtVeilAtReveal": false,
+    "CaseArtReceiptId": 2,
+    "CaseLayout": "Side by side",
+    "CaseAckToReelMs": 5,
+    "CaseCompletion": "natural",
+    "CasePhase": "done",
+    "MockOpeningCost": 2500,
+    "CaseArtRevealState": "ready",
+    "MockCatalogueId": "reference:24826787",
+    "CaseModelSource": "Authoring mesh"
+  },
+  "place": 0,
+  "studio": "0.751.0.7511598",
+  "art": {
+    "1": {
+      "path": "Players.p1lr.PlayerGui.TicketDeckV4.SafeCanvas.CaseStudio.CasePanel.TicketRibbon.Reel.Ribbon.Preview102.Art.CopyArtwork.NativeCopyThumbnail",
+      "asset": "rbxthumb://type=Asset&id=24826787&w=150&h=150",
+      "ready": true
+    }
+  },
+  "errors": []
+}

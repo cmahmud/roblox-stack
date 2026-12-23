@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "rows": [
+    {
+      "assetId": "1028606",
+      "name": "Red Baseball Cap",
+      "nativeType": 8,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 1935,
+      "observedUtc": "2026-12-13T23:56:08Z",
+      "sourceSha256": "4f83780024813bd04aa23a0d7e20f29487c90b917ea661240b7541eaec03e383"
+    },
+    {
+      "assetId": "1031429",
+      "name": "Domino Crown",
+      "nativeType": 8,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 5726071,
+      "observedUtc": "2026-12-18T22:10:38.840257Z",
+      "sourceSha256": "c0d17c449988900235e937090d1add8239c98bfc085983b3bb501e323e20fee8"
+    },
+    {
+      "assetId": "1285307",
+      "name": "Sparkle Time Fedora",
+      "nativeType": 8,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 1556591,
+      "observedUtc": "2026-12-13T23:55:59Z",
+      "sourceSha256": "0811a43e9098096ecb663e26e5a209a2ddb75d838ee5ebde95485af52358dc95"
+    },
+    {
+      "assetId": "1365767",
+      "name": "Valkyrie Helm",
+      "nativeType": 8,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 276828,
+      "observedUtc": "2026-12-18T22:08:42Z",
+      "sourceSha256": "ef2f698f1f8047443de50bd36578c13fe67cd435bae49ea2e429c7b3188f8246"
+    },
+    {
+      "assetId": "20573078",
+      "name": "Shaggy",
+      "nativeType": 41,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 2550,
+      "observedUtc": "2026-12-13T23:58:25Z",
+      "sourceSha256": "9c8d6e3c1a01fe15c2a60c156a000a85552a3d67ceb55a3762ff44fdc423ab3f"
+    },
+    {
+      "assetId": "21070012",
+      "name": "Dominus Empyreus",
+      "nativeType": 8,
+      "classicStatus": "Limited U",
+      "robloxReportedRap": 13577229,
+      "observedUtc": "2026-12-13T23:58:25Z",
+      "sourceSha256": "aa2cea32de04a158e5ffa09958488329aaba95d75ac213d58b42d4d8a4a0628e"
+    },
+    {
+      "assetId": "31101391",
+      "name": "Dominus Infernus",
+      "nativeType": 8,
+      "classicStatus": "Limited U",
+      "robloxReportedRap": 1973087,
+      "observedUtc": "2026-12-13T23:56:03Z",
+      "sourceSha256": "8a72bbd9f73bdecf1ed6222f319b2f12bdf16203d2a34a00838f47f4a92749ab"
+    },
+    {
+      "assetId": "64444871",
+      "name": "Dominus Messor",
+      "nativeType": 8,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 3313959,
+      "observedUtc": "2026-12-18T23:48:31Z",
+      "sourceSha256": "e46f2ee4b4e93fe4ebbdd465538f1adb9d6c3451bef7b280c5a57d1df2ac5155"
+    },
+    {
+      "assetId": "96103379",
+      "name": "Dominus Vespertilio",
+      "nativeType": 8,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 1159733,
+      "observedUtc": "2026-12-18T23:48:32Z",
+      "sourceSha256": "4d3fc29800b6bfd55fd37cf38ba63b754e559be86ee7ab5455cd2d11f1304325"
+    },
+    {
+      "assetId": "2528067691",
+      "name": "Catrina Dia de Muertos Mask",
+      "nativeType": 42,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 122,
+      "observedUtc": "2026-12-13T23:56:18Z",
+      "sourceSha256": "0a5cc63ac6311159625944c4277b6b12dd5848e70c3ad563892a0ea1f0110414"
+    },
+    {
+      "assetId": "10855907451",
+      "name": "TH Monogram Backpack",
+      "nativeType": 46,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 219,
+      "observedUtc": "2026-12-13T23:56:15Z",
+      "sourceSha256": "14a482a67a434d42a7e8e3e07ae0d274ac53cb804018419f42756eb9c68545a3"
+    }
+  ]
+}

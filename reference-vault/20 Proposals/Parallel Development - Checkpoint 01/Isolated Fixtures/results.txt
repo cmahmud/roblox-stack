@@ -1,0 +1,35 @@
+Single-process, in-memory offline run on Mahmuds-MBP. Aggregated core_model.py and test_core_model.py without local import. No files, engine, service calls or credentials required for tests. Separate liquidity sweep.
+
+test_actor_and_amount_are_not_input (__main__.SingleOwner.test_actor_and_amount_are_not_input) ... ok
+test_contract_golden_path (__main__.SingleOwner.test_contract_golden_path) ... ok
+test_insufficient_invalid_or_unavailable (__main__.SingleOwner.test_insufficient_invalid_or_unavailable) ... ok
+test_no_reissued_serial_or_cancelled_token (__main__.SingleOwner.test_no_reissued_serial_or_cancelled_token) ... ok
+test_permutations_of_replays_and_ui_callbacks (__main__.SingleOwner.test_permutations_of_replays_and_ui_callbacks) ... ok
+test_private_receipt_and_unchanged_epoch_price_shock (__main__.SingleOwner.test_private_receipt_and_unchanged_epoch_price_shock) ... ok
+test_quote_rechecks_lock_and_item_even_after_unlock (__main__.SingleOwner.test_quote_rechecks_lock_and_item_even_after_unlock) ... ok
+test_rebirth_is_only_a_preview_unlocked_equipped_not_kept (__main__.SingleOwner.test_rebirth_is_only_a_preview_unlocked_equipped_not_kept) ... ok
+test_repeated_tap_different_key_stale_revision (__main__.SingleOwner.test_repeated_tap_different_key_stale_revision) ... ok
+test_request_receipt_immutable_and_collision_rejected (__main__.SingleOwner.test_request_receipt_immutable_and_collision_rejected) ... ok
+test_stale_expired_mismatched_missing_rap (__main__.SingleOwner.test_stale_expired_mismatched_missing_rap) ... ok
+test_two_serials_one_total_debit_no_auto_next (__main__.SingleOwner.test_two_serials_one_total_debit_no_auto_next) ... ok
+test_unknown_write_result_recovery_before_and_after (__main__.SingleOwner.test_unknown_write_result_recovery_before_and_after) ... ok
+test_counter_invalidates_both_signatures (__main__.TradeTests.test_counter_invalidates_both_signatures) ... ok
+test_disconnect_or_lock_every_boundary_with_reload (__main__.TradeTests.test_disconnect_or_lock_every_boundary_with_reload) ... ok
+test_no_gifts_currency_duplicate_protected_foreign (__main__.TradeTests.test_no_gifts_currency_duplicate_protected_foreign) ... ok
+test_quarantine_after_commit_if_escrow_is_unexpected (__main__.TradeTests.test_quarantine_after_commit_if_escrow_is_unexpected) ... ok
+test_same_server_and_eligibility_are_rechecked (__main__.TradeTests.test_same_server_and_eligibility_are_rechecked) ... ok
+test_unrelated_reservation_not_cleared_during_abort (__main__.TradeTests.test_unrelated_reservation_not_cleared_during_abort) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.009s
+
+OK
+
+Synthetic 20 opens; price index=100, wallet=300, 80/20 low/high RAP; no top-ups
+RAP 50/200 | expected net/open -20.00 | fully-funded P(positive net) 8.67% | wallet-limited P(finish 20) 17.75%
+RAP 60/240 | expected net/open -4.00 | fully-funded P(positive net) 37.04% | wallet-limited P(finish 20) 42.10%
+RAP 65/260 | expected net/open +4.00 | fully-funded P(positive net) 58.86% | wallet-limited P(finish 20) 56.30%
+RAP 50/300 | expected net/open +0.00 | fully-funded P(positive net) 37.04% | wallet-limited P(finish 20) 46.11%
+RAP 90/140 | expected net/open +0.00 | fully-funded P(positive net) 37.04% | wallet-limited P(finish 20) 100.00%
+QA exception D01 Script: 80 - 25 = +55 per cycle; never a production table.
+

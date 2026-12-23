@@ -1,0 +1,147 @@
+{
+  "expectedFrames" : 2616,
+  "expectedSeconds" : 43.600000000000001,
+  "file" : "Accessory Catalogue A1 - Mobile Gameplay.mp4",
+  "trimmedParts" : [
+    {
+      "crop" : [
+        1472,
+        526,
+        616,
+        1147
+      ],
+      "firstFrame" : 0,
+      "frames" : 156,
+      "note" : "Portrait grid, 4 columns and locked Blackglass",
+      "seconds" : 2.6000000000000001,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 0.20000000000000001
+    },
+    {
+      "crop" : [
+        1472,
+        526,
+        616,
+        1147
+      ],
+      "firstFrame" : 156,
+      "frames" : 165,
+      "note" : "Portrait Catalogue item retained",
+      "seconds" : 2.75,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 4.5
+    },
+    {
+      "crop" : [
+        1472,
+        526,
+        616,
+        1147
+      ],
+      "firstFrame" : 321,
+      "frames" : 456,
+      "note" : "Portrait fit toggle and search Glacier",
+      "seconds" : 7.5999999999999996,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 15.6
+    },
+    {
+      "crop" : [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "firstFrame" : 777,
+      "frames" : 150,
+      "note" : "Same selection retained after rotating to landscape",
+      "seconds" : 2.5,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 32.700000000000003
+    },
+    {
+      "crop" : [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "firstFrame" : 927,
+      "frames" : 456,
+      "note" : "Landscape R15 and Quaykeeper gear, native search",
+      "seconds" : 7.5999999999999996,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 43.600000000000001
+    },
+    {
+      "crop" : [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "firstFrame" : 1383,
+      "frames" : 150,
+      "note" : "Close returns to landscape Inventory",
+      "seconds" : 2.5,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 59.799999999999997
+    },
+    {
+      "crop" : [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "firstFrame" : 1533,
+      "frames" : 240,
+      "note" : "Click native HUD +30 Case-Bux, then Cases",
+      "seconds" : 4,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 81
+    },
+    {
+      "crop" : [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "firstFrame" : 1773,
+      "frames" : 165,
+      "note" : "Quantity sheet stays compact",
+      "seconds" : 2.75,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 92.599999999999994
+    },
+    {
+      "crop" : [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "firstFrame" : 1938,
+      "frames" : 528,
+      "note" : "Live animation and Harbor Cap mock Auto-Sell receipt",
+      "seconds" : 8.8000000000000007,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 105.3
+    },
+    {
+      "crop" : [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "firstFrame" : 2466,
+      "frames" : 150,
+      "note" : "Keep still available; no payout",
+      "seconds" : 2.5,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-57-08.mov",
+      "start" : 120.90000000000001
+    }
+  ]
+}

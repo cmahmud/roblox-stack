@@ -1,0 +1,15 @@
+{
+  "original": "239cf2a91d8d451e3c3721a9518acb9f035b4581ac72b87d59d2981186224393",
+  "atlas": "0355569b7cb1654a5f28a160213e048dccc784a9c01ee2be9af4768bd0e80bab",
+  "tiles": {
+    "click": "55f02124e19e27f7167030ede5e7290e53e3886dca58dbeca934c0bb9f7acb10",
+    "luck": "d866ffb034ea6990a6a0d9facd7b5c12011fcfd8514671d07dd2563f5ef42459",
+    "speed": "8e1e6be2c9b9bb9f791c9df5e448b11a2a10a618c2f190aabc03a27af6c55380",
+    "slots": "b03cbf934b2caac8bd251a0f6d89612dfe71ee268f3689e3aa9f2f4dc3464588",
+    "multi": "5be8a1299f47254cb2bccc8a3fdf8b5f6c5f8d716ef24b865987cedaab9bf30f"
+  },
+  "dimensions": [
+    360,
+    240
+  ]
+}

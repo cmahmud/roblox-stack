@@ -1,0 +1,228 @@
+{
+  "damp": 0,
+  "dry": 7128,
+  "forest": [],
+  "incorrect": 0,
+  "interference": [],
+  "issues": [],
+  "length": 5756.1,
+  "missing": 0,
+  "routes": [
+    {
+      "errors": 0,
+      "id": 1,
+      "length": 434.26,
+      "minHeadroom": 20.28,
+      "name": "Scoria drift",
+      "points": 540,
+      "rows": 3,
+      "worstStep": 1.88
+    },
+    {
+      "errors": 0,
+      "id": 2,
+      "length": 327.83,
+      "minHeadroom": 17.82,
+      "name": "Rillgate sluice",
+      "points": 405,
+      "rows": 3,
+      "worstStep": 1.46
+    },
+    {
+      "errors": 0,
+      "id": 3,
+      "length": 590.17,
+      "minHeadroom": 24.92,
+      "name": "Glacier stair",
+      "points": 729,
+      "rows": 3,
+      "worstStep": 1.74
+    },
+    {
+      "errors": 0,
+      "id": 4,
+      "length": 420.36,
+      "minHeadroom": 20.24,
+      "name": "Pinion pit",
+      "points": 522,
+      "rows": 3,
+      "worstStep": 2.08
+    },
+    {
+      "errors": 0,
+      "id": 5,
+      "length": 159.62,
+      "minHeadroom": 28.66,
+      "name": "Furnace walk",
+      "points": 198,
+      "rows": 3,
+      "worstStep": 0.93
+    },
+    {
+      "errors": 0,
+      "id": 6,
+      "length": 613.08,
+      "minHeadroom": 22.32,
+      "name": "Cinder mews",
+      "points": 762,
+      "rows": 3,
+      "worstStep": 1.15
+    },
+    {
+      "errors": 0,
+      "id": 7,
+      "length": 110.4,
+      "minHeadroom": 33.91,
+      "name": "Smelter span",
+      "points": 138,
+      "rows": 3,
+      "worstStep": 1.07
+    },
+    {
+      "errors": 0,
+      "id": 8,
+      "length": 160.39,
+      "minHeadroom": 23.06,
+      "name": "Pickman's alley",
+      "points": 198,
+      "rows": 3,
+      "worstStep": 0.37
+    },
+    {
+      "errors": 0,
+      "id": 9,
+      "length": 101.63,
+      "minHeadroom": 19.17,
+      "name": "Dead end works",
+      "points": 129,
+      "rows": 3,
+      "worstStep": 0.59
+    },
+    {
+      "errors": 0,
+      "id": 10,
+      "length": 119.88,
+      "minHeadroom": 20.16,
+      "name": "Collapsed assay",
+      "points": 153,
+      "rows": 3,
+      "worstStep": 0.51
+    },
+    {
+      "errors": 0,
+      "id": 11,
+      "length": 75.38,
+      "minHeadroom": 16.65,
+      "name": "Whispercut",
+      "points": 96,
+      "rows": 3,
+      "worstStep": 0.19
+    },
+    {
+      "errors": 0,
+      "id": 12,
+      "length": 569.24,
+      "minHeadroom": 28.39,
+      "name": "Stonecutters vault",
+      "points": 696,
+      "rows": 3,
+      "worstStep": 0.61
+    },
+    {
+      "errors": 0,
+      "id": 13,
+      "length": 63.81,
+      "minHeadroom": 20.44,
+      "name": "Old weighing room",
+      "points": 81,
+      "rows": 3,
+      "worstStep": 0.36
+    },
+    {
+      "errors": 0,
+      "id": 14,
+      "length": 504,
+      "minHeadroom": 26,
+      "name": "Foundry rail",
+      "points": 618,
+      "rows": 3,
+      "worstStep": 1.31
+    },
+    {
+      "errors": 0,
+      "id": 15,
+      "length": 227.68,
+      "minHeadroom": 27.45,
+      "name": "Hearthbelow link",
+      "points": 279,
+      "rows": 3,
+      "worstStep": 0.05
+    },
+    {
+      "errors": 0,
+      "id": 16,
+      "length": 224.04,
+      "minHeadroom": 30.42,
+      "name": "Crystal colonnade",
+      "points": 276,
+      "rows": 3,
+      "worstStep": 0.43
+    },
+    {
+      "errors": 0,
+      "id": 17,
+      "length": 352.59,
+      "minHeadroom": 19.32,
+      "name": "Veiled north door",
+      "points": 438,
+      "rows": 3,
+      "worstStep": 0.37
+    },
+    {
+      "errors": 0,
+      "id": 18,
+      "length": 251.3,
+      "minHeadroom": 23.64,
+      "name": "Feldspar shoal",
+      "points": 312,
+      "rows": 3,
+      "worstStep": 0.49
+    },
+    {
+      "errors": 0,
+      "id": 19,
+      "length": 264.36,
+      "minHeadroom": 25.75,
+      "name": "Rainstone gallery",
+      "points": 324,
+      "rows": 3,
+      "worstStep": 0.47
+    },
+    {
+      "errors": 0,
+      "id": 20,
+      "length": 46,
+      "minHeadroom": 22.92,
+      "name": "Worn choir",
+      "points": 60,
+      "rows": 3,
+      "worstStep": 0
+    },
+    {
+      "errors": 0,
+      "id": 21,
+      "length": 140.07,
+      "minHeadroom": 19.8,
+      "name": "Below the bells",
+      "points": 174,
+      "rows": 3,
+      "worstStep": 0.21
+    }
+  ],
+  "shallow": 0,
+  "steep": 0,
+  "total": 7128,
+  "visual": 0,
+  "walkable": 21,
+  "wall": 0
+}

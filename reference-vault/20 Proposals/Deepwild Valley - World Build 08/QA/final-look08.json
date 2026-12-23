@@ -1,0 +1,50 @@
+{
+  "Underwater grade": {
+    "visible": [],
+    "reflectance": 0.3400000035762787,
+    "rain": {
+      "Veil": 0,
+      "Sheltered": true,
+      "Hour": 17.5,
+      "VisibleStreaks": 0,
+      "RainStrength": 0
+    },
+    "hour": 17.5,
+    "attributes": {
+      "SeasonalTrees": 308,
+      "SnowPatches": 35,
+      "Event": "None",
+      "DepthGrade": 0.9974280029592315,
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 1,
+      "Season": "Summer",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Surface grade": {
+    "visible": [],
+    "reflectance": 0.3400000035762787,
+    "rain": {
+      "Veil": 0,
+      "Sheltered": false,
+      "Hour": 17.5,
+      "VisibleStreaks": 0,
+      "RainStrength": 0
+    },
+    "hour": 17.5,
+    "attributes": {
+      "SeasonalTrees": 308,
+      "SnowPatches": 35,
+      "Event": "None",
+      "DepthGrade": 0.0042274769997293835,
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 1,
+      "Season": "Summer",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  }
+}

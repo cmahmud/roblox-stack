@@ -1,0 +1,293 @@
+{
+  "candidate_sha256": "5a49dcc87dd76672d4ce2ac0aa4f30f38c57d6dd4a018f27a9f50319177c9d97",
+  "client_sha256": "cbcf2e19f0cd637a8d50c75477f183c2ac30a3f009d4adc1146a62d5f235bc53",
+  "sha_backup": "266623ac91a6898dcca15e6a2dceaefb444bf79ec6620a04548b0e3c89f9cb5c",
+  "backup_distinct_inode": true,
+  "unchanged_xml_except_client": true,
+  "rbx_headless_sha256": "6df6188b15e269656d604f0889f57cdd155c52dd3ad795702a5453837d1175c5",
+  "tests": [
+    {
+      "name": "compile",
+      "fixture_sha256": "5a49dcc87dd76672d4ce2ac0aa4f30f38c57d6dd4a018f27a9f50319177c9d97",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--check",
+        "--project",
+        "/private/tmp/caseclicker-quantity-r1/qa/tmp3ffwi6tz/Quantity - compile only.rbxlx",
+        "--heap-mib",
+        "256"
+      ],
+      "wall_ms": 1955.7,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 1846,
+        "failed": 0,
+        "passed": 1,
+        "results": [
+          {
+            "log": "Compiled 45 scripts\n",
+            "ms": 1846,
+            "passed": true,
+            "seed": 1,
+            "test": "<check>"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "quantity-oracle",
+      "fixture_sha256": "4133804e2d90a7106303eab1bdcab7017716186fa05b502f63b30e91e9eb0045",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-quantity-r1/qa/tmpnfzi1t8r/quantity-oracle.luau"
+      ],
+      "wall_ms": 23.5,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 17,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=7188 quotes=1025 and 13 payout boundaries\n",
+            "ms": 17,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-quantity-r1/qa/tmpnfzi1t8r/quantity-oracle.luau"
+          },
+          {
+            "log": "PASS: checks=7188 quotes=1025 and 13 payout boundaries\n",
+            "ms": 17,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-quantity-r1/qa/tmpnfzi1t8r/quantity-oracle.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-limit",
+      "fixture_sha256": "a411da42bea15a3c2451812233f2b01138e1701f9c1bb8c788606708fc024325",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-quantity-r1/qa/tmpamrnq__t/bad-limit.luau"
+      ],
+      "wall_ms": 18.0,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 13,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-quantity-r1/qa/tmpamrnq__t/bad-limit.luau:1099: vector 4 accepted expected false got true\n/private/tmp/caseclicker-quantity-r1/qa/tmpamrnq__t/bad-limit.luau:1099 function eq\n/private/tmp/caseclicker-quantity-r1/qa/tmpamrnq__t/bad-limit.luau:1109\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 13,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-quantity-r1/qa/tmpamrnq__t/bad-limit.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-max",
+      "fixture_sha256": "0c657427991188a0233b956cae02cf5df31fb63c9d59b950513cb3dc0be96bce",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-quantity-r1/qa/tmp7irkmlqn/bad-max.luau"
+      ],
+      "wall_ms": 18.2,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 13,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-quantity-r1/qa/tmp7irkmlqn/bad-max.luau:1099: vector 1 cap expected 5 got 6\n/private/tmp/caseclicker-quantity-r1/qa/tmp7irkmlqn/bad-max.luau:1099 function eq\n/private/tmp/caseclicker-quantity-r1/qa/tmp7irkmlqn/bad-max.luau:1105\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 13,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-quantity-r1/qa/tmp7irkmlqn/bad-max.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "quantity-controller",
+      "fixture_sha256": "ba0d1a8061534c284623d0b47fb0946be0cc1f6555b1a2af21a50705b10908cf",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-quantity-r1/qa/tmptmv21xqo/quantity-controller.luau"
+      ],
+      "wall_ms": 5210.2,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 5204,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=18224 picker_layouts=102 repeated=102 draws=209 normal_controller=103 min_touch=48x48\nPASS: focus_checks=53 measured keyboard reposition, draft survival, explicit commit, disjoint 48px hit lanes\n",
+            "ms": 5204,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-quantity-r1/qa/tmptmv21xqo/quantity-controller.luau"
+          },
+          {
+            "log": "PASS: checks=18224 picker_layouts=102 repeated=102 draws=209 normal_controller=103 min_touch=48x48\nPASS: focus_checks=53 measured keyboard reposition, draft survival, explicit commit, disjoint 48px hit lanes\n",
+            "ms": 5182,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-quantity-r1/qa/tmptmv21xqo/quantity-controller.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-missing-debit",
+      "fixture_sha256": "648c18ab84cb4ccb7697c5a97bff31e1ec57cb14e293dc39ff89578a57bb1e53",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-quantity-r1/qa/tmprsfj00d3/bad-missing-debit.luau"
+      ],
+      "wall_ms": 22.7,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 17,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-quantity-r1/qa/tmprsfj00d3/bad-missing-debit.luau:7: one exact debit: want 9832; got 10007\n/private/tmp/caseclicker-quantity-r1/qa/tmprsfj00d3/bad-missing-debit.luau:4 function expect\n/private/tmp/caseclicker-quantity-r1/qa/tmprsfj00d3/bad-missing-debit.luau:7 function eq\n/private/tmp/caseclicker-quantity-r1/qa/tmprsfj00d3/bad-missing-debit.luau:1355 function outcome\n/private/tmp/caseclicker-quantity-r1/qa/tmprsfj00d3/bad-missing-debit.luau:1440\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 16,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-quantity-r1/qa/tmprsfj00d3/bad-missing-debit.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "rebirth-earned-vs-spendable",
+      "fixture_sha256": "16c8be2164c24c51c575e6aabbec88369bba17e4e5607fa7c3b8e066cec96235",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-quantity-r1/qa/tmplaznj_50/rebirth-earned-vs-spendable.luau"
+      ],
+      "wall_ms": 21.9,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 15,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=132 real projection + confirmation + reward distinction on six device layouts\n",
+            "ms": 15,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-quantity-r1/qa/tmplaznj_50/rebirth-earned-vs-spendable.luau"
+          },
+          {
+            "log": "PASS: checks=132 real projection + confirmation + reward distinction on six device layouts\n",
+            "ms": 15,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-quantity-r1/qa/tmplaznj_50/rebirth-earned-vs-spendable.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    }
+  ],
+  "shop_byte_exact": true
+}

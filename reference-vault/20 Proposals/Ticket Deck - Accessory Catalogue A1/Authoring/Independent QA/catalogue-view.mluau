@@ -1,0 +1,96 @@
+
+local closed,drawn,dbQueries=0,0,0
+local sink={find=Catalogue.find,isPlayable=Catalogue.isPlayable,query=function(...) dbQueries+=1;return Catalogue.query(...) end}
+local surface=mountCatalogue({
+    root=root,sf=sf,frame=frame,label=label,box=box,button=button,db=sink,compact=tostring,
+    draw=function(host,art)
+        drawn+=1
+        local v=frame(host,"Synthetic SampleAccessory","ViewportFrame");scale(v,0,0,1,1)
+        frame(v,"Local miniature","Model")
+        v.CurrentCamera={}
+        return v
+    end,
+    closed=function() closed+=1 end,
+})
+local function find(p,name)
+    return assert(p:FindFirstChild(name,true),name.." missing")
+end
+local function has(p,name) return p:FindFirstChild(name,true) end
+local function click(p,name) find(p,name).Activated:Fire() end
+local function input(panel,query)
+    local n=find(panel,"CatalogueSearch")
+    n.Text=query;n:GetPropertyChangedSignal("Text"):Fire()
+end
+local function inside(child,parent,why)
+    local x,y,w,h=child:AbsoluteBounds()
+    local px,py,pw,ph=parent:AbsoluteBounds()
+    expect(w>0 and h>0 and x>=px and y>=py and x+w<=px+pw+.01 and y+h<=py+ph+.01,why)
+end
+local function boundedRows(p)
+    local rows=find(p,"CatalogueRows"):GetChildren()
+    expect(#rows<=12,"only one narrow bounded page mounted, not all metadata")
+    expect(#rows>0,"some content mounted")
+    return #rows
+end
+local seen=0
+for _,dims in ipairs({{1920,1000},{1280,648},{720,430},{390,782},{320,548},{668,292},{812,338},{566,263},{400,295}}) do
+    root.ManualAbsoluteSize=Vector(dims[1],dims[2])
+    surface.show()
+    local p=find(root,"AccessoryCatalogueA1")
+    expect(surface.active(),"opened")
+    inside(p,root,"surface safe in "..dims[1].."x"..dims[2])
+    for _,btn in ipairs({"CloseCatalogue","CatalogueRarity","CataloguePrevious","CatalogueNext"}) do
+        inside(find(p,btn),p,"header/footer control on surface")
+    end
+    input(p,"corpus asset")
+    eq(#Catalogue.query("corpus asset"),4000,"4k metadata searched")
+    local n=boundedRows(p)
+    local before=find(find(p,"CatalogueItem_1"),"Caption").Text
+    expect(before:find("0001",1,true)~=nil,"sorted first fixture")
+    local stable=dbQueries
+    for i=1,9 do
+        click(p,"CatalogueNext")
+        local after=find(find(p,"CatalogueItem_1"),"Caption").Text
+        expect(after~=before,"new bounded page")
+        before=after
+        eq(boundedRows(p),n,"unchanged cap while paging")
+        eq(dbQueries,stable,"pagination reuses cached query rather than rescanning 4k entries")
+        seen+=n
+    end
+    click(p,"CataloguePrevious")
+    expect(find(find(p,"CatalogueItem_1"),"Caption").Text~=before,"previous works")
+    input(p,"corpus asset 2176")
+    eq(boundedRows(p),1,"exact match shows only target")
+    local selection=find(find(p,"CatalogueItem_1"),"Caption").Text
+    expect(selection:find("2176",1,true)~=nil,"about to select actual research result: "..selection)
+    local wasDrawn=drawn
+    click(p,"CatalogueItem_1")
+    eq(drawn,wasDrawn,"research view must never invoke a model")
+    expect(has(p,"NoMedia")~=nil,"no-cleared-media affordance")
+    eq(has(p,"CatalogueRigToggle"),nil,"no rig switch for research")
+    surface.back()
+    eq(boundedRows(p),1,"details back restores query list")
+    input(p,"[")
+    expect(has(p,"CatalogueEmpty")~=nil,"literal malformed pattern is empty")
+    input(p,"Harbor Cap")
+    click(p,"CatalogueItem_1")
+    expect(drawn>0 and (has(p,"CataloguePreview_R6") or has(p,"CataloguePreview_R15")),"local views allowed for original")
+    if has(p,"CataloguePreview_R15") then click(p,"CatalogueRigToggle") end
+    expect(has(p,"CataloguePreview_R6"),"reset to local R6 view for test")
+    local rig=find(p,"CatalogueRigToggle")
+    inside(rig,find(p,"CatalogueRows"),"rig action fits viewport "..dims[1].."x"..dims[2])
+    click(p,"CatalogueRigToggle")
+    expect(has(p,"CataloguePreview_R15") and not has(p,"CataloguePreview_R6"),"switch camera/rig removes old preview")
+    eq(sf:GetAttribute("CatalogueAttachmentError"),0,"fit alignment readback through actual local view")
+    eq(sf:GetAttribute("CatalogueAttachment"),"HatAttachment","case original equipped to local expected socket")
+    expect(has(p,"UpperTorso") and has(p,"LowerTorso"),"R15 uses distinct local mannequin torso proportions")
+    surface.resize()
+    expect(surface.active(),"rotating keeps catalogue active")
+    click(p,"CloseCatalogue")
+    eq(p.Visible,false,"closed panel")
+    eq(#p:GetChildren(),0,"unmount releases thumbnail and masks")
+    eq(surface.active(),false,"closed state")
+    drawn=0
+end
+print("PASS:",checks,"viewport geometries",closed,"synthetic metadata",#Catalogue.research,"bounded page item renders",seen)
+

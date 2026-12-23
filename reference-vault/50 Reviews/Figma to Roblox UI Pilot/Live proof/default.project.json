@@ -1,0 +1,365 @@
+{
+  "name": "SignalSample",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace",
+      "SignalPilotSpawn": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Neutral": true,
+          "Duration": 0,
+          "Size": [
+            32,
+            1,
+            32
+          ],
+          "Transparency": 1
+        }
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "SignalSample": {
+        "$className": "ScreenGui",
+        "$properties": {
+          "ResetOnSpawn": false,
+          "ScreenInsets": "None",
+          "SafeAreaCompatibility": "None",
+          "ClipToDeviceSafeArea": true,
+          "DisplayOrder": 5,
+          "ZIndexBehavior": "Sibling"
+        },
+        "Canvas": {
+          "$className": "Frame",
+          "$properties": {
+            "BorderSizePixel": 0,
+            "Size": {
+              "UDim2": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            },
+            "BackgroundColor3": [
+              0.09411764705882353,
+              0.14901960784313725,
+              0.13725490196078433
+            ],
+            "ClipsDescendants": true
+          },
+          "Card": {
+            "$className": "Frame",
+            "$properties": {
+              "BorderSizePixel": 0,
+              "AnchorPoint": [
+                0.5,
+                0.5
+              ],
+              "Position": {
+                "UDim2": [
+                  [
+                    0.5,
+                    0
+                  ],
+                  [
+                    0.5,
+                    0
+                  ]
+                ]
+              },
+              "Size": {
+                "UDim2": [
+                  [
+                    1,
+                    -40
+                  ],
+                  [
+                    0,
+                    220
+                  ]
+                ]
+              },
+              "BackgroundColor3": [
+                0.9568627450980393,
+                0.9176470588235294,
+                0.8313725490196079
+              ]
+            },
+            "WidthLimit": {
+              "$className": "UISizeConstraint",
+              "$properties": {
+                "MaxSize": [
+                  420,
+                  220
+                ]
+              }
+            },
+            "Corner": {
+              "$className": "UICorner",
+              "$properties": {
+                "CornerRadius": {
+                  "UDim": [
+                    0,
+                    16
+                  ]
+                }
+              }
+            },
+            "Content": {
+              "$className": "Frame",
+              "$properties": {
+                "BorderSizePixel": 0,
+                "BackgroundTransparency": 1,
+                "Size": {
+                  "UDim2": [
+                    [
+                      1,
+                      -40
+                    ],
+                    [
+                      1,
+                      -40
+                    ]
+                  ]
+                },
+                "Position": {
+                  "UDim2": [
+                    [
+                      0,
+                      20
+                    ],
+                    [
+                      0,
+                      20
+                    ]
+                  ]
+                }
+              },
+              "Flow": {
+                "$className": "UIListLayout",
+                "$properties": {
+                  "FillDirection": "Vertical",
+                  "SortOrder": "LayoutOrder",
+                  "Padding": {
+                    "UDim": [
+                      0,
+                      9
+                    ]
+                  }
+                }
+              },
+              "Kicker": {
+                "$className": "TextLabel",
+                "$properties": {
+                  "BorderSizePixel": 0,
+                  "Size": {
+                    "UDim2": [
+                      [
+                        1,
+                        0
+                      ],
+                      [
+                        0,
+                        20
+                      ]
+                    ]
+                  },
+                  "LayoutOrder": 1,
+                  "BackgroundTransparency": 1,
+                  "Text": "FIELD NOTE / 01",
+                  "TextSize": 12,
+                  "TextXAlignment": "Left",
+                  "TextYAlignment": "Center",
+                  "TextColor3": [
+                    0.3215686274509804,
+                    0.3764705882352941,
+                    0.3215686274509804
+                  ],
+                  "FontFace": {
+                    "Font": {
+                      "family": "rbxasset://fonts/families/Roboto.json",
+                      "weight": "Bold",
+                      "style": "Normal"
+                    }
+                  }
+                }
+              },
+              "Title": {
+                "$className": "TextLabel",
+                "$properties": {
+                  "BorderSizePixel": 0,
+                  "Size": {
+                    "UDim2": [
+                      [
+                        1,
+                        0
+                      ],
+                      [
+                        0,
+                        36
+                      ]
+                    ]
+                  },
+                  "LayoutOrder": 2,
+                  "BackgroundTransparency": 1,
+                  "Text": "Signal Sample",
+                  "TextSize": 30,
+                  "TextXAlignment": "Left",
+                  "TextYAlignment": "Center",
+                  "TextColor3": [
+                    0.12156862745098039,
+                    0.19607843137254902,
+                    0.16862745098039217
+                  ],
+                  "FontFace": {
+                    "Font": {
+                      "family": "rbxasset://fonts/families/Roboto.json",
+                      "weight": "Bold",
+                      "style": "Normal"
+                    }
+                  }
+                }
+              },
+              "Message": {
+                "$className": "TextLabel",
+                "$properties": {
+                  "BorderSizePixel": 0,
+                  "Size": {
+                    "UDim2": [
+                      [
+                        1,
+                        0
+                      ],
+                      [
+                        0,
+                        24
+                      ]
+                    ]
+                  },
+                  "LayoutOrder": 3,
+                  "BackgroundTransparency": 1,
+                  "Text": "Waiting for a signal.",
+                  "TextSize": 16,
+                  "TextXAlignment": "Left",
+                  "TextYAlignment": "Center",
+                  "TextColor3": [
+                    0.3215686274509804,
+                    0.3764705882352941,
+                    0.3215686274509804
+                  ],
+                  "FontFace": {
+                    "Font": {
+                      "family": "rbxasset://fonts/families/Roboto.json",
+                      "weight": "Regular",
+                      "style": "Normal"
+                    }
+                  }
+                }
+              },
+              "Button": {
+                "$className": "TextButton",
+                "$properties": {
+                  "BorderSizePixel": 0,
+                  "Text": "",
+                  "Selectable": true,
+                  "Active": true,
+                  "AutoButtonColor": false,
+                  "BackgroundColor3": [
+                    0.1568627450980392,
+                    0.3254901960784314,
+                    0.2901960784313726
+                  ],
+                  "LayoutOrder": 4,
+                  "Size": {
+                    "UDim2": [
+                      [
+                        1,
+                        0
+                      ],
+                      [
+                        0,
+                        48
+                      ]
+                    ]
+                  }
+                },
+                "Caption": {
+                  "$className": "TextLabel",
+                  "$properties": {
+                    "BorderSizePixel": 0,
+                    "Size": {
+                      "UDim2": [
+                        [
+                          1,
+                          -28
+                        ],
+                        [
+                          1,
+                          0
+                        ]
+                      ]
+                    },
+                    "LayoutOrder": 0,
+                    "BackgroundTransparency": 1,
+                    "Text": "Test signal",
+                    "TextSize": 16,
+                    "TextXAlignment": "Left",
+                    "TextYAlignment": "Center",
+                    "TextColor3": [
+                      1,
+                      0.9607843137254902,
+                      0.8941176470588236
+                    ],
+                    "FontFace": {
+                      "Font": {
+                        "family": "rbxasset://fonts/families/Roboto.json",
+                        "weight": "Bold",
+                        "style": "Normal"
+                      }
+                    },
+                    "Position": {
+                      "UDim2": [
+                        [
+                          0,
+                          14
+                        ],
+                        [
+                          0,
+                          0
+                        ]
+                      ]
+                    }
+                  }
+                },
+                "Corner": {
+                  "$className": "UICorner",
+                  "$properties": {
+                    "CornerRadius": {
+                      "UDim": [
+                        0,
+                        10
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Controller": {
+          "$path": "Controller.luau"
+        },
+        "Activate": {
+          "$path": "Activate.client.luau"
+        }
+      }
+    }
+  }
+}

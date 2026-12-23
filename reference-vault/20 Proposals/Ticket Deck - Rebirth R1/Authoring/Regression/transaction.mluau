@@ -1,0 +1,134 @@
+
+local eqCount=0
+local function eq(actual, expected, title)
+    eqCount+=1
+    assert(actual==expected,title..": expected "..tostring(expected).." got "..tostring(actual))
+end
+local function stateCopy(rows)
+    local r={}
+    for k,v in pairs(rows) do r[k]=table.clone(v) end
+    return r
+end
+local function setup(caseBux,a,b,count,whole,remainder,level)
+    data.rows={
+        [1]={id=1,value=a,quantity=1,locked=false,equipped=true,name="unlocked and fitted"},
+        [2]={id=2,value=b,quantity=1,locked=false,equipped=false,name="unlocked unfitted"},
+        [3]={id=3,value=1000000000000000,quantity=1,locked=true,equipped=true,name="locked and fitted"},
+        [4]={id=4,value=1000000000000000,quantity=1,locked=true,equipped=false,name="locked unfitted"},
+    }
+    data._version+=1
+    data.picked={[1]=true,[3]=true}
+    data.selected=1
+    balance,tickets=caseBux,whole
+    rebirth.count,rebirth.fraction=count,remainder
+    for _,id in ipairs({"click","speed","luck","slots"}) do upgrade.model.levels[id]=1 end
+    upgrade.model.levels.multi=level
+end
+local untouched = ShopModel.new()
+for _,pass in ipairs({"skip","vip","unobtainables","double","tag","radio"}) do
+    local shopReceipt=untouched:preview(pass,0)
+    eq(shopReceipt.ok,true,"mock purchase preview")
+    eq(untouched:confirm(shopReceipt,1).ok,true,"mock purchase confirmed")
+end
+local txn=0
+for _,n in ipairs({0,1,7,100,1000000}) do
+    for _,case in ipairs({
+        {0,0,0,false,0,0},{0,0,999999999,false,0,0},
+        {999999998,1,0,false,0,0},{1000000000,0,0,true,1,0},
+        {400000000,600000000,0,true,1,0},{400000000,600000000,1,true,1,1},
+        {0,1000000000,500000000,true,1,500000000},
+    }) do
+        local cash,a,b,eligible,awardWhole,awardFraction=unpack(case)
+        setup(cash,a,b,n,36,0,4)
+        local rows=stateCopy(data.rows)
+        local offer=assert(snapshotRebirth())
+        eq(offer.eligible,eligible,"1B flat threshold")
+        local before=data._version
+        local result=commitRebirth(offer)
+        eq(result~=nil,eligible,"commit amount gate")
+        if eligible then
+            eq(rebirth.count,n+1,"count")
+            eq(balance,0,"cash reset")
+            eq(tickets,36+awardWhole,"whole balance")
+            eq(sf:GetAttribute("Tix"),tickets,"HUD integer state")
+            eq(tval.Text,compact(tickets),"HUD omits fractional carry")
+            eq(sf:GetAttribute("RebirthExactTix"),RebirthModel.exactTix(tickets,rebirth.fraction),"HUD exact value")
+            eq(sf:GetAttribute("RebirthResetUnlocked"),2,"reports reset")
+            eq(sf:GetAttribute("RebirthKeptLocked"),2,"reports kept")
+            eq(sf:GetAttribute("RebirthKeptLockedEquipped"),1,"reports kept equipped")
+            eq(rebirth.fraction,awardFraction,"exact remainder")
+            eq(RebirthModel.exactTix(tickets,rebirth.fraction),awardFraction>0 and (awardFraction==1 and "37.000000001" or "37.5") or "37","whole display supplied by wallet and exact tooltip model")
+            for _,id in ipairs({"click","speed","luck","slots"}) do eq(upgrade.model.levels[id],0,"standard reset "..id) end
+            eq(upgrade.model.levels.multi,4,"Multi-Open retained")
+            eq(data.rows[1],nil,"unlocked equipped cleared")
+            eq(data.rows[2],nil,"unlocked cleared")
+            eq(data.rows[3].equipped,true,"locked-equipped remains")
+            eq(data.rows[4].equipped,false,"locked-unfitted remains")
+            for _,id in ipairs({3,4}) do
+                for k,x in pairs(rows[id]) do eq(data.rows[id][k],x,"retained locked field "..k) end
+            end
+            local postVersion=data._version
+            commitRebirth(offer)
+            eq(data._version,postVersion,"duplicate is inert")
+            eq(tickets,36+awardWhole,"duplicate no payout")
+            eq(rebirth.fraction,awardFraction,"duplicate no fractional payout")
+            eq(rebirth.count,n+1,"duplicate no count")
+        else
+            eq(data._version,before,"ineligible no mutation")
+            eq(rebirth.count,n,"ineligible no count")
+            eq(tickets,36,"ineligible no Tix")
+            eq(rebirth.fraction,0,"ineligible no fractional")
+            eq(upgrade.model.levels.click,1,"ineligible no standard reset")
+            eq(upgrade.model.levels.multi,4,"ineligible no retained upgrade reset")
+            for id,row in pairs(rows) do for k,x in pairs(row) do eq(data.rows[id][k],x,"ineligible no row changes") end end
+        end
+        for _,pass in ipairs({"skip","vip","unobtainables","double","tag","radio"}) do
+            eq(untouched:owns(pass),true,"gamepass survives "..pass)
+        end
+        txn+=1
+    end
+end
+setup(0,600000000,900000000,17,0,0,1)
+local staleLocked=assert(snapshotRebirth())
+data:lock({2},true)
+commitRebirth(staleLocked)
+eq(tickets,0,"stale lock no reward")
+eq(rebirth.count,17,"stale lock no count")
+eq(data.rows[1].value,600000000,"stale lock no partial remove")
+eq(data.rows[2].value,900000000,"stale lock did not remove protected row")
+data:lock({2},false)
+commitRebirth(assert(snapshotRebirth()))
+eq(tickets,1,"first half")
+eq(rebirth.fraction,500000000,"first carry")
+balance=1500000000
+commitRebirth(assert(snapshotRebirth()))
+eq(tickets,3,"two 1.5B rebirths equal 3")
+eq(rebirth.fraction,0,"consumed halves")
+eq(rebirth.count,19,"two accepted")
+setup(999999999,0,0,40000,100,999999999,76)
+local below=assert(snapshotRebirth())
+commitRebirth(below)
+eq(rebirth.count,40000,"high count does not waive threshold")
+eq(tickets,100,"existing Tix not eligible")
+eq(rebirth.fraction,999999999,"ineligible preserves fraction")
+setup(1500000000,0,0,19,20,0,3)
+commitRebirth(assert(snapshotRebirth()))
+eq(tickets,21,"before whole Tix purchase")
+local bought,after=upgrade.model:buy("multi")
+eq(bought,true,"whole-price Multi-Open purchase")
+eq(tickets,1,"whole price debits 20 without carry")
+eq(rebirth.fraction,500000000,"whole purchase preserves fraction")
+eq(upgrade.model.levels.multi,4,"purchase advances permanent")
+eq(tval.Text,"1","HUD still whole")
+eq(sf:GetAttribute("RebirthExactTix"),"1.5","exact display still has remainder")
+setup(0,0,0,19,9007199254740991,995,3)
+data.rows[1].quantity=9007199254740991
+data.rows[1].value=9007199254740991
+local overflow=assert(snapshotRebirth())
+eq(overflow.eligible,true,"owner threshold met regardless of overflow")
+eq(overflow.spendable,false,"preview rejects unrepresentable whole-wallet value")
+eq(commitRebirth(overflow),nil,"no reset on wallet representation")
+eq(rebirth.count,19,"no action on wallet limit")
+
+print("PASS: checks="..eqCount.." transactions="..txn.."; duplicate, count-invariant threshold, stale lock change, retained ownership")
+

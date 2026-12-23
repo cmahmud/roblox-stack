@@ -1,0 +1,682 @@
+{
+  "fixture_sha": "cc002aa199ca6fbed9bd8a6f81a0e302b32086310340644e04286c66ca300848",
+  "runner_sha": "6df6188b15e269656d604f0889f57cdd155c52dd3ad795702a5453837d1175c5",
+  "negative": {
+    "mode": "off",
+    "negative": true,
+    "exit": 1,
+    "wall_ms": 19.999,
+    "raw": {
+      "elapsed_ms": 14,
+      "failed": 1,
+      "passed": 0,
+      "results": [
+        {
+          "log": "exit status: 2\nclosed NoPath\t0\thit x\t-2.999998092651367\nruntime error: /private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/negative.test.luau:35: must find a detour\n/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/negative.test.luau:35\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+          "ms": 14,
+          "passed": false,
+          "seed": 117,
+          "test": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/negative.test.luau"
+        }
+      ]
+    }
+  },
+  "warmups": [
+    {
+      "mode": "off",
+      "negative": false,
+      "exit": 0,
+      "wall_ms": 73.148,
+      "raw": {
+        "elapsed_ms": 67,
+        "failed": 0,
+        "passed": 1,
+        "results": [
+          {
+            "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+            "ms": 67,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+          }
+        ]
+      }
+    },
+    {
+      "mode": "replay",
+      "negative": false,
+      "exit": 0,
+      "wall_ms": 116.281,
+      "raw": {
+        "elapsed_ms": 111,
+        "failed": 0,
+        "passed": 1,
+        "results": [
+          {
+            "capture": {
+              "mode": "replay",
+              "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-vRv1b8/replay.jsonl"
+            },
+            "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+            "ms": 111,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+          }
+        ]
+      },
+      "validation": {
+        "frames": 158,
+        "scenes": 145,
+        "bytes": 599330,
+        "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+        "head_sample_at_x0": [
+          0.2234497,
+          4.653717,
+          -12.231598
+        ],
+        "duration_s": 5.233333333333333
+      }
+    }
+  ],
+  "pairs": [
+    [
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 74.275,
+        "raw": {
+          "elapsed_ms": 68,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 68,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      },
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 141.092,
+        "raw": {
+          "elapsed_ms": 135,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-nO2fug/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 135,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      }
+    ],
+    [
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 131.609,
+        "raw": {
+          "elapsed_ms": 126,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-mEdMBb/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 125,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      },
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 123.18,
+        "raw": {
+          "elapsed_ms": 116,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 116,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 153.463,
+        "raw": {
+          "elapsed_ms": 145,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 144,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      },
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 227.887,
+        "raw": {
+          "elapsed_ms": 218,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-aTPDcO/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 217,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      }
+    ],
+    [
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 211.404,
+        "raw": {
+          "elapsed_ms": 201,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-3iUi1K/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 201,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      },
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 124.378,
+        "raw": {
+          "elapsed_ms": 114,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 113,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 135.655,
+        "raw": {
+          "elapsed_ms": 125,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 124,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      },
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 164.891,
+        "raw": {
+          "elapsed_ms": 157,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-tTInty/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 156,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      }
+    ],
+    [
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 153.394,
+        "raw": {
+          "elapsed_ms": 146,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-ifeh4E/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 146,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      },
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 138.045,
+        "raw": {
+          "elapsed_ms": 130,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 130,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 152.067,
+        "raw": {
+          "elapsed_ms": 144,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 144,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      },
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 217.896,
+        "raw": {
+          "elapsed_ms": 210,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-za0cyM/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 209,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      }
+    ],
+    [
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 159.811,
+        "raw": {
+          "elapsed_ms": 151,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-C3cYfR/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 151,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      },
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 103.795,
+        "raw": {
+          "elapsed_ms": 96,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 96,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 110.544,
+        "raw": {
+          "elapsed_ms": 104,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 104,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      },
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 198.483,
+        "raw": {
+          "elapsed_ms": 191,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-OS08VT/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 190,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      }
+    ],
+    [
+      {
+        "mode": "replay",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 147.078,
+        "raw": {
+          "elapsed_ms": 139,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "capture": {
+                "mode": "replay",
+                "path": "/private/tmp/cc-tooling-pass/fixture-secondary/series-1797443032204378000/run-hJNGqN/replay.jsonl"
+              },
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 139,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        },
+        "validation": {
+          "frames": 158,
+          "scenes": 145,
+          "bytes": 599330,
+          "hash": "d79de38183e1fdbd7bdd318c7dcda25d1a402c94a9e75000a31a2e39eca58286",
+          "head_sample_at_x0": [
+            0.2234497,
+            4.653717,
+            -12.231598
+          ],
+          "duration_s": 5.233333333333333
+        }
+      },
+      {
+        "mode": "off",
+        "negative": false,
+        "exit": 0,
+        "wall_ms": 85.007,
+        "raw": {
+          "elapsed_ms": 79,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "closed NoPath\t0\thit x\t-2.999998092651367\ndetour\t16\tdistance\t69.94112491607666\tcrossing z\t-12\tfinish error\t0.4268069565296173\tvirtual s\t4.983333333333333\nclear\t16\twaypoints; line of sight restored\n",
+              "ms": 79,
+              "passed": true,
+              "seed": 117,
+              "test": "/private/tmp/cc-tooling-pass/fixture-secondary/floodgate.test.luau"
+            }
+          ]
+        }
+      }
+    ]
+  ],
+  "summary": {
+    "off": {
+      "n": 10,
+      "median_wall_ms": 123.779,
+      "min_ms": 74.275,
+      "max_ms": 153.463,
+      "median_worker_ms": 114.5
+    },
+    "replay": {
+      "n": 10,
+      "median_wall_ms": 162.351,
+      "min_ms": 131.609,
+      "max_ms": 227.887,
+      "median_worker_ms": 153.5
+    },
+    "median_paired_delta_ms": 63.94999999999999,
+    "unique_raw_replay_hashes": 1
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "Common": {
+    "nativeTriangles": {
+      "base": 2544,
+      "lid": 1204,
+      "latch1": 56
+    },
+    "nativeParts": 21,
+    "nativeBounds": [
+      [
+        -1.828,
+        0.009,
+        -1.6815
+      ],
+      [
+        1.828,
+        2.593,
+        1.5018
+      ]
+    ],
+    "gltfRotationEndpointDegrees": {
+      "Lid": 102.0,
+      "Latch01": 47.0
+    },
+    "gltfSHA256": "389c4e1cb95da1980577ce8eefd500d6eb1f12cafab4819761c47806933b995f",
+    "heroBounds": [
+      58,
+      10,
+      842,
+      676
+    ]
+  },
+  "Uncommon": {
+    "nativeTriangles": {
+      "base": 1296,
+      "lid": 968,
+      "latch1": 56
+    },
+    "nativeParts": 18,
+    "nativeBounds": [
+      [
+        -1.9775,
+        0.009,
+        -1.5615
+      ],
+      [
+        1.9775,
+        2.7675,
+        1.3432
+      ]
+    ],
+    "gltfRotationEndpointDegrees": {
+      "Lid.001": 102.0,
+      "Latch01.001": 47.0
+    },
+    "gltfSHA256": "3e003aec63829fb9d5ddd1b8e05f8fd7efb8375f023cf83e84048ea1fea483e8",
+    "heroBounds": [
+      115,
+      136,
+      785,
+      655
+    ]
+  },
+  "Rare": {
+    "nativeTriangles": {
+      "base": 1520,
+      "lid": 1324,
+      "latch1": 124,
+      "latch2": 124
+    },
+    "nativeParts": 14,
+    "nativeBounds": [
+      [
+        -2.408,
+        0.009,
+        -1.564
+      ],
+      [
+        2.408,
+        1.5715,
+        1.3438
+      ]
+    ],
+    "gltfRotationEndpointDegrees": {
+      "Lid.002": 102.0,
+      "Latch01.002": 47.0,
+      "Latch02": 47.0
+    },
+    "gltfSHA256": "eb943b49d21160c8cb19bb31f2c99dcc9ac68a424d4c881bb26dc0912f78918d",
+    "heroBounds": [
+      39,
+      134,
+      860,
+      587
+    ]
+  },
+  "Epic": {
+    "nativeTriangles": {
+      "base": 2904,
+      "lid": 1336,
+      "latch1": 84
+    },
+    "nativeParts": 17,
+    "nativeBounds": [
+      [
+        -1.7127,
+        0.009,
+        -1.4655
+      ],
+      [
+        1.7127,
+        3.246,
+        1.3421
+      ]
+    ],
+    "gltfRotationEndpointDegrees": {
+      "Lid.003": 102.0,
+      "Latch01.003": 47.0
+    },
+    "gltfSHA256": "68e9db6d31567400a27af6b4a474b628df2ca2e36c4c9d8677e6d6765f60fb4f",
+    "heroBounds": [
+      127,
+      21,
+      773,
+      681
+    ]
+  },
+  "Legendary": {
+    "nativeTriangles": {
+      "base": 2232,
+      "lid": 920,
+      "latch1": 84
+    },
+    "nativeParts": 15,
+    "nativeBounds": [
+      [
+        -2.338,
+        0.009,
+        -1.619
+      ],
+      [
+        2.338,
+        2.9035,
+        1.5016
+      ]
+    ],
+    "gltfRotationEndpointDegrees": {
+      "Lid.004": 102.0,
+      "Latch01.004": 47.0
+    },
+    "gltfSHA256": "88a0646cb2d007faa3a83529d2b06c818482a1bc4f16f0bf7bc7e676a98cbf0c",
+    "heroBounds": [
+      46,
+      100,
+      854,
+      664
+    ]
+  },
+  "Mythical": {
+    "nativeTriangles": {
+      "base": 2960,
+      "lid": 1160,
+      "latch1": 192
+    },
+    "nativeParts": 21,
+    "nativeBounds": [
+      [
+        -2.0461,
+        0.009,
+        -1.7385
+      ],
+      [
+        2.0461,
+        2.566,
+        1.6057
+      ]
+    ],
+    "gltfRotationEndpointDegrees": {
+      "CamLock01": 92.0,
+      "Lid.005": 102.0
+    },
+    "gltfSHA256": "952d7e3d81aa2e897b6183ab99f52104a5a4d98b857514e10bfb091bd410e765",
+    "heroBounds": [
+      61,
+      44,
+      839,
+      658
+    ]
+  },
+  "Ultimate": {
+    "nativeTriangles": {
+      "base": 2232,
+      "lid": 864,
+      "latch1": 84,
+      "latch2": 84
+    },
+    "nativeParts": 17,
+    "nativeBounds": [
+      [
+        -2.408,
+        0.009,
+        -1.736
+      ],
+      [
+        2.408,
+        2.574,
+        1.557
+      ]
+    ],
+    "gltfRotationEndpointDegrees": {
+      "Lid.006": 102.0,
+      "Latch01.005": 47.0,
+      "Latch02.001": 47.0
+    },
+    "gltfSHA256": "b74043cc00ea7b0f7fed9c5a561a3dd35fe4728c20763584ef2f4a4cf66ea019",
+    "heroBounds": [
+      73,
+      117,
+      827,
+      642
+    ]
+  }
+}

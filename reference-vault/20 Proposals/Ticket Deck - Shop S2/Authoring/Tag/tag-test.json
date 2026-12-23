@@ -1,0 +1,33 @@
+{
+  "sha256": "9864f76480c7263de733ec0527165e438879d9da8bfa0aba940362c79a6a2d0d",
+  "model_sha256": "463bd0aaac1eb038b23e46e53204d69bbe9685034f2bee2650bd134c904c94dd",
+  "note": "Isolated control/state & logical layout; no claim of rendered Studio or native touch tests.",
+  "result": {
+    "elapsed_ms": 2181,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "view checks\t204337\tactions\t2880\tlayouts\t2970\tdevices/scales\t45\theader rights\t3960\tscrolling devices\t20\n",
+        "ms": 2180,
+        "passed": true,
+        "seed": 1,
+        "test": "<fixture>/TestTag.luau"
+      }
+    ]
+  },
+  "negative_control": {
+    "elapsed_ms": 27,
+    "failed": 1,
+    "passed": 0,
+    "results": [
+      {
+        "log": "exit status: 2\nruntime error: <fixture>/TestTag.luau:1371: 1223x559@90 missing TagHex\n<fixture>/TestTag.luau:1371 function verify\n<fixture>/TestTag.luau:1390 function find\n<fixture>/TestTag.luau:1480\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+        "ms": 27,
+        "passed": false,
+        "seed": 1,
+        "test": "<fixture>/TestTag.luau"
+      }
+    ]
+  }
+}

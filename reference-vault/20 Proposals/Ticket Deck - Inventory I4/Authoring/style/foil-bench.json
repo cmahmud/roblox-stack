@@ -1,0 +1,114 @@
+{
+  "I3": {
+    "component": "17833ec783584b94dac33f81cb8b85e7c0bbd8d6dc36fb7814cec0389a3ffcdf",
+    "modes": {
+      "plate": {
+        "digest": "63c5bd67fbf51f9e4184ed8f9580f2898fc877133a8c5288b5a77bed62c02b35",
+        "out": {
+          "elapsed_ms": 48,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "baseCadence\t20\thighCadence\t20\ttiles\t72\tseconds\t22\tpasses\t3,2,2,3,3,3,4,2\tactive\t45\tsamples\t440\twritesPerSecond\t2285\tmaxMotesPer8\t6\tplateCount\t2\tinvisibleWrites\t0\treducedWrites\t0\tperFrameInstances\t0\tbalance\t0\n",
+              "ms": 48,
+              "passed": true,
+              "seed": 1,
+              "test": "/private/tmp/caseclicker-i4/style/qa/Foil-I3-plate.luau"
+            }
+          ]
+        }
+      },
+      "fallback": {
+        "digest": "1901145ae5518dbf0bfe4e96197813605dae23fe00f7fbb254bc3ecca3b9d20d",
+        "out": {
+          "elapsed_ms": 39,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "baseCadence\t20\thighCadence\t20\ttiles\t72\tseconds\t22\tpasses\t3,2,2,3,3,3,4,2\tactive\t45\tsamples\t440\twritesPerSecond\t2285\tmaxMotesPer8\t6\tplateCount\t0\tinvisibleWrites\t0\treducedWrites\t0\tperFrameInstances\t0\tbalance\t0\n",
+              "ms": 39,
+              "passed": true,
+              "seed": 1,
+              "test": "/private/tmp/caseclicker-i4/style/qa/Foil-I3-fallback.luau"
+            }
+          ]
+        }
+      },
+      "control": {
+        "digest": "42c60ca362b9c197cda015597ab874e3f399f5f79b4ec51637eb0df6aec1a922",
+        "out": {
+          "elapsed_ms": 47,
+          "failed": 1,
+          "passed": 0,
+          "results": [
+            {
+              "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-i4/style/qa/Foil-I3-control.luau:465: negative control: idle clock should not remain subscribed\n/private/tmp/caseclicker-i4/style/qa/Foil-I3-control.luau:465\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+              "ms": 47,
+              "passed": false,
+              "seed": 1,
+              "test": "/private/tmp/caseclicker-i4/style/qa/Foil-I3-control.luau"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "I4": {
+    "component": "ec7c8154f60a09753102df9b213c61c6df90469065362c0910d128ee68a6024c",
+    "modes": {
+      "plate": {
+        "digest": "4d46662c22024052472c49cd583858bc277444977c436756367d19ff71d90ef4",
+        "out": {
+          "elapsed_ms": 47,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "baseCadence\t10\thighCadence\t20\ttiles\t72\tseconds\t22\tpasses\t3,2,2,3,3,3,4,2\tactive\t45\tsamples\t440\twritesPerSecond\t1481\tmaxMotesPer8\t5\tplateCount\t2\tinvisibleWrites\t0\treducedWrites\t0\tperFrameInstances\t0\tbalance\t0\n",
+              "ms": 46,
+              "passed": true,
+              "seed": 1,
+              "test": "/private/tmp/caseclicker-i4/style/qa/Foil-I4-plate.luau"
+            }
+          ]
+        }
+      },
+      "fallback": {
+        "digest": "457fdd8fe7860269b0daf705551f590f61d245619e86b900c102c6e29d9602dd",
+        "out": {
+          "elapsed_ms": 38,
+          "failed": 0,
+          "passed": 1,
+          "results": [
+            {
+              "log": "baseCadence\t10\thighCadence\t20\ttiles\t72\tseconds\t22\tpasses\t3,2,2,3,3,3,4,2\tactive\t45\tsamples\t440\twritesPerSecond\t1481\tmaxMotesPer8\t5\tplateCount\t0\tinvisibleWrites\t0\treducedWrites\t0\tperFrameInstances\t0\tbalance\t0\n",
+              "ms": 38,
+              "passed": true,
+              "seed": 1,
+              "test": "/private/tmp/caseclicker-i4/style/qa/Foil-I4-fallback.luau"
+            }
+          ]
+        }
+      },
+      "control": {
+        "digest": "121fb45bd07d32e9e5347b11e3c15655aab0d8d253aa208f57fb41389dc03270",
+        "out": {
+          "elapsed_ms": 46,
+          "failed": 1,
+          "passed": 0,
+          "results": [
+            {
+              "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-i4/style/qa/Foil-I4-control.luau:498: negative control: idle clock should not remain subscribed\n/private/tmp/caseclicker-i4/style/qa/Foil-I4-control.luau:498\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+              "ms": 45,
+              "passed": false,
+              "seed": 1,
+              "test": "/private/tmp/caseclicker-i4/style/qa/Foil-I4-control.luau"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

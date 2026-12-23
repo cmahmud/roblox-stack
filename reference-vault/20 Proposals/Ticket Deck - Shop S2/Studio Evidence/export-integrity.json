@@ -1,0 +1,283 @@
+{
+  "Desktop": {
+    "file": "Shop S2 - Desktop Gameplay.mp4",
+    "size": 16959836,
+    "sha256": "a9d481b8b95612aa6625123dbc80e7378eb1b8f16cfe573c1b99dcf16b947f88",
+    "frames": 2802,
+    "decoded": 2802,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 46.7,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        2.654
+      ],
+      [
+        138,
+        1.649
+      ],
+      [
+        994,
+        1.171
+      ],
+      [
+        1981,
+        1.217
+      ],
+      [
+        1997,
+        1.274
+      ],
+      [
+        2127,
+        1.381
+      ],
+      [
+        2395,
+        1.341
+      ],
+      [
+        2794,
+        1.259
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "D",
+        "source": "2026-12-16 11-46-11.mov",
+        "sourceStart": 7.9,
+        "sourceEnd": 41.05,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 0,
+        "endFrame": 1989,
+        "verifiedSound": {
+          "peak": 0.4476,
+          "rms": 0.028847,
+          "signalTenths": 67,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Desktop, after save/reopen: all four Shop sections, generated pass/product art, Skip ownership preview, VIP prerequisite and Custom Tag color/Chroma/Prism, +30 minute extension with one 2x Luck timer outside Shop, Case-Bux pack, invalid/valid/repeat code previews."
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 11-46-11.mov",
+        "sourceStart": 41.05,
+        "sourceEnd": 54.6,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 1989,
+        "endFrame": 2802,
+        "verifiedSound": {
+          "peak": 0.36462,
+          "rms": 0.021516,
+          "signalTenths": 20,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Cases in the same Play session: enable Skip Animation, protected mock sale, hold SOLD with payout and disabled buttons past the old timeout, then immediately reopen and sell two fresh rewards. Wallet unchanged."
+      }
+    ],
+    "sourceFileSha256": {
+      "2026-12-16 11-46-11.mov": "6db7a9e531f97938daa5db8d7653d6ed393eae383026f8f64cf0b77eb5b158f9"
+    }
+  },
+  "Mobile": {
+    "file": "Shop S2 - Mobile Gameplay.mp4",
+    "size": 10033878,
+    "sha256": "95dc85047b1fc9321c321c22ac6bfcb4c55f307d4362779226fe7c448e72dddc",
+    "frames": 1401,
+    "decoded": 1401,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 23.35,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        2.062
+      ],
+      [
+        138,
+        1.841
+      ],
+      [
+        264,
+        1.702
+      ],
+      [
+        520,
+        1.824
+      ],
+      [
+        536,
+        1.851
+      ],
+      [
+        666,
+        1.705
+      ],
+      [
+        675,
+        2.276
+      ],
+      [
+        814,
+        2.005
+      ],
+      [
+        830,
+        2.031
+      ],
+      [
+        918,
+        2.031
+      ],
+      [
+        1006,
+        2.02
+      ],
+      [
+        1022,
+        0.686
+      ],
+      [
+        1152,
+        0.7
+      ],
+      [
+        1208,
+        0.687
+      ],
+      [
+        1393,
+        0.562
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "P",
+        "source": "2026-12-16 11-47-42.mov",
+        "sourceStart": 1.2,
+        "sourceEnd": 10.0,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 0,
+        "endFrame": 528,
+        "verifiedSound": {
+          "peak": 0.35815,
+          "rms": 0.014473,
+          "signalTenths": 6,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Portrait: SOLD receipt retained, attempt to sell disabled receipt, instant Open Again and another sale, dismiss and see the 2x timer under wallet."
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 11-47-42.mov",
+        "sourceStart": 14.3,
+        "sourceEnd": 19.2,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 528,
+        "endFrame": 822,
+        "verifiedSound": {
+          "peak": 0.44333,
+          "rms": 0.026694,
+          "signalTenths": 8,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Portrait: re-enter Shop, see reward status, pass illustrations and private Custom Tag preview."
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 11-47-42.mov",
+        "sourceStart": 23.65,
+        "sourceEnd": 26.85,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 822,
+        "endFrame": 1014,
+        "verifiedSound": {
+          "peak": 0.44446,
+          "rms": 0.019358,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Portrait: drag the live color field and toggle Chroma; nameplate and numeric RAP remain visible."
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 11-48-39.mov",
+        "sourceStart": 1.15,
+        "sourceEnd": 7.6,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "fromFrame": 1014,
+        "endFrame": 1401,
+        "verifiedSound": {
+          "peak": 0.44043,
+          "rms": 0.019264,
+          "signalTenths": 6,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Landscape at 115%: live fitted Custom Tag nameplate, hue and Prism changes, then Case-Bux art and preview rows."
+      }
+    ],
+    "sourceFileSha256": {
+      "2026-12-16 11-48-39.mov": "6e2ae1f03e1cd0f459f998d7a76ed108f521f1a26a0917c118f9de3667614d57",
+      "2026-12-16 11-47-42.mov": "f19516f57f9af6dabf7252cb088e47deb17d3d4804bed8dceb98539f709e2185"
+    }
+  }
+}

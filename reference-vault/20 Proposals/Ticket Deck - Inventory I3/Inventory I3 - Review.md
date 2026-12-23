@@ -1,0 +1,37 @@
+# Ticket Deck · Inventory I3
+
+**Local review build.** I2 was backed up and byte-verified before edits on 2026-12-16 13:17:36 UTC. See [backup record](../Ticket%20Deck%20-%20Inventory%20I2/Backups/I3%20pre-change%20SHA256.txt). The formerly open I2 scratch session was saved separately; neither Build 11 nor any approved source was overwritten. I3 place SHA-256: `3ca5edef1821bdac775a11dea4fb8807a1ff21f2f3e69ae681e4b28812cc28a1`; package and Play copy checked against this place. One existing local client script changed; all 45 scripts compile.
+
+## What changed
+
+- The grid stays on white faceted paper, with thin muted borders and the same eight animated rarity backdrops. Search has a drawn lens, a clear control and focus ring. Sort and selection use grouped rails rather than solid rectangular slabs. Filters use separate collection and rarity sections, readable text, actual swatches and a single selected check. Small windows reflow and scroll the filter choices instead of shrinking the tap targets. The button system adds small radii, restrained shadows and short press/hover feedback. [Controls and type](Authoring/chrome/I3%20-%20Controls%20and%20type.md).
+- Selecting an item opens its own 2×2 overlay: a miniature of that same accessory in the dismiss corner, then Sell, Equip and Lock. The collection footer does not change into item actions. Small touch tiles can overhang slightly to retain full-size hit targets. Scrolling away hides the overlay. Recycled slots, stale presses, drags and duplicate touches cannot act on the next item's slot. [Selected tile](Authoring/overlay/I3%20-%20Selected%20tile.md).
+- Item names use the actual Roblox font measurement and fit one or two lines instead of silently displaying only the first word. In live Studio, the initial 30-slot desk sample reported zero visible ItemName fit failures. All art, currency and protected mock sale semantics were retained.
+- **Native rendering fix:** adding both UICorner and UIStroke to the shared parent made many native accessory previews disappear. In the same live session, removing those two decorations restored every missing image immediately. The corrected build puts the trim in a separate sibling; all three captured orientations show the art. An independent regression test rejects the first candidate and checks 184 final viewport ancestors.
+
+## Historical visual references
+
+[Reference checks](Studio%20Evidence/Reference%20checks.md) and [the archived videos and crops from I1](../Ticket%20Deck%20-%20Inventory%20I1/I1%20-%20Footage%20review/I1%20-%20Inventory%20footage.md): video 7 at 05:16 and video 8 at 06:29 show a dark compact action deck attached to one selected tile, with the collection controls left beneath the grid; video 8 at 08:35.522 keeps the scrolled inventory behind the typed quantity sheet. We kept that relationship, not the old button treatment or exact six-column geometry. Videos 6 and 9 inform black Unobtainable stock and color continuity; they are not a reason to copy or ship original art.
+
+## Verified in Studio
+
+| Live check | Exact result |
+|---|---|
+| Desktop, 1223×559 safe canvas | Ten columns and 30 visible pooled slots for 336 fixture stacks. Black Unobtainable filter found 40. Price sorting switched without replacing the footer. Gale Crown's locked sale was blocked, with no count or wallet change. Actual keyboard entry of 2 Aurora Lanterns quoted 55,000; the sale left 8,504 copies and RAP 58,348,260. The checkbox turned sale confirmations off. |
+| iPhone 13 portrait, 389×704 safe | Four columns, 20 visible pool slots and a four-way tile menu. Actual on-screen lock action protected Gale Crown. With confirmations already off, Drift Visor still opened a quantity editor; typing 3 quoted 3,075 and left 8,501 copies and RAP 58,345,185. |
+| iPhone 13 landscape, 749×331 safe | Five columns and 10 pool slots. Filtering Locked left 21 stacks. With the shared Reduced Motion setting toggled in the test, all 10 bound foil layers were hidden while the faceted paper remained. Tested in the same Play session with the [Studio device simulator](https://create.roblox.com/docs/reference/engine/classes/StudioDeviceSimulatorService), not on phone hardware. |
+| Large stress fixture | 336 stacks, 987,666,440,557 copies and 1,935,684,823,151,511 total mock RAP rendered in live Play. Reached the bottom with 26 visible tiles and 30 pool slots. A Cherry Crown quote of 987,654,321,097 × 35 was exactly 34,567,901,238,395, then cancelled. Searched Lagoon Lantern separately; normal fixtures restored afterward. |
+| Frame timing and memory | Four-second Roblox RenderStepped samples: desktop during capture 61 frames, median/p95 66.5/68.8 ms, engine memory 4,804 MB; portrait 161 frames, 25.0/26.3 ms, 4,650 MB; landscape 161 frames, 25.0/25.8 ms, 5,005 MB. Desktop with recording stopped: 178 frames, 24.6/34.4 ms, 5,043 MB. This is one Mac and one active Studio client on the full Build 11 world, not a mobile hardware measurement or a claim of sustained 60 FPS. |
+
+[Live Studio receipts](Studio%20Evidence/I3%20Live%20Studio.txt) · [Independent QA](Studio%20Evidence/I3%20-%20Independent%20QA.md). Final exact client passed 28 independent detached suites, including 1,008 tile selections, 129 layout configurations, 63 protected attempts, 84 sale quote previews, pool peak 50, and negative controls for the old footer behavior and rounded viewport ancestor. The extra chrome sampler covered 93 narrow touch configurations. Detached checks do not count as live renders.
+
+This remains a mock UI. There are no grants, persistent inventory, payouts, account changes, purchases, new asset uploads, publication, Trading or other interface development.
+
+Four native GPT-6.3 Astra requests were accepted: Persistent for controls and tile overlay, Ultra for detached QA and recording verification. Actual worker model, effort and token consumption were not independently exposed. No T3Code, Pstack or paid external APIs.
+
+## Studio gameplay recordings
+
+- [Desktop, 26.25 seconds](Studio%20Evidence/Inventory%20I3%20-%20Desktop%20Gameplay.mp4) and [iPhone 13 emulation in portrait and landscape, 34.95 seconds](Studio%20Evidence/Inventory%20I3%20-%20Mobile%20Gameplay.mp4). Actual native Play footage, trimmed to remove idle gaps, exported at 1920×1080/60 with original 48 kHz stereo app audio. The 60 FPS output encoding is not the game's render rate.
+- All 1,575 desktop and 2,097 mobile frames decoded. Audio matches native UI effects in all three views (nine desktop hits, four portrait and three landscape; minimum match correlation .99641). Strong-signal cuts matched the original waveform envelope with zero measured relative lag. No dubbing, generated footage, microphone or other app's audio. [Media integrity](Studio%20Evidence/export-integrity.json) and [UI-sound matches](Studio%20Evidence/audio-matches.json).
+- Sample real frames: [desktop amount validation](Studio%20Evidence/I3%20-%20Desktop%20amount%20validation.jpg), [portrait amount editor](Studio%20Evidence/I3%20-%20Portrait%20amount%20editor.jpg), [landscape Locked filter](Studio%20Evidence/I3%20-%20Landscape%20locked%20filter.jpg). Reduced Motion is verified in the local Play log, not shown as a settings toggle in either cut.
+- The temporary recording profile was removed and the original OBS preferences were restored byte for byte. Studio’s original audio-focus setting was restored in the app and verified on disk. The local Play session ended; one Studio instance remained in Edit.

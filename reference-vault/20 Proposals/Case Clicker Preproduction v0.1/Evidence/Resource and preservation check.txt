@@ -1,0 +1,9 @@
+Final process inspection 2026-12-14T07:15:13Z
+13452 1159040 /Applications/RobloxStudio.app/Contents/MacOS/RobloxStudio
+13454   5984 /Applications/RobloxStudio.app/Contents/MacOS/RobloxCrashHandler
+41928   5856 /Applications/RobloxStudio.app/Contents/MacOS/RobloxCrashHandler
+
+System-wide memory free percentage: 57%
+
+Preservation recheck
+41 baseline artifacts match.

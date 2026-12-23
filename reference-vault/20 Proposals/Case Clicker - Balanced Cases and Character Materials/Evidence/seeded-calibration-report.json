@@ -1,0 +1,257 @@
+{
+  "status": "Synthetic what-if; independent seeded hypothetical play, not users, telemetry or odds recovered from footage.",
+  "strategy": "Choose one case tier; no clicks after spawn, no boosts, rebirth, upgrades, or purchases; either sell all immediately, or lock rarity 6/7 and never spend it.",
+  "simulations": 7168,
+  "seeds": [
+    82001,
+    82512
+  ],
+  "caseStats": [
+    {
+      "case": "Common",
+      "strategy": "sell every stack",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 0,
+      "censored": 512,
+      "p10OpensBeforeStopOrCap": 200,
+      "medianOpensBeforeStopOrCap": 200.0,
+      "p90OpensBeforeStopOrCap": 200,
+      "medianSecondsBeforeStopOrCap": 1600.0,
+      "medianCashAtStop": 9589.0,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Common",
+      "strategy": "retain tier 6–7 as locked trophies",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 0,
+      "censored": 512,
+      "p10OpensBeforeStopOrCap": 200,
+      "medianOpensBeforeStopOrCap": 200.0,
+      "p90OpensBeforeStopOrCap": 200,
+      "medianSecondsBeforeStopOrCap": 1600.0,
+      "medianCashAtStop": 9589.0,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Uncommon",
+      "strategy": "sell every stack",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 0,
+      "censored": 512,
+      "p10OpensBeforeStopOrCap": 200,
+      "medianOpensBeforeStopOrCap": 200.0,
+      "p90OpensBeforeStopOrCap": 200,
+      "medianSecondsBeforeStopOrCap": 1600.0,
+      "medianCashAtStop": 8414.5,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Uncommon",
+      "strategy": "retain tier 6–7 as locked trophies",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 0,
+      "censored": 512,
+      "p10OpensBeforeStopOrCap": 200,
+      "medianOpensBeforeStopOrCap": 200.0,
+      "p90OpensBeforeStopOrCap": 200,
+      "medianSecondsBeforeStopOrCap": 1600.0,
+      "medianCashAtStop": 8414.5,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Rare",
+      "strategy": "sell every stack",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 0,
+      "censored": 512,
+      "p10OpensBeforeStopOrCap": 200,
+      "medianOpensBeforeStopOrCap": 200.0,
+      "p90OpensBeforeStopOrCap": 200,
+      "medianSecondsBeforeStopOrCap": 1600.0,
+      "medianCashAtStop": 7291.0,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Rare",
+      "strategy": "retain tier 6–7 as locked trophies",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 0,
+      "censored": 512,
+      "p10OpensBeforeStopOrCap": 200,
+      "medianOpensBeforeStopOrCap": 200.0,
+      "p90OpensBeforeStopOrCap": 200,
+      "medianSecondsBeforeStopOrCap": 1600.0,
+      "medianCashAtStop": 7291.0,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Epic",
+      "strategy": "sell every stack",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 49,
+      "censored": 463,
+      "p10OpensBeforeStopOrCap": 200,
+      "medianOpensBeforeStopOrCap": 200.0,
+      "p90OpensBeforeStopOrCap": 200,
+      "medianSecondsBeforeStopOrCap": 1600.0,
+      "medianCashAtStop": 3293.0,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Epic",
+      "strategy": "retain tier 6–7 as locked trophies",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 49,
+      "censored": 463,
+      "p10OpensBeforeStopOrCap": 200,
+      "medianOpensBeforeStopOrCap": 200.0,
+      "p90OpensBeforeStopOrCap": 200,
+      "medianSecondsBeforeStopOrCap": 1600.0,
+      "medianCashAtStop": 3293.0,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Legendary",
+      "strategy": "sell every stack",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 506,
+      "censored": 6,
+      "p10OpensBeforeStopOrCap": 74,
+      "medianOpensBeforeStopOrCap": 104.0,
+      "p90OpensBeforeStopOrCap": 149,
+      "medianSecondsBeforeStopOrCap": 832.0,
+      "medianCashAtStop": 632.5,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Legendary",
+      "strategy": "retain tier 6–7 as locked trophies",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 512,
+      "censored": 0,
+      "p10OpensBeforeStopOrCap": 47,
+      "medianOpensBeforeStopOrCap": 60.0,
+      "p90OpensBeforeStopOrCap": 78,
+      "medianSecondsBeforeStopOrCap": 480.0,
+      "medianCashAtStop": 575.0,
+      "medianLockedValueAtStop": 4134.0
+    },
+    {
+      "case": "Mythical",
+      "strategy": "sell every stack",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 499,
+      "censored": 13,
+      "p10OpensBeforeStopOrCap": 27,
+      "medianOpensBeforeStopOrCap": 52.0,
+      "p90OpensBeforeStopOrCap": 135,
+      "medianSecondsBeforeStopOrCap": 416.0,
+      "medianCashAtStop": 1282.5,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Mythical",
+      "strategy": "retain tier 6–7 as locked trophies",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 512,
+      "censored": 0,
+      "p10OpensBeforeStopOrCap": 6,
+      "medianOpensBeforeStopOrCap": 7.0,
+      "p90OpensBeforeStopOrCap": 8,
+      "medianSecondsBeforeStopOrCap": 56.0,
+      "medianCashAtStop": 820.0,
+      "medianLockedValueAtStop": 8046.0
+    },
+    {
+      "case": "Ultimate",
+      "strategy": "sell every stack",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 511,
+      "censored": 1,
+      "p10OpensBeforeStopOrCap": 5,
+      "medianOpensBeforeStopOrCap": 15.0,
+      "p90OpensBeforeStopOrCap": 47,
+      "medianSecondsBeforeStopOrCap": 120.0,
+      "medianCashAtStop": 2644.5,
+      "medianLockedValueAtStop": 0.0
+    },
+    {
+      "case": "Ultimate",
+      "strategy": "retain tier 6–7 as locked trophies",
+      "starts": 512,
+      "limitOpens": 200,
+      "stallsByLimit": 512,
+      "censored": 0,
+      "p10OpensBeforeStopOrCap": 2,
+      "medianOpensBeforeStopOrCap": 2.0,
+      "p90OpensBeforeStopOrCap": 3,
+      "medianSecondsBeforeStopOrCap": 16.0,
+      "medianCashAtStop": 3000.0,
+      "medianLockedValueAtStop": 6545.5
+    }
+  ],
+  "openingOnlyBestPossibleFirstRebirth": {
+    "case": "Mythical",
+    "bestNetPerAction": 3850,
+    "optimisticOpens": 259738,
+    "continuousDays": 24.049814814814816
+  },
+  "openingOnlyBoundsAllTiers": [
+    {
+      "case": "Common",
+      "bestNetPerAction": 153,
+      "optimisticOpens": 6535883,
+      "continuousDays": 605.1743518518518
+    },
+    {
+      "case": "Uncommon",
+      "bestNetPerAction": 103,
+      "optimisticOpens": 9708641,
+      "continuousDays": 898.9482407407407
+    },
+    {
+      "case": "Rare",
+      "bestNetPerAction": 288,
+      "optimisticOpens": 3472188,
+      "continuousDays": 321.49888888888887
+    },
+    {
+      "case": "Epic",
+      "bestNetPerAction": 555,
+      "optimisticOpens": 1801784,
+      "continuousDays": 166.83185185185187
+    },
+    {
+      "case": "Legendary",
+      "bestNetPerAction": 1000,
+      "optimisticOpens": 999990,
+      "continuousDays": 92.59166666666667
+    },
+    {
+      "case": "Mythical",
+      "bestNetPerAction": 3850,
+      "optimisticOpens": 259738,
+      "continuousDays": 24.049814814814816
+    },
+    {
+      "case": "Ultimate",
+      "bestNetPerAction": 1850,
+      "optimisticOpens": 540536,
+      "continuousDays": 50.04962962962963
+    }
+  ]
+}

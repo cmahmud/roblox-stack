@@ -1,0 +1,22 @@
+{
+  "Inventory I1 - Desktop Gameplay.mp4": {
+    "frames": 1206,
+    "fps": 60.0,
+    "seconds": 20.1,
+    "bytes": 8326671,
+    "sampleRate": 48000,
+    "peak": 0.397491455078125,
+    "rms": 0.018164871399132896,
+    "verifiedAudible": true
+  },
+  "Inventory I1 - Mobile Gameplay.mp4": {
+    "frames": 2248,
+    "fps": 60.0,
+    "seconds": 37.46666666666667,
+    "bytes": 14856791,
+    "sampleRate": 48000,
+    "peak": 0.0,
+    "rms": 0.0,
+    "verifiedAudible": false
+  }
+}

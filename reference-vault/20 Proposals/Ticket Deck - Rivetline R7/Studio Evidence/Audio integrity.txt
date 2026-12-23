@@ -1,0 +1,2 @@
+desktop 2823 decodable frames, 1080p60, 48kHz stereo, peak 0.29489 RMS 0.01985
+phones 3583 decodable frames, 1080p60, 48kHz stereo, peak 0.27722 RMS 0.01569

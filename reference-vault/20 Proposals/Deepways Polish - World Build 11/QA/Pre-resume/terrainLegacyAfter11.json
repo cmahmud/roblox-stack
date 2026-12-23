@@ -1,0 +1,152 @@
+{
+  "center": 0,
+  "errors": 0,
+  "heritage": [
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Falls sill",
+      "largestTilt": 16.73,
+      "points": 342,
+      "worst": 0.5
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "EastBranch",
+      "largestTilt": 18.88,
+      "points": 60,
+      "worst": 0.6
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Rainshadow trail",
+      "largestTilt": 19.96,
+      "points": 921,
+      "worst": 0.67
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Old shore to canopy",
+      "largestTilt": 6.24,
+      "points": 237,
+      "worst": 0.19
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "WestBranch",
+      "largestTilt": 18.88,
+      "points": 60,
+      "worst": 0.6
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "undercroft south",
+      "largestTilt": 46,
+      "points": 63,
+      "worst": 1.61
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "East",
+      "largestTilt": 22.62,
+      "points": 393,
+      "worst": 0.72
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "north watch",
+      "largestTilt": 37.65,
+      "points": 132,
+      "worst": 1.38
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Span",
+      "largestTilt": 16.35,
+      "points": 111,
+      "worst": 0.42
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Across the far hillside",
+      "largestTilt": 20.64,
+      "points": 147,
+      "worst": 0.73
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Lodge interior and ruins",
+      "largestTilt": 10.99,
+      "points": 372,
+      "worst": 0.4
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "West",
+      "largestTilt": 22.62,
+      "points": 324,
+      "worst": 0.72
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Springline bridge",
+      "largestTilt": 10.37,
+      "points": 135,
+      "worst": 0.33
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Runoff safe approach",
+      "largestTilt": 20.18,
+      "points": 147,
+      "worst": 0.67
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Bluecap Saddle",
+      "largestTilt": 23.36,
+      "points": 210,
+      "worst": 0.77
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Behind falls full cavern loop",
+      "largestTilt": 18.43,
+      "points": 372,
+      "worst": 0.57
+    }
+  ],
+  "length": 2428.5,
+  "points": 4026
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "mode": "D",
+    "description": "Opening quantity picker at level cap 8",
+    "sourceStartSec": 8.75,
+    "outputStartSec": 0.0,
+    "originalPeakdB": -160.0,
+    "exportPeakdB": -87.51837158203125,
+    "audioEnvelopeCorr": null,
+    "audioBlocksAbove45dBRMS": 0
+  },
+  {
+    "mode": "D",
+    "description": "Plus/minus adjusts the quantity and total",
+    "sourceStartSec": 24.15,
+    "outputStartSec": 2.55,
+    "originalPeakdB": -32.223876953125,
+    "exportPeakdB": -32.21088409423828,
+    "audioEnvelopeCorr": null,
+    "audioBlocksAbove45dBRMS": 1
+  },
+  {
+    "mode": "D",
+    "description": "Typed 9 exceeds level cap, opening disabled",
+    "sourceStartSec": 37.3,
+    "outputStartSec": 4.8,
+    "originalPeakdB": -67.67760467529297,
+    "exportPeakdB": -67.64897155761719,
+    "audioEnvelopeCorr": null,
+    "audioBlocksAbove45dBRMS": 0
+  },
+  {
+    "mode": "D",
+    "description": "Type 2 and run the actual normal physical unlock, reel and one \u00d72 reward",
+    "sourceStartSec": 44.9,
+    "outputStartSec": 7.15,
+    "originalPeakdB": -20.630714416503906,
+    "exportPeakdB": -20.769577026367188,
+    "audioEnvelopeCorr": 0.9999439380853851,
+    "audioBlocksAbove45dBRMS": 45
+  },
+  {
+    "mode": "D",
+    "description": "Protected sale of the stack, in-place SOLD +70, then normal Open Again \u00d72",
+    "sourceStartSec": 63.1,
+    "outputStartSec": 12.45,
+    "originalPeakdB": -20.40765380859375,
+    "exportPeakdB": -20.500015258789062,
+    "audioEnvelopeCorr": 0.9998925385433627,
+    "audioBlocksAbove45dBRMS": 62
+  },
+  {
+    "mode": "D",
+    "description": "MAX \u00d78 costs 200; single-stack reward; unaffordable Open Again retains selection and falls back to picker",
+    "sourceStartSec": 103.0,
+    "outputStartSec": 19.05,
+    "originalPeakdB": -20.57590103149414,
+    "exportPeakdB": -20.42717742919922,
+    "audioEnvelopeCorr": 0.9998591011092267,
+    "audioBlocksAbove45dBRMS": 50
+  },
+  {
+    "mode": "D",
+    "description": "Cancel fallback and return to the unchanged receipt",
+    "sourceStartSec": 114.3,
+    "outputStartSec": 27.2,
+    "originalPeakdB": -64.70317840576172,
+    "exportPeakdB": -65.01132202148438,
+    "audioEnvelopeCorr": null,
+    "audioBlocksAbove45dBRMS": 0
+  },
+  {
+    "mode": "D",
+    "description": "Separate pre-seeded fixture: 1.5B eligible wealth, 36 Tix, +1 whole planned",
+    "sourceStartSec": 3.95,
+    "outputStartSec": 29.55,
+    "originalPeakdB": -20.828311920166016,
+    "exportPeakdB": -20.815793991088867,
+    "audioEnvelopeCorr": 0.9999976918108942,
+    "audioBlocksAbove45dBRMS": 11
+  },
+  {
+    "mode": "D",
+    "description": "Rebirth confirmation quotes exact +1.5 Tix earned",
+    "sourceStartSec": 12.35,
+    "outputStartSec": 30.9,
+    "originalPeakdB": -19.133691787719727,
+    "exportPeakdB": -19.125247955322266,
+    "audioEnvelopeCorr": 0.9999865746339577,
+    "audioBlocksAbove45dBRMS": 8
+  },
+  {
+    "mode": "D",
+    "description": "Real Studio reward: +1.5 Tix earned and +1 whole Tix available now, 36\u219237",
+    "sourceStartSec": 18.35,
+    "outputStartSec": 32.55,
+    "originalPeakdB": -20.317203521728516,
+    "exportPeakdB": -20.333948135375977,
+    "audioEnvelopeCorr": 0.9999227193081252,
+    "audioBlocksAbove45dBRMS": 14
+  }
+]

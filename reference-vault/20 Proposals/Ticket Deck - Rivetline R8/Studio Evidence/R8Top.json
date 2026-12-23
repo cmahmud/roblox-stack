@@ -1,0 +1,18 @@
+{
+  "source_sha256": "0337c4dc5aca9c607fc71be87162e1df97b2532e5db28efa02a6a567b088b5ef",
+  "fixture_sha256": "ca7815fb44183778af29e4be4c0a3ca16aac7cebcf497c120362ec72b978d193",
+  "headless": {
+    "elapsed_ms": 274,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "PASS\t1872\tscenarios\t552\tin-band\t1320\tfallback\t0\tconservative\n",
+        "ms": 274,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/rivetline-r8/qa/R8Top.luau"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "candidates": {
+    "Inkcap": {},
+    "Snowcap": {}
+  },
+  "count": 35360,
+  "scope": "Sampled actual CC09Flyway angle and wing envelope (6.2 stud radius) vs static parts, not terrain. Two fixed gust levels, no streaming or transient weather, one complete migration each.",
+  "source": "Case Clicker - Deepways Polish World Build 11.rbxlx"
+}

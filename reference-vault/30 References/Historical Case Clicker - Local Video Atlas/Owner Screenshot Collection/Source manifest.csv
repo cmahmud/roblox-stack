@@ -1,0 +1,46 @@
+File,Video,Timestamp,Width,Height,SHA-256,Role
+00_Contact_Sheets/01_HUD.jpg,,,1312,488,d46a9faf0b394d0b462599cb831cfa34d5ef9528c8398a68d52186ffcbee92d3,indexed
+00_Contact_Sheets/02_Cases.jpg,,,1312,1736,74ecb1dac03f6131579e7d5df6ecf2d0c34f3bbf5e84ca27353cc06be4174eff,indexed
+00_Contact_Sheets/03_Opening.jpg,,,1312,904,dfd061e14f69811e4c6ea38a6b188ba6466c35efade98e0a3b019795fe1d5390,indexed
+00_Contact_Sheets/04_Reward.jpg,,,1312,904,846df57d388a2e4cd60b495d487a1898ae11abda924e17a205648513ea7222d1,indexed
+00_Contact_Sheets/05_Inventory.jpg,,,1312,1320,22c06bea627859e4e69b6ddb83a6c324a4ef332c46ac33c028880e603cbb6531,indexed
+00_Contact_Sheets/06_Trading.jpg,,,1312,1320,13fb52d450aada5bbcd4ad94c7acd05af13dd9ea77d4b604b678f978129e1f5f,indexed
+00_Contact_Sheets/07_Marketplace.jpg,,,1312,904,5b6a25edc115a43eb97feca113a33ae2ad9ee1c3669990aa1b9fab05facd67c2,indexed
+00_Contact_Sheets/08_Rebirth.jpg,,,1312,904,dcd7182404c616d818ec3ae40144317598c0c1618b9ed543d37ccb597abbd0fe,indexed
+00_Contact_Sheets/09_Upgrades.jpg,,,1312,488,a2116be5afe46f02784eb7c77d3504cca65a153f300a65ea2c83a1e6ac906735,indexed
+00_Contact_Sheets/10_Settings_Reference.jpg,,,1312,488,097711a4bbce1a7e0eb66a83a4cebd35d0d2553d6933895ea39c660a64901c91,indexed
+01_HUD/6 - 00-00 - Earlier translucent text dock.png,6,00:00,640,360,0b542ceb83a6b9bccc00b24c3612e1ce2962a4645016e1d9e5f7bb941fe963a8,primary
+01_HUD/9 - 05-40 - Top-center Case-Bux and overhead RAP.png,9,05:40,640,360,84bbf1eb4b3c3123a7649cf9a8ae72b1918f70168e2656901e0bd74fb5dee06b,primary
+02_Cases/1 - 02-05 - Earlier compact case flyout.png,1,02:05,640,360,749b85dc596f44f7214ce8a258455cde5f5a0d7d27870ec52b5c1264a2228262,indexed
+02_Cases/6 - 00-10 - Earlier translucent case menu.png,6,00:10,640,360,99fdf2c4690f4a142bad6f1c5e7dfb7184a6df9b2274011697c02c082b2f6ca0,primary
+02_Cases/7 - 04-39 - Common case selector.png,7,04:39,640,360,6490762c5b05a0707040a95c8f4a25743de5b694d3e73bbdc6db02863ac093b5,primary
+02_Cases/7 - 04-40 - Common case quantity confirmation.png,7,04:40,640,360,fdc8a59f37d52263b89c6eb14df506b7114ee5c6ddf20010ac5bce3bf571efd1,primary
+02_Cases/8 - 02-30 - Case selector and odds.png,8,02:30,640,360,42afa1327251a613e1a1ac2583fec40211150b92494ba79fdb066d8d6c255be1,primary
+02_Cases/8 - 02-38 - Tix-funded case selection (not Rebirth menu).png,8,02:38,640,360,ebaa90dfcc77c7b77224dcade794c6a097d35655e60730a13371a8f57de6be7e,primary
+02_Cases/8 - 09-00 - Multi-open quantity and total.png,8,09:00,640,360,be53e2ef3b2508042055201e7735d8effb32fcd06dc3a5c8e6af1fa4feef0207,primary
+03_Opening/6 - 00-40 - Earlier rarity reel.png,6,00:40,640,360,af0e36130dc6e4240b600965376ddafd0235902e834c6334189603f07e49c41e,primary
+03_Opening/8 - 09-40 - Colored reel alternate.png,8,09:40,640,360,b2305f3a70f76ea11e3da5046be7e43ff17cc8bfc5e05b801be7033fc60e0fd2,primary
+03_Opening/9 - 00-00 - Colored reel and geometric frame.png,9,00:00,640,360,d53178f6df76117b8028bd5454932bf63929558bf89829bc628b16e0c851d91e,primary
+04_Reward/8 - 09-25 - SOLD feedback.png,8,09:25,640,360,1bf7cacf05f3cadad13f2a57251e956ca077796d10a7f836b7491b8e3f96dcad,primary
+04_Reward/9 - 01-00 - Dominus Pullum reward.png,9,01:00,640,360,5cd30b8bb0f84ba4e1a59444e39b24e0e5d603a98f12d06e21c4491a01d5065e,primary
+04_Reward/9 - 02-30 - Dominus Empirium reward.png,9,02:30,640,360,4592899005b78a7a792ba56ec3b3ec99a2b75c348f63e3b588626ceb00dcbe40,primary
+04_Reward/9 - 05-00 - Raw Bacon Hair reward.png,9,05:00,640,360,3c49152013794fe7e43cf605b3a8a18d7ad56ed951698eb1474e8b0d178ebfaa,primary
+05_Inventory/5 - 04-00 - Earlier grid sorting and bulk actions.png,5,04:00,640,360,a7b7b2de6b53eab984b1c007da8715f1d4b6dd261bb7da9563f0f66d442525df,indexed
+05_Inventory/6 - 02-00 - Earlier translucent inventory.png,6,02:00,640,360,3fdc2e435eea9c2be8204e5f55b55213816f6884fde48887c5cfcd34598632fd,primary
+05_Inventory/7 - 10-10 - Backpack grid.png,7,10:10,640,360,28767d4423a99ba7f4e7f2fb3b508036428f238e228197b7937beeb2021b2f1b,primary
+05_Inventory/7 - 10-30 - Sell amount prompt.png,7,10:30,640,360,cf646fbab1307b618a1a17c4bdbe6e371e8c9a5fddaba3aabe5be17ddbb73aa3,primary
+05_Inventory/8 - 06-30 - Backpack grid and contextual actions.png,8,06:30,640,360,99b33bca33e51246ae4dc90f94efa3402e97e3eb4a652ce6c9781a874674973f,primary
+06_Trading/7 - 01-15 - Trade offer with inventory.png,7,01:15,640,360,5b8eb3df0be4d7dddf07b54ab9a1e7d62c2e7a09c61aeee504af7d1c2a64dd36,primary
+06_Trading/7 - 01-20 - Quantity confirmation.png,7,01:20,640,360,303c9d03044518bdb4a25c9b6320aec0dd63f129ca11c4558be2cc6a48194e9f,primary
+06_Trading/7 - 13-00 - Player selection and incoming trades.png,7,13:00,640,360,7ed1604ab7bc27368c43bf803b6630b10012ba238a2998e8e6f04051d26935d7,primary
+06_Trading/8 - 11-00 - Trade offer both sides.png,8,11:00,640,360,f8e946fbbd0c17f1ff3738b8971b5976e20797366864c46ab3b0b16fb55b1a0b,primary
+06_Trading/8 - 13-00 - Trade offer with empty receiving slots.png,8,13:00,640,360,f86c723e7a67f882ca8e93b144d30c1c9a994592bbe14e79e5e7059979b7f403,primary
+07_Marketplace/7 - 05-48 - Market with a listing.png,7,05:48,640,360,f54cf9d1a2a76e51d3725b7a03689f7276485f7ca4f393b3a0cc85c589597767,primary
+07_Marketplace/7 - 05-50 - Market alternate view.png,7,05:50,640,360,e9db7dd83524757d9143673dbc87a3956e0c54560a88852211e07702741b2bf8,primary
+07_Marketplace/8 - 01-30 - Empty market geometric panel.png,8,01:30,640,360,34341f0748f6ba7363981925d83fcc89e4153d369da7d3b9329038f2bea724f1,primary
+08_Rebirth/7 - 09-13 - Rebirth overview alternate.png,7,09:13,640,360,6e235fc2b978f46643d50589954cc8bdc2513a84df0ce65160f91ee5abf1c7c0,primary
+08_Rebirth/8 - 01-36 - Rebirth overview.png,8,01:36,640,360,e6be76580a4726fb3b8a168578d9e3f08199cfca1cc54b3c5a036dddedddcddc,primary
+08_Rebirth/8 - 04-38 - Rebirth confirmation.png,8,04:38,640,360,d6c4051970951e110ff58a0fab6e7b4cae786820871c05996acfc65054d4b4c9,primary
+09_Upgrades/8 - 03-31.2 - Upgrades panel during transition.png,8,03:31.2,640,360,5d52661bfa145f6f3d69cf6c12ba143fd98b112175a2c0bf456d11cea164393d,primary
+09_Upgrades/8 - 03-31.3 - Upgrades panel alternate frame.png,8,03:31.3,640,360,57e0c638c5476503f95e8b24463288816c7a1e2776d235823c0922067fc5ff4e,primary
+10_Settings_Reference/9 - 00-20 - Native Roblox settings - NOT game Options.png,9,00:20,640,360,20d984cf699d621abc054ba1248c606f6019778a6ad9f53ac2f4de6c627b57cf,primary

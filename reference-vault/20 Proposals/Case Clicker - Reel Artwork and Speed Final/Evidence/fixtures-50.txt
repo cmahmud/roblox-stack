@@ -1,0 +1,6 @@
+PASS /private/tmp/caseclicker-visible-native-thumbnails/flow-fixture.luau (seed 3, 24 ms)
+PASS extracted production click, start, award, inventory sale and opening clock. Empty/zero start, click funding, reject insufficient before draw, one native-ID experience-copy grant, close retains it, lock/duplicate/overflow protected, inventory credited exactly, all seven 8-second profiles, reduced motion 0.2, speed upgrade 7.9, unavailable upgrades fail closed.
+PASS actual case start→exact 3.0 s reward at level 50 with deterministic one committed winner and no image completion.
+PASS /private/tmp/caseclicker-visible-native-thumbnails/render-fixture.luau (seed 3, 435 ms)
+PASS 259734 geometry and lifecycle checks: same eight actual labels and winner retained across strip→opening→reward/rebuild, IsLoaded signal-silent recovery, bounded one winner preload, 63 × 481 reveal positions with no material gaps.
+2/2 passed in 436 ms

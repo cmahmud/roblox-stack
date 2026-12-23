@@ -1,0 +1,65 @@
+{
+  "Mobile": {
+    "vide": {
+      "codec": "avc1",
+      "samples": 1584,
+      "scale": 600,
+      "uniquePTS": 1584,
+      "maxStepErrorMs": 0.0,
+      "duration": 26.4
+    },
+    "soun": {
+      "codec": "mp4a",
+      "samples": 1240,
+      "scale": 48000,
+      "duration": 26.453333333333333
+    },
+    "visuallyStaticWindowsGE500ms": [
+      [
+        4.85,
+        5.85
+      ],
+      [
+        6.82,
+        7.8
+      ],
+      [
+        8.23,
+        9.02
+      ],
+      [
+        10.17,
+        11.7
+      ],
+      [
+        12.1,
+        13.65
+      ],
+      [
+        14.55,
+        15.6
+      ],
+      [
+        16.25,
+        17.6
+      ],
+      [
+        17.98,
+        19.37
+      ],
+      [
+        21.52,
+        22.78
+      ],
+      [
+        22.87,
+        23.45
+      ]
+    ],
+    "note": "Container cadence only; identical-looking frames are not proof of a frame drop or an engine FPS reading.",
+    "screens": [
+      "checks-Mobile-P-00.jpg",
+      "checks-Mobile-L-00.jpg"
+    ]
+  }
+}

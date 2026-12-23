@@ -1,0 +1,10 @@
+{
+  "baselineSha256": "27eeae391fe2f27930ac0af0192cb3a422fa878f88d99d4ab15bff26e2503280",
+  "candidateSha256": "10e2512e39ab5fb5e55ed2012da9b9a009fa6bcb194635bc22424dcf64b9cbe3",
+  "sourceSha256": "1dd08d7993725a2cf15b2aa0613fdd53471d253db073962b641fdbc3e7722f0e",
+  "unchangedOutsideExactClientCData": true,
+  "candidatePath": "/private/tmp/caseclicker-visible-native-thumbnails/Case Clicker - Main Native Thumbnail and Speed Review 3 - Fifty Speed Levels.rbxlx",
+  "renderSampleLimit": 8,
+  "maxLiveCaseArt": 9,
+  "sourceSiblings": "TicketDeckVisibleThumbnail.client.luau; visible-thumbnails.diff"
+}

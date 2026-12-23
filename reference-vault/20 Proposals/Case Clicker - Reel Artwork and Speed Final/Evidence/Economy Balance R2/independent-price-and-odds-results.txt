@@ -1,0 +1,14 @@
+stock_tables (25, 75, 150, 350, 750, 1500, 3500) (92.08, 89.47, 91.27, 90.49, 88.57, 91.67, 89.91)
+desktop_sell 16 10.162 0
+desktop_collect 16 10.247 6558624
+mobile_collect 16 13.59 7515226
+discount_5pct (23, 71, 142, 332, 712, 1425, 3325) (100.09, 94.51, 96.41, 95.39, 93.3, 96.49, 94.64)
+REJECT positive EV before reroll
+upper_tail_boost_same_price (25, 75, 150, 350, 750, 1500, 3500) (92.08, 89.47, 91.27, 90.49, 93.24, 97.87, 93.55)
+desktop_sell 16 10.16 0
+desktop_collect 16 10.247 6890636
+mobile_collect 16 13.591 7901156
+upper_tail_boost_neutral_ev (26, 75, 150, 350, 790, 1602, 3642) (88.54, 89.47, 91.27, 90.49, 88.52, 91.64, 89.9)
+desktop_sell 16 10.164 0
+desktop_collect 16 10.249 6878428
+mobile_collect 16 13.593 7897100

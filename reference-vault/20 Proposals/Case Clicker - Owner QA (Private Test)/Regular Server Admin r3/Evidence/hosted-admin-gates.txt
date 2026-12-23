@@ -1,0 +1,24 @@
+PASS hosted_regular_admin_test.luau (seed 1, 133 ms)
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[OwnerAdmin] actor=876031042 target=555 field=balance previous=10000 value=234567 persistentField=true
+[PlayerData] event=save_ok bytes=2 releaseLock=true saveSeq=2
+[PlayerData] event=load_ok saveSeq=2 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+PASS exact hosted regular server exposes both owner buttons, denies others, saves only the selected target with a fixture store, and leaves isolated QA and other servers segregated
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=876031042 retryIn=1
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=555 retryIn=1
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=555 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=876031042 retryIn=2
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=876031042 retryIn=1
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=876031042 retryIn=1
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=876031042 retryIn=1
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=876031042 retryIn=1
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=876031042 retryIn=1
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=876031042 retryIn=1
+1/1 passed in 133 ms

@@ -1,0 +1,225 @@
+local RS={IsStudio=function() return false end}
+
+local lighting=frame(nil,"Lighting");lighting.GlobalShadows=true
+local workspaceRef=frame(nil,"Workspace")
+local soundService=frame(nil,"SoundService")
+local userSettings=game.GetService
+function game:GetService(name)
+    return name=="Lighting" and lighting or name=="Workspace" and workspaceRef or name=="SoundService" and soundService or userSettings(self,name)
+end
+function Node:Play() self.plays=(self.plays or 0)+1 end
+function Node:Stop() self.stops=(self.stops or 0)+1 end
+function Node:Clear() self.clears=(self.clears or 0)+1 end
+local pg=frame(nil,"PlayerGui");sf.Parent=pg
+local wal=frame(root,"Wallet")
+local cashPaper=frame(wal,"Cash paper")
+local tixPaper=frame(wal,"Tix paper")
+local deckBacking=frame(deck,"Backing")
+local tradeFunds,items,rebirths,Tix=1500,345,1,36
+local raps={}
+for i=1,2 do
+    local tag=frame(pg,"TicketTag_"..i,"BillboardGui")
+    local name=frame(tag,"Username","TextLabel")
+    raps[i]=frame(tag,"RAP","TextLabel")
+end
+local plays,layouts,selected=0,0,0
+local shopSurface={u1Sound=function(which) plays+=1 end,facetPaper=function() end}
+local walletTop=true
+local settings={active=false,narrow=false,walletBottom=0}
+local function layout()
+    layouts+=1
+#TRANSPARENCY#
+end
+local function reduced() return sf:GetAttribute("ReducedMotion")==true end
+local function toggleWallet() end
+local function change(i)
+    if selected==i then selected=0;settings.hide();layout() else selected=i;settings.show();layout() end
+end
+local firstSfx=frame(sf,"Menu tap","Sound")
+local worldSfx=frame(workspaceRef,"Rain audio","Sound")
+local radio=frame(workspaceRef,"OtherPlayerRadio","Sound")
+local special=frame(workspaceRef,"Special mix","Sound")
+local authored=frame(soundService,"Authored mix","SoundGroup");special.SoundGroup=authored
+local part=frame(workspaceRef,"Spark","ParticleEmitter");part.Enabled=true
+local conf=frame(workspaceRef,"Inactive spark","ParticleEmitter");conf.Enabled=false
+local cloud=frame(workspaceRef,"Clouds","Clouds");cloud.Enabled=true
+local startShadows=lighting.GlobalShadows
+#SHOP_CLASS#
+local session=ShopModel.new()
+local function reportShop()
+#SHOP_REPORT#
+end
+local S=(function()
+#MODEL#
+end)()
+settings.model=S.new()
+local pref=settings.model:get("uiScale")
+#SALE_FUNCS#
+#S1_WIRING#
+drain()
+local n=function(k)
+    local v=root:FindFirstChild(k,true);expect(v,k.." is missing from assembled view");return v
+end
+local function hit(k) n(k).Activated:Fire();drain() end
+eq(settings.active,false,"closed by default")
+eq(saleConfirmEnabled(),true)
+eq(sf:GetAttribute("ConfirmSales"),true)
+eq(sf:GetAttribute("SkipAnimation"),false)
+eq(sf:GetAttribute("SettingsSkipOwned"),false)
+eq(settings.model:get("autoSell"),false,"safe default")
+eq(sf:GetAttribute("SettingsUIRoutedSounds"),1)
+eq(sf:GetAttribute("SettingsAmbienceRoutedSounds"),1)
+eq(sf:GetAttribute("SettingsRadioRoutedSounds"),1)
+eq(sf:GetAttribute("SettingsManagedParticles"),2)
+eq(sf:GetAttribute("SettingsManagedEnvironment"),1)
+eq(special.SoundGroup,authored,"preserve independent authored group")
+eq(firstSfx.SoundGroup.Volume,1)
+eq(worldSfx.SoundGroup.Volume,1)
+eq(radio.SoundGroup.Volume,1)
+local safeFrames=0
+for _,size in ipairs({
+    {1260,668},{1920,1028},{2560,1388},{3840,2108},{3440,1388},{970,720,true},{768,972,true},
+    {390,792,true},{844,338,true},{568,268,true},{320,516,true},{667,323,true},{1024,716,true},{932,378,true},
+}) do
+    root.ManualAbsoluteSize=Vector(size[1],size[2])
+    UIS.TouchEnabled=size[3] or false
+    change(9)
+    eq(settings.active,true);eq(sf:GetAttribute("SettingsVisible"),true)
+    local shell=n("SettingsPanel")
+    local x,y,w,h=shell:AbsoluteBounds()
+    local cx,cy,cw,ch=n("CloseSettings"):AbsoluteBounds()
+    expect(x>=0 and y>=root.ManualAbsoluteY and x+w<=size[1] and y+h<=size[2]+root.ManualAbsoluteY,"in-device sheet")
+    expect(cx>=x and cy>=y and cw>=44 and ch>=44 and cx+cw<=x+w and cy+ch<=y+h,"close safe")
+    for _,scale in ipairs({90,100,115}) do
+        eq(settings.set("uiScale",scale),true)
+        eq(pref,scale,"applies actual variable consumed by HUD")
+        local a,b,c,d=shell:AbsoluteBounds()
+        eq(x,a,"always accessible Settings")
+        eq(y,b);eq(w,c);eq(h,d)
+        safeFrames+=1
+    end
+    hit("CloseSettings")
+    eq(settings.active,false)
+end
+change(9);hit("SettingsTab_Interface")
+eq(settings.set("hudTransparency",60),true)
+expect(math.abs(cashPaper.BackgroundTransparency-.52)<1e-8,"real wallet transparency")
+expect(math.abs(tixPaper.BackgroundTransparency-.56)<1e-8)
+expect(math.abs(deckBacking.BackgroundTransparency-.96)<1e-8)
+eq(settings.set("walletPosition","Docked"),true)
+eq(walletTop,false)
+eq(settings.set("overheadRap",false),true)
+eq(raps[1].Visible,false);eq(raps[2].Visible,false)
+hit("SettingsToggle_overheadRap")
+eq(raps[1].Visible,true);eq(raps[2].Visible,true)
+hit("SettingsTab_Audio")
+eq(settings.set("masterVolume",64),true)
+eq(settings.set("uiVolume",75),true)
+eq(settings.set("ambienceVolume",50),true)
+eq(settings.set("radiosVolume",25),true)
+eq(firstSfx.SoundGroup.Volume,.48,"UI master multiplier")
+eq(worldSfx.SoundGroup.Volume,.32,"ambience master multiplier")
+eq(radio.SoundGroup.Volume,.16,"radio master multiplier")
+eq(sf:GetAttribute("SoundEnabled"),true)
+eq(settings.set("masterVolume",0),true)
+eq(firstSfx.SoundGroup.Volume,0);eq(worldSfx.SoundGroup.Volume,0);eq(radio.SoundGroup.Volume,0)
+eq(sf:GetAttribute("SoundEnabled"),false)
+eq(settings.effects.preview("ui"),true)
+eq(settings.effects.preview("ambience"),true)
+if uiFocusSupported then
+    hit("SettingsPreviewAudio_radios")
+    eq(sf:GetAttribute("SettingsAudioPreview"),"radios","actual sample button routes radio")
+else
+    eq(settings.effects.preview("radios"),true)
+end
+eq(settings.effects.preview("invalid"),false)
+local sound=sf:FindFirstChild("SettingsS1Preview_radios")
+expect(sound and sound.plays==1,"real preview route invokes Sound")
+eq(sound.SoundGroup,radio.SoundGroup)
+eq(settings.set("masterVolume",47),true)
+eq(sf:GetAttribute("SoundEnabled"),true)
+eq(settings.set("uiVolume",0),true)
+eq(sf:GetAttribute("SoundEnabled"),false)
+expect(worldSfx.SoundGroup.Volume>0,"UI mute doesn't mute ambience")
+hit("SettingsTab_Performance")
+eq(settings.set("graphicsPreset","Low"),true)
+eq(lighting.GlobalShadows,false)
+eq(part.Enabled,false);eq(conf.Enabled,false);eq(cloud.Enabled,false)
+eq(part.clears,1,"clear emitted particles")
+eq(settings.set("particles",true),true)
+eq(part.Enabled,true);eq(conf.Enabled,false,"never enable authored-disabled effect")
+eq(settings.model:get("graphicsPreset"),"Custom")
+eq(settings.set("reducedMotion",true),true)
+eq(reduced(),true)
+hit("SettingsTab_General")
+eq(settings.set("skipAnimation",true),false,"lock direct setter")
+eq(sf:GetAttribute("SettingsLastDenied"),"gamepass-required")
+eq(sf:GetAttribute("SkipAnimation"),false)
+reportShop()
+eq(sf:GetAttribute("ShopS1SkipOwned"),false)
+eq(sf:GetAttribute("SkipAnimation"),false)
+local shopQuote=session:preview("skip",10)
+eq(shopQuote.ok,true)
+reportShop()
+eq(sf:GetAttribute("SettingsSkipOwned"),false,"only Shop confirmation grants mock entitlement")
+eq(session:confirm(shopQuote,11).ok,true)
+reportShop()
+eq(sf:GetAttribute("ShopS1SkipOwned"),true)
+eq(sf:GetAttribute("SettingsSkipOwned"),true)
+hit("SettingsToggle_skipAnimation")
+eq(sf:GetAttribute("SkipAnimation"),true,"same attribute consumed by Cases")
+eq(sf:GetAttribute("SettingsSkipOwned"),true)
+hit("SettingsToggle_saleConfirm")
+eq(saleConfirmEnabled(),false)
+eq(sf:GetAttribute("ConfirmSales"),false)
+setSaleConfirmEnabled(true)
+eq(n("SettingsToggle_saleConfirm"):GetAttribute("State"),"On","external setter synchronizes view")
+hit("SettingsToggle_tradeRequests")
+eq(sf:GetAttribute("SettingsTradeRequests"),false)
+eq(settings.model:get("tradeRequests"),false,"trade pref flag follows button")
+if uiFocusSupported then
+    hit("SettingsPreviewTrade")
+    eq(sf:GetAttribute("SettingsIncomingTradeResult"),"Would suppress")
+    hit("SettingsToggle_tradeRequests")
+    hit("SettingsPreviewTrade")
+    eq(sf:GetAttribute("SettingsIncomingTradeResult"),"Would receive")
+end
+eq(settings.set("autoSellMaxRap",100),true)
+eq(settings.set("autoSellRarities",{[1]=true,[3]=true}),true)
+hit("SettingsToggle_autoSell")
+eq(settings.model:get("autoSell"),false,"explicit arm confirmation")
+hit("ConfirmSettingsChange")
+eq(settings.model:get("autoSell"),true)
+hit("SettingsPreviewAutoSell")
+eq(sf:GetAttribute("SettingsAutoSellExample"),"would-sell")
+if uiFocusSupported then
+    eq(sf:GetAttribute("SettingsAutoSellTestMatch"),"would-sell")
+    eq(sf:GetAttribute("SettingsAutoSellTestAboveCap"),"rap")
+    eq(sf:GetAttribute("SettingsAutoSellTestOtherRarity"),"rarity")
+    eq(sf:GetAttribute("SettingsAutoSellTestLocked"),"protected-accessory")
+    eq(sf:GetAttribute("SettingsAutoSellTestProtected"),"protected-accessory")
+end
+eq(settings.set("autoSellMaxRap",99),true)
+eq(settings.model:get("autoSell"),false,"new filter disarms")
+hit("SettingsRestoreDefaults");hit("CancelSettingsConfirm")
+eq(settings.model:get("autoSellMaxRap"),99)
+eq(settings.model:get("skipAnimation"),true)
+hit("SettingsRestoreDefaults");hit("ConfirmSettingsChange")
+eq(settings.model:get("skipAnimation"),false)
+eq(settings.model:get("skipOwned"),true)
+eq(settings.model:get("autoSell"),false)
+eq(sf:GetAttribute("SettingsTradeRequests"),true)
+eq(sf:GetAttribute("SettingsLastReset"),"All")
+eq(cashPaper.BackgroundTransparency,.12)
+eq(deckBacking.BackgroundTransparency,.70)
+eq(lighting.GlobalShadows,startShadows)
+eq(part.Enabled,true);eq(conf.Enabled,false);eq(cloud.Enabled,true)
+eq(tradeFunds,1500);eq(Tix,36);eq(items,345);eq(rebirths,1)
+sf:Destroy()
+eq(firstSfx.SoundGroup,nil)
+eq(radio.SoundGroup,nil)
+eq(worldSfx.SoundGroup,nil)
+eq(special.SoundGroup,authored)
+eq(lighting.GlobalShadows,startShadows)
+print("PASS: checks="..checks.." assembled settings scale cases="..safeFrames.." with UI/audio/environment host")
+

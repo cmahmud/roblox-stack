@@ -1,0 +1,58 @@
+{
+  "01-Common": {
+    "objects": 106,
+    "triangles": 22764,
+    "center": 1.27,
+    "ortho": 5.16,
+    "open_center": 2.43,
+    "open_ortho": 7.71
+  },
+  "02-Uncommon": {
+    "objects": 62,
+    "triangles": 14400,
+    "center": 1.36,
+    "ortho": 5.75,
+    "open_center": 2.54,
+    "open_ortho": 8.25
+  },
+  "03-Rare": {
+    "objects": 81,
+    "triangles": 18900,
+    "center": 0.85,
+    "ortho": 5.78,
+    "open_center": 1.91,
+    "open_ortho": 7.56
+  },
+  "04-Epic": {
+    "objects": 121,
+    "triangles": 27188,
+    "center": 1.63,
+    "ortho": 5.78,
+    "open_center": 2.94,
+    "open_ortho": 8.35
+  },
+  "05-Legendary": {
+    "objects": 83,
+    "triangles": 18280,
+    "center": 1.43,
+    "ortho": 6.03,
+    "open_center": 2.49,
+    "open_ortho": 8.02
+  },
+  "06-Mythical": {
+    "objects": 121,
+    "triangles": 27128,
+    "center": 1.31,
+    "ortho": 5.75,
+    "open_center": 2.552,
+    "open_ortho": 8.46
+  },
+  "07-Ultimate": {
+    "objects": 91,
+    "triangles": 19968,
+    "center": 1.36,
+    "ortho": 6.26,
+    "open_center": 2.43,
+    "open_ortho": 8.35
+  }
+}

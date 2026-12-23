@@ -1,0 +1,532 @@
+{
+  "highland": [
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 1,
+      "largestTilt": 29.11,
+      "points": 885,
+      "worst": 1.05
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 2,
+      "largestTilt": 34.43,
+      "points": 657,
+      "worst": 1.26
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 3,
+      "largestTilt": 34.05,
+      "points": 438,
+      "worst": 1.19
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 4,
+      "largestTilt": 41.8,
+      "points": 1368,
+      "worst": 1.64
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 5,
+      "largestTilt": 44.29,
+      "points": 627,
+      "worst": 1.71
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 6,
+      "largestTilt": 40.87,
+      "points": 1299,
+      "worst": 1.52
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 7,
+      "largestTilt": 42.94,
+      "points": 858,
+      "worst": 1.53
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 8,
+      "largestTilt": 49.6,
+      "points": 666,
+      "worst": 2.07
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 9,
+      "largestTilt": 39.25,
+      "points": 309,
+      "worst": 1.48
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 10,
+      "largestTilt": 25.15,
+      "points": 972,
+      "worst": 0.88
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 11,
+      "largestTilt": 45.09,
+      "points": 573,
+      "worst": 1.79
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": 12,
+      "largestTilt": 40.64,
+      "points": 642,
+      "worst": 1.41
+    }
+  ],
+  "oldValley": [
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Falls sill",
+      "largestTilt": 16.73,
+      "points": 342,
+      "worst": 0.5
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "EastBranch",
+      "largestTilt": 18.88,
+      "points": 60,
+      "worst": 0.6
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Rainshadow trail",
+      "largestTilt": 19.96,
+      "points": 921,
+      "worst": 0.67
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Old shore to canopy",
+      "largestTilt": 6.24,
+      "points": 237,
+      "worst": 0.19
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "WestBranch",
+      "largestTilt": 18.88,
+      "points": 60,
+      "worst": 0.6
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "undercroft south",
+      "largestTilt": 46,
+      "points": 63,
+      "worst": 1.61
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "East",
+      "largestTilt": 22.62,
+      "points": 393,
+      "worst": 0.72
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "north watch",
+      "largestTilt": 37.65,
+      "points": 132,
+      "worst": 1.38
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Span",
+      "largestTilt": 16.35,
+      "points": 111,
+      "worst": 0.42
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Across the far hillside",
+      "largestTilt": 20.64,
+      "points": 147,
+      "worst": 0.73
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Lodge interior and ruins",
+      "largestTilt": 10.99,
+      "points": 372,
+      "worst": 0.4
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "West",
+      "largestTilt": 22.62,
+      "points": 324,
+      "worst": 0.72
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Springline bridge",
+      "largestTilt": 10.37,
+      "points": 135,
+      "worst": 0.33
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Runoff safe approach",
+      "largestTilt": 20.18,
+      "points": 147,
+      "worst": 0.67
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Bluecap Saddle",
+      "largestTilt": 23.36,
+      "points": 210,
+      "worst": 0.77
+    },
+    {
+      "center": 0,
+      "errors": 0,
+      "fail": [],
+      "id": "Behind falls full cavern loop",
+      "largestTilt": 18.43,
+      "points": 372,
+      "worst": 0.57
+    }
+  ],
+  "underground": [
+    {
+      "errors": 0,
+      "id": 1,
+      "length": 434.26,
+      "minHeadroom": 20.28,
+      "name": "Scoria drift",
+      "points": 540,
+      "rows": 3,
+      "worstStep": 1.88
+    },
+    {
+      "errors": 0,
+      "id": 2,
+      "length": 327.83,
+      "minHeadroom": 17.82,
+      "name": "Rillgate sluice",
+      "points": 405,
+      "rows": 3,
+      "worstStep": 1.46
+    },
+    {
+      "errors": 0,
+      "id": 3,
+      "length": 590.17,
+      "minHeadroom": 24.92,
+      "name": "Glacier stair",
+      "points": 729,
+      "rows": 3,
+      "worstStep": 1.74
+    },
+    {
+      "errors": 0,
+      "id": 4,
+      "length": 420.36,
+      "minHeadroom": 20.24,
+      "name": "Pinion pit",
+      "points": 522,
+      "rows": 3,
+      "worstStep": 2.08
+    },
+    {
+      "errors": 0,
+      "id": 5,
+      "length": 159.62,
+      "minHeadroom": 28.66,
+      "name": "Furnace walk",
+      "points": 198,
+      "rows": 3,
+      "worstStep": 0.93
+    },
+    {
+      "errors": 0,
+      "id": 6,
+      "length": 613.08,
+      "minHeadroom": 22.32,
+      "name": "Cinder mews",
+      "points": 762,
+      "rows": 3,
+      "worstStep": 1.15
+    },
+    {
+      "errors": 0,
+      "id": 7,
+      "length": 110.4,
+      "minHeadroom": 33.91,
+      "name": "Smelter span",
+      "points": 138,
+      "rows": 3,
+      "worstStep": 1.07
+    },
+    {
+      "errors": 0,
+      "id": 8,
+      "length": 160.39,
+      "minHeadroom": 23.06,
+      "name": "Pickman's alley",
+      "points": 198,
+      "rows": 3,
+      "worstStep": 0.37
+    },
+    {
+      "errors": 0,
+      "id": 9,
+      "length": 101.63,
+      "minHeadroom": 19.17,
+      "name": "Dead end works",
+      "points": 129,
+      "rows": 3,
+      "worstStep": 0.59
+    },
+    {
+      "errors": 0,
+      "id": 10,
+      "length": 119.88,
+      "minHeadroom": 20.16,
+      "name": "Collapsed assay",
+      "points": 153,
+      "rows": 3,
+      "worstStep": 0.51
+    },
+    {
+      "errors": 0,
+      "id": 11,
+      "length": 75.38,
+      "minHeadroom": 16.65,
+      "name": "Whispercut",
+      "points": 96,
+      "rows": 3,
+      "worstStep": 0.19
+    },
+    {
+      "errors": 0,
+      "id": 12,
+      "length": 569.24,
+      "minHeadroom": 28.39,
+      "name": "Stonecutters vault",
+      "points": 696,
+      "rows": 3,
+      "worstStep": 0.61
+    },
+    {
+      "errors": 0,
+      "id": 13,
+      "length": 63.81,
+      "minHeadroom": 20.44,
+      "name": "Old weighing room",
+      "points": 81,
+      "rows": 3,
+      "worstStep": 0.36
+    },
+    {
+      "errors": 0,
+      "id": 14,
+      "length": 504,
+      "minHeadroom": 26,
+      "name": "Foundry rail",
+      "points": 618,
+      "rows": 3,
+      "worstStep": 1.31
+    },
+    {
+      "errors": 0,
+      "id": 15,
+      "length": 227.68,
+      "minHeadroom": 27.45,
+      "name": "Hearthbelow link",
+      "points": 279,
+      "rows": 3,
+      "worstStep": 0.05
+    },
+    {
+      "errors": 0,
+      "id": 16,
+      "length": 224.04,
+      "minHeadroom": 30.42,
+      "name": "Crystal colonnade",
+      "points": 276,
+      "rows": 3,
+      "worstStep": 0.43
+    },
+    {
+      "errors": 0,
+      "id": 17,
+      "length": 352.59,
+      "minHeadroom": 19.32,
+      "name": "Veiled north door",
+      "points": 438,
+      "rows": 3,
+      "worstStep": 0.37
+    },
+    {
+      "errors": 0,
+      "id": 18,
+      "length": 251.3,
+      "minHeadroom": 23.64,
+      "name": "Feldspar shoal",
+      "points": 312,
+      "rows": 3,
+      "worstStep": 0.49
+    },
+    {
+      "errors": 0,
+      "id": 19,
+      "length": 264.36,
+      "minHeadroom": 25.75,
+      "name": "Rainstone gallery",
+      "points": 324,
+      "rows": 3,
+      "worstStep": 0.47
+    },
+    {
+      "errors": 0,
+      "id": 20,
+      "length": 46,
+      "minHeadroom": 22.92,
+      "name": "Worn choir",
+      "points": 60,
+      "rows": 3,
+      "worstStep": 0
+    },
+    {
+      "errors": 0,
+      "id": 21,
+      "length": 140.07,
+      "minHeadroom": 19.8,
+      "name": "Below the bells",
+      "points": 174,
+      "rows": 3,
+      "worstStep": 0.21
+    }
+  ],
+  "walks": {
+    "Ascent": {
+      "legs": 12,
+      "maxResidual": 1.54,
+      "reason": "",
+      "result": "clear"
+    },
+    "Crown": {
+      "legs": 2,
+      "maxResidual": 0.8,
+      "reason": "",
+      "result": "clear"
+    },
+    "East": {
+      "legs": 5,
+      "maxResidual": 1.42,
+      "reason": "",
+      "result": "clear"
+    },
+    "Maple": {
+      "legs": 2,
+      "maxResidual": 1.5,
+      "reason": "",
+      "result": "clear"
+    },
+    "Merge": {
+      "legs": 3,
+      "maxResidual": 1.53,
+      "reason": "",
+      "result": "clear"
+    },
+    "Pinion": {
+      "legs": 4,
+      "maxResidual": 1.5,
+      "reason": "",
+      "result": "clear"
+    },
+    "Scoria": {
+      "legs": 6,
+      "maxResidual": 1.56,
+      "reason": "",
+      "result": "clear"
+    },
+    "Sluice": {
+      "legs": 4,
+      "maxResidual": 1.18,
+      "reason": "",
+      "result": "clear"
+    },
+    "Summit": {
+      "legs": 4,
+      "maxResidual": 1.33,
+      "reason": "",
+      "result": "clear"
+    },
+    "WestSill": {
+      "legs": 4,
+      "maxResidual": 1.36,
+      "reason": "",
+      "result": "clear"
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "wallSeconds": 5.17,
+  "freshCount": 48,
+  "holdoutCount": 48,
+  "totalTrials": 1536,
+  "itemTableCheck": {
+    "buildSha256": "7ed090bf64a3ac18cbf317d6c56cb5884ea5054942f735f15b42c24fe79c0c31",
+    "sourceSha256": "a59b73089be87b42972969d24554ec7ad5b2191a5a16278f57c781580d989e8e",
+    "tableSha256": "0e96fde1c502890f516d492f85e0e3001f2f54d9e3c8e4486f02b89eeb699edc",
+    "manifestRows": 1949,
+    "caseConfigurations": 7,
+    "characterThresholds": [
+      0,
+      20,
+      60,
+      120,
+      220,
+      400,
+      650,
+      950,
+      1400,
+      2000,
+      2800,
+      3500,
+      5000,
+      7500,
+      12000,
+      18000,
+      25000,
+      35000,
+      50000,
+      75000,
+      100000,
+      250000
+    ]
+  },
+  "timings": [
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "desk_sell",
+      "max_case": 4,
+      "seeds": 48,
+      "seconds": 0.13
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "desk_sell",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.12
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "desk_sell",
+      "max_case": 6,
+      "seeds": 48,
+      "seconds": 0.12
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "existing",
+      "policy": "desk_sell",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.52
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "desk_collect",
+      "max_case": 4,
+      "seeds": 48,
+      "seconds": 0.14
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "desk_collect",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.13
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "desk_collect",
+      "max_case": 6,
+      "seeds": 48,
+      "seconds": 0.13
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "existing",
+      "policy": "desk_collect",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.61
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "touch_sell",
+      "max_case": 4,
+      "seeds": 48,
+      "seconds": 0.16
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "touch_sell",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.15
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "touch_sell",
+      "max_case": 6,
+      "seeds": 48,
+      "seconds": 0.16
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "existing",
+      "policy": "touch_sell",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.6
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "touch_collect",
+      "max_case": 4,
+      "seeds": 48,
+      "seconds": 0.17
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "touch_collect",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.17
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "graded_earned_d18",
+      "policy": "touch_collect",
+      "max_case": 6,
+      "seeds": 48,
+      "seconds": 0.17
+    },
+    {
+      "seedSet": "holdout",
+      "lever": "existing",
+      "policy": "touch_collect",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.54
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "desk_sell",
+      "max_case": 4,
+      "seeds": 48,
+      "seconds": 0.13
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "desk_sell",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.12
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "desk_sell",
+      "max_case": 6,
+      "seeds": 48,
+      "seconds": 0.12
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "existing",
+      "policy": "desk_sell",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.51
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "desk_collect",
+      "max_case": 4,
+      "seeds": 48,
+      "seconds": 0.14
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "desk_collect",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.13
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "desk_collect",
+      "max_case": 6,
+      "seeds": 48,
+      "seconds": 0.13
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "existing",
+      "policy": "desk_collect",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.6
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "touch_sell",
+      "max_case": 4,
+      "seeds": 48,
+      "seconds": 0.16
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "touch_sell",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.15
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "touch_sell",
+      "max_case": 6,
+      "seeds": 48,
+      "seconds": 0.15
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "existing",
+      "policy": "touch_sell",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.59
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "touch_collect",
+      "max_case": 4,
+      "seeds": 48,
+      "seconds": 0.17
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "touch_collect",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.16
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "graded_earned_d18",
+      "policy": "touch_collect",
+      "max_case": 6,
+      "seeds": 48,
+      "seconds": 0.17
+    },
+    {
+      "seedSet": "fresh",
+      "lever": "existing",
+      "policy": "touch_collect",
+      "max_case": 5,
+      "seeds": 48,
+      "seconds": 0.52
+    }
+  ]
+}

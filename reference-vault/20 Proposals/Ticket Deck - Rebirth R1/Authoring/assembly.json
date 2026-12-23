@@ -1,0 +1,11 @@
+{
+  "u3_verified_backup": "e245a8e907613820cd80413ff272f46070b6f56f4af3cc65045611423b2c4220",
+  "released_place": "266623ac91a6898dcca15e6a2dceaefb444bf79ec6620a04548b0e3c89f9cb5c",
+  "zip": "a142c11be881155cb4fded4f5b7c74c7170d848f9faef91b67ea3ba53ed6d3ff",
+  "script": "d1635c751de44e93aed06e422c7c5a8e5968083258ed36ad6996fc3c99013e31",
+  "qa_only": "66b3c8dd676a660a79ac543091020f09a921d90100befd3232640a317b391320",
+  "unchanged_xml_outside_one_client": "34d5ffb718c3655fda676c69c4057aca37116dd50b17d1e809bfd25d2fe42aa1",
+  "requires_no_uploads": true,
+  "mock_only": true,
+  "qa_controls_in_release": false
+}

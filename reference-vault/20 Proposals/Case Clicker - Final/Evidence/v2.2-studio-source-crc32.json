@@ -1,0 +1,368 @@
+{
+  "universe": 0,
+  "count": 90,
+  "scripts": {
+    "ServerScriptService/Cistern10": {
+      "crc32": "304e1154",
+      "length": 5358
+    },
+    "ServerScriptService/Config/RewardPools/Data06": {
+      "crc32": "a998d0cb",
+      "length": 12166
+    },
+    "StarterPlayer/StarterPlayerScripts/Village10Client": {
+      "crc32": "055bb726",
+      "length": 4693
+    },
+    "StarterPlayer/StarterPlayerScripts/CC08Seasons": {
+      "crc32": "22115af6",
+      "length": 15752
+    },
+    "ServerScriptService/Catalogue Owned Wear A6": {
+      "crc32": "e106831a",
+      "length": 46
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialMesh3": {
+      "crc32": "dcfd4eed",
+      "length": 69831
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialIcon6": {
+      "crc32": "36a1c9c6",
+      "length": 53257
+    },
+    "ReplicatedStorage/Shared/ClickFormula": {
+      "crc32": "07694d66",
+      "length": 1637
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9/L7CatalogueData01": {
+      "crc32": "17cc1f15",
+      "length": 54117
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9/L7CatalogueData06": {
+      "crc32": "da22f6fb",
+      "length": 55117
+    },
+    "StarterPlayer/StarterPlayerScripts/CC10 Living": {
+      "crc32": "6bd4e3b1",
+      "length": 8474
+    },
+    "ServerScriptService/Services/NetRouter": {
+      "crc32": "10bcc66b",
+      "length": 19932
+    },
+    "ReplicatedStorage/Shared/QtyQuote": {
+      "crc32": "32dcc49f",
+      "length": 2152
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9/L7CatalogueData04": {
+      "crc32": "9df87bb7",
+      "length": 54429
+    },
+    "ServerScriptService/Services/PlayerDataService": {
+      "crc32": "e3b2dd56",
+      "length": 69519
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialIcon4": {
+      "crc32": "ac276b3d",
+      "length": 53257
+    },
+    "StarterPlayer/StarterPlayerScripts/ReedglassAquatic": {
+      "crc32": "86e15ca2",
+      "length": 5930
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialIcon1": {
+      "crc32": "9b56a888",
+      "length": 53257
+    },
+    "StarterPlayer/StarterPlayerScripts/WildlightPartnerAudio": {
+      "crc32": "07f8c667",
+      "length": 3723
+    },
+    "ServerScriptService/Config/RewardPools/Data05": {
+      "crc32": "45995faa",
+      "length": 12109
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialIcon7": {
+      "crc32": "e2afe4f5",
+      "length": 53257
+    },
+    "StarterPlayer/StarterPlayerScripts/CC10StoneAir": {
+      "crc32": "aa6779e1",
+      "length": 1326
+    },
+    "StarterPlayer/StarterPlayerScripts/CC10Earthsong": {
+      "crc32": "37571b7f",
+      "length": 17054
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialMesh7": {
+      "crc32": "6ae4841e",
+      "length": 73915
+    },
+    "ServerScriptService/Config/LootRng": {
+      "crc32": "24288112",
+      "length": 2406
+    },
+    "StarterPlayer/StarterPlayerScripts/TwilightAmbient": {
+      "crc32": "0200b96f",
+      "length": 11325
+    },
+    "ServerScriptService/WildlightEpoch": {
+      "crc32": "d2ebc102",
+      "length": 486
+    },
+    "ServerScriptService/Config/CaseConfig": {
+      "crc32": "0e44e87b",
+      "length": 430
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialMesh6": {
+      "crc32": "7bb489b7",
+      "length": 100640
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialMesh5": {
+      "crc32": "133a09d4",
+      "length": 73556
+    },
+    "ServerScriptService/CC08TempleServer": {
+      "crc32": "18cf764c",
+      "length": 3207
+    },
+    "ServerScriptService/Config/PoolRegistry": {
+      "crc32": "500261d2",
+      "length": 3122
+    },
+    "ServerScriptService/Config/RewardPools/Data03": {
+      "crc32": "8ccdcb4a",
+      "length": 12119
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialIcon5": {
+      "crc32": "066cb665",
+      "length": 53257
+    },
+    "ServerScriptService/Services/DataStoreAdapter": {
+      "crc32": "5275d126",
+      "length": 6526
+    },
+    "ServerScriptService/Goatherd": {
+      "crc32": "549e0fd1",
+      "length": 4203
+    },
+    "ServerScriptService/Services/Bootstrap": {
+      "crc32": "5e4978a0",
+      "length": 26965
+    },
+    "StarterPlayer/StarterPlayerScripts/BluecapCurrent": {
+      "crc32": "c7279271",
+      "length": 2261
+    },
+    "ServerScriptService/Services/R6SpawnService": {
+      "crc32": "c60a58ee",
+      "length": 12591
+    },
+    "ServerScriptService/Services/PassPerksService": {
+      "crc32": "c4e115d4",
+      "length": 14911
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9/L7CatalogueData03": {
+      "crc32": "57b89392",
+      "length": 55364
+    },
+    "StarterPlayer/StarterPlayerScripts/CC09Climate": {
+      "crc32": "efe60b6f",
+      "length": 5334
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9/L7CatalogueData02": {
+      "crc32": "b8e75c23",
+      "length": 55136
+    },
+    "ServerScriptService/Services/EntitlementService": {
+      "crc32": "0e386ee5",
+      "length": 5437
+    },
+    "ServerScriptService/Services/EconomyService": {
+      "crc32": "d3415c24",
+      "length": 6434
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4": {
+      "crc32": "9a74c68b",
+      "length": 1271290
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9/L7CatalogueData07": {
+      "crc32": "e00edbb2",
+      "length": 53861
+    },
+    "ServerScriptService/Services/UpgradeService": {
+      "crc32": "86cb1bef",
+      "length": 3044
+    },
+    "StarterPlayer/StarterPlayerScripts/CC08Lanternfold": {
+      "crc32": "66018a18",
+      "length": 5673
+    },
+    "ServerScriptService/Config/EquipAllowlist": {
+      "crc32": "9b827a73",
+      "length": 38394
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialMesh4": {
+      "crc32": "1fa72829",
+      "length": 99329
+    },
+    "ReplicatedStorage/Shared/RebirthArith": {
+      "crc32": "63890d55",
+      "length": 4712
+    },
+    "ServerScriptService/Config/PassConfig": {
+      "crc32": "6d6e3c88",
+      "length": 2084
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9/L7CatalogueData09": {
+      "crc32": "8736c57c",
+      "length": 14334
+    },
+    "ServerScriptService/Services/InventoryService": {
+      "crc32": "8c6f8f3d",
+      "length": 11024
+    },
+    "StarterPlayer/StarterPlayerScripts/CC08TempleClient": {
+      "crc32": "ac6594b7",
+      "length": 6809
+    },
+    "StarterPlayer/StarterPlayerScripts/CC10Brood": {
+      "crc32": "6c9fad42",
+      "length": 11862
+    },
+    "ServerScriptService/Config/RewardPools/Data08": {
+      "crc32": "9d478473",
+      "length": 8449
+    },
+    "StarterPlayer/StarterPlayerScripts/CC05WorldMotion": {
+      "crc32": "00febdad",
+      "length": 7935
+    },
+    "ServerScriptService/Config/RewardPools/Data07": {
+      "crc32": "babdce5f",
+      "length": 12744
+    },
+    "ServerScriptService/Config/RewardPools/Data04": {
+      "crc32": "04a83298",
+      "length": 12042
+    },
+    "StarterPlayer/StarterPlayerScripts/CC08Elders": {
+      "crc32": "b04fdd05",
+      "length": 23671
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9/L7CatalogueData08": {
+      "crc32": "b07d5776",
+      "length": 44684
+    },
+    "ServerScriptService/Config/RewardPools/Data02": {
+      "crc32": "e9ef9d32",
+      "length": 12240
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialMesh1": {
+      "crc32": "51bcb9e4",
+      "length": 87201
+    },
+    "ReplicatedStorage/Shared/UpgradeCatalog": {
+      "crc32": "19627d89",
+      "length": 3801
+    },
+    "ServerScriptService/Village10Server": {
+      "crc32": "630009fa",
+      "length": 2716
+    },
+    "ServerScriptService/Transit08": {
+      "crc32": "24909503",
+      "length": 6856
+    },
+    "StarterPlayer/StarterPlayerScripts/CCWorld04Mill": {
+      "crc32": "c16884a5",
+      "length": 2510
+    },
+    "ReplicatedStorage/Shared/CaseDisplayCatalog": {
+      "crc32": "355d4334",
+      "length": 978
+    },
+    "ServerScriptService/Services/EquipService": {
+      "crc32": "dde00df0",
+      "length": 25906
+    },
+    "StarterPlayer/StarterPlayerScripts/WildlightSoundscape": {
+      "crc32": "55b3ca5a",
+      "length": 7127
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialIcon3": {
+      "crc32": "48008ff2",
+      "length": 53257
+    },
+    "ReplicatedStorage/Shared/SettingsSchema": {
+      "crc32": "be5f2489",
+      "length": 5861
+    },
+    "StarterPlayer/StarterPlayerScripts/CC09Flyway": {
+      "crc32": "b4b78471",
+      "length": 10511
+    },
+    "StarterPlayer/StarterPlayerScripts/CC10Deepways": {
+      "crc32": "24d31f3c",
+      "length": 7657
+    },
+    "StarterPlayer/StarterPlayerScripts/CC07Dragons": {
+      "crc32": "5309578c",
+      "length": 7784
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9": {
+      "crc32": "640df37c",
+      "length": 67719
+    },
+    "ServerScriptService/Config/RewardPools/Data01": {
+      "crc32": "16ef1ffe",
+      "length": 12291
+    },
+    "ReplicatedStorage/Shared/Protocol": {
+      "crc32": "b8eea7fc",
+      "length": 5129
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialIcon2": {
+      "crc32": "a9fa04f2",
+      "length": 53257
+    },
+    "ServerScriptService/Services/RebirthService": {
+      "crc32": "58906bb2",
+      "length": 3377
+    },
+    "StarterPlayer/StarterPlayerScripts/WildwoodFauna": {
+      "crc32": "a49e522e",
+      "length": 6692
+    },
+    "StarterPlayer/StarterPlayerScripts/CCLiveCatalogueL9/L7CatalogueData05": {
+      "crc32": "1255739f",
+      "length": 55127
+    },
+    "ReplicatedStorage/Shared/Format": {
+      "crc32": "5f025f07",
+      "length": 1584
+    },
+    "StarterPlayer/StarterPlayerScripts/CC08SoundingCaves": {
+      "crc32": "aaed8cbe",
+      "length": 5709
+    },
+    "ServerScriptService/Config/Q3Credits": {
+      "crc32": "b1339fdc",
+      "length": 1960
+    },
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4/IndustrialMesh2": {
+      "crc32": "2da85963",
+      "length": 52720
+    },
+    "StarterPlayer/StarterPlayerScripts/WildlightWeather": {
+      "crc32": "bf600e29",
+      "length": 8846
+    },
+    "StarterPlayer/StarterPlayerScripts/CC09Settlements": {
+      "crc32": "6aad9db6",
+      "length": 2661
+    }
+  },
+  "place": 0,
+  "bad": []
+}

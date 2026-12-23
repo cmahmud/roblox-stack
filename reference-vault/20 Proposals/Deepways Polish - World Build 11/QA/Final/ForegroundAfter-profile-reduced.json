@@ -1,0 +1,126 @@
+{
+  "after": {
+    "menu": false,
+    "render": "Automatic",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "aim": "155, 55, 265",
+  "drift": 0,
+  "environmentEnd": {
+    "elderRest": true,
+    "event": "None",
+    "reduced": true,
+    "season": "Summer",
+    "time": 17.29972267150879
+  },
+  "environmentStart": {
+    "elderRest": true,
+    "event": "None",
+    "reduced": true,
+    "season": "Summer",
+    "time": 17.29972267150879
+  },
+  "eye": "-9, 261, 54",
+  "finish": {
+    "menu": false,
+    "render": "Level16",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "focusLoss": 0,
+  "fov": 68,
+  "label": "ForegroundAfterprofile-reduced",
+  "menuSeen": false,
+  "mode": "profile",
+  "ok": true,
+  "original": {
+    "menu": false,
+    "render": "Automatic",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "profile": {
+    "durationMs": 6002,
+    "frames": 361,
+    "khz": 1,
+    "top": {
+      "1": {
+        "inclusiveUs": 12167,
+        "line": 33,
+        "source": "CC09Settlements"
+      },
+      "10": {
+        "inclusiveUs": 2802,
+        "line": 51,
+        "source": "WildlightPartnerAudio"
+      },
+      "11": {
+        "inclusiveUs": 1808,
+        "line": 212,
+        "name": "AnimGuiObjects",
+        "source": "ChatScript.ChatMain.ChannelsTab"
+      },
+      "12": {
+        "inclusiveUs": 1808,
+        "line": 350,
+        "name": "Update",
+        "source": "ChatScript.ChatMain.ChannelsBar"
+      },
+      "2": {
+        "inclusiveUs": 6073,
+        "line": 466,
+        "name": "step",
+        "source": "CC10Earthsong"
+      },
+      "3": {
+        "inclusiveUs": 4433,
+        "line": 258,
+        "source": "CC08Seasons"
+      },
+      "4": {
+        "inclusiveUs": 4361,
+        "line": 141,
+        "source": "CC10 Living"
+      },
+      "5": {
+        "inclusiveUs": 3032,
+        "line": 377,
+        "source": "RbxCharacterSounds"
+      },
+      "6": {
+        "inclusiveUs": 3030,
+        "line": 44,
+        "source": "Village10Client"
+      },
+      "7": {
+        "inclusiveUs": 3021,
+        "line": 647,
+        "source": "CC08Elders"
+      },
+      "8": {
+        "inclusiveUs": 2914,
+        "line": 632,
+        "name": "Update",
+        "source": "ChatScript.ChatMain.ChatWindow"
+      },
+      "9": {
+        "inclusiveUs": 2914,
+        "line": 204,
+        "source": "ChatScript.ChatMain"
+      }
+    }
+  },
+  "qChanges": 0,
+  "reduced": true,
+  "requestedRender": 16,
+  "restored": true,
+  "scene": "ridge",
+  "stable": true,
+  "start": {
+    "menu": false,
+    "render": "Level16",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  }
+}

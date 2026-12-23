@@ -1,0 +1,26 @@
+{
+  "closed": {
+    "status": "closed",
+    "brow": 1,
+    "labels": {
+      "1": "CLOSED",
+      "2": "CLOSED"
+    }
+  },
+  "hud": {
+    "copies": 12,
+    "cash": 1000,
+    "tix": 7,
+    "status": "Sailing to Crossing Timbers",
+    "statusLeft": 223,
+    "seat": "Seat1",
+    "walletRight": 211
+  },
+  "landing": {
+    "tix": 7,
+    "place": "crossing",
+    "copies": 12,
+    "ground": "Wood",
+    "cash": 1000
+  }
+}

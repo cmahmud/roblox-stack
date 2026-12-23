@@ -1,0 +1,10 @@
+{
+  "release_sha256": "940676091095fc6bfe8aa0a9eb858fa97a4857b92bf9e5ee1abb678b391d48c1",
+  "detached_qa_sha256": "5a49dcc87dd76672d4ce2ac0aa4f30f38c57d6dd4a018f27a9f50319177c9d97",
+  "fixture_sha256": "59bc23869483ae6a76bf0dea7bb95d0f52d99c6b1d990d3d4d4aad1392a1f591",
+  "module_sha256": "39b9aa3d8d57a012139442798c7a31e516b00619e4cd34745b1538b7f7b5e166",
+  "quant_model_verbatim_in_release": true,
+  "detached_matches_release_except_fixture": true,
+  "baseline_source_unchanged_outside_ui_script": true,
+  "shop_byte_exact": true
+}

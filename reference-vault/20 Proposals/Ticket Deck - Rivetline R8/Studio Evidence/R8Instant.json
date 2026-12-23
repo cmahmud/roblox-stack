@@ -1,0 +1,18 @@
+{
+  "source_sha256": "0337c4dc5aca9c607fc71be87162e1df97b2532e5db28efa02a6a567b088b5ef",
+  "fixture_sha256": "2786e6f7e5cb326cb3ebdbc41c3ca20ddb428f47835f8ba6849dd68c3e76862c",
+  "headless": {
+    "elapsed_ms": 3625,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "rapid\t101\tlast\tCoral Headphones\t2\t160\t418,93,442,230\tsimulated time\t0\nrapid\t10\tlast\tSolar Crown\t1\t150\t418,93,442,230\tsimulated time\t0\nPASS\t78\tprofile-scale-wallet sets\t871\tsynchronous initial/rapid rewards\t793\tzero-clock inline repeats\t150\tmuted transitions\t0\tunmuted without immediate voice\t78\tquantity quotes and protected sales\t78\tnormal restores\t78\tfittings\t1190\ttotal receipts\n",
+        "ms": 3625,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/rivetline-r8/qa/R8Instant.luau"
+      }
+    ]
+  }
+}

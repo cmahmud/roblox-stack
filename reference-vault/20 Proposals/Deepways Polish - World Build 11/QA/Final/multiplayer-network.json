@@ -1,0 +1,402 @@
+{
+  "callOK": true,
+  "clean": true,
+  "completed": true,
+  "remaining": false,
+  "test": {
+    "elapsed": 351.81985929165967,
+    "message": "all client pairs exited",
+    "ok": true,
+    "phase": "Summit",
+    "playerCount": 2,
+    "tests": {
+      "Boat": {
+        "clients": {
+          "seat": {
+            "air": 100,
+            "arrival": 0.04385378584265709,
+            "floor": "WoodPlanks",
+            "good": 100,
+            "line": "Boat",
+            "maxXZ": 3.6500091552734375,
+            "minY": 3.329949378967285,
+            "ok": true,
+            "role": "seat",
+            "samples": 100,
+            "stage": "arrived",
+            "stagingMoves": 1
+          },
+          "stand": {
+            "air": 0,
+            "arrival": 0.02026495337486267,
+            "floor": "WoodPlanks",
+            "good": 100,
+            "line": "Boat",
+            "maxXZ": 2.0941317081451416,
+            "minY": 3.4599995613098145,
+            "ok": true,
+            "role": "stand",
+            "samples": 100,
+            "stage": "arrived",
+            "stagingMoves": 1
+          }
+        },
+        "elapsed": 36.49988604168175,
+        "exit": {
+          "seat": true,
+          "stand": true
+        },
+        "observed": 100,
+        "ok": true,
+        "origin": "B",
+        "phase": "validate exits",
+        "seen": 100,
+        "waiting": 13.731903416686691
+      },
+      "Cable": {
+        "clients": {
+          "seat": {
+            "air": 155,
+            "arrival": 0.03890187665820122,
+            "floor": "WoodPlanks",
+            "good": 155,
+            "line": "Cable",
+            "maxXZ": 3.6500163078308105,
+            "minY": 3.3299405574798584,
+            "ok": true,
+            "role": "seat",
+            "samples": 155,
+            "stage": "arrived",
+            "stagingMoves": 1
+          },
+          "stand": {
+            "air": 0,
+            "arrival": 0.02690144255757332,
+            "floor": "WoodPlanks",
+            "good": 155,
+            "line": "Cable",
+            "maxXZ": 2.1701488494873047,
+            "minY": 3.4445724487304688,
+            "ok": true,
+            "role": "stand",
+            "samples": 155,
+            "stage": "arrived",
+            "stagingMoves": 1
+          }
+        },
+        "elapsed": 31.598707208351698,
+        "exit": {
+          "seat": true,
+          "stand": true
+        },
+        "observed": 155,
+        "ok": true,
+        "origin": "B",
+        "phase": "validate exits",
+        "seen": 155,
+        "waiting": 3.333732458355371
+      },
+      "Caldera": {
+        "clients": {
+          "seat": {
+            "air": 250,
+            "arrival": 0.025294408202171326,
+            "floor": "WoodPlanks",
+            "good": 250,
+            "line": "Caldera",
+            "maxXZ": 3.650017023086548,
+            "minY": 3.3299407958984375,
+            "ok": true,
+            "role": "seat",
+            "samples": 250,
+            "stage": "arrived",
+            "stagingMoves": 1
+          },
+          "stand": {
+            "air": 0,
+            "arrival": 0.0058509586378932,
+            "floor": "WoodPlanks",
+            "good": 251,
+            "line": "Caldera",
+            "maxXZ": 2.235079765319824,
+            "minY": 3.4445648193359375,
+            "ok": true,
+            "role": "stand",
+            "samples": 251,
+            "stage": "arrived",
+            "stagingMoves": 1
+          }
+        },
+        "elapsed": 36.6490317916614,
+        "exit": {
+          "seat": true,
+          "stand": true
+        },
+        "observed": 250,
+        "ok": true,
+        "origin": "B",
+        "phase": "validate exits",
+        "seen": 250,
+        "waiting": 2.475001383572817e-05
+      },
+      "Castle": {
+        "clients": {
+          "seat": {
+            "air": 189,
+            "arrival": 0.012737421318888664,
+            "floor": "WoodPlanks",
+            "good": 189,
+            "line": "Castle",
+            "maxXZ": 3.6500015258789062,
+            "minY": 3.3299407958984375,
+            "ok": true,
+            "role": "seat",
+            "samples": 189,
+            "stage": "arrived",
+            "stagingMoves": 1
+          },
+          "stand": {
+            "air": 0,
+            "arrival": 0.005738112609833479,
+            "floor": "WoodPlanks",
+            "good": 190,
+            "line": "Castle",
+            "maxXZ": 2.31121826171875,
+            "minY": 3.4599609375,
+            "ok": true,
+            "role": "stand",
+            "samples": 190,
+            "stage": "arrived",
+            "stagingMoves": 1
+          }
+        },
+        "elapsed": 35.91364504164085,
+        "exit": {
+          "seat": true,
+          "stand": true
+        },
+        "observed": 190,
+        "ok": true,
+        "origin": "A",
+        "phase": "validate exits",
+        "seen": 190,
+        "waiting": 3.8652795833186246
+      },
+      "Lift": {
+        "clients": {
+          "seat": {
+            "air": 65,
+            "arrival": 0.32973572611808777,
+            "floor": "WoodPlanks",
+            "good": 65,
+            "line": "Lift",
+            "maxXZ": 3.649993896484375,
+            "minY": 3.3299484252929688,
+            "ok": true,
+            "role": "seat",
+            "samples": 65,
+            "stage": "arrived",
+            "stagingMoves": 1
+          },
+          "stand": {
+            "air": 0,
+            "arrival": 0.04205319285392761,
+            "floor": "WoodPlanks",
+            "good": 65,
+            "line": "Lift",
+            "maxXZ": 2.268613815307617,
+            "minY": 3.444568634033203,
+            "ok": true,
+            "role": "stand",
+            "samples": 65,
+            "stage": "arrived",
+            "stagingMoves": 1
+          }
+        },
+        "elapsed": 30.566380708361976,
+        "exit": {
+          "seat": true,
+          "stand": true
+        },
+        "observed": 65,
+        "ok": true,
+        "origin": "B",
+        "phase": "validate exits",
+        "seen": 65,
+        "waiting": 11.317073041689582
+      },
+      "Pass": {
+        "clients": {
+          "seat": {
+            "air": 170,
+            "arrival": 0.032725099474191666,
+            "floor": "WoodPlanks",
+            "good": 170,
+            "line": "Pass",
+            "maxXZ": 3.6499521732330322,
+            "minY": 3.3299407958984375,
+            "ok": true,
+            "role": "seat",
+            "samples": 170,
+            "stage": "arrived",
+            "stagingMoves": 1
+          },
+          "stand": {
+            "air": 0,
+            "arrival": 0.02581397257745266,
+            "floor": "WoodPlanks",
+            "good": 170,
+            "line": "Pass",
+            "maxXZ": 2.1815338134765625,
+            "minY": 3.4445648193359375,
+            "ok": true,
+            "role": "stand",
+            "samples": 170,
+            "stage": "arrived",
+            "stagingMoves": 1
+          }
+        },
+        "elapsed": 32.766059749992564,
+        "exit": {
+          "seat": true,
+          "stand": true
+        },
+        "observed": 170,
+        "ok": true,
+        "origin": "A",
+        "phase": "validate exits",
+        "seen": 170,
+        "waiting": 2.7998262083274312
+      },
+      "Scenic": {
+        "clients": {
+          "seat": {
+            "air": 176,
+            "arrival": 0.0034210856538265944,
+            "floor": "WoodPlanks",
+            "good": 176,
+            "line": "Scenic",
+            "maxXZ": 3.6500089168548584,
+            "minY": 3.3299496173858643,
+            "ok": true,
+            "role": "seat",
+            "samples": 176,
+            "stage": "arrived",
+            "stagingMoves": 1
+          },
+          "stand": {
+            "air": 0,
+            "arrival": 0.003993061371147633,
+            "floor": "WoodPlanks",
+            "good": 175,
+            "line": "Scenic",
+            "maxXZ": 2.1699306964874268,
+            "minY": 3.4600002765655518,
+            "ok": true,
+            "role": "stand",
+            "samples": 175,
+            "stage": "arrived",
+            "stagingMoves": 1
+          }
+        },
+        "elapsed": 31.44842037500348,
+        "exit": {
+          "seat": true,
+          "stand": true
+        },
+        "observed": 175,
+        "ok": true,
+        "origin": "B",
+        "phase": "validate exits",
+        "seen": 175,
+        "waiting": 1.9000028260052204e-05
+      },
+      "Summit": {
+        "clients": {
+          "seat": {
+            "air": 285,
+            "arrival": 0.011028295382857323,
+            "floor": "WoodPlanks",
+            "good": 285,
+            "line": "Summit",
+            "maxXZ": 3.6500256061553955,
+            "minY": 3.3299410343170166,
+            "ok": true,
+            "role": "seat",
+            "samples": 285,
+            "stage": "arrived",
+            "stagingMoves": 1
+          },
+          "stand": {
+            "air": 0,
+            "arrival": 0.018690526485443115,
+            "floor": "WoodPlanks",
+            "good": 284,
+            "line": "Summit",
+            "maxXZ": 2.1928234100341797,
+            "minY": 3.4445340633392334,
+            "ok": true,
+            "role": "stand",
+            "samples": 284,
+            "stage": "arrived",
+            "stagingMoves": 1
+          }
+        },
+        "elapsed": 67.9318543333211,
+        "exit": {
+          "seat": true,
+          "stand": true
+        },
+        "observed": 285,
+        "ok": true,
+        "origin": "A",
+        "phase": "validate exits",
+        "seen": 285,
+        "waiting": 24.783460874983575
+      },
+      "Undercroft": {
+        "clients": {
+          "seat": {
+            "air": 284,
+            "arrival": 0.014381480403244495,
+            "floor": "WoodPlanks",
+            "good": 284,
+            "line": "Undercroft",
+            "maxXZ": 3.649993896484375,
+            "minY": 3.3299503326416016,
+            "ok": true,
+            "role": "seat",
+            "samples": 284,
+            "stage": "arrived",
+            "stagingMoves": 1
+          },
+          "stand": {
+            "air": 0,
+            "arrival": 0.006446704268455505,
+            "floor": "WoodPlanks",
+            "good": 285,
+            "line": "Undercroft",
+            "maxXZ": 2.188232421875,
+            "minY": 3.444565773010254,
+            "ok": true,
+            "role": "stand",
+            "samples": 285,
+            "stage": "arrived",
+            "stagingMoves": 1
+          }
+        },
+        "elapsed": 39.649296750023495,
+        "exit": {
+          "seat": true,
+          "stand": true
+        },
+        "observed": 285,
+        "ok": true,
+        "origin": "A",
+        "phase": "validate exits",
+        "seen": 285,
+        "waiting": 3.5166682209819555e-05
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+desktop PCM stereo 48000 Hz peak 0.29422 RMS 0.01833 nonzero% 57.53
+phones PCM stereo 48000 Hz peak 0.28317 RMS 0.01593 nonzero% 48.97

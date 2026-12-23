@@ -1,0 +1,49 @@
+	local function forget(uid)
+		if outbox[uid] then outbox[uid]=nil;queuedCount-=1 end
+	end
+	local function enqueue(uid,key,seq,keyInfo,profile,released)
+		if not cloud or not Ranks.validUser(uid) or type(key)~="string" or not whole(seq) or not keyInfo then return false end
+		local version, stamp=keyInfo.Version,keyInfo.UpdatedTime
+		if type(version)~="string" or version=="" or type(stamp)~="number" then return false end
+		if not profile or type(profile.lockToken)~="string" or not whole(profile.lockGen) then return false end
+		local old=outbox[uid]
+		if old and (old.job.version==version or seq<old.job.seq or stamp<old.job.stamp) then return false end
+		if not old then
+			if queuedCount>=MAX_OUTBOX then
+				-- Replace an oldest ordinary entry, not a detached successful final save, on extreme churn.
+				local oldest
+				for k,e in pairs(outbox) do
+					if (not e.job.released or released) and (not oldest or e.job.stamp<outbox[oldest].job.stamp) then oldest=k end
+				end
+				if not oldest then return false end
+				forget(oldest)
+				warn("[Case Clicker] leaderboard queue capacity exceeded; some scores will reconcile on the next durable save")
+			end
+			queuedCount+=1
+		end
+		local job={key=key,seq=seq,version=version,stamp=stamp,token=profile.lockToken,gen=profile.lockGen,released=released==true}
+		-- The older flight may already have written before its callback cancels; never reuse its earlier cache.
+		local prev=not old and sentFor[uid] or nil
+		if released then sentFor[uid]=nil end
+		local initial={}
+		if prev and prev.token==job.token and prev.gen==job.gen then initial=table.clone(prev.values) end
+		outbox[uid]={job=job,sent=initial,retryAt=0,tries=0}
+		return true
+	end
+	if cloud then
+		task.spawn(function()
+			while remoteFolder.Parent do
+				local ok,err=pcall(serviceWrites)
+				if not ok then warn("[Case Clicker] leaderboard queue paused:",err) end
+				task.wait(1)
+			end
+		end)
+	end
+	return {committed=enqueue, awaitShutdown=function(seconds)
+		if not cloud then return end
+		local deadline=clock()+math.min(4,math.max(0,seconds))
+		while queuedCount>0 and clock()<deadline do task.wait(.15) end
+	end}
+end
+return Ranks
+

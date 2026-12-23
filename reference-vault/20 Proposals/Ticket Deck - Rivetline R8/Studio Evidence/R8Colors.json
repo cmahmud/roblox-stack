@@ -1,0 +1,18 @@
+{
+  "source_sha256": "0337c4dc5aca9c607fc71be87162e1df97b2532e5db28efa02a6a567b088b5ef",
+  "fixture_sha256": "aa3c0fdd1e07876a75113782be1581df68cee596bfd190b8a378f9374fccb9a7",
+  "headless": {
+    "elapsed_ms": 134,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "PASS\t7\tdistinct inks\t0753bb,006638,bc1236,875300,1a1425,7613bb,b22f06\tnormal + 58 instant changes\n",
+        "ms": 134,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/rivetline-r8/qa/R8Colors.luau"
+      }
+    ]
+  }
+}

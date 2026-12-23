@@ -1,0 +1,51 @@
+{
+  "universe": 0,
+  "metrics": {
+    "CaseMeshError": "",
+    "CaseSampleThumbnailsLoaded": 8,
+    "CaseOpeningDurationSeconds": 8,
+    "CaseAckToOpeningMs": 4,
+    "CaseClickToOpeningMs": 70,
+    "MockOutcome": "Shiny Gold Egg of Switcheroo",
+    "CaseView": "Industrial Register",
+    "CaseArtVeilEnd": "not-needed",
+    "CaseTier": "Common",
+    "CaseMeshStage": "Embedded local geometry",
+    "CaseOdds": false,
+    "CaseAckToRewardMs": 7987,
+    "CaseReelEndToRewardMs": 518,
+    "CaseWinnerThumbnailLoaded": true,
+    "CaseArtPendingAtReveal": false,
+    "CasePaper": "Local facets",
+    "CaseIconSource": "Authored at 64×52",
+    "CaseArtLoadedAfterRevealMs": 0,
+    "CaseClickToReelMs": 71,
+    "CaseArtRevealMode": "normal",
+    "CaseEndToRewardMs": 0,
+    "CaseSampleAudioLoaded": true,
+    "CaseReceipt": 1,
+    "CaseState": "Reward",
+    "CaseClickToRewardMs": 8052,
+    "CaseArtVeilMs": 0,
+    "CaseArtVeilAtReveal": false,
+    "CaseArtReceiptId": 1,
+    "CaseLayout": "Side by side",
+    "CaseAckToReelMs": 6,
+    "CaseCompletion": "natural",
+    "CasePhase": "done",
+    "MockOpeningCost": 2500,
+    "CaseArtRevealState": "ready",
+    "MockCatalogueId": "reference:24826693",
+    "CaseModelSource": "Authoring mesh"
+  },
+  "place": 0,
+  "studio": "0.751.0.7511598",
+  "art": {
+    "1": {
+      "path": "Players.p1lr.PlayerGui.TicketDeckV4.SafeCanvas.CaseStudio.CasePanel.TicketRibbon.Reel.Ribbon.Preview102.Art.CopyArtwork.NativeCopyThumbnail",
+      "asset": "rbxthumb://type=Asset&id=24826693&w=150&h=150",
+      "ready": true
+    }
+  },
+  "errors": []
+}

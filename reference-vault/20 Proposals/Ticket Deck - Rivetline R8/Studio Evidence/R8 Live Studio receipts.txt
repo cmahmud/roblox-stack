@@ -1,0 +1,97 @@
+R8CAP_READY 1797421367544 D 0 Closed  nil false nil nil nil nil nil 10000 36 false 448, -46 197, 33   false false
+R8CAP_STATE 1797421367545 D 0 Closed  nil false nil nil nil nil nil 10000 36 false 448, -46 197, 33   false false
+R8CAP_BEGIN 1797421371994 D 0 Closed  nil false nil nil nil nil nil 10000 36 false 448, -46 197, 33   false false
+R8CAP_STATE 1797421372493 D 0 Select  nil false nil nil nil nil nil 10000 36 true 448, -46 197, 33   false false
+R8CAP_STATE 1797421378034 D 1 Opening latch  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false false
+R8CAP_STATE 1797421378296 D 1 Opening hinge  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421378663 D 1 Opening reel  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421380363 D 1 Opening settle  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421380663 D 1 Reward done natural false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421384149 D 2 Opening latch  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false false
+R8CAP_STATE 1797421384412 D 2 Opening hinge  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421384779 D 2 Opening reel  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421386147 D 2 Reward done skip false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421405262 D 2 Kept  skip false Harbor Cap 1 35 Kept #2 0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421405996 D 2 Select  skip false Harbor Cap 1 35 Kept #2 0 10000 36 true 448, -46 197, 33   false false
+R8CAP_STATE 1797421407683 D 3 Opening latch  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false false
+R8CAP_STATE 1797421407944 D 3 Opening hinge  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421408311 D 3 Opening reel  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421410028 D 3 Opening settle  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421410310 D 3 Reward done natural false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421416879 D 4 Opening latch  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false false
+R8CAP_STATE 1797421417144 D 4 Opening hinge  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421417510 D 4 Opening reel  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421419227 D 4 Opening settle  false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421419510 D 4 Reward done natural false Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421453145 D 4 Kept  natural false Harbor Cap 1 35 Kept #4 0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421453877 D 4 Select  natural false Harbor Cap 1 35 Kept #4 0 10000 36 true 448, -46 197, 33   false false
+R8CAP_BEGIN 1797421453958 D 4 Select  natural false Harbor Cap 1 35 Kept #4 0 10000 36 true 448, -46 197, 33   false false
+R8CAP_STATE 1797421455817 D 5 Opening latch  false Brasswing Mantle 1 750  0 10000 36 true 448, -46 197, 33 Brasswing Mantle (×1) 750 mock CASE-BUX false false
+R8CAP_STATE 1797421456144 D 5 Opening hinge  false Brasswing Mantle 1 750  0 10000 36 true 448, -46 197, 33 Brasswing Mantle (×1) 750 mock CASE-BUX false true
+R8CAP_STATE 1797421456544 D 5 Opening reel  false Brasswing Mantle 1 750  0 10000 36 true 448, -46 197, 33 Brasswing Mantle (×1) 750 mock CASE-BUX false true
+R8CAP_STATE 1797421458410 D 5 Opening settle  false Brasswing Mantle 1 750  0 10000 36 true 448, -46 197, 33 Brasswing Mantle (×1) 750 mock CASE-BUX false true
+R8CAP_STATE 1797421458810 D 5 Reward done natural false Brasswing Mantle 1 750  0 10000 36 true 448, -46 197, 33 Brasswing Mantle (×1) 750 mock CASE-BUX false true
+R8CAP_STATE 1797421459744 D 5 Kept  natural false Brasswing Mantle 1 750 Kept #5 0 10000 36 true 448, -46 197, 33 Brasswing Mantle (×1) 750 mock CASE-BUX false true
+R8CAP_STATE 1797421460476 D 5 Select  natural false Brasswing Mantle 1 750 Kept #5 0 10000 36 true 448, -46 197, 33   false false
+R8CAP_STATE 1797421460743 D 5 Select  natural true Brasswing Mantle 1 750 Kept #5 0 10000 36 true 448, -46 197, 33   false false
+R8CAP_STATE 1797421461345 D 6 Reward  instant true Brasswing Mantle 1 750  0 10000 36 true 448, -46 197, 33 Brasswing Mantle (×1) 750 mock CASE-BUX false false
+R8CAP_STATE 1797421462345 D 7 Reward  instant true Signal Lantern 2 2500  0 10000 36 true 448, -46 197, 33 Signal Lantern (×2) 2,500 mock CASE-BUX true true
+R8CAP_STATE 1797421463210 D 8 Reward  instant true Harbor Cap 3 105  0 10000 36 true 448, -46 197, 33 Harbor Cap (×3) 105 mock CASE-BUX true true
+R8CAP_STATE 1797421464012 D 9 Reward  instant true Bayside Shades 1 55  0 10000 36 true 448, -46 197, 33 Bayside Shades (×1) 55 mock CASE-BUX true true
+R8CAP_STATE 1797421464211 D 10 Reward  instant true Coral Headphones 2 160  0 10000 36 true 448, -46 197, 33 Coral Headphones (×2) 160 mock CASE-BUX true true
+R8CAP_STATE 1797421464411 D 11 Reward  instant true Solar Crown 3 450  0 10000 36 true 448, -46 197, 33 Solar Crown (×3) 450 mock CASE-BUX true true
+R8CAP_STATE 1797421464676 D 12 Reward  instant true Frostband Visor 1 375  0 10000 36 true 448, -46 197, 33 Frostband Visor (×1) 375 mock CASE-BUX true true
+R8CAP_STATE 1797421464877 D 13 Reward  instant true Brasswing Mantle 2 1500  0 10000 36 true 448, -46 197, 33 Brasswing Mantle (×2) 1,500 mock CASE-BUX true true
+R8CAP_STATE 1797421465078 D 14 Reward  instant true Signal Lantern 3 3750  0 10000 36 true 448, -46 197, 33 Signal Lantern (×3) 3,750 mock CASE-BUX true true
+R8CAP_STATE 1797421465276 D 15 Reward  instant true Harbor Cap 1 35  0 10000 36 true 448, -46 197, 33 Harbor Cap (×1) 35 mock CASE-BUX true true
+R8CAP_STATE 1797421465477 D 16 Reward  instant true Bayside Shades 2 110  0 10000 36 true 448, -46 197, 33 Bayside Shades (×2) 110 mock CASE-BUX true true
+R8CAP_STATE 1797421465677 D 17 Reward  instant true Coral Headphones 3 240  0 10000 36 true 448, -46 197, 33 Coral Headphones (×3) 240 mock CASE-BUX true true
+R8CAP_STATE 1797421465878 D 18 Reward  instant true Solar Crown 1 150  0 10000 36 true 448, -46 197, 33 Solar Crown (×1) 150 mock CASE-BUX true true
+R8CAP_STATE 1797421467610 D 18 Sold  instant true Solar Crown 1 150 Quicksold #18 150 10000 36 true 448, -46 197, 33 Solar Crown (×1)  false true
+R8CAP_STATE 1797421468877 D 18 Select  instant true Solar Crown 1 150 Quicksold #18 150 10000 36 true 448, -46 197, 33   false false
+R8CAP_DONE 1797421469091 D 18 Select  instant true Solar Crown 1 150 Quicksold #18 150 10000 36 true 448, -46 197, 33   false false
+R8CAP_READY 1797421472358 P 18 Select  instant true Solar Crown 1 150 Quicksold #18 150 10000 36 true 117, 1 154, 26   false false
+R8CAP_STATE 1797421472375 P 18 Select  instant true Solar Crown 1 150 Quicksold #18 150 10000 36 true 117, 1 154, 26   false false
+R8CAP_BEGIN 1797421479641 P 18 Select  instant true Solar Crown 1 150 Quicksold #18 150 10000 36 true 117, 1 154, 26   false false
+R8CAP_STATE 1797421480309 P 18 Select  instant false Solar Crown 1 150 Quicksold #18 150 10000 36 true 117, 1 154, 26   false false
+R8CAP_STATE 1797421482581 P 19 Opening latch  false Harbor Cap 1 35  0 10000 36 true 117, 1 154, 26 Harbor Cap (×1) 35 mock CASE-BUX false false
+R8CAP_STATE 1797421482843 P 19 Opening hinge  false Harbor Cap 1 35  0 10000 36 true 117, 1 154, 26 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421483177 P 19 Opening reel  false Harbor Cap 1 35  0 10000 36 true 117, 1 154, 26 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421484908 P 19 Opening settle  false Harbor Cap 1 35  0 10000 36 true 117, 1 154, 26 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421485178 P 19 Reward done natural false Harbor Cap 1 35  0 10000 36 true 117, 1 154, 26 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421491446 P 19 Kept  natural false Harbor Cap 1 35 Kept #19 0 10000 36 true 117, 1 154, 26 Harbor Cap (×1) 35 mock CASE-BUX false true
+R8CAP_STATE 1797421492177 P 19 Select  natural false Harbor Cap 1 35 Kept #19 0 10000 36 true 117, 1 154, 26   false false
+R8CAP_STATE 1797421492909 P 19 Select  natural true Harbor Cap 1 35 Kept #19 0 10000 36 true 117, 1 154, 26   false false
+R8CAP_STATE 1797421494912 P 20 Reward  instant true Signal Lantern 1 1250  0 10000 36 true 117, 1 154, 26 Signal Lantern (×1) 1,250 mock CASE-BUX false false
+R8CAP_STATE 1797421496109 P 21 Reward  instant true Harbor Cap 2 70  0 10000 36 true 117, 1 154, 26 Harbor Cap (×2) 70 mock CASE-BUX true true
+R8CAP_STATE 1797421496976 P 22 Reward  instant true Bayside Shades 3 165  0 10000 36 true 117, 1 154, 26 Bayside Shades (×3) 165 mock CASE-BUX true true
+R8CAP_STATE 1797421497843 P 23 Reward  instant true Coral Headphones 1 80  0 10000 36 true 117, 1 154, 26 Coral Headphones (×1) 80 mock CASE-BUX true true
+R8CAP_STATE 1797421498443 P 24 Reward  instant true Solar Crown 2 300  0 10000 36 true 117, 1 154, 26 Solar Crown (×2) 300 mock CASE-BUX true true
+R8CAP_STATE 1797421498977 P 25 Reward  instant true Frostband Visor 3 1125  0 10000 36 true 117, 1 154, 26 Frostband Visor (×3) 1,125 mock CASE-BUX true true
+R8CAP_STATE 1797421499642 P 25 Equipped  instant true Frostband Visor 3 1125 Equipped #25 0 10000 36 true 117, 1 154, 26 Frostband Visor (×3) 1,125 mock CASE-BUX false true
+R8CAP_STATE 1797421500774 P 25 Select  instant true Frostband Visor 3 1125 Equipped #25 0 10000 36 true 117, 1 154, 26   false false
+R8CAP_DONE 1797421502073 P 25 Select  instant true Frostband Visor 3 1125 Equipped #25 0 10000 36 true 117, 1 154, 26   false false
+R8CAP_READY 1797421504989 L 25 Select  instant true Frostband Visor 3 1125 Equipped #25 0 10000 36 true 297, -42 154, 26   false false
+R8CAP_STATE 1797421504996 L 25 Select  instant true Frostband Visor 3 1125 Equipped #25 0 10000 36 true 297, -42 154, 26   false false
+R8CAP_BEGIN 1797421514472 L 25 Select  instant true Frostband Visor 3 1125 Equipped #25 0 10000 36 true 297, -42 154, 26   false false
+R8CAP_STATE 1797421515147 L 25 Select  instant false Frostband Visor 3 1125 Equipped #25 0 10000 36 true 297, -42 154, 26   false false
+R8CAP_STATE 1797421516215 L 26 Opening latch  false Signal Lantern 1 1250  0 10000 36 true 297, -42 154, 26 Signal Lantern (×1) 1,250 mock CASE-BUX false false
+R8CAP_STATE 1797421516609 L 26 Opening hinge  false Signal Lantern 1 1250  0 10000 36 true 297, -42 154, 26 Signal Lantern (×1) 1,250 mock CASE-BUX false true
+R8CAP_STATE 1797421517142 L 26 Opening reel  false Signal Lantern 1 1250  0 10000 36 true 297, -42 154, 26 Signal Lantern (×1) 1,250 mock CASE-BUX false true
+R8CAP_STATE 1797421519009 L 26 Opening settle  false Signal Lantern 1 1250  0 10000 36 true 297, -42 154, 26 Signal Lantern (×1) 1,250 mock CASE-BUX false true
+R8CAP_STATE 1797421519409 L 26 Reward done natural false Signal Lantern 1 1250  0 10000 36 true 297, -42 154, 26 Signal Lantern (×1) 1,250 mock CASE-BUX false true
+R8CAP_STATE 1797421525945 L 26 Kept  natural false Signal Lantern 1 1250 Kept #26 0 10000 36 true 297, -42 154, 26 Signal Lantern (×1) 1,250 mock CASE-BUX false true
+R8CAP_STATE 1797421526675 L 26 Select  natural false Signal Lantern 1 1250 Kept #26 0 10000 36 true 297, -42 154, 26   false false
+R8CAP_STATE 1797421527478 L 26 Select  natural true Signal Lantern 1 1250 Kept #26 0 10000 36 true 297, -42 154, 26   false false
+R8CAP_STATE 1797421529743 L 27 Reward  instant true Brasswing Mantle 1 750  0 10000 36 true 297, -42 154, 26 Brasswing Mantle (×1) 750 mock CASE-BUX false false
+R8CAP_STATE 1797421531018 L 28 Reward  instant true Signal Lantern 2 2500  0 10000 36 true 297, -42 154, 26 Signal Lantern (×2) 2,500 mock CASE-BUX true true
+R8CAP_STATE 1797421532008 L 29 Reward  instant true Harbor Cap 3 105  0 10000 36 true 297, -42 154, 26 Harbor Cap (×3) 105 mock CASE-BUX true true
+R8CAP_STATE 1797421532607 L 30 Reward  instant true Bayside Shades 1 55  0 10000 36 true 297, -42 154, 26 Bayside Shades (×1) 55 mock CASE-BUX true true
+R8CAP_STATE 1797421533208 L 31 Reward  instant true Coral Headphones 2 160  0 10000 36 true 297, -42 154, 26 Coral Headphones (×2) 160 mock CASE-BUX true true
+R8CAP_STATE 1797421535076 L 31 Sold  instant true Coral Headphones 2 160 Quicksold #31 160 10000 36 true 297, -42 154, 26 Coral Headphones (×2)  false true
+R8CAP_STATE 1797421536342 L 31 Select  instant true Coral Headphones 2 160 Quicksold #31 160 10000 36 true 297, -42 154, 26   false false
+R8CAP_DONE 1797421538955 L 31 Select  instant true Coral Headphones 2 160 Quicksold #31 160 10000 36 true 297, -42 154, 26   false false
+R8FORMAT LIVE Balance 101, 1 187, 26
+R8FORMAT Balance 1.05M true 63, 26
+R8FORMAT Tickets 1.79e308 true 68, 23
+R8FORMAT Minted +10 true 72, 21

@@ -1,0 +1,87 @@
+PASS <check> (seed 1, 2724 ms)
+Compiled 90 scripts
+1/1 passed in 2725 ms
+PASS ./rc1_instantcue_test.luau (seed 1, 22 ms)
+PASS rc1_instantcue_test: rarities 1..7, large indices, 1949-item sweep, fallbacks, and 2/2 failing controls verified.
+PASS ./rc2a_bootstrap_test.luau (seed 1, 74 ms)
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=save_ok bytes=2283 releaseLock=true saveSeq=2
+PASS rc2a_bootstrap_test: Bootstrap remote bindings, flag on/off, coalescing, spam throttle, SetSetting delta & cleanup passed
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=601 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=601 retryIn=2
+[R6Spawn] event=create_failed attempt=3 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=601 retryIn=4
+[R6Spawn] event=create_failed attempt=4 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=601 retryIn=8
+PASS ./rc2a_pure_modules_test.luau (seed 1, 41 ms)
+PASS rc2a_pure_modules_test: all Shared/Config & parity checks passed (loaded from canonical place)
+PASS ./rc2a_server_core_test.luau (seed 1, 46 ms)
+PASS rc2a_server_core_test: all NetRouter/Service & v1.6.1 fix checks passed (loaded from canonical place)
+PASS ./rc2b_presenter_protocol_test.luau (seed 1, 46 ms)
+PASS rc2b_presenter_protocol_test: OpenCase reelStrip, OpenAgain shortfall, Rebirth stale quote, Sell/Lock, CaseDisplayCatalog, P1/P2 fixes & monotonic stateRev passed
+PASS ./rc2b_state_stream_test.luau (seed 1, 210 ms)
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+PASS rc2b_state_stream_test: v1.7.5 events-only intents, RebirthCommit ack-first, watermark, exact 30s Retry deadline & failing controls passed
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=701 retryIn=1
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=702 retryIn=1
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=2
+[R6Spawn] event=create_failed attempt=3 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=4
+[R6Spawn] event=create_failed attempt=4 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=8
+[R6Spawn] event=create_failed attempt=5 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=15
+[R6Spawn] event=create_failed attempt=6 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=30
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=704 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=704 retryIn=2
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=705 retryIn=1
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=706 retryIn=1
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=707 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=707 retryIn=2
+[R6Spawn] event=create_failed attempt=3 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=707 retryIn=4
+[R6Spawn] event=create_failed attempt=4 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=707 retryIn=8
+PASS ./rc3_persistence_test.luau (seed 1, 60 ms)
+PASS rc3_persistence_test: defaults, round-trip w/ exact fraction, fail-closed + failing control, live lock conflict, expired takeover, concurrent write guard, BindToClose flush, v0->v1 migration + backup, future version reject, replay dedupe after rejoin, size guard, stack cap, budget throttle, Studio notice, PII/redaction gate, v1.9.1 positive-ownership stale save, strict validation+quarantine, atomic migration race, dirty-rev save race, hosted fail-closed, departed-player orphan release, faithful UpdateAsync contention, v1.9.2 rapid rejoin/generation isolation, strict safe-integer/decimal rejection & expanded error redaction passed
+PASS v22_state_tests: committed action counts, safe saturation, Studio-only negative adapter routing, shutdown and recovery
+PASS ./rc5_entitlements_test.luau (seed 1, 50 ms)
+PASS rc5_entitlements_test: universe fail-closed, lookup backoff, retired QA negative checks, purchase re-check, skip gating, VIP+tag, filter fail-closed, 60s cooldown, radio validation/rate-limit, additive persistence, and 2/2 failing controls verified.
+[PlayerData] event=persistence_unavailable reason=NO_ADAPTER_HOSTED
+PASS ./rc6_server_equip_test.luau (seed 1, 38 ms)
+PASS rc6_server_equip_test: v2.0.2 sync single-flight, stateless baseline AppearanceReconciler (equip->unequip->re-equip during yield, baseline A preservation, lagging read-back retry, sell/respawn during yield, detach retry backoff, persistent asset failure + notice, cleanup) & 6 old-bug failing controls verified
+PASS ./v193_boot_test.luau (seed 1, 33 ms)
+PASS v193_boot_test: positive boot bound all remotes; v1.9.2 control caught RunService:WaitForChild('Shared')
+PASS ./v213_r6_spawn_test.luau (seed 1, 34 ms)
+[PASS] spawn uses R6 and fires CharacterAdded consumers once
+[PASS] respawn after death waits RespawnTime and replaces with R6
+[PASS] creation failure retries with backoff and recovers
+[PASS] player removing cancels pending retry
+[PASS] pre-existing R6 character adopted then respawns after death
+[PASS] team and neutral SpawnLocation selection
+[PASS] no spawn after shutdown begins
+[PASS] failing control: R15 character is rejected by EquipService
+ALL 8 v2.1.3 R6 spawn tests PASSED
+PASS ./v215_mp_style_test.luau (seed 1, 31 ms)
+[PASS] normalizeValue handles edge inputs
+[PASS] server totals matches prior client InventoryModel:totals formula (unlocked + locked)
+[PASS] attribute updates on load, open, sell, and rebirthReset
+[PASS] throttles/coalesces rapid mutations to <= 2/s and skips unchanged values
+[PASS] clearPlayer cancels pending coalesced write
+[PASS] failing control: client-spoofed attribute is overwritten; old formula yields 0 for others
+[PASS] R6SpawnService assigns non-black default BodyColors matching ClassicStyle tier-0
+[PASS] leave-during-yield creates no publisher state (Bootstrap + InventoryService guards)
+[PASS] late Head binds and paints; replaced Head rebinds and disconnects on removal
+PASS v215_mp_style_test: 9/9
+12/12 passed in 354 ms

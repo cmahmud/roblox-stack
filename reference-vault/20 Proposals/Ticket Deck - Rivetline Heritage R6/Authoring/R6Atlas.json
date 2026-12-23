@@ -1,0 +1,1 @@
+{"elapsed_ms":129,"failed":0,"passed":1,"results":[{"log":"Atlas coverage\t2351,1509,1873,1992,1677,780,1680\nPASS\t168\tstamps\t1\tshared atlas\t7\thero reveals\n","ms":128,"passed":true,"seed":1,"test":"/private/tmp/ticketcases-heritage-r6/qa/R6Atlas.luau"}]}

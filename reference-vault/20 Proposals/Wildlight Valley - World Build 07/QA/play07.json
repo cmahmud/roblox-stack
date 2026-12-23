@@ -1,0 +1,2122 @@
+{
+  "Natural time progression": {
+    "clock": 6.45514702796936,
+    "last": {
+      "shelter": false,
+      "diffuse": 0.3400000035762787,
+      "stripes": 0,
+      "hour": 17.627777099609375,
+      "exposure": 0.4295457601547241,
+      "water": 0.3400000035762787,
+      "ambient": "0.611023, 0.536869, 0.638978",
+      "cover": 0.3400000035762787,
+      "rain": 0
+    },
+    "first": {
+      "shelter": false,
+      "diffuse": 0.3400000035762787,
+      "stripes": 0,
+      "hour": 17.61055564880371,
+      "exposure": 0.4296570420265198,
+      "water": 0.3400000035762787,
+      "ambient": "0.611204, 0.536964, 0.639036",
+      "cover": 0.3400000035762787,
+      "rain": 0
+    }
+  },
+  "Rime dragon flight": {
+    "clock": 7.989129066467285,
+    "last": {
+      "Rime": {
+        "state": "TakingOff",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 93.44599151611328,
+          "x": 34.256134033203125,
+          "z": -76.19684600830078
+        }
+      },
+      "Tempest": {
+        "state": "Landing",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 43.56296157836914,
+          "x": 73.54724884033203,
+          "z": 264.80413818359375
+        }
+      },
+      "Ember": {
+        "state": "Gliding",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 63.83245849609375,
+          "x": -107.25106048583984,
+          "z": 25.103580474853516
+        }
+      }
+    },
+    "first": {
+      "Rime": {
+        "state": "TakingOff",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 78.17695617675781,
+          "x": 30.032739639282227,
+          "z": -76.73584747314453
+        }
+      },
+      "Tempest": {
+        "state": "Landing",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 59.73017501831055,
+          "x": 77.37432098388672,
+          "z": 264.39263916015625
+        }
+      },
+      "Ember": {
+        "state": "Gliding",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 62.56185531616211,
+          "x": -94.19849395751953,
+          "z": 33.460575103759766
+        }
+      }
+    }
+  },
+  "Tempest dragon flight": {
+    "clock": 10.188328981399536,
+    "last": {
+      "Rime": {
+        "state": "Flying",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 102.74099731445312,
+          "x": 48.419525146484375,
+          "z": -72.81657409667969
+        }
+      },
+      "Tempest": {
+        "state": "Perched",
+        "exhaling": false,
+        "landings": 1,
+        "sighs": 1,
+        "p": {
+          "y": 29.420000076293945,
+          "x": 68.31999969482422,
+          "z": 265
+        }
+      },
+      "Ember": {
+        "state": "Flying",
+        "exhaling": true,
+        "sighs": 2,
+        "p": {
+          "y": 70.96238708496094,
+          "x": -124.49960327148438,
+          "z": 4.013927459716797
+        }
+      }
+    },
+    "first": {
+      "Rime": {
+        "state": "TakingOff",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 104.75869750976562,
+          "x": 41.66703796386719,
+          "z": -74.73942565917969
+        }
+      },
+      "Tempest": {
+        "state": "Landing",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 29.590938568115234,
+          "x": 68.81556701660156,
+          "z": 264.9994812011719
+        }
+      },
+      "Ember": {
+        "state": "Gliding",
+        "exhaling": true,
+        "sighs": 2,
+        "p": {
+          "y": 68.27693176269531,
+          "x": -119.31475067138672,
+          "z": 12.513117790222168
+        }
+      }
+    }
+  },
+  "Ember dragon flight": {
+    "clock": 12.38809609413147,
+    "last": {
+      "Rime": {
+        "state": "Flying",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 94.5785140991211,
+          "x": 68.57506561279297,
+          "z": -63.15286636352539
+        }
+      },
+      "Tempest": {
+        "state": "Perched",
+        "exhaling": true,
+        "landings": 1,
+        "sighs": 2,
+        "p": {
+          "y": 29.420000076293945,
+          "x": 68.31999969482422,
+          "z": 265
+        }
+      },
+      "Ember": {
+        "state": "Landing",
+        "exhaling": false,
+        "sighs": 2,
+        "p": {
+          "y": 70.10539245605469,
+          "x": -129.5391082763672,
+          "z": -10.810226440429688
+        }
+      }
+    },
+    "first": {
+      "Rime": {
+        "state": "Flying",
+        "exhaling": false,
+        "sighs": 1,
+        "p": {
+          "y": 99.00360870361328,
+          "x": 59.69118118286133,
+          "z": -68.2125244140625
+        }
+      },
+      "Tempest": {
+        "state": "Perched",
+        "exhaling": true,
+        "landings": 1,
+        "sighs": 2,
+        "p": {
+          "y": 29.420000076293945,
+          "x": 68.31999969482422,
+          "z": 265
+        }
+      },
+      "Ember": {
+        "state": "Landing",
+        "exhaling": false,
+        "sighs": 2,
+        "p": {
+          "y": 73.96907806396484,
+          "x": -128.30430603027344,
+          "z": -5.663749694824219
+        }
+      }
+    }
+  },
+  "Reedglass sequence": [
+    {
+      "clock": 14.488490104675293,
+      "last": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.595279693603516,
+          "x": 58.1425666809082,
+          "z": 156.35401916503906
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.0796966552734375,
+          "x": 67.8597640991211,
+          "z": 131.45899963378906
+        }
+      },
+      "first": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.7595014572143555,
+          "x": 60.52718734741211,
+          "z": 154.97329711914062
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.025700092315674,
+          "x": 67.34591674804688,
+          "z": 131.03863525390625
+        }
+      }
+    },
+    {
+      "clock": 15.204936981201172,
+      "last": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.734837055206299,
+          "x": 54.266998291015625,
+          "z": 157.68453979492188
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.1504645347595215,
+          "x": 68.38846588134766,
+          "z": 132.03648376464844
+        }
+      },
+      "first": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.590272903442383,
+          "x": 57.50642013549805,
+          "z": 156.63133239746094
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.1065568923950195,
+          "x": 67.96544647216797,
+          "z": 131.55978393554688
+        }
+      }
+    },
+    {
+      "clock": 15.922177076339722,
+      "last": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.888113975524902,
+          "x": 49.8135986328125,
+          "z": 158.4550323486328
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.030826091766357,
+          "x": 68.76978302001953,
+          "z": 132.64358520507812
+        }
+      },
+      "first": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.777615547180176,
+          "x": 53.575809478759766,
+          "z": 157.848388671875
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.136075496673584,
+          "x": 68.46015167236328,
+          "z": 132.13307189941406
+        }
+      }
+    },
+    {
+      "clock": 16.637665033340454,
+      "last": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.694225788116455,
+          "x": 45.1731071472168,
+          "z": 158.6409454345703
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.090966701507568,
+          "x": 69.00439453125,
+          "z": 133.2639923095703
+        }
+      },
+      "first": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.875141143798828,
+          "x": 49.04252624511719,
+          "z": 158.5264892578125
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.022883415222168,
+          "x": 68.81900024414062,
+          "z": 132.7465362548828
+        }
+      }
+    },
+    {
+      "clock": 17.354285955429077,
+      "last": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.614792346954346,
+          "x": 40.282615661621094,
+          "z": 158.20437622070312
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.1423563957214355,
+          "x": 69.09945678710938,
+          "z": 133.94430541992188
+        }
+      },
+      "first": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.655762672424316,
+          "x": 44.39850616455078,
+          "z": 158.61598205566406
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.114160060882568,
+          "x": 69.02982330322266,
+          "z": 133.36886596679688
+        }
+      }
+    },
+    {
+      "clock": 18.071573972702026,
+      "last": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.844961166381836,
+          "x": 36.061866760253906,
+          "z": 157.20663452148438
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.025036811828613,
+          "x": 69.03743743896484,
+          "z": 134.59608459472656
+        }
+      },
+      "first": {
+        "active": true,
+        "Saffron 1": {
+          "y": -4.630097389221191,
+          "x": 39.86204147338867,
+          "z": 158.1339569091797
+        },
+        "event": "Cruise",
+        "Fernback": {
+          "y": -4.132604598999023,
+          "x": 69.09999084472656,
+          "z": 134.005615234375
+        }
+      }
+    }
+  ],
+  "Deer butterflies owl and swifts": {
+    "clock": 20.359389066696167,
+    "last": {
+      "Bramble": {
+        "cf": "-113.252129, 29.4175892, 251.996964, 0.562500894, -0.374589473, 0.737072408, 0.0335360989, 0.901082814, 0.43234843, -0.826116502, -0.218477815, 0.519422114",
+        "p": {
+          "y": 29.41758918762207,
+          "x": -113.25212860107422,
+          "z": 251.99696350097656
+        }
+      },
+      "Lantern": {
+        "cf": "-6.07690001, 36.7027779, 326.096771, 0.125016138, -0.0128927613, 0.992070913, 0.18213734, 0.983220458, -0.0101743592, -0.975293279, 0.181965113, 0.125266686",
+        "p": {
+          "y": 36.70277786254883,
+          "x": -6.076900005340576,
+          "z": 326.0967712402344
+        }
+      },
+      "Painted wing 5": {
+        "cf": "-5.17405176, 19.4103489, 333.485474, 0.229446545, -0.218072429, 0.948577225, -0.363538593, 0.884845734, 0.29135552, -0.902881205, -0.411695093, 0.123747028",
+        "p": {
+          "y": 19.410348892211914,
+          "x": -5.174051761627197,
+          "z": 333.4854736328125
+        }
+      },
+      "Sorrel": {
+        "cf": "-4.44099426, 16.5463638, 344.879089, 0.798147917, 0.591838479, 0.112637423, 0.00266696909, -0.190430954, 0.981696963, 0.602455676, -0.783238947, -0.153570503",
+        "p": {
+          "y": 16.546363830566406,
+          "x": -4.4409942626953125,
+          "z": 344.87908935546875
+        }
+      },
+      "Blueback 1": {
+        "cf": "-93.3522644, 45.2645645, 221.060867, 0.638988435, 0.204524919, 0.741527736, -0.316267848, 0.948607504, 0.0108932219, -0.701190829, -0.241482034, 0.670833766",
+        "p": {
+          "y": 45.264564514160156,
+          "x": -93.35226440429688,
+          "z": 221.0608673095703
+        }
+      }
+    },
+    "first": {
+      "Bramble": {
+        "cf": "-113.626442, 29.5090179, 253.019745, 0.171271369, -0.393727839, 0.903130472, -0.0135565223, 0.915646672, 0.401755333, -0.985130847, -0.0810524896, 0.151486501",
+        "p": {
+          "y": 29.509017944335938,
+          "x": -113.6264419555664,
+          "z": 253.01974487304688
+        }
+      },
+      "Lantern": {
+        "cf": "-6.09083843, 36.7087059, 326.014954, 0.188079014, -0.038210921, 0.981410325, 0.0550257713, 0.998083413, 0.0283148605, -0.980611265, 0.0486774333, 0.189821109",
+        "p": {
+          "y": 36.70870590209961,
+          "x": -6.090838432312012,
+          "z": 326.01495361328125
+        }
+      },
+      "Painted wing 5": {
+        "cf": "-5.17405176, 19.4103489, 333.485474, 0.229446545, -0.218072429, 0.948577225, -0.363538593, 0.884845734, 0.29135552, -0.902881205, -0.411695093, 0.123747028",
+        "p": {
+          "y": 19.410348892211914,
+          "x": -5.174051761627197,
+          "z": 333.4854736328125
+        }
+      },
+      "Sorrel": {
+        "cf": "-4.382195, 16.6588459, 344.731293, 0.814370692, 0.576472044, 0.0669346526, 0.00496064499, -0.122246236, 0.992487431, 0.580323815, -0.807920694, -0.102413461",
+        "p": {
+          "y": 16.658845901489258,
+          "x": -4.382194995880127,
+          "z": 344.7312927246094
+        }
+      },
+      "Blueback 1": {
+        "cf": "-88.0220642, 47.3230858, 231.258545, 0.910336792, 0.409903139, 0.0571537167, -0.409047991, 0.870097518, 0.274973005, 0.0629829839, -0.273696661, 0.959751666",
+        "p": {
+          "y": 47.32308578491211,
+          "x": -88.02206420898438,
+          "z": 231.258544921875
+        }
+      }
+    }
+  },
+  "Day": {
+    "clock": 22.237602949142456,
+    "last": {
+      "shelter": false,
+      "diffuse": 0.3400000035762787,
+      "stripes": 0,
+      "hour": 13,
+      "exposure": 0.30000001192092896,
+      "water": 0.3400000035762787,
+      "ambient": "0.635294, 0.6, 0.592157",
+      "cover": 0.3400000035762787,
+      "rain": 0
+    },
+    "first": {
+      "shelter": false,
+      "diffuse": 0.3400000035762787,
+      "stripes": 0,
+      "hour": 13,
+      "exposure": 0.30000001192092896,
+      "water": 0.3400000035762787,
+      "ambient": "0.635294, 0.6, 0.592157",
+      "cover": 0.3400000035762787,
+      "rain": 0
+    }
+  },
+  "Readable twilight": {
+    "clock": 23.471099138259888,
+    "last": {
+      "shelter": false,
+      "diffuse": 0.3400000035762787,
+      "stripes": 0,
+      "hour": 17.5,
+      "exposure": 0.4300000071525574,
+      "water": 0.3400000035762787,
+      "ambient": "0.611765, 0.537255, 0.639216",
+      "cover": 0.3400000035762787,
+      "rain": 0
+    },
+    "first": {
+      "shelter": false,
+      "diffuse": 0.3400000035762787,
+      "stripes": 0,
+      "hour": 17.5,
+      "exposure": 0.4300000071525574,
+      "water": 0.3400000035762787,
+      "ambient": "0.611765, 0.537255, 0.639216",
+      "cover": 0.3400000035762787,
+      "rain": 0
+    }
+  },
+  "Readable midnight": {
+    "clock": 25.355674028396606,
+    "last": {
+      "shelter": false,
+      "diffuse": 0.3400000035762787,
+      "stripes": 0,
+      "hour": 0,
+      "exposure": 0.23999999463558197,
+      "water": 0.3400000035762787,
+      "ambient": "0.447059, 0.45098, 0.568627",
+      "cover": 0.3400000035762787,
+      "rain": 0
+    },
+    "first": {
+      "shelter": false,
+      "diffuse": 0.3400000035762787,
+      "stripes": 0,
+      "hour": 0,
+      "exposure": 0.23999999463558197,
+      "water": 0.3400000035762787,
+      "ambient": "0.447059, 0.45098, 0.568627",
+      "cover": 0.3400000035762787,
+      "rain": 0
+    }
+  },
+  "Light rain": {
+    "clock": 27.405179977416992,
+    "last": {
+      "shelter": false,
+      "diffuse": 0.42500001192092896,
+      "stripes": 50,
+      "hour": 17.200000762939453,
+      "exposure": 0.462343692779541,
+      "water": 0.45899999141693115,
+      "ambient": "0.608142, 0.538893, 0.637762",
+      "cover": 0.7735000252723694,
+      "rain": 0.94
+    },
+    "first": {
+      "shelter": false,
+      "diffuse": 0.42500001192092896,
+      "stripes": 46,
+      "hour": 17.200000762939453,
+      "exposure": 0.462343692779541,
+      "water": 0.45899999141693115,
+      "ambient": "0.608142, 0.538893, 0.637762",
+      "cover": 0.7735000252723694,
+      "rain": 0.94
+    }
+  },
+  "Under lodge roof in rain": {
+    "clock": 29.337664127349854,
+    "last": {
+      "shelter": true,
+      "diffuse": 0.42500001192092896,
+      "stripes": 0,
+      "hour": 17.200000762939453,
+      "exposure": 0.462343692779541,
+      "water": 0.45899999141693115,
+      "ambient": "0.608142, 0.538893, 0.637762",
+      "cover": 0.7735000252723694,
+      "rain": 0.94
+    },
+    "first": {
+      "shelter": true,
+      "diffuse": 0.42500001192092896,
+      "stripes": 0,
+      "hour": 17.200000762939453,
+      "exposure": 0.462343692779541,
+      "water": 0.45899999141693115,
+      "ambient": "0.608142, 0.538893, 0.637762",
+      "cover": 0.7735000252723694,
+      "rain": 0.94
+    }
+  },
+  "Fireplace ambience": {
+    "clock": 29.98741102218628,
+    "last": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 7.769,
+          "gain": 0.010922475717961788,
+          "playing": true
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 9.374,
+          "gain": 0.19814635813236237,
+          "playing": true
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 5.8,
+          "gain": 0,
+          "playing": false
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 7.8,
+          "gain": 0,
+          "playing": false
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        }
+      }
+    },
+    "first": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 7.221,
+          "gain": 0.011331729590892792,
+          "playing": true
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 8.819,
+          "gain": 0.19217424094676971,
+          "playing": true
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 5.8,
+          "gain": 0,
+          "playing": false
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 7.8,
+          "gain": 0,
+          "playing": false
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        }
+      }
+    }
+  },
+  "North falls ambience": {
+    "clock": 31.455624103546143,
+    "last": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0.972,
+          "gain": 0.02287250943481922,
+          "playing": true
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0.482,
+          "gain": 0.018282737582921982,
+          "playing": true
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0.947,
+          "gain": 0.06632557511329651,
+          "playing": true
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 10.839169208334788,
+          "gain": 0.005419529974460602,
+          "playing": true
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 7,
+          "gain": 0.09727258235216141,
+          "playing": true
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 7.8,
+          "gain": 0,
+          "playing": false
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 3.421,
+          "gain": 0.18481789529323578,
+          "playing": true
+        }
+      }
+    },
+    "first": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0.522,
+          "gain": 0.02233670838177204,
+          "playing": true
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0.477,
+          "gain": 0.06484782695770264,
+          "playing": true
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 10.271522708335105,
+          "gain": 0.022891312837600708,
+          "playing": true
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 6.435,
+          "gain": 0.08847977221012115,
+          "playing": true
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 7.8,
+          "gain": 0,
+          "playing": false
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 2.856,
+          "gain": 0.16811156272888184,
+          "playing": true
+        }
+      }
+    }
+  },
+  "Rainshadow birds": {
+    "clock": 32.83776903152466,
+    "last": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0.00014832454326096922,
+          "playing": false
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0.003852622350677848,
+          "playing": false
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 8.904,
+          "gain": 0.0960727334022522,
+          "playing": true
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 4.79972308333544,
+          "gain": 0.007319982163608074,
+          "playing": true
+        }
+      }
+    },
+    "first": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0.0006256828201003373,
+          "playing": false
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 7.812551500001515,
+          "gain": 0.01625165529549122,
+          "playing": true
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 8.339,
+          "gain": 0.08343346416950226,
+          "playing": true
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 4.233551500001514,
+          "gain": 0.03087814711034298,
+          "playing": true
+        }
+      }
+    }
+  },
+  "Sky ridge wind": {
+    "clock": 34.22140192985535,
+    "last": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 4.294,
+          "gain": 0.08591891825199127,
+          "playing": true
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 2.8250876766833244e-06,
+          "playing": false
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 0,
+          "gain": 7.337960414588451e-05,
+          "playing": false
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0.0026591343339532614,
+          "playing": false
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0.00013942125951871276,
+          "playing": false
+        }
+      }
+    },
+    "first": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 3.779,
+          "gain": 0.07970306277275085,
+          "playing": true
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 2.2,
+          "gain": 0,
+          "playing": false
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 1.7105336155509576e-05,
+          "playing": false
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0.00044429872650653124,
+          "playing": false
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 9.728126083334732,
+          "gain": 0.016100522130727768,
+          "playing": true
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0.0008441675454378128,
+          "playing": false
+        }
+      }
+    }
+  },
+  "Canopy bridge crossing": {
+    "route": "Canopy bridge crossing",
+    "start": [
+      -25.105,
+      50,
+      349.724
+    ],
+    "startFloor": {
+      "1": "WoodPlanks",
+      "2": 52.999996185302734
+    },
+    "legs": [
+      {
+        "residual": 0.7276051044464111,
+        "floor": "WoodPlanks",
+        "distance": 10.86301326751709,
+        "state": "Running",
+        "x": -14.705801010131836,
+        "goal": {
+          "1": -14,
+          "3": 352.5,
+          "2": 48
+        },
+        "z": 352.3232116699219,
+        "was": {
+          "1": {
+            "1": -25.104999542236328,
+            "3": 349.7239990234375,
+            "2": 52.999996185302734
+          }
+        },
+        "y": 51.23766326904297
+      },
+      {
+        "residual": 0.9521700739860535,
+        "floor": "WoodPlanks",
+        "distance": 14.312592506408691,
+        "state": "Running",
+        "x": -0.9237504601478577,
+        "goal": {
+          "1": 0,
+          "3": 356,
+          "2": 46.5
+        },
+        "z": 355.76910400390625,
+        "was": {
+          "1": {
+            "1": -14.704741477966309,
+            "3": 352.3234558105469,
+            "2": 51.275421142578125
+          }
+        },
+        "y": 49.52553176879883
+      },
+      {
+        "residual": 1.0700733661651611,
+        "floor": "WoodPlanks",
+        "distance": 14.307559967041016,
+        "state": "Running",
+        "x": 12.961851119995117,
+        "goal": {
+          "1": 14,
+          "3": 359.5,
+          "2": 48
+        },
+        "z": 359.2405700683594,
+        "was": {
+          "1": {
+            "1": -0.8664764761924744,
+            "3": 355.7834167480469,
+            "2": 49.528648376464844
+          }
+        },
+        "y": 50.76628875732422
+      },
+      {
+        "residual": 1.314079999923706,
+        "floor": "WoodPlanks",
+        "distance": 11.081467628479004,
+        "state": "Running",
+        "x": 23.830142974853516,
+        "goal": {
+          "1": 25.105,
+          "3": 362.276,
+          "2": 50
+        },
+        "z": 361.95733642578125,
+        "was": {
+          "1": {
+            "1": 13.26883602142334,
+            "3": 359.3172912597656,
+            "2": 50.92903518676758
+          }
+        },
+        "y": 52.999755859375
+      }
+    ]
+  },
+  "Bridge voice": {
+    "clock": 39.13754105567932,
+    "last": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 9.95,
+          "gain": 0.06331948935985565,
+          "playing": true
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 4.007,
+          "gain": 0.2199999988079071,
+          "playing": true
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 6.932,
+          "gain": 0.12499970197677612,
+          "playing": true
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 6.655574095321137e-12,
+          "playing": false
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 0,
+          "gain": 1.728736875872272e-10,
+          "playing": false
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 0,
+          "gain": 6.264607499417707e-09,
+          "playing": false
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 0,
+          "gain": 3.284600647024405e-10,
+          "playing": false
+        }
+      }
+    },
+    "first": {
+      "CC07 Soundscape": {
+        "North waterfall": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Bluecap ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Windmill ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West shore": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "North cliff": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Reedglass": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Canopy saddle": {
+          "loaded": true,
+          "position": 9.475,
+          "gain": 0.06411419808864594,
+          "playing": true
+        },
+        "Bluecap burn": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Lake skerries": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "West cascade": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Hart ridge": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        },
+        "Old falls": {
+          "loaded": true,
+          "position": 0,
+          "gain": 0,
+          "playing": false
+        }
+      },
+      "CC07 Verified shop ambience": {
+        "Oldbound span creak": {
+          "loaded": true,
+          "position": 3.441,
+          "gain": 0.2199999988079071,
+          "playing": true
+        },
+        "Canopy dawn birds": {
+          "loaded": true,
+          "position": 6.356,
+          "gain": 0.12499875575304031,
+          "playing": true
+        },
+        "Red Hart crackle": {
+          "loaded": true,
+          "position": 0,
+          "gain": 2.8109299610168392e-11,
+          "playing": false
+        },
+        "Falls - high source": {
+          "loaded": true,
+          "position": 0,
+          "gain": 7.301185211971983e-10,
+          "playing": false
+        },
+        "Rainshadow birds": {
+          "loaded": true,
+          "position": 0,
+          "gain": 2.6458081947566825e-08,
+          "playing": false
+        },
+        "Falls - low rush": {
+          "loaded": true,
+          "position": 0,
+          "gain": 1.387225556648275e-09,
+          "playing": false
+        }
+      }
+    }
+  },
+  "Keep north watch": {
+    "route": "Keep north watch",
+    "start": [
+      -156.25,
+      16.17,
+      306
+    ],
+    "startFloor": {
+      "1": "Grass",
+      "2": 19.878904342651367
+    },
+    "legs": [
+      {
+        "residual": 1.277298092842102,
+        "floor": "Cobblestone",
+        "distance": 9.497605323791504,
+        "state": "Running",
+        "x": -165.7227020263672,
+        "goal": {
+          "1": -167,
+          "3": 306,
+          "2": 17.85
+        },
+        "z": 305.9994812011719,
+        "was": {
+          "1": {
+            "1": -156.25,
+            "3": 306,
+            "2": 19.878904342651367
+          }
+        },
+        "y": 20.56623077392578
+      },
+      {
+        "residual": 0.7152904272079468,
+        "floor": "Cobblestone",
+        "distance": 12.265265464782715,
+        "state": "Running",
+        "x": -178.2981719970703,
+        "goal": {
+          "1": -179,
+          "3": 303.5,
+          "2": 18.8
+        },
+        "z": 303.63812255859375,
+        "was": {
+          "1": {
+            "1": -166.30442810058594,
+            "3": 305.9997253417969,
+            "2": 20.724342346191406
+          }
+        },
+        "y": 21.729169845581055
+      },
+      {
+        "residual": 0.8819148540496826,
+        "floor": "Cobblestone",
+        "distance": 11.998736381530762,
+        "state": "Running",
+        "x": -190.1303253173828,
+        "goal": {
+          "1": -191,
+          "3": 301.5,
+          "2": 18.8
+        },
+        "z": 301.64642333984375,
+        "was": {
+          "1": {
+            "1": -178.29818725585938,
+            "3": 303.63812255859375,
+            "2": 21.742584228515625
+          }
+        },
+        "y": 21.799999237060547
+      },
+      {
+        "residual": 1.277777075767517,
+        "floor": "Cobblestone",
+        "distance": 6.3433356285095215,
+        "state": "Running",
+        "x": -196.4724578857422,
+        "goal": {
+          "1": -197.75,
+          "3": 301.5,
+          "2": 18.78
+        },
+        "z": 301.5245056152344,
+        "was": {
+          "1": {
+            "1": -190.1303253173828,
+            "3": 301.64642333984375,
+            "2": 21.799999237060547
+          }
+        },
+        "y": 21.779996871948242
+      },
+      {
+        "residual": 1.3111270666122437,
+        "floor": "Cobblestone",
+        "distance": 17.236572265625,
+        "state": "Running",
+        "x": -213.1388702392578,
+        "goal": {
+          "1": -214.45,
+          "3": 301.5,
+          "2": 25
+        },
+        "z": 301.5008850097656,
+        "was": {
+          "1": {
+            "1": -197.06231689453125,
+            "3": 301.5132141113281,
+            "2": 21.779996871948242
+          }
+        },
+        "y": 27.996400833129883
+      },
+      {
+        "residual": 0.779067873954773,
+        "floor": "Cobblestone",
+        "distance": 16.299192428588867,
+        "state": "Running",
+        "x": -214.4165802001953,
+        "goal": {
+          "1": -214.45,
+          "3": 285.4,
+          "2": 30.52
+        },
+        "z": 286.1783447265625,
+        "was": {
+          "1": {
+            "1": -213.7562713623047,
+            "3": 301.50042724609375,
+            "2": 27.999853134155273
+          }
+        },
+        "y": 33.51904296875
+      }
+    ]
+  },
+  "Keep undercroft south": {
+    "route": "Keep undercroft south",
+    "start": [
+      -197.75,
+      18.78,
+      301.5
+    ],
+    "startFloor": {
+      "1": "Cobblestone",
+      "2": 21.779996871948242
+    },
+    "legs": [
+      {
+        "residual": 0.9817810654640198,
+        "floor": "Cobblestone",
+        "distance": 1.5182191133499146,
+        "state": "Running",
+        "x": -197.7502899169922,
+        "goal": {
+          "1": -197.75,
+          "3": 304,
+          "2": 18.81
+        },
+        "z": 303.0182189941406,
+        "was": {
+          "1": {
+            "1": -197.75,
+            "3": 301.5,
+            "2": 21.779996871948242
+          }
+        },
+        "y": 21.779470443725586
+      },
+      {
+        "residual": 0.7326987981796265,
+        "floor": "Cobblestone",
+        "distance": 7.507180213928223,
+        "state": "Running",
+        "x": -200.83767700195312,
+        "goal": {
+          "1": -201.14,
+          "3": 310.6,
+          "2": 18.45
+        },
+        "z": 309.9325866699219,
+        "was": {
+          "1": {
+            "1": -197.7487335205078,
+            "3": 303.09674072265625,
+            "2": 21.77997589111328
+          }
+        },
+        "y": 21.48435401916504
+      },
+      {
+        "residual": 0.7704928517341614,
+        "floor": "Cobblestone",
+        "distance": 17.33795928955078,
+        "state": "Running",
+        "x": -201.1271514892578,
+        "goal": {
+          "1": -201.14,
+          "3": 328,
+          "2": 19.65
+        },
+        "z": 327.2296142578125,
+        "was": {
+          "1": {
+            "1": -200.83773803710938,
+            "3": 309.9327392578125,
+            "2": 21.486915588378906
+          }
+        },
+        "y": 22.644142150878906
+      },
+      {
+        "residual": 1.2398457527160645,
+        "floor": "Cobblestone",
+        "distance": 7.673401832580566,
+        "state": "Running",
+        "x": -208.76473999023438,
+        "goal": {
+          "1": -210,
+          "3": 328,
+          "2": 19.98
+        },
+        "z": 327.8934631347656,
+        "was": {
+          "1": {
+            "1": -201.12716674804688,
+            "3": 327.2307434082031,
+            "2": 22.649267196655273
+          }
+        },
+        "y": 22.979984283447266
+      }
+    ]
+  }
+}

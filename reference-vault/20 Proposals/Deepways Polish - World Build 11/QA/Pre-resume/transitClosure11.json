@@ -1,0 +1,114 @@
+{
+  "evidenceNotes": [
+    "The earlier paired first pass used an off-centre lane whose final position matched SeatL. Immediate return failures in the second pass were consistent with the native same-seat cooldown. Neither preliminary run is counted as a successful round trip.",
+    "The final paired test physically reboards after at least 3.65s from dismount and measures seat ownership, standing support and grounded exits. Server-owned humanoids are not clients.",
+    "The Mine route previously intersected three fir boughs. Static rider envelopes now exclude the moving lift tether, whose lower tip is repositioned during simulation above the roof.",
+    "A player obstructing the doorway can delay departure. Station amber remains on during the hold. No forced ejection or teleport is used.",
+    "During travel, server-owned walking surrogates slid toward the side rail. Passing means physically aboard, upright, and able to exit, not zero centerline drift. The solo and two-client tests separately sampled LocalPlayers."
+  ],
+  "geometry": {
+    "approachFailures": 0,
+    "approachRoutes": 19,
+    "approachSamples": 7290,
+    "boardingSamples": 28800,
+    "hullOrBoardingHits": 0,
+    "overlappingRouteBounds": [],
+    "rideOrBoardingEnvelopes": 30,
+    "routes": 10,
+    "staticSolids": 4593,
+    "staticVisualHits": 0,
+    "stations": 20,
+    "terrainCasts": 40,
+    "terrainHits": 0,
+    "terrainRays": 18495,
+    "visibleCandidates": 19187
+  },
+  "references": [
+    "https://create.roblox.com/docs/reference/engine/classes/Seat",
+    "https://create.roblox.com/docs/reference/engine/classes/StudioTestService"
+  ],
+  "savedPlaceSHA256": "c7a032d8f1f599c1f2b8daee32a3c67c603da1f294e7d384ed7ec314ad2bd42d",
+  "scope": "The file hash identifies the static checks. Separate LocalPlayer, server, and multi-client tests cover the same transit implementation within Build 11, not every visual change.",
+  "signal": {
+    "amberSeconds": [
+      1.967,
+      2.1
+    ],
+    "errors": 0,
+    "observations": 11340,
+    "terminals": 20
+  },
+  "soloPlay": {
+    "maxArrivalError": 0.007309191860258579,
+    "passed": true,
+    "rides": [
+      "Mine",
+      "Lift",
+      "Cable"
+    ],
+    "seatContacts": 49,
+    "stagingMoves": 1,
+    "standingAir": 0,
+    "standingSamples": 170,
+    "waypoints": 16
+  },
+  "studioMultiplayer": {
+    "called": true,
+    "clean": true,
+    "clients": 2,
+    "fromTerminal": "B",
+    "limits": "Studio simulated clients on the same machine. No test of external latency, high concurrency, reconnect or all routes under multiplayer.",
+    "message": "both riders exited at destination",
+    "method": "two simulated clients on one Studio server, Mine only",
+    "passed": true,
+    "riders": {
+      "seat": {
+        "arrival": 0.2948150634765625,
+        "exit": true,
+        "expectedMode": 70,
+        "floorAfterExit": "WoodPlanks",
+        "samples": 70
+      },
+      "stand": {
+        "arrival": 0.010864414274692535,
+        "exit": true,
+        "expectedMode": 70,
+        "floorAfterExit": "WoodPlanks",
+        "samples": 70
+      }
+    },
+    "simultaneous": 70,
+    "standingAir": 0,
+    "total": 70
+  },
+  "surrogates": {
+    "arrival": 1.7492540791863576e-05,
+    "failed": {},
+    "issues": {},
+    "maxDeckDrift": 4.856851100921631,
+    "maxOffset": 4.6520466804504395,
+    "minSupport": 1.3479533195495605,
+    "missedSeatSamples": 0,
+    "netStuds": 3714.3771934509277,
+    "passedLegs": 20,
+    "passedRoundTrips": 10,
+    "pauseAfterDismount": 3.6502010416588746,
+    "samplePairs": 2624,
+    "speedTelemetry": "maxObservedSpeed is sampled positional motion; maxSpeed is raw assembly velocity and can read near zero under rigid servo control.",
+    "standingAir": 0,
+    "status": "finished",
+    "surrogateLines": 10,
+    "verifiedBidirectional": [
+      "Boat",
+      "Cable",
+      "Caldera",
+      "Castle",
+      "Lift",
+      "Mine",
+      "Pass",
+      "Scenic",
+      "Summit",
+      "Undercroft"
+    ]
+  }
+}

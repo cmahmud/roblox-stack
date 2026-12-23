@@ -1,0 +1,248 @@
+
+local checked=Settings.new()
+local calls,resets,cues,closed=0,0,0,0
+local api
+local ctx={
+    root=root,sf=sf,
+    snapshot=function() return checked:snapshot() end,
+    update=function(k,v) calls+=1;return checked:set(k,v) end,
+    reset=function(k) resets+=1;return checked:reset(k) end,
+    cue=function() cues+=1 end,
+    close=function() closed+=1;api.Close() end,
+    reduced=function() return checked:get("reducedMotion") end,
+    preview=function(row) return checked:shouldAutoSell(row) end,
+}
+api=mountSettings(ctx)
+local out=function(n)
+    local a=root:FindFirstChild(n,true)
+    expect(a,n.." not mounted")
+    return a
+end
+local function hit(n)
+    local a=out(n)
+    expect(#a.Activated.f==1,n.." no action")
+    a.Activated:Fire()
+    drain()
+    return a
+end
+local function enter(n,value)
+    local input=out(n)
+    input:CaptureFocus()
+    input.Text=value;input:GetPropertyChangedSignal("Text"):Fire()
+    input:ReleaseFocus()
+    drain()
+end
+local function selectTab(tag)
+    hit("SettingsTab_"..tag)
+    eq(sf:GetAttribute("SettingsCategory"),tag,"section route")
+end
+local function pointer(t,x,y)
+    return {UserInputType=t, Position=Vector(x,y)}
+end
+local function detail(key)
+    return out(key):FindFirstChild("SettingValue").Text
+end
+local function activeBody(tag)
+    return out("SettingsControls_"..tag)
+end
+local function panelFit(name,rootNode)
+    local x,y,w,h=out(name):AbsoluteBounds()
+    local rx,ry,rw,rh=rootNode:AbsoluteBounds()
+    expect(x>=rx and y>=ry and w>=44 and h>=44 and x+w<=rx+rw+1 and y+h<=ry+rh+1,name.." outside panel or hit target")
+    return w,h
+end
+local function modal(k)
+    eq(sf:GetAttribute("SettingsConfirmation"),k)
+end
+local shapes={
+    {1280,720,620,466},{1920,1080,620,600},{2560,1440,620,600},
+    {391,844,371,558},{844,390,620,270},{375,667,355,415},{667,375,515,262},
+    {320,568,300,380},{568,320,360,215},{1024,768,620,520},{768,1024,600,600},
+}
+local tested,checkTouches,minW,minH=0,0,math.huge,math.huge
+for _,layout in ipairs(shapes) do
+    for _,touch in ipairs({true,false}) do
+        UIS.TouchEnabled=touch
+        local screenX,screenY,w,h=unpack(layout)
+        root.ManualAbsoluteSize=Vector(screenX,screenY-42)
+        api.Layout(math.floor((screenX-w)/2),3,w,h)
+        checked=Settings.new()
+        api.Open();api.Refresh()
+        eq(sf:GetAttribute("SettingsVisible"),true)
+        selectTab("General")
+        local shell=out("SettingsPanel")
+        for _,name in ipairs({"CloseSettings","SettingsTab_General","SettingsTab_Interface","SettingsTab_Audio","SettingsTab_Performance","SettingsResetCategory","SettingsRestoreDefaults"}) do
+            local a,b=panelFit(name,shell)
+            minW=math.min(minW,a);minH=math.min(minH,b);checkTouches+=1
+        end
+        local footer=out("SettingsFooter")
+        local _,limit=footer:AbsoluteBounds()
+        for _,name in ipairs({"General","Interface","Audio","Performance"}) do
+            local _,ty,_,th=out("SettingsTab_"..name):AbsoluteBounds()
+            expect(ty+th<=limit,"tab doesn't intersect fixed footer at shallow screen")
+        end
+        eq(checked:get("autoSell"),false)
+        hit("SettingsToggle_skipAnimation")
+        eq(checked:get("skipAnimation"),false)
+        checked:setSkipOwned(true);api.Refresh()
+        hit("SettingsToggle_skipAnimation")
+        eq(checked:get("skipAnimation"),true)
+        hit("SettingsToggle_saleConfirm")
+        eq(checked:get("saleConfirm"),false)
+        hit("SettingsToggle_autoSell")
+        modal("None")
+        enter("SettingsAutoSellCap","80")
+        eq(checked:get("autoSellMaxRap"),80,"numeric input")
+        hit("SettingsRarity_1")
+        eq(checked:get("autoSell"),false)
+        hit("SettingsToggle_autoSell")
+        modal("autosell")
+        hit("CancelSettingsConfirm");modal("None")
+        eq(checked:get("autoSell"),false)
+        hit("SettingsToggle_autoSell")
+        hit("ConfirmSettingsChange")
+        eq(checked:get("autoSell"),true)
+        for _,case in ipairs({{1,80,false,true},{1,81,false,false},{2,80,false,false},{1,80,true,false}}) do
+            eq(checked:shouldAutoSell({rarity=case[1],unitRap=case[2],locked=case[3],protected=false}),case[4],"armed preview")
+        end
+        hit("SettingsPreviewAutoSell")
+        expect((out("RecentOutcome").Text:find("Nothing sold",1,true) or out("RecentOutcome").Text:find("Locked/protected: keep",1,true)),"dry-run explanation")
+        hit("SettingsRarity_2")
+        eq(checked:get("autoSell"),false,"new opt-in")
+        enter("SettingsAutoSellCap","1e9")
+        eq(checked:get("autoSellMaxRap"),80,"reject scientific notation")
+        enter("SettingsAutoSellCap","9,007,199,254,740,991")
+        eq(checked:get("autoSellMaxRap"),9007199254740991,"exact max cap")
+        enter("SettingsAutoSellCap","9007199254740992")
+        eq(checked:get("autoSellMaxRap"),9007199254740991,"reject unsafe cap")
+        enter("SettingsAutoSellCap","1,00")
+        eq(checked:get("autoSellMaxRap"),9007199254740991,"reject malformed separators")
+        checked:set("saleConfirm",true);api.Refresh()
+        eq(out("SettingsToggle_saleConfirm"):GetAttribute("State"),"On","external sale state sync")
+        selectTab("Interface")
+        local sc=activeBody("Interface")
+        sc.CanvasPosition=Vector(0,100)
+        local bounds=out("SettingsSlider_uiScale")
+        local rail=bounds:FindFirstChild("Rail")
+        local lo,hi=bounds:GetAttribute("Min"),bounds:GetAttribute("Max")
+        eq(lo,90,"scale UI matches actual model")
+        eq(hi,115)
+        local px,py,rw,rh=rail:AbsoluteBounds()
+        local int=pointer(touch and Enum.UserInputType.Touch or Enum.UserInputType.MouseButton1,px+rw,py)
+        bounds.InputBegan:Fire(int)
+        UIS.InputEnded:Fire(int)
+        eq(checked:get("uiScale"),115,"tap slider sets visual scale")
+        eq(detail("uiScale"),"115%","same gesture value display")
+        eq(out("HudSample").AbsoluteSize.X,math.round(158*1.15),"immediate current HUD size preview")
+        hit("SettingsPlus_hudTransparency")
+        eq(out("HudSample").BackgroundTransparency,.21,"immediate transparency")
+        if touch then
+            sc.ScrollingEnabled=true
+            local vert=pointer(Enum.UserInputType.Touch,px+rw*.5,py)
+            bounds.InputBegan:Fire(vert)
+            vert.Position=Vector(px+rw*.5+1,py+45)
+            UIS.InputChanged:Fire(vert);UIS.InputEnded:Fire(vert)
+            eq(checked:get("uiScale"),115,"vertical scroll won't change slider")
+            eq(sc.ScrollingEnabled,true)
+            local horiz=pointer(Enum.UserInputType.Touch,px+rw,py)
+            bounds.InputBegan:Fire(horiz)
+            horiz.Position=Vector(px,py+1)
+            UIS.InputChanged:Fire(horiz)
+            eq(sc.ScrollingEnabled,false,"horizontal drag captures scroll")
+            eq(checked:get("uiScale"),90)
+            UIS.InputEnded:Fire(horiz)
+            eq(sc.ScrollingEnabled,true,"releases scroll")
+            local back=pointer(Enum.UserInputType.Touch,px+rw,py)
+            bounds.InputBegan:Fire(back);UIS.InputEnded:Fire(back)
+            eq(checked:get("uiScale"),115)
+        end
+        hit("SettingsMinus_uiScale")
+        eq(checked:get("uiScale"),114)
+        eq(sc.CanvasPosition.Y,100,"slider keeps scroll position")
+        hit("SettingsPlus_uiScale")
+        eq(checked:get("uiScale"),115)
+        hit("SettingsToggle_overheadRap")
+        eq(checked:get("overheadRap"),false)
+        hit("SettingsOption_walletPosition_2")
+        eq(checked:get("walletPosition"),"Docked")
+        selectTab("Audio")
+        hit("SettingsMinus_masterVolume")
+        eq(checked:get("masterVolume"),99)
+        eq(detail("masterVolume"),"99%")
+        hit("SettingsResetCategory")
+        modal("category")
+        hit("ConfirmSettingsChange")
+        eq(checked:get("masterVolume"),100)
+        eq(checked:get("uiScale"),115,"category reset doesn't reset other categories")
+        selectTab("Performance")
+        hit("SettingsOption_graphicsPreset_2")
+        eq(checked:get("graphicsPreset"),"Low")
+        hit("SettingsToggle_reducedMotion")
+        eq(checked:get("reducedMotion"),true)
+        hit("SettingsRestoreDefaults")
+        modal("restore")
+        eq(checked:get("reducedMotion"),true,"confirmation gate")
+        local before=resets
+        hit("CancelSettingsConfirm")
+        eq(resets,before,"Cancel untouched")
+        eq(checked:get("uiScale"),115)
+        hit("SettingsRestoreDefaults")
+        modal("restore")
+        local same=out("ConfirmSettingsChange")
+        hit("SettingsTab_General")
+        eq(sf:GetAttribute("SettingsCategory"),"Performance","underlying controls blocked during confirmation")
+        api.Layout(math.floor((screenX-w-1)/2),3,w+1,h)
+        same.Activated:Fire()
+        eq(resets,before,"stale confirmation after resize blocked")
+        same=out("ConfirmSettingsChange")
+        panelFit("CancelSettingsConfirm",shell);panelFit("ConfirmSettingsChange",shell)
+        hit("ConfirmSettingsChange")
+        same.Activated:Fire()
+        eq(resets,before+1,"once per modal")
+        eq(checked:get("uiScale"),100)
+        eq(checked:get("reducedMotion"),false)
+        eq(checked:get("autoSell"),false)
+        eq(checked:get("skipAnimation"),false)
+        eq(checked:get("skipOwned"),true,"restore never removes passes")
+        hit("CloseSettings")
+        eq(sf:GetAttribute("SettingsVisible"),false)
+        eq(sf:GetAttribute("SettingsConfirmation"),"None")
+        tested+=1
+    end
+end
+if uiFocusSupported then
+    UIS.TouchEnabled=true
+    root.ManualAbsoluteSize=Vector(390,792)
+    api.Layout(10,15,370,485)
+    checked=Settings.new()
+    api.Open();selectTab("General")
+    local field=out("SettingsAutoSellCap")
+    local scroller=activeBody("General")
+    local originalX,originalY,w,h=out("SettingsPanel"):AbsoluteBounds()
+    field:CaptureFocus()
+    field.Text="12375"
+    UIS.OnScreenKeyboardVisible=true
+    UIS.OnScreenKeyboardPosition=Vector(0,311)
+    UIS:GetPropertyChangedSignal("OnScreenKeyboardVisible"):Fire()
+    expect(scroller.CanvasPosition.Y>0,"scrolled focused field into keyboard-safe view")
+    api.Layout(10,15,315,384)
+    eq(out("SettingsAutoSellCap"),field,"no replacement while editing")
+    local x,y,oldW,oldH=out("SettingsPanel"):AbsoluteBounds()
+    eq(w,oldW,"layout deferred while editing")
+    eq(h,oldH)
+    eq(field.Text,"12375","draft preserved")
+    eq(checked:get("autoSellMaxRap"),0,"typing hasn't committed")
+    field:ReleaseFocus();drain()
+    eq(checked:get("autoSellMaxRap"),12375,"validator commits exact value after release")
+    expect(out("SettingsAutoSellCap")~=field,"deferred layout applied")
+    local _,_,newW,newH=out("SettingsPanel"):AbsoluteBounds()
+    eq(newW,315);eq(newH,384)
+    eq(out("SettingsAutoSellCap").Text,"12,375")
+    eq(checked:get("autoSell"),false,"editing cannot arm")
+    eq(sf:GetAttribute("SettingsConfirmation"),"None")
+    UIS.OnScreenKeyboardVisible=false
+    api.Close()
+end
+eq(tested,22)
+print("PASS: checks="..checks.." simulated layouts="..tested.." hit checks="..checkTouches.." min_fixed_controls="..minW.."x"..minH.." resets="..resets)
+

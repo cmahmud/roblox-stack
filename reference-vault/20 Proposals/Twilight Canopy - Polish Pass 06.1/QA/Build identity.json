@@ -1,0 +1,517 @@
+{
+  "sha256": "aa0ebc9b0937f1e99e233bdbcb06e8d64ecce226ff6108d67831e8b54f22f3af",
+  "bytes": 32414756,
+  "backupSha256": "ccea85405dc722662ae700656dcb6e1af4e6049a58621203dbf2d73e5914c8bb",
+  "before": {
+    "parts": 8053,
+    "solid": 1922,
+    "hidden": 0,
+    "grid": {
+      "dry": 6667,
+      "water": 150,
+      "miss": 223
+    },
+    "routes": {
+      "Cavern hidden spur": {
+        "samples": 114,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "canopy seam": {
+        "samples": 321,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Old east lake": {
+        "samples": 687,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Springline": {
+        "samples": 180,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Bluecap": {
+        "samples": 300,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Red Hart to rainshadow": {
+        "samples": 804,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "red hart west": {
+        "samples": 279,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "western shore": {
+        "samples": 504,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "spawn and meadow": {
+        "samples": 114,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Bellflower": {
+        "samples": 522,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Tree bridge": {
+        "samples": 126,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Northstone out and around": {
+        "samples": 492,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      }
+    },
+    "duplicates": {
+      "1": {
+        "a": 0,
+        "b": 0,
+        "old": "Workspace.CC05 Expansion.farshore.Gable ridge cap",
+        "y": 28.350000381469727,
+        "x": 105,
+        "z": 266,
+        "oldMat": "Wood",
+        "material": "Wood",
+        "new": "Workspace.CC05 Expansion.farshore.Gable ridge cap"
+      },
+      "3": {
+        "a": 0.5899999737739563,
+        "b": 0.5899999737739563,
+        "old": "Workspace.CC06 Twilight.lodge.Red Hart \u2022 Mosswell.05 \u2022 Mosswell.Wishing ring",
+        "y": 26.09000015258789,
+        "x": 190,
+        "z": 388.79998779296875,
+        "oldMat": "SmoothPlastic",
+        "material": "SmoothPlastic",
+        "new": "Workspace.CC06 Twilight.lodge.Red Hart \u2022 Mosswell.05 \u2022 Mosswell.Wishing ring"
+      },
+      "2": {
+        "a": 0,
+        "b": 0,
+        "old": "Workspace.CC05 Expansion.farshore.Gable ridge cap",
+        "y": 27.450000762939453,
+        "x": 72,
+        "z": 265,
+        "oldMat": "Wood",
+        "material": "Wood",
+        "new": "Workspace.CC05 Expansion.farshore.Gable ridge cap"
+      }
+    }
+  },
+  "after": {
+    "parts": 8122,
+    "solid": 1924,
+    "hidden": 0,
+    "grid": {
+      "dry": 6667,
+      "water": 150,
+      "miss": 223
+    },
+    "routes": {
+      "Cavern hidden spur": {
+        "samples": 114,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "canopy seam": {
+        "samples": 321,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Old east lake": {
+        "samples": 687,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Springline": {
+        "samples": 180,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Bluecap": {
+        "samples": 300,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Red Hart to rainshadow": {
+        "samples": 804,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "red hart west": {
+        "samples": 279,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "western shore": {
+        "samples": 504,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "spawn and meadow": {
+        "samples": 114,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Bellflower": {
+        "samples": 522,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Tree bridge": {
+        "samples": 126,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      },
+      "Northstone out and around": {
+        "samples": 492,
+        "gap": 0,
+        "high": 0,
+        "clearance": 0
+      }
+    },
+    "duplicates": {
+      "1": {
+        "a": 0.5899999737739563,
+        "b": 0.5899999737739563,
+        "old": "Workspace.CC06 Twilight.lodge.Red Hart \u2022 Mosswell.05 \u2022 Mosswell.Wishing ring",
+        "y": 26.09000015258789,
+        "x": 190,
+        "z": 388.79998779296875,
+        "oldMat": "SmoothPlastic",
+        "material": "SmoothPlastic",
+        "new": "Workspace.CC06 Twilight.lodge.Red Hart \u2022 Mosswell.05 \u2022 Mosswell.Wishing ring"
+      }
+    }
+  },
+  "playRoutes": {
+    "West shore to Rainshadow": {
+      "tested": 7,
+      "passed": 7,
+      "distance": 218.8
+    },
+    "Arcade and hall": {
+      "tested": 7,
+      "passed": 7,
+      "distance": 68.9
+    },
+    "Bellflower climb": {
+      "tested": 10,
+      "passed": 10,
+      "distance": 237.9
+    },
+    "Hollow entry and canopy tread": {
+      "tested": 13,
+      "passed": 13,
+      "distance": 181.2
+    },
+    "Canopy span": {
+      "tested": 6,
+      "passed": 6,
+      "distance": 48.6
+    },
+    "Accessible lodge and ruined arch": {
+      "tested": 9,
+      "passed": 9,
+      "distance": 131.6
+    },
+    "Cavern threshold both ways": {
+      "tested": 5,
+      "passed": 5,
+      "distance": 80.9
+    },
+    "Bluecap bridge": {
+      "tested": 6,
+      "passed": 6,
+      "distance": 55.3
+    }
+  },
+  "motion": {
+    "grove": {
+      "other": {
+        "leafMove": 20,
+        "clouds": 32,
+        "leafCount": 20,
+        "sporeCount": 18,
+        "cloudMove": 24,
+        "sporePulse": 6
+      },
+      "CC06Rustle": {
+        "changed": 36,
+        "bad": 0,
+        "total": 66
+      },
+      "CC06Brook": {
+        "changed": 0,
+        "bad": 0,
+        "total": 25
+      },
+      "CC05Sway": {
+        "changed": 81,
+        "bad": 0,
+        "total": 215
+      },
+      "CC06Spore": {
+        "changed": 2,
+        "bad": 0,
+        "total": 12
+      },
+      "CC05Glow": {
+        "changed": 8,
+        "bad": 0,
+        "total": 62
+      },
+      "CC05Fall": {
+        "changed": 0,
+        "bad": 0,
+        "total": 72
+      }
+    },
+    "cavern": {
+      "other": {
+        "leafMove": 0,
+        "clouds": 32,
+        "leafCount": 20,
+        "sporeCount": 18,
+        "cloudMove": 28,
+        "sporePulse": 0
+      },
+      "CC06Rustle": {
+        "changed": 0,
+        "bad": 0,
+        "total": 66
+      },
+      "CC06Brook": {
+        "changed": 0,
+        "bad": 0,
+        "total": 25
+      },
+      "CC05Sway": {
+        "changed": 59,
+        "bad": 0,
+        "total": 215
+      },
+      "CC06Spore": {
+        "changed": 0,
+        "bad": 0,
+        "total": 12
+      },
+      "CC05Glow": {
+        "changed": 34,
+        "bad": 0,
+        "total": 62
+      },
+      "CC05Fall": {
+        "changed": 72,
+        "bad": 0,
+        "total": 72
+      }
+    },
+    "brook": {
+      "other": {
+        "leafMove": 20,
+        "clouds": 32,
+        "leafCount": 20,
+        "sporeCount": 18,
+        "cloudMove": 28,
+        "sporePulse": 18
+      },
+      "CC06Rustle": {
+        "changed": 20,
+        "bad": 0,
+        "total": 66
+      },
+      "CC06Brook": {
+        "changed": 25,
+        "bad": 0,
+        "total": 25
+      },
+      "CC05Sway": {
+        "changed": 56,
+        "bad": 0,
+        "total": 215
+      },
+      "CC06Spore": {
+        "changed": 5,
+        "bad": 0,
+        "total": 12
+      },
+      "CC05Glow": {
+        "changed": 4,
+        "bad": 0,
+        "total": 62
+      },
+      "CC05Fall": {
+        "changed": 72,
+        "bad": 0,
+        "total": 72
+      }
+    }
+  },
+  "goats": [
+    {
+      "Juniper": {
+        "height": -1.8244495391845703,
+        "xz": {
+          "1": -111.7045669555664,
+          "2": 228.23858642578125
+        },
+        "state": "Grazing"
+      },
+      "Pip": {
+        "height": -1.3136043548583984,
+        "xz": {
+          "1": -96.48384094238281,
+          "2": 223.14735412597656
+        },
+        "state": "Grazing"
+      },
+      "Alder": {
+        "height": -2.086996078491211,
+        "xz": {
+          "1": -130.721435546875,
+          "2": 243.5993194580078
+        },
+        "state": "Grazing"
+      }
+    },
+    {
+      "Juniper": {
+        "height": 0.5899848937988281,
+        "xz": {
+          "1": -111.71568298339844,
+          "2": 228.2108917236328
+        },
+        "state": "Walking"
+      },
+      "Pip": {
+        "height": 0.42751312255859375,
+        "xz": {
+          "1": -96.4836196899414,
+          "2": 223.1466522216797
+        },
+        "state": "Walking"
+      },
+      "Alder": {
+        "height": 0.6292343139648438,
+        "xz": {
+          "1": -130.78855895996094,
+          "2": 243.56321716308594
+        },
+        "state": "Walking"
+      }
+    },
+    {
+      "Juniper": {
+        "height": 0.6435184478759766,
+        "xz": {
+          "1": -113.93787384033203,
+          "2": 225.1202850341797
+        },
+        "state": "Walking"
+      },
+      "Pip": {
+        "height": 0.47345733642578125,
+        "xz": {
+          "1": -96.03350830078125,
+          "2": 219.1556854248047
+        },
+        "state": "Walking"
+      },
+      "Alder": {
+        "height": 0.5800075531005859,
+        "xz": {
+          "1": -135.20126342773438,
+          "2": 243.55784606933594
+        },
+        "state": "Walking"
+      }
+    },
+    {
+      "Juniper": {
+        "height": 0.647491455078125,
+        "xz": {
+          "1": -117.57243347167969,
+          "2": 224.0364990234375
+        },
+        "state": "Walking"
+      },
+      "Pip": {
+        "height": 0.3954505920410156,
+        "xz": {
+          "1": -97.19288635253906,
+          "2": 215.21266174316406
+        },
+        "state": "Walking"
+      },
+      "Alder": {
+        "height": 0.6708755493164062,
+        "xz": {
+          "1": -138.16461181640625,
+          "2": 246.92803955078125
+        },
+        "state": "Walking"
+      }
+    },
+    {
+      "Juniper": {
+        "height": -1.3160362243652344,
+        "xz": {
+          "1": -119.14632415771484,
+          "2": 224.5293731689453
+        },
+        "state": "Grazing"
+      },
+      "Pip": {
+        "height": -1.3037376403808594,
+        "xz": {
+          "1": -97.2433853149414,
+          "2": 215.1238250732422
+        },
+        "state": "Grazing"
+      },
+      "Alder": {
+        "height": 0.7142543792724609,
+        "xz": {
+          "1": -138.99278259277344,
+          "2": 251.3923797607422
+        },
+        "state": "Walking"
+      }
+    }
+  ]
+}

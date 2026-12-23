@@ -1,0 +1,7 @@
+video_seconds,event,item,evidence,run_id,segment,status
+544.5,start,Case quantity and odds sheet,Visible quantity sheet remains on the half-second sample; exact confirm-click not observed,video8-reel,9m03-9m21,reviewed_half_second_frames
+545.0,milestone,Reel visible,First sampled contiguous frame with full horizontal reel,video8-reel,9m03-9m21,reviewed_half_second_frames
+547.0,milestone,Reel motion evident,Visible tile ordering changed from 09:06.5; frame samples do not give exact onset,video8-reel,9m03-9m21,reviewed_half_second_frames
+549.0,milestone,Hood under pointer,Dark blue hood remains centered before reward replaces ribbon,video8-reel,9m03-9m21,reviewed_half_second_frames
+549.5,reward,Hood visible in reward,Same hood dominates the compact reward panel,video8-reel,9m03-9m21,reviewed_half_second_frames
+561.0,sell,SOLD stamp,First sampled SOLD receipt on the same reward panel; intervening user wait is not animation,video8-reel,9m03-9m21,reviewed_half_second_frames

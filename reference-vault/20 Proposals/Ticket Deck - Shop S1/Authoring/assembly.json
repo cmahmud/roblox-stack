@@ -1,0 +1,13 @@
+{
+  "backup": "0837a500425b23284750dc73e0546ce3b79ccaedd47bddd679cefc274fcad6ec",
+  "place": "60197f16eb1039d3d7ad56d1f501a6edc196b4ff0e89470304b19b0dc95f0c42",
+  "zip": "6c5a3a391b0cace92b8026ade777a90e304c66e7b66864b482ecf9c350953cf2",
+  "client": "f3441c8c9672cf4b76ee95ba7982d486540bc9bd22264f228ec0d9498b45141d",
+  "sources": {
+    "ShopModel.luau": "463bd0aaac1eb038b23e46e53204d69bbe9685034f2bee2650bd134c904c94dd",
+    "ShopArt.luau": "e4e1e9379b9f7b16b86f9dc304a76df49aa55ea043efefb4f43b2cfdcc751aac",
+    "ShopView.luau": "c9dea64df8010a332de25f342c6109fe0749b8ac7ba834bae596680fea7d2f67"
+  },
+  "changed_xml_sources": 1,
+  "mock_only": true
+}

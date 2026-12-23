@@ -1,0 +1,6 @@
+﻿target_id,source_seconds,target_seconds,interval_seconds,event,item,amount,currency,evidence,status,anchor
+s9m03-9m21-r2,545.0,0.5,0.5,milestone,Reel visible,,,First sampled contiguous frame with full horizontal reel,reviewed_half_second_frames,visible start
+s9m03-9m21-r3,547.0,2.5,2.0,milestone,Reel motion evident,,,Visible tile ordering changed from 09:06.5; frame samples do not give exact onset,reviewed_half_second_frames,visible start
+s9m03-9m21-r4,549.0,4.5,2.0,milestone,Hood under pointer,,,Dark blue hood remains centered before reward replaces ribbon,reviewed_half_second_frames,visible start
+s9m03-9m21-r5,549.5,5.0,0.5,reward,Hood visible in reward,,,Same hood dominates the compact reward panel,reviewed_half_second_frames,visible start
+s9m03-9m21-r6,561.0,16.5,11.5,sell,SOLD stamp,,,First sampled SOLD receipt on the same reward panel; intervening user wait is not animation,reviewed_half_second_frames,visible start

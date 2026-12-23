@@ -1,0 +1,134 @@
+
+-- Real Rebirth view callbacks against deterministic fake Instances/viewport/service host.
+local state={AbsoluteSize={X=1280,Y=668},children={}}
+local sf={}
+local deck={Position={Y={Offset=586}}}
+local slot={active=false,walletBottom=40}
+local checks=0
+local function eq(a,b,why) checks+=1;assert(a==b,(why or "").." expected "..tostring(b).." got "..tostring(a)) end
+local function T(a,why) checks+=1;assert(a,why) end
+function sf:SetAttribute(k,v) self[k]=v end
+local F={}
+F.__index=F
+local function signal()
+    return {Connect=function(self,fn) self.fn=fn end}
+end
+local function frame(parent,name)
+    local f=setmetatable({Name=name,Parent=parent,children={},Visible=true,MouseEnter=signal(),MouseLeave=signal(),
+        InputBegan=signal(),InputEnded=signal(),Activated=signal(),box={0,0,0,0}},F)
+    if parent then table.insert(parent.children,f) end
+    return f
+end
+function F:ClearAllChildren()
+    for _,v in ipairs(self.children) do v.Parent=nil;v:ClearAllChildren() end
+    self.children={}
+end
+function F:IsDescendantOf(ancestor)
+    local p=self.Parent
+    while p and p~=ancestor do p=p.Parent end
+    return p==ancestor
+end
+function F:Destroy()
+    self:ClearAllChildren()
+    if self.Parent then table.remove(self.Parent.children,table.find(self.Parent.children,self));self.Parent=nil end
+end
+local function node(search,parent)
+    for _,v in ipairs(parent.children) do
+        if v.Name==search then return v end
+        local q=node(search,v)
+        if q then return q end
+    end
+end
+local function absolute(o)
+    local u=o.box
+    local x,y=u[1],u[2]
+    local p=o.Parent
+    while p and p.box do x+=p.box[1];y+=p.box[2];p=p.Parent end
+    return x,y,u[3],u[4]
+end
+local function box(o,x,y,w,h) o.box={x,y,w,h} end
+local function label(p,n,t)
+    local o=frame(p,n);o.Text=t;return o
+end
+local function hit(n)
+    local f=node(n,state);T(f and f.Active and f.Activated.fn,n.." can't activate")
+    f.Activated.fn()
+end
+local function item(n)
+    return assert(node(n,state),n.." missing")
+end
+local Instance={new=function() return frame(nil,"Anonymous") end}
+local Enum={TextXAlignment={},Font={},UserInputType={}}
+local UDim={new=function() return {} end}
+local UDim2={fromOffset=function(x,y) return {x,y} end}
+local C=function(text) return {rgb=text,Lerp=function(self) return self end} end
+local function scale() end
+local clock={}
+local task={delay=function(_,f) table.insert(clock,f) end}
+local function drain()
+    local switched=clock;clock={}
+    for _,f in ipairs(switched) do f() end
+end
+local function noop() end
+local function tween(o,ts) for k,v in pairs(ts) do o[k]=v end end
+
+local R=(function()
+#REBIRTH_AMOUNT_MODEL#
+end)()
+#REBIRTH_VIEW#
+local w,f=0,0
+local count=0
+local current
+local function calc(amount)
+    local q=assert(R.quote(amount,0,w,f))
+    current=q
+    return q
+end
+mountRebirth({
+    root=state,sf=sf,deck=deck,slot=slot,color=C,frame=frame,label=label,button=frame,box=box,scale=scale,tween=tween,
+    reduced=function() return true end,short=tostring,exact=noop,exactValue=R.exactTix,wallet={},
+    paper=function(p,w,h) local f=frame(p,"Paper");box(f,0,0,w,h);return f end,
+    ticket=noop,requestLayout=noop,preference=function() return 100 end,
+    wholeTix=function() return w end,count=function() return count end,
+    snapshot=function() current.spendable=true;return current end,
+    commit=function(q)
+        T(q==current)
+        w,f=q.nextWhole,q.nextFraction
+        count+=1
+        calc(0)
+        return q
+    end,
+    gamepadActive=function() return false end,select=noop,close=noop,cue=noop,rewardCue=noop,
+})
+for _,size in ipairs({{390,844},{844,390},{1280,720},{1920,1080},{320,568},{568,320}}) do
+    w,f,count=0,0,0
+    state.AbsoluteSize.X,state.AbsoluteSize.Y=size[1],size[2]-52
+    deck.Position.Y.Offset=state.AbsoluteSize.Y-82
+    calc(1500000000)
+    slot.show()
+    eq(item("HeldTix").Text,"0 Tix")
+    eq(item("YieldLabel").Text,"NEW WHOLE TIX")
+    eq(item("Yield").Text,"+1")
+    hit("PreviewRebirth")
+    eq(item("ConfirmHeading").Text,"Rebirth for +1.5 Tix?")
+    hit("ConfirmRebirth")
+    eq(item("RewardAmount").Text,"+1.5 Tix earned")
+    eq(item("RewardDetail").Text,"+1 whole Tix available now")
+    eq(item("HeldTix").Text,"1 Tix")
+    eq(R.exactTix(w,f),"1.5")
+    hit("ContinueRebirth")
+    calc(1500000000)
+    slot.refresh()
+    eq(item("Yield").Text,"+2")
+    hit("PreviewRebirth")
+    eq(item("ConfirmHeading").Text,"Rebirth for +1.5 Tix?")
+    hit("ConfirmRebirth")
+    eq(item("RewardAmount").Text,"+1.5 Tix earned")
+    eq(item("RewardDetail").Text,"+2 whole Tix available now")
+    eq(item("HeldTix").Text,"3 Tix")
+    eq(R.exactTix(w,f),"3")
+    eq(count,2)
+    slot.hide()
+end
+print("PASS: checks="..checks.." real projection + confirmation + reward distinction on six device layouts")
+

@@ -1,0 +1,23 @@
+HTTP/2 200 
+date: Sat, 19 Dec 2026 22:55:24 GMT
+content-type: application/json; charset=utf-8
+server: cloudflare
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+vary: Accept-Encoding
+cache-control: public, max-age=60
+etag: W/"2ab86-Fa3nvmId7fZHM0IX1CxhTCn4CHg"
+referrer-policy: strict-origin-when-cross-origin
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+permissions-policy: camera=(),display-capture=(),geolocation=(),microphone=()
+access-control-allow-origin: https://www.rolimons.com
+access-control-allow-methods: GET, POST, OPTIONS, DELETE
+access-control-allow-headers: Content-Type
+access-control-allow-credentials: true
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=iFQHy4Ue4%2FED6mUnfJ3qbgmCdgLkQkZ1im0n6zq5%2BfSCKW9M6iGgCdLhhXfSXjkmAcpoQJWxRuki8bv6ZLP1gC4NtWKmyWCT1Hzye3TYtOcLRjM3mpVkXtgP3YA19IgNlpSrlQkzqDgwHKxDie4%3D"}]}
+age: 28
+cf-cache-status: HIT
+cf-ray: a6c9fe9f3f093368-IAD
+

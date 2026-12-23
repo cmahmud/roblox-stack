@@ -1,0 +1,663 @@
+id,item_type,name,asset_type_id,category,limited_class,item_restrictions,out_of_scope_reason,query_key
+5,Bundle,Lord of the Federation,,Bundle,Not limited,,bundle_not_asset,kw_federation
+67,Bundle,Hard Times Henry ,,Bundle,Not limited,,bundle_not_asset,kw_sparkle_time
+181,Bundle,Sparkle Time Bundle,,Bundle,Not limited,,bundle_not_asset,kw_sparkle_time
+189,Bundle,Eccentric Time Keeper,,Bundle,Not limited,,bundle_not_asset,kw_sparkle_time
+208,Bundle,ROBLOX Staff of Olden Times,,Bundle,Not limited,,bundle_not_asset,kw_sparkle_time
+214,Bundle,Chicago News Man,,Bundle,Not limited,,bundle_not_asset,kw_dominus
+362,Bundle,NFL Super Bowl LIII - New England Patriots,,Bundle,Not limited,,bundle_not_asset,kw_dominus
+452,Bundle,Valkyrie of the Splintered Skies,,Bundle,Not limited,,bundle_not_asset,kw_valkyrie
+459,Bundle,Red Sparkle Time Lobster Person,,Bundle,Not limited,,bundle_not_asset,kw_sparkle_time
+536,Bundle,New England Patriots Uniform,,Bundle,Not limited,,bundle_not_asset,kw_dominus
+537,Bundle,New Orleans Saints Uniform,,Bundle,Not limited,,bundle_not_asset,kw_dominus
+538,Bundle,New York Giants Uniform,,Bundle,Not limited,,bundle_not_asset,kw_dominus
+539,Bundle,New York Jets Uniform,,Bundle,Not limited,,bundle_not_asset,kw_dominus
+718,Bundle,Domino Deckard,,Bundle,Not limited,,bundle_not_asset,kw_domino
+1213,Bundle,It's Go Time!,,Bundle,Not limited,Live,bundle_not_asset,kw_sparkle_time
+1317,Bundle,I <3 New Site Theme,,Bundle,Not limited,Live,bundle_not_asset,kw_dominus
+374252,Bundle,Timeless Valkyrie,,Bundle,Not limited,,bundle_not_asset,kw_valkyrie
+939596,Bundle,The Jade Catseye,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+3727395,Bundle,Signature Kicks,,Bundle,Limited,Limited,bundle_not_asset,cat1_all_st2_sort3
+504989506044,Bundle,Orange Starface,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+3404964728936,Bundle,Madbot 10000,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+6386515563933,Bundle,Blue Galaxy Gaze,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+7095994872181,Bundle,Crybaby,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+7566693845115,Bundle,Red White and Starface,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+15144069558320,Bundle,Bad News Face,,Bundle,Not limited,Live,bundle_not_asset,kw_dominus
+18284277335696,Bundle,So Super Excited - Purple,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+27697993551041,Bundle,Silver Punk Face,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+29526768190915,Bundle,Lavender Amazeface,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+31281416357406,Bundle,Purple Bubble Trouble,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+32470572529889,Bundle,Orange Trance,,Bundle,Modern collectible,Live|Collectible,bundle_not_asset,cat1_all_st2_sort3
+35882630539088,Bundle,Sparkling's Friendly Wink,,Bundle,Not limited,Live,bundle_not_asset,kw_sparkle_time
+37386908552638,Bundle,Blue Rock Star Smile,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+37722358446451,Bundle,Green Whatchoo Talkin' Bout,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+39285032833922,Bundle,Eyes of Everflame,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+43169053104201,Bundle,Purple Wistful Wink,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+44090604577424,Bundle,Green Starry Sight,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+49142176654239,Bundle,Desert Commando,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+50309297008292,Bundle,Red Goof,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+57524613823815,Bundle,Green Super Happy Joy,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+57693769529735,Bundle,Green Ultimate Dragon Face,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+59584787864279,Bundle,Teal Rock Star Smile,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+61303896649684,Bundle,Red Serious Scar Face,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+66093949009701,Bundle,Heart Gaze - Zara Larsson,,Bundle,Limited,Live|Limited,bundle_not_asset,cat1_all_st2_sort3
+67824030495196,Bundle,Blue Starry Sight,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+72389557944696,Bundle,Eyes of Emeraldwrath,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+74319168976379,Bundle,Torque the Red Orc,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+76831638855316,Bundle,Blue Wistful Wink,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+82092837886536,Bundle,Serious Red Eye Scar,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+86233108879893,Bundle,Teal Mermaid Queen,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+86416810295528,Bundle,Emerald Evil Eye,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+99329503948189,Bundle,Ruby Archfey Visage,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+100782277801192,Bundle,Sapphire Archfey Visage,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+103196750164703,Bundle,Purple Alien,,Bundle,Limited,Live|Limited,bundle_not_asset,cat1_all_st2_sort3
+105919952545574,Bundle,Playful Vampire,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+117446023364800,Bundle,Rosey Smile,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+123621683179706,Bundle,Green Bubble Trouble,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+123673229695616,Bundle,Golden Bling Braces,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+124949164676470,Bundle,Monarch Butterfly Smile,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+126001261708663,Bundle,True Love Smile,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+129128777823562,Bundle,Starry Eyes Sparkling,,Bundle,Not limited,Live,bundle_not_asset,kw_sparkle_time
+133968423526059,Bundle,Green Drool Angry Zombie,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+136024737007504,Bundle,Blue Ultimate Dragon Face,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+137733902163768,Bundle,Red Glowing Eyes,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+141680612726107,Bundle,Blue Goof,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+142690107235068,Bundle,Red Rock Star Smile,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+142815600916961,Bundle,Miss Scarlet,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+142855532815206,Bundle,Green Wistful Wink,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+143090179339167,Bundle,Crimson Evil Eye,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+148231230019774,Bundle,Blue Amazeface,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+149363664010741,Bundle,Pink Shades McCool,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+151293515880748,Bundle,Pink Galaxy Gaze,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+151374120070634,Bundle,Sneaky Green-Eyed Snake,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+157682378774406,Bundle,Daring Blonde Beard Face,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+158380697314856,Bundle,Super Super Happy Face,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+159143520773591,Bundle,So Super Excited - Pink,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+159439763893780,Bundle,Manicbot 10000,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+160162750034810,Bundle,So Super Excited - Blue,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+161273774968765,Bundle,Snow Queen Smile,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+163046677043335,Bundle,Rose Amazeface,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+167622074133769,Bundle,Crazybot 10000,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+168371516984921,Bundle,Blue Bubble Trouble,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+170591579555886,Bundle,Blizzard Beast Mode,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+171572375967582,Bundle,Blue Eyeroll,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+173524334798906,Bundle,Torque the Green Orc,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+175353425783426,Bundle,Gritty Bombo,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+176059672658048,Bundle,Sad Clown,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+180840496952935,Bundle,Absolutely Shocked,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+182287144489277,Bundle,Bacon Face,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+188816309913888,Bundle,Violet Fang,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+190261537103587,Bundle,Purple Mermaid Princess,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+196108949920441,Bundle,Sapphire Laser Vision,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+196625578789242,Bundle,Purple Super Happy Joy,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+200603329999709,Bundle,Green Trance,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+203349976064280,Bundle,Violet Starry Sight,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+205962437217019,Bundle,Golden Evil Eye,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+206412926711700,Bundle,Really Embarrassed,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+207033123750918,Bundle,Radioactive Beast Mode,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+207362786996620,Bundle,Pink Mermaid Princess,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+210413213860781,Bundle,Crimson Starface,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+211693358929906,Bundle,Yellow Glowing Eyes,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+213249000290945,Bundle,Catching Snowflakes,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+213959782500994,Bundle,Mildly Irritated Face,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+217726554907562,Bundle,Green Galaxy Gaze,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+225229941504360,Bundle,Green Glowing Eyes,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+225334475670861,Bundle,Yellow Starface,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+227552743137786,Bundle,Blue Trance,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+235235605129375,Bundle,Egg Crazed,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+237353242205754,Bundle,Green Amazeface,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+239822084490708,Bundle,Purple Trance,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+244872167329033,Bundle,Red Ultimate Dragon Face,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+245200235428267,Bundle,Emerald Archfey Visage,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+246874410156439,Bundle,Purple Galaxy Gaze,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+246995774989589,Bundle,Torque the Blue Orc,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+247094355836740,Bundle,Sparkle Time Sparkle Eyes,,Bundle,Not limited,Live,bundle_not_asset,kw_sparkle_time
+248386134630261,Bundle,Green Goof,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+259144677693420,Bundle,Snowflake Eyes,,Bundle,Limited,Live|Limited,bundle_not_asset,cat1_all_st2_sort3
+260003104040405,Bundle,Sapphire Evil Eye,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+265331263388097,Bundle,Purple Butterfly Smile,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+273052457652316,Bundle,The First Time I Ever Played ROBLOX...,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,kw_sparkle_time
+273132539401053,Bundle,Friendly Trusting Smile,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+277968943057663,Bundle,Cuckookrazybot 10000,,Bundle,Limited U,Live|LimitedUnique,bundle_not_asset,cat1_all_st2_sort3
+1078076,Asset,Gold Crown of Telamon,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1078202,Asset,Black Iron Crown of Pwnage,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1241493,Asset,Fait Lux: The Life and Times of a Builderman,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+6128663,Asset,Crown of the Dark Lord of SQL,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+10770304,Asset,Crown of Golden Laurels,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+11453654,Asset,Royal Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+12566260,Asset,Liberty's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+13386367,Asset,King Arthur's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+15913848,Asset,Father Time,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+20044773,Asset,2010 New Year's Party Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+20418440,Asset,Newspaper Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+22152211,Asset,Happy New Year Lantern,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+26019701,Asset,Princely Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+28492143,Asset,RobloTim's Triple Crown of Surfing,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+29844043,Asset,Tweedsuit's Neon Pink Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+35115880,Asset,School Ruling Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+35631078,Asset,Crown of All Egypt's Kingdoms,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+36471847,Asset,Busted Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+36876529,Asset,Candy Corn Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+37182677,Asset,Werewolf Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+38322858,Asset,Neon Blue Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+39247385,Asset,Paper Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+43245080,Asset,2011 New Year's Fireworks,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+51242738,Asset,Antler King,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_antlers
+51243504,Asset,Flower Child Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+52543556,Asset,Feathered Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+53130850,Asset,Brighteyes' Sparkling Shillelagh,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+53920804,Asset,Arachnid Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+54938078,Asset,Aztec Sun Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+55026454,Asset,Bone Collector's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+57776670,Asset,Aloha Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+58261078,Asset,Ares,8,Hat,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub54_head_st2_default
+60662967,Asset,Green Checkered Bow Tie,43,Neck,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub22_neck_st2
+62242344,Asset,Checkered Neon Green Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+62687679,Asset,Long Lost: Bone Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+66229197,Asset,A-Maize-ing Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+66303630,Asset,[DELETED ITEM],8,Hat,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub54_head_st2_default
+66416590,Asset,??,19,Gear,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub5_gear_st2
+66416602,Asset,??,19,Gear,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub5_gear_st2
+67312159,Asset,Two Tone Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+67996343,Asset,Big Ad Man Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+68259041,Asset,Happy New Year 2012,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+68259065,Asset,Happy New Years 2012,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+69434580,Asset,Melted Gold Jeweled Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+71484089,Asset,Cat Eye Infantry Helm,8,Hat,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub54_head_st2_default
+74175019,Asset,Dragon Ninja Mask,8,Hat,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub54_head_st2_sort3
+76066769,Asset,Bowling Crown,8,Hat,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub54_head_st2_sort3
+77359892,Asset,Brown Wool Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+80576952,Asset,Time Bomb,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+80597060,Asset,Fake Chartreuse Periastron Gamma,19,Gear,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub5_gear_st2
+81330766,Asset,Time Watch,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+81708827,Asset,Bewitching Crown,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+81847637,Asset,The Federal Reserve,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_federation
+87261688,Asset,Crown of Snakes,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+88878670,Asset,Emperor of the Universe Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+90824010,Asset,Crystal Crown of the Hinterlands,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+90982032,Asset,Time Burglar,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+90994970,Asset,Leopard Fedora,8,Hat,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub54_head_st2_sort3
+92724338,Asset,Slime Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+93068051,Asset,Black and Green Striped Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+93119357,Asset,The Crown of the Horned Prince,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+99266506,Asset,Holiday Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+99855170,Asset,Dragonbone Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+100928975,Asset,Classic Blue Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+100929529,Asset,Hockey Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+100930816,Asset,Soccer Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+100932329,Asset,Pink Flower Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+100932455,Asset,Alpine Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+101971531,Asset,2013 New Year's Top Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+101971587,Asset,2013 New Year's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+102618321,Asset,Sparkle Rabbit Ears,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+106535543,Asset,Sweetheart Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+106689991,Asset,Bluesteel Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+108146956,Asset,Uncle Sean's Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+108147498,Asset,Spring Chicken Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+108149902,Asset,Fried Chicken Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+110891941,Asset,New Bunny Ears,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+110892235,Asset,Chicago BLOXcon Black Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+110892352,Asset,London BLOXcon White Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+110892385,Asset,New York BLOXcon Black Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+110892406,Asset,New York BLOXcon White Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+110892656,Asset,Chicago BLOXcon White Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+111903758,Asset,Time Keeper's Topper,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+113325664,Asset,Recycled Cardboard Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+113328346,Asset,Silver Braid Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+115303663,Asset,Leisure Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+115991807,Asset,ROBLOX Black Pinstripe Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+116777895,Asset,2017 New Year's Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+116791503,Asset,The Crook Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+118280219,Asset,Good Time Glasses,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+119085577,Asset,Bizarre Sparkle Shades,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+120753818,Asset,Antler Headphones,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_antlers
+120759620,Asset,Stars and Stripes Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+121391807,Asset,Lolzard Mohawk,41,Hair,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat18_sub20_hair_st2
+122329611,Asset,Chicago News Man Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+122330194,Asset,Chicago News Man Cane,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+125861039,Asset,New York Cap,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+125862415,Asset,Camouflage Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+129554183,Asset,Adventure Time Jake Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+130106418,Asset,Virtual BLOXcon Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+130106590,Asset,ROBLOX Gray Pinstripe Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+131360032,Asset,Deadly Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+131592085,Asset,Headless Horseman's New Head,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+132007634,Asset,Opened Gift of the Halloween Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+132123116,Asset,Spiderweb Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+132574219,Asset,Jack O Lantern Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+139152472,Asset,Holiday Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+139581668,Asset,Dark Avenger's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+139618490,Asset,Wanwood Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+140468952,Asset,New Years Fireworks,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+140469207,Asset,2014 New Years Tiara,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+140469316,Asset,2014 New Years Top Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+140469940,Asset,2014 New Years Party Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+140484798,Asset,Steampunk Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+140490745,Asset,Eccentric Time Keeper's Top Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+140490812,Asset,Eccentric Time Keeper's Sword,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+143667005,Asset,Winter Games 2014 Snowman Domino King,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_domino
+144980552,Asset,New Year Horse Mask,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+144980658,Asset,Happy New Year Horse,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+147180013,Asset,Sparkle Time Amethyst Bow Tie,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+147180200,Asset,Sparkle Time Ruby Shaggy,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+149639245,Asset,Happy Time Magic Shamrock Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+150337770,Asset,Spring Crown of Flowers,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+151312960,Asset,Builderman's Crown of the Builders,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+151313337,Asset,Blockhaak's Press Pass Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+151786477,Asset,Neon Blue Checkerboard Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+152173291,Asset,Opened Violet  Basket of Equal Cosmic Time,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+152192183,Asset,Nawlins Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+152822815,Asset,Opened Sparkle Basket of Bunny Time,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+153955463,Asset,Spring Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+153956149,Asset,Maker Fedora UK 2014,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+153956237,Asset,Lehigh Valley Maker Fedora 2014,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+154415191,Asset,Happy Time Spring Flower Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+154818905,Asset,Dr. Atomic's New and Improved Quantodrome,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+155505082,Asset,Sun's Gold Wizard of Time,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+155508501,Asset,Lei Day Grass Crown 2014,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+156486131,Asset,Neon Party Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+160709891,Asset,The Kingdom of Wrenly Royal Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+161246509,Asset,Southwest Straw Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+162067805,Asset,Adurite Crown of Speedy Feet,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+164203067,Asset,Brown Antler Headphones,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_antlers
+168167560,Asset,Valkyrie Shades,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_valkyrie
+168167624,Asset,Fedora and Shades,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+173783355,Asset,Slender Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+174431898,Asset,Sorcus' Lightning Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+174747891,Asset,Crown of Fall Leaves,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+174748890,Asset,Leaf Banded Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+177424294,Asset,New York at Night,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+178393748,Asset,Cyan Leopard Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+178393796,Asset,Zebra Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+181434601,Asset,Ghost Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+184746879,Asset,Peacock Feathered Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+184748365,Asset,Goldfinch Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+184749788,Asset,Mysterious Blue Band Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+187483639,Asset,Jellied Cranberry Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+187504849,Asset,Golden Feather Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+187848395,Asset,Workclock Shades,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_workclock
+187996534,Asset,Snow Queen's Winter Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+190764250,Asset,Winter Frozen Ice Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+192557913,Asset,Sparkling Angel Wings,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+192566857,Asset,Checkered Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+204491051,Asset,Flood Escape Wave Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+215762943,Asset,Neon Pink Snake Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+217901892,Asset,The Sands of Time,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+221290585,Asset,Wild Red Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+226187049,Asset,Saint Patrick's Sparkling Top Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+226187370,Asset,Green Laurel Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+228449373,Asset,Spring Flower Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+232501886,Asset,Pizza Crown Of Pepperoni Kings,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+232746775,Asset,Epic Duck Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+233621251,Asset,Crown of Tulips with Brown Hair,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+236398824,Asset,Mo' Benjamins Mo Problems Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+241544038,Asset,Le Tigre Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+241672043,Asset,The Artist Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+243008344,Asset,Hide and Seek Sports Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+243009866,Asset,Robot Blox Battle Scrap Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+244159694,Asset,Crown of the Maker,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+253488163,Asset,Cool Color Band Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+253493209,Asset,Blue and White Banded Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+257839292,Asset,[DELETED ITEM],8,Hat,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub54_head_st2_default
+261827326,Asset,Dawn of Time Goggles,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+262390812,Asset,Neon Green Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+264295013,Asset,Tie Band Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+264332662,Asset,All the Buttons Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+286525448,Asset,Faux Viridian Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+300406334,Asset,Fall Leaves Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+315604600,Asset,Green Neon Lights Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+323420133,Asset,Medieval Crown of Stone,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+334102482,Asset,Antler Headrow,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_antlers
+334107613,Asset,Sparkle Time Bandana of the Year,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+334107896,Asset,Sparkle Time Shutter Shades,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+335078129,Asset,2016 New Years Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+335078344,Asset,New Years Tiara,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+335078902,Asset,Sophisticated Blue Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+335079769,Asset,2016 New Years Glasses,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+346678454,Asset,Black and White Striped Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+365632052,Asset,Blue Carlos Santiago Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+367784664,Asset,Nickelodeon Slime Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+375817887,Asset,Neon Green Fedora with Brilliant Band,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+375821613,Asset,Cyan Tropical Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+380201789,Asset,Magic Rainbow Swordpack Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+383605978,Asset,Spring Crochet Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+385892087,Asset,Crown of Tix,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+385892209,Asset,Tix Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+390970263,Asset,Sparkle Tix Bow Tie,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+417456127,Asset,Golden Sparkling Wings,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+425121973,Asset,Blue Banded Straw Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+435113373,Asset,Crown of the Scrappy King,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+439294240,Asset,Crown of Fruity Pebbles,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+461491079,Asset,Flower Crowned Red Locks,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+467223223,Asset,Heartbreaker Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+472605748,Asset,Seashell Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+485937227,Asset,The Cursed Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+492856900,Asset,Fall Leaves Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+492937425,Asset,Crown of the Fall,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+501761204,Asset,Lady of the Federation Necklace,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_federation
+502448745,Asset,"Richard, Redcliff King Crown",8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+520970478,Asset,Dragon Crown of Ancient Magic,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+522094442,Asset,Zombie Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+534488204,Asset,Neon Equinox Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+549055389,Asset,Very Handy Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+561852432,Asset,Gingerbread Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+561853027,Asset,Frozen Solid Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+562476697,Asset,Crown of the Alien Princeling,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+566785406,Asset,Dominowl Crown,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+568894013,Asset,Ice Crown with Blonde Hair,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+608819313,Asset,Crown of the Stone King,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+619792293,Asset,Gear Flower Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+743689317,Asset,Dark Clockwork Wings of Destiny,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_clockwork
+745793544,Asset,Starshine Sparkle Warrior,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+878902564,Asset,Mid-Summer Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+890874107,Asset,New Leaf Headphones,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+904508863,Asset,Bastille Day Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+904512862,Asset,Camp Leader Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+915269200,Asset,Bombastic Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+928837121,Asset,Orinthian Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+928909852,Asset,Sparkle Time Bandana,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+928913005,Asset,Viridian Banded Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+987025991,Asset,Great Detective Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1001652667,Asset,Stylish Scientist Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1016139595,Asset,Crown of Electric Guitars,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1030957267,Asset,Strike Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1032939247,Asset,Nerf Zombie Strike Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1032940025,Asset,Nerf Dart Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1033102108,Asset,Wild Green Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1060280793,Asset,Crown of Roses,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1060281704,Asset,Tree-Dweller Elf Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1060284444,Asset,Frightful Crown of the Black Knight,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1076457786,Asset,Count Bloxula Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1076477982,Asset,Nightmare's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1076556276,Asset,Creepy Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1088034662,Asset,Necromancer's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1090014099,Asset,Skeletal Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1117747684,Asset,Vampire Queen Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1149577641,Asset,Crown of the Tune,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1149579371,Asset,Rockin' Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1182538943,Asset,Royal Ice Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1213261902,Asset,Winterpunk Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1215364535,Asset,Dragon's Hoard Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1241206466,Asset,2018 New Years Shades,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+1241217793,Asset,Bombastic Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1320946398,Asset,Golden Dragon Crown of a Forgotten Age,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1360039144,Asset,Red Sparkle Time Bandana,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+1378035143,Asset,Crown of the Horned King,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1380768476,Asset,Solid Copper Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1402316331,Asset,King's Crown Boppers,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1427990771,Asset,Blooming Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1483712484,Asset,Crystal Crown of Gold,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1483714717,Asset,Crystal Crown of Bronze,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1483715514,Asset,Jade Crown of Gold,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1483716256,Asset,Jade Crown of Silver,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1483717369,Asset,Jade Crown of Bronze,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1483718044,Asset,Copper Crown of Gold,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1483718648,Asset,Copper Crown of Silver,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1483719462,Asset,Copper Crown of Bronze,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1513248618,Asset,Celtic Knot Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1556746438,Asset,Crown of the Masterful Chef,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1560604139,Asset,New Improved Joke Book,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+1645046253,Asset,Recycled Jeans Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1645049213,Asset,Glorious Crown of Feathered Friends,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1665489263,Asset,Coral Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1665632922,Asset,Crown of Noobs,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1678744365,Asset,Red Striped Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1743907384,Asset,Happy Time Magic Flower Bow Tie,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+1744158065,Asset,Fine Feline Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+1744199192,Asset,Sandcastle Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1744231390,Asset,Sleepy Time Cap,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+1744234609,Asset,Crown of Dreaming Roses,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1744240420,Asset,Ceremonial Guard of the Lord of the Federation,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_federation
+1744347582,Asset,Crown of Triton,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+1772368364,Asset,Space Battle Time,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+1868161479,Asset,Hard Times Henry Violin,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+1868172439,Asset,Hard Times Henry Hair,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2019501856,Asset,Quicksilver Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2163545468,Asset,Adurite Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2180258728,Asset,Gilded Triad Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2274594296,Asset,Autumn’s Dark Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2274599746,Asset,Forest Floor Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2316680311,Asset,Azul Tigre Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2397725683,Asset,Queen of the Undead Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2397727478,Asset,Firestripe Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2397738333,Asset,Skeleton Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2470984019,Asset,Pumpkin Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2506344650,Asset,Dread King Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2525919807,Asset,Neon Purple Checkerboard Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2525921881,Asset,Blue Neon Lights Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2525926874,Asset,Gaudy Neon Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2525932251,Asset,Neon Crown Cap,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2535093595,Asset,Green Leopard Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2565914585,Asset,Breakfast Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2606051228,Asset,Crown of Carols,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2606178615,Asset,Treasure Hoard Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2620418902,Asset,Ski Lodge Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2620449942,Asset,Antler Headphones,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_antlers
+2620455513,Asset,S'mores Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2620461150,Asset,2019 Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2620473507,Asset,2019 New Year's Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+2620474204,Asset,Glistening Golden Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2620477453,Asset,New Years Kitty,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+2620479420,Asset,Quake Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2643834920,Asset,Atlanna's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2644010558,Asset,Knit Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2705833373,Asset,Neon Feather Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2705878379,Asset,Viridian Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2706152650,Asset,Dessert Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2735496778,Asset,Crown of the Eternal Inflatables,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2775927187,Asset,New England Patriots - Helmet,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+2775941673,Asset,Norse Yggdrasil Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2775943022,Asset,Traveler’s Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2804645118,Asset,Crowned Dragon Princess,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2804660059,Asset,Happy New Year Pig,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+2830573557,Asset,Compact Back Time Machine,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2845941219,Asset,Firstblade of the Federation,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_federation
+2845994810,Asset,Valkyrie Sword,19,Gear,Not limited,,non_limited_not_baseline_sig_hist,kw_valkyrie
+2845996901,Asset,Floating Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2846244645,Asset,Purple Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2846245131,Asset,Orange Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2846245544,Asset,Red Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2846246054,Asset,Pink Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2846246685,Asset,Black Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2846248488,Asset,Green Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2846249029,Asset,Teal Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2846249458,Asset,White Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2846249860,Asset,Sky Blue Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2846250483,Asset,Midnight Blue Sparkle Time Popcollar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+2880927524,Asset,Shooting Star Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+2880957356,Asset,Crown of the Trirax Galaxy,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+2907635580,Asset,Valkyrie of the Splintered Skies - Glorious Wings,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_valkyrie
+2956232093,Asset,Crown of Clovers,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3016151232,Asset,Crown of Oak Leaves,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3016206805,Asset,Scrambling Egg of Time,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+3033908130,Asset,International Fedora - France,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3033910400,Asset,International Fedora - Germany,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3111935397,Asset,May Queen Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3155009442,Asset,Neapolitan Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3210254333,Asset,Tiny Coronet Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3233980963,Asset,Ruler of the Seas Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3372221027,Asset,Watermelon Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3381829880,Asset,Flamingo Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3398308134,Asset,International Fedora - Canada,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3403868252,Asset,Pastel Mermaid Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3409612660,Asset,International Fedora - USA,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3438342658,Asset,International Fedora - Argentina,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3443038622,Asset,International Fedora - Peru,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3499972183,Asset,International Fedora - Colombia,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3564153972,Asset,Pirate Flag Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3618037398,Asset,New England Patriots - Helmet,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+3618070316,Asset,New Orleans Saints - Helmet,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+3618096158,Asset,New York Giants - Helmet,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+3618112516,Asset,New York Jets - Helmet,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+3656493304,Asset,International Fedora - South Korea,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3662265036,Asset,International Fedora - Indonesia,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3690473292,Asset,Dominus Palliolum,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+3690514183,Asset,Crown of the Seven Seas,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3690553085,Asset,Nap Time Pirate,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+3690599622,Asset,Black Dominus Palliolum,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+3690607941,Asset,Sparkle Chew Whistle,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+3756290584,Asset,Backpack of the Federation,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_federation
+3756496643,Asset,Pizza Time Cap,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+3756500192,Asset,Crown of the Golden Serpent,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3757821530,Asset,Crown of The Cones of Pine,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+3822880197,Asset,International Fedora - Ukraine,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3940375351,Asset,International Fedora - Philippines,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+3992084515,Asset,International Fedora - Vietnam,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4047554959,Asset,International Fedora - Brazil,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4094878701,Asset,International Fedora - Mexico,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4154538250,Asset,International Fedora - Chile,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4246228452,Asset,International Fedora - Spain,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4324158403,Asset,International Fedora - Japan,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4375203492,Asset,Festive Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4381707497,Asset,International Fedora - Turkey,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4382461984,Asset,Ornate Eggcellent Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+4391384843,Asset,International Fedora - Russia,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4489239608,Asset,International Fedora - United Kingdom,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4584029953,Asset,International Fedora - Poland,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4584042059,Asset,International Fedora - Netherlands,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4619597156,Asset,Happy New Year Rat,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+4622081834,Asset,International Fedora - China,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4645400486,Asset,International Fedora - Australia,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4645404679,Asset,International Fedora - Thailand,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4645838003,Asset,Time Tourist Backpack,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+4645973080,Asset,Dr Time Goggles,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+4645974936,Asset,Sparkling Starslide Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+4645996307,Asset,Sinking Ship Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+4646306072,Asset,Keeping Time,61,EmoteAnimation,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+4657304831,Asset,Dr Time Goggles: REDUX,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+4737072271,Asset,Raw Bark Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+4771629457,Asset,FabergEgg of the New Decade,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+4786872252,Asset,Eggcentric Time Capsule,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+4786876425,Asset,Time Traveler's Egg,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+4823262204,Asset,Spring King Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+4845564162,Asset,Slithering Cobra Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5108138013,Asset,New Neons Visor,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+5122364409,Asset,Springtime Antlers,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_antlers
+5261589317,Asset,Gold Mermaid Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5731051458,Asset,Bombastic Crown of O’s,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5731052645,Asset,Adurite Crown of O’s,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5731056029,Asset,Wanwood Crown of O’s,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5731057209,Asset,Bluesteel Crown of O’s,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5731975339,Asset,Illumina Crown of O’s,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5894002354,Asset,Crown of Autumn Leaves,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5968034828,Asset,Crown of Madness,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5997278586,Asset,Pine Cone Jingle Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+5997304444,Asset,Crystal Ice Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+6375710342,Asset,Happy New Year Ox,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+6532599477,Asset,Cavalier Hair and Silver Crown,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+6532654082,Asset,Dual Wings of the Dominus,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+6590349566,Asset,Mermaid Crown of Power,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+6590403005,Asset,Feathered Felt Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+6590418556,Asset,Tarnished Dominus Lapel Pin,45,Front,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+6593040985,Asset,More Spring Crochet Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+6594563727,Asset,Coral Reef Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+6594620299,Asset,Royal Golden Wreath Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+6653135288,Asset,Domino Deckard - Hair,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_domino
+6653135932,Asset,Domino Deckard - Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_domino
+6678227632,Asset,Wren's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+6829765905,Asset,Domino Top Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_domino
+6971068380,Asset,White Flamingo Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+7061516662,Asset,Luobu Party Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+7084601073,Asset,Crown of Electrifying Guitars,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+7870921232,Asset,New Year Tiger,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+8011546326,Asset,2022 New Year's Countdown Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+8011570046,Asset,2022 New Year's Celebration Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+8011584416,Asset,2022 New Year's Clock Pal,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+8011589266,Asset,2022 New Year's Confetti Popper Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+8150997914,Asset,Golden Domino Sword,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_domino
+8259438084,Asset,Rockin' Rocker Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+8664349391,Asset,Fallen King Crown Pin,45,Front,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+8835832891,Asset,Crown of Commitment,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+8906338625,Asset,Purple Tropical Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+10648397469,Asset,Founder's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+10648581073,Asset,Black Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+10724703650,Asset,Keeping Time Face,61,EmoteAnimation,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+11588522740,Asset,Lunar New Year Rabbit Pal,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+11629691234,Asset,Formal Holiday Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+11644040612,Asset,New Year Kadomatsu,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+11702995618,Asset,Golden Crown of Courage,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+11714032174,Asset,New Year’s Eve Clock Backpack,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+12261903484,Asset,Golden Walrus Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+12272003653,Asset,Lunar New Year Collar,43,Neck,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+12272020297,Asset,Leaf Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+12272032716,Asset,Monkey King Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+12272070639,Asset,Party Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+12272128485,Asset,Mobster Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+12803855954,Asset,Glossy Red Baseball Cap,8,Hat,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub54_head_st2_default
+12804998382,Asset,Shiny Bling,43,Neck,Modern collectible,Collectible,modern_collectible_not_baseline_sig_hist,cat11_sub22_neck_st2
+14202369992,Asset,Floral Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+14205166401,Asset,Strawberry Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+14524287196,Asset,Gold Balloon Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+14901241425,Asset,Father Time Noob Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+14901251262,Asset,Golden 2024 Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+15168273317,Asset,Autumn Knit Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+15168410247,Asset,Harvester's Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+15254904188,Asset,Roblox Innovation Awards 23 Wide Brim Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+15255782082,Asset,Snow-Packed Moose Antler Goggles,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_antlers
+15356489441,Asset,Sugar Plum Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+15363973457,Asset,Gingerbread Holiday Checkered Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+15381442651,Asset,Spring Leaf Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+15417075593,Asset,Lunar New Year Dragon,44,Shoulder,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+15694198434,Asset,Party TIme Night Cap,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+16477686138,Asset,Valkyrie Wings,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_valkyrie
+16570348719,Asset,Tentacle Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+16733456159,Asset,Vault Explorer’s Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+16733528436,Asset,Infinite Hunter’s Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+16745709035,Asset,Jumbo Jeweled Imperial Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+16820347032,Asset,Black and Brown Striped Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+16972665680,Asset,Sparkling Sapphire Butterfly Wings,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+17081325399,Asset,Confetti Leaf Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+17256678711,Asset,Purple Crown of Fire,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+17266399676,Asset,Extra Domino Top Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_domino
+17266466821,Asset,Cone Head Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+17512954665,Asset,Crown of Commitment,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+17514347127,Asset,Treasure Finder - Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+17517203503,Asset,Timeless Valkyrie - Armor,65,ShirtAccessory,Not limited,,non_limited_not_baseline_sig_hist,kw_valkyrie
+17517204632,Asset,Timeless Valkyrie - Bow & Arrow,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_valkyrie
+17517208004,Asset,Timeless Valkyrie - Hair,41,Hair,Not limited,,non_limited_not_baseline_sig_hist,kw_valkyrie
+17517212417,Asset,Timeless Valkyrie - Skirt,72,DressSkirtAccessory,Not limited,,non_limited_not_baseline_sig_hist,kw_valkyrie
+18550721346,Asset,Crown of Robux Royalty,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+18758103383,Asset,Ocean Wave Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+18758135817,Asset,Chick Spring Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+18758156620,Asset,Duckling Spring Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+73030805068953,Asset,Arcane Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+73806172412277,Asset,Roblox Learn Plumera Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+74395097492199,Asset,Seagrass Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+75047547606298,Asset,Creator Showdown Champion's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+76202853887908,Asset,Crowns of the Magi,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+81166116503881,Asset,Neon Pink Striped Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+85595358191154,Asset,Opened Blossoming Gift of New Beginnings,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+90592189825048,Asset,Biter Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+92137983874490,Asset,Rose Quartz Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+97595691448543,Asset,Haunted Harvest Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+99416750118206,Asset,Pageant Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+103628081575929,Asset,Crown of the Unseen Ancient,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+104692733262910,Asset,Deddy Bear Crown - Frankenbear,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+105369377978066,Asset,Filipino Developer's Sun Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+105593234711202,Asset,Mermaid Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+109086613770989,Asset,Deddy Bear Crown - Beezlebear,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+110553215242091,Asset,Golden Antlers Mask,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_antlers
+110917594247225,Asset,Gold Crown of Ozymandias,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+111233368930573,Asset,Sparkling Robux Shades,42,Face accessory,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+112752541165430,Asset,Deddy Bear Crown - Dolli,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+114497168870087,Asset,Undead Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_fedora
+114696292651772,Asset,Time Travel Schoolpack,46,Back,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+115704335190242,Asset,Crown-fetti Cake,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+116109904627748,Asset,Birthday Time Fedora,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+116447809108966,Asset,Deddy Bear Crown - Dr. Beargrave,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+116493992042370,Asset,Crown of Winter's Glory,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+117962217954484,Asset,Cloud Nine Sparkles,88,FaceMakeup,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+118479906360475,Asset,Top Crew Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+118665659465981,Asset,Chappell Roan - Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+120073035292517,Asset,Jester's Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+120889925206560,Asset,Origami Robux Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+122021150352896,Asset,Honeycomb Sparkles,88,FaceMakeup,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+123722585142559,Asset,Supernova Sparkles,88,FaceMakeup,Not limited,,non_limited_not_baseline_sig_hist,kw_sparkle_time
+124234169592434,Asset,Majestic Gingerbread Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+124250671392407,Asset,Fancy Play Spark Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+126442429226538,Asset,Cloudy Ice Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+129491965813754,Asset,Blazing Frost Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown
+129567372929245,Asset,2027 New Year’s Ball Hat,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+130838539405667,Asset,2025 New Year's Diamond Chains,45,Front,Not limited,,non_limited_not_baseline_sig_hist,kw_dominus
+137010609280781,Asset,King of Kings Crown,8,Hat,Not limited,,non_limited_not_baseline_sig_hist,kw_crown

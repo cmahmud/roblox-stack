@@ -1,0 +1,5 @@
+CHAPTER 0.0 40.4 Desktop Play  /  Seven cases, real openings, protected mock Quicksell
+CHAPTER 40.4 48.65 Accessibility  /  One-shot Skip and Reduced Motion
+CHAPTER 48.65 52.36666666666667 Studio Device Simulator  /  iPhone 13 portrait
+CHAPTER 52.36666666666667 56.766666666666666 Studio Device Simulator  /  iPhone 13 landscape
+FINAL 56.766666666666666 (1920.0, 1080.0) 60.0 1

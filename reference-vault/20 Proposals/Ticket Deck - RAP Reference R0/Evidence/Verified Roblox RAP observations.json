@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "provider": "Roblox Economy experimental legacy resale-data",
+  "presentation": "display-only-historical-not-live",
+  "rows": [
+    {
+      "assetId": "64444871",
+      "name": "Dominus Messor",
+      "creatorType": "User",
+      "creatorId": "1",
+      "assetType": 8,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 3313959,
+      "currency": "Robux",
+      "observedUtc": "2026-12-18T23:48:31Z",
+      "effectiveUtc": null,
+      "latestSaleChartUtc": "2024-08-23T00:00:00Z",
+      "identitySource": {"url": "https://catalog.roblox.com/v1/catalog/items/64444871/details?itemType=Asset", "sha256": "7c87ad30955855d443906821631370b30425d5af65682323888e202a3fab1a4e"},
+      "rapSource": {"url": "https://economy.roblox.com/v1/assets/64444871/resale-data", "sha256": "e46f2ee4b4e93fe4ebbdd465538f1adb9d6c3451bef7b280c5a57d1df2ac5155"}
+    },
+    {
+      "assetId": "96103379",
+      "name": "Dominus Vespertilio",
+      "creatorType": "User",
+      "creatorId": "1",
+      "assetType": 8,
+      "classicStatus": "Limited",
+      "robloxReportedRap": 1159733,
+      "currency": "Robux",
+      "observedUtc": "2026-12-18T23:48:32Z",
+      "effectiveUtc": null,
+      "latestSaleChartUtc": "2025-01-29T00:00:00Z",
+      "identitySource": {"url": "https://catalog.roblox.com/v1/catalog/items/96103379/details?itemType=Asset", "sha256": "23a5238efa3ddb2a8b19e0e5c93bddd5e48fc85770a914b40d747e9a8aa78266"},
+      "rapSource": {"url": "https://economy.roblox.com/v1/assets/96103379/resale-data", "sha256": "4d3fc29800b6bfd55fd37cf38ba63b754e559be86ee7ab5455cd2d11f1304325"}
+    }
+  ]
+}

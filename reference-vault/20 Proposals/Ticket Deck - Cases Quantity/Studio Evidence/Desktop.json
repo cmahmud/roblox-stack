@@ -1,0 +1,142 @@
+[
+  {
+    "file": "2026-12-17 15-27-06.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 525,
+    "end": 678,
+    "mode": "D",
+    "note": "Opening quantity picker at level cap 8",
+    "outputFrame": 0
+  },
+  {
+    "file": "2026-12-17 15-27-06.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 1449,
+    "end": 1584,
+    "mode": "D",
+    "note": "Plus/minus adjusts the quantity and total",
+    "outputFrame": 153
+  },
+  {
+    "file": "2026-12-17 15-27-06.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 2238,
+    "end": 2379,
+    "mode": "D",
+    "note": "Typed 9 exceeds level cap, opening disabled",
+    "outputFrame": 288
+  },
+  {
+    "file": "2026-12-17 15-27-06.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 2694,
+    "end": 3012,
+    "mode": "D",
+    "note": "Type 2 and run the actual normal physical unlock, reel and one \u00d72 reward",
+    "outputFrame": 429
+  },
+  {
+    "file": "2026-12-17 15-27-06.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 3786,
+    "end": 4182,
+    "mode": "D",
+    "note": "Protected sale of the stack, in-place SOLD +70, then normal Open Again \u00d72",
+    "outputFrame": 747
+  },
+  {
+    "file": "2026-12-17 15-27-06.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 6180,
+    "end": 6669,
+    "mode": "D",
+    "note": "MAX \u00d78 costs 200; single-stack reward; unaffordable Open Again retains selection and falls back to picker",
+    "outputFrame": 1143
+  },
+  {
+    "file": "2026-12-17 15-27-06.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 6858,
+    "end": 6999,
+    "mode": "D",
+    "note": "Cancel fallback and return to the unchanged receipt",
+    "outputFrame": 1632
+  },
+  {
+    "file": "2026-12-17 15-35-07.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 237,
+    "end": 318,
+    "mode": "D",
+    "note": "Separate pre-seeded fixture: 1.5B eligible wealth, 36 Tix, +1 whole planned",
+    "outputFrame": 1773
+  },
+  {
+    "file": "2026-12-17 15-35-07.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 741,
+    "end": 840,
+    "mode": "D",
+    "note": "Rebirth confirmation quotes exact +1.5 Tix earned",
+    "outputFrame": 1854
+  },
+  {
+    "file": "2026-12-17 15-35-07.mov",
+    "crop": [
+      574,
+      500,
+      2442,
+      1170
+    ],
+    "start": 1101,
+    "end": 1284,
+    "mode": "D",
+    "note": "Real Studio reward: +1.5 Tix earned and +1 whole Tix available now, 36\u219237",
+    "outputFrame": 1953
+  }
+]

@@ -1,0 +1,44 @@
+# Accessory Catalogue A4 · official metadata expansion
+
+A4 extends the native Inventory → List catalogue using a separate, local derivative of final A3 V7. The verified backup is `Ticket Deck - Before Accessory Catalogue A4.rbxlx`, SHA-256 `66b5705585078bd6eb8ea822466eefe1cbdd500d625b891f16f2f4598536a80b`. The detached A4 candidate place SHA-256 is `0aaf51e157a9c8482a7ab4432d49e89609533f4ac6db8c0e92c54d088b4023e2`, the byte-verified ZIP is `bd2b2783e705302114b8f2b971269a5909adbe31351b2cb08894c0cc476eeeb1`. Replacing the one updated Ticket Deck client script in reverse yields the exact A3 backup bytes. The existing seven reference/sample rows and 22 original playable items retain their exact A3 definitions. No new preview, ownership, drop, equipment, resale, RAP valuation, persistence or production behavior is granted.
+
+## Coverage, identity and limitations
+
+- **40 official User 1 reference records**, including 14 Limited and 11 Limited U. Fifteen have no classic Limited flag. Includes all **31 archived A1** (13 Limited, 9 Limited U; nine older positive documented RAP observations, not repriced) plus **9 new targeted** official records (1 Limited, 2 Limited U, 6 no classic Limited flag). Nine items were newly verified on 2026-12-18 05:51:25–05:51:32 UTC.
+- **42 native Roblox rows** = 40 research records + 2 preexisting Paper Hat/Nerd Glasses showcase samples; **35 added versus A3** (26 previously archived A1 + all 9 targeted A4). Only the 22 originals are playable. One rejected 404 lead is kept out of the game catalogue. A2 historical leads stay separate and are not counted as verified.
+- These are identity-verified items, not a comprehensive historical inventory of ROBLOX's output. A Marketplace search result, appearance, HTTPS success, badges, empty prices, off-sale status or Roblox vendor record do not imply rarity, publication, current salability, asset rights, or gear execution.
+- Direct supports cited: [Roblox catalogue reference](https://create.roblox.com/docs/cloud/reference/domains/catalog) documents the experimental item-detail GET. [MarketplaceService engine reference](https://create.roblox.com/docs/reference/engine/classes/MarketplaceService#GetProductInfoAsync) documents the Creator tuple and product flags. Checks were restricted to manually nominated IDs by identity, title and supported type; no paging, retries, raw assets, prices/resellers enumeration, cookies or private data. A 404 is unavailable evidence, not proof of removal.
+- Rights follow the [Roblox Terms](https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use) and the A3 per-item limits. Public discovery and Roblox User 1 attribution do not individually authorize use of Roblox art, direct player rewards/wear, data bulk mirroring, or public release. The new 35 rows have no media permissions. Ban Hammer and other legacy gear remain inspection metadata only; no gear scripts, Tool instances or command execution. Paper Hat and Nerd Glasses keep only the prior private Merch Booth model scope ([Roblox Creator Hub](https://create.roblox.com/docs/resources/modules/merch-booth#avatar-assets)); documented narrow sample support is not blanket clearance.
+
+## Newly verified metadata
+
+The dates below are **asset creation**, not confirmed first publication. Sale/resale fields describe the observed response and have no currency or valuation inference. The details URL and response receipt hash for each row are in the JSON. All nine RAP and release date fields remain null.
+
+| Item | Type / class | Created UTC date | Observed signal |
+|---|---|---|---|
+| [Teapot Turret](https://www.roblox.com/catalog/1055296) | Hat / no classic flag | 2007-07-10 | Off sale, reseller flag absent; formal rarity and exclusivity unverified |
+| [Boss White Hat](https://www.roblox.com/catalog/89171071) | Hat / no classic flag | 2012-08-06 | Off sale; administrative provenance not established |
+| [Dominus Frigidus](https://www.roblox.com/catalog/48545806) | Hat / Limited U | 2011-03-24 | Off sale with resellers |
+| [Domino Crown](https://www.roblox.com/catalog/1031429) | Hat / Limited | 2007-06-05 | Off sale with resellers |
+| [Tix Wings](https://www.roblox.com/catalog/382881117) | Back / no classic flag | 2016-03-16 | Off sale; classic currency theme, [current-era promotion](https://www.youtube.com/watch?v=YwcWQMlblRw) is a separate fact |
+| [Sparks’ Winner Wings](https://www.roblox.com/catalog/6845619373) | Back / no classic flag | 2021-05-21 | Off sale; original event participation was stated, no current award inferred |
+| [Intern Racing Chair 2014](https://www.roblox.com/catalog/169602388) | Gear / no classic flag | 2014-08-01 | Purchase signal was true; off-sale flag absent and no reseller signal. Named program is not staff-only/privileged or a permission grant. |
+| [Red Sparkle Time Fedora](https://www.roblox.com/catalog/72082328) | Hat / Limited U | 2012-02-11 | Off sale with resellers |
+| [Gold Crown of O’s](https://www.roblox.com/catalog/5731050224) | Hat / no classic flag | 2020-09-24 | Off sale; [developer awards context](https://create.roblox.com/docs/creator-programs/developer-awards), exact issuance for this asset not independently verified |
+
+[Candidate 28551880](https://www.roblox.com/catalog/28551880) returned 404; neither a match nor a missing historical item was inferred. No attempt to recover via asset delivery. Primary returned fields remain separate: Limited vs Limited U vs generic collectible, off-sale vs reseller/purchasable, and creation vs release. A regional/protected asset or registry change can alter future responses. No RAP was fetched or inferred from API sale asks. Earlier A1 RAP timestamps remain historical, don't relabel them as current.
+
+## Native path and test evidence
+
+Open **Inventory → List**. Search exact numeric IDs, item names, categories or one class, or cycle the filter to **Official**. Selecting a new row shows a plain **METADATA ONLY** panel with source band and date (A1 archive or A4 targeted), without a Roblox image or rig. The **Verify metadata** action expressly checks the single ID from the frozen supported set using `GetProductInfoAsync` only in private Studio Play (`PlaceId == 0`). Successful native checks expose User 1, asset ID and type; market flags from the live engine source are logged separately, not used to relabel the snapshot. Requests are never started automatically. Metadata alone does not go into any case pool, native mannequin, sale quote or ownership data.
+
+One in-flight request, at most eight provider calls per local 60-second window, 18-second display timeout and discarded late display, five-minute positive and 15-second negative cache. Bounded read-only list pages render by viewport capacity. The six originally gated thumbnail rows, two mannequin controls, and original inventory flow are unchanged. Studio permission/service failures leave the archived record readable and never load substitutes or redirect to undisclosed assets.
+
+Local checks independently repeatable: A4 place compiled **all 45 scripts** using pinned rbx-headless. Offline extraction of the actual catalogue/metadata handler passed **370 fixture assertions** for identities, blocked forged rows/modes, original-only rewards, Official filter and exact ID lookup, one in-flight, 8-per-minute rate cap, 300/15-second cache, ignored late/closed-view response. Mocked flags are not evidence of live Roblox service behavior or visual fit. Actual A4 desktop/mobile evidence is a separate step using one authorized Studio operator. Do not treat the assembled place or this note as device-test evidence.
+
+For expansion, consume an appropriately authorized private feed or curator-provided source list, deduplicate decimal-text asset IDs, retain field-level provenance and nullable values, and hold each new medium/use until explicitly cleared. Do not replace research exposure with an asset dump or include these rows in Marketplace M1.
+
+
+## Native Studio follow-up
+
+The exact A4 v1 place opened in official Studio as a detached Play session, and the catalogue reported 64 combined searchable rows. Successfully requested and verified the identity of Teapot Turret, Dominus Frigidus, Domino Crown and Intern Racing Chair 2014 through the new metadata-only native button. The offers in M1 do not use these items. Archived [native Studio markers](Studio%20Evidence/A4%20-%20native%20verification%20markers.txt) report each type and observed flag, not rights clearance. Raw engine timestamps lagged host wall time after sleep; retain them for ordering only. Desktop also visually confirmed the existing Paper Hat R6 preview; the existing Paper Hat R15 passed native alignment in iPhone portrait and landscape and was visually checked in portrait. No official art or models were exported. No new thumbnail, try-on, wearable, gameplay, or economy authorization was established.

@@ -1,0 +1,23 @@
+{
+  "base": "f5b2f28368f54dd80698be8791a50a46cab52140a4c8bd3a43454b83dcc260c0",
+  "sha": "c80e280d1ba5b772fad233771a32dd7ee647f23ae3e4d68f3e2428b308b1f9b7",
+  "scripts": 92,
+  "changed": [
+    "ServerScriptService/Config/PoolRegistry",
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4"
+  ],
+  "transforms": [
+    {
+      "patch": "apply_eggs.py",
+      "changed": [
+        "ServerScriptService/Config/PoolRegistry"
+      ]
+    },
+    {
+      "patch": "apply_shop.py",
+      "changed": [
+        "StarterPlayer/StarterPlayerScripts/TicketDeckV4"
+      ]
+    }
+  ]
+}

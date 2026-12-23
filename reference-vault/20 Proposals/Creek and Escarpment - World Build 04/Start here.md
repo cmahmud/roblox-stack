@@ -1,0 +1,17 @@
+# Case Clicker · Creek & Escarpment · Build 04
+
+Open **Case Clicker - Creek & Escarpment Build 04.rbxlx** in Roblox Studio and press **Play**. This is a separate original, unpublished place, not an edit to Mountain Valley Build 03.
+
+**Explore:** spawn on the west lawn. Walk across grass to the roofed well or round watch tower. Cross the four-bay covered footbridge to the east forecourt and hall. The wheel is downstream. Follow either bank to the stone ford, or take a grassy slope to the walkable high gallery and descend on the other side. Visible low rails, slopes and real ground edges determine movement; no invisible movement walls. No boats.
+
+**Primary visual source:** the owner's 10:06 [private video](https://example.com/private-link-removed), attributable to the [June 16, 2017 walkthrough](https://www.youtube.com/watch?v=71iXhtdRgAI). See 00:00–00:06 (rotunda), 01:40–01:47 (wheel), 07:33–07:57 (hall/apron), 08:24–08:54 (creek and two galleries), 09:18–09:39 (arcade and well). The original proportions, lighting, model rights and source scripts are not inferred from footage. Native GPT Image supplied a fresh lower-bridge design study, not historical evidence; the walkable model was independently built in Studio.
+
+**Assets and motion:** **Asset Sources** contains the original keyed Blender 5.2.3 wheel, the original Sculta 0.4.6 bearing source and GLB, a native installer and motion code. The wheel rotates around its fixed axle and water ribbons move in Play. Static walk-on supports stay separate from the animation. The place uses durable native geometry, no platform asset upload. The Blender preview covers four seconds with 96 rendered frames, not a Studio flythrough.
+
+**Actual tests:** 12 open-meadow, lower arcade and ford walking legs (~139 studs); a 7.22-stud vertical jump on grass, not a general physics test; eight upper slope, high gallery and descent legs from an independent entry (~139 studs); animation probe measured 0.262 rad of wheel motion and 8.984 studs of water-flow change over 0.767 sec, fixed axle and zero pivot drift. 1,451 separate upper floor/headroom checks passed. All route evidence is single-player local Studio. The upper and lower walk tests are separate, not one continuous playthrough. Tower ladder exists; ascent was not verified. No claim of every off-path jump, device or multiplayer behavior.
+
+**No hidden barriers:** the audit counts collidable native Parts with Transparency at least 0.95 (not terrain, visible rails or the visibly translucent ladder). Preview count was zero, versus 197 thin/tall transparent backstops in the old saved Build 03. The final audit is in QA.
+
+Six native workstreams requested GPT-6.3 Astra Ultra. Actual backend model and effort are not independently attested. No T3Code, Pstack, paid external API, release, asset upload, monetization or economy changes. Prior builds, R1 and the Visual Contract remain intact.
+
+**Final revision after preview:** added the walk-in east hall and forecourt, trimmed upper glare and filled two off-route slots with visible grass slopes. A real five-leg walk crossed the forecourt, entered the hall to X≈51.26, then exited. Final post-save audit has 4,506 native Parts plus Terrain, zero invisible solids and zero MeshParts. Added 1,611 route sample checks with no ground/headroom failures, not a substitute for all possible avatar routes. One Studio process at the end; ~2.90 GiB RSS with 44% system-wide free memory reported.

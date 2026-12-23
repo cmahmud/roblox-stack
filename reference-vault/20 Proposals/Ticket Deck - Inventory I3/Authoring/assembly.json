@@ -1,0 +1,11 @@
+{
+  "backup": "3bee5a4e809aefa9bccb11885cee683f12b9fa15cf493f92ec29e8680ff8db4e",
+  "place": "3ca5edef1821bdac775a11dea4fb8807a1ff21f2f3e69ae681e4b28812cc28a1",
+  "zip": "6a24c72dd7235642716f9502c58cf779860b54eb1e2c859c040a1ca63bd31e67",
+  "client": "c3da9ffb060575b2bca428326e24b0eaa9947a3224418675451bbcbbb53a7eb1",
+  "patches": {
+    "overlay/overlay.py": "d6fec889e0792d95cf2e2eb25e8a1d9189ac4b4e06a2541ace1a61cc32b61bcb",
+    "chrome/chrome.py": "2ddc45fdcc38d696523fd231cecb0dcffdb7e3116ec41a1236b77f2f26fdccfd"
+  },
+  "changed_xml_sources": 1
+}

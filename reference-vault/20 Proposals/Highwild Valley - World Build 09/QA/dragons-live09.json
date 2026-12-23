@@ -1,0 +1,245 @@
+{
+  "Clash": {
+    "fish": 0,
+    "sparks": 10,
+    "actors": {
+      "1": {
+        "sleep": 0,
+        "clash": 0,
+        "hunt": 0,
+        "joints": 6,
+        "flights": 1,
+        "species": "Storm kite",
+        "counter": 0,
+        "disengage": 0,
+        "p": {
+          "1": 104,
+          "3": 48.78215026855469,
+          "2": 186.60195922851562
+        },
+        "exhales": 1,
+        "span": 51.88896942138672,
+        "cycle": 1,
+        "name": "Cumulon",
+        "state": "Flying",
+        "eye": 0.0002641058526933193,
+        "rival": "",
+        "breath": 0,
+        "landings": 0
+      },
+      "3": {
+        "sleep": 0,
+        "clash": 1,
+        "hunt": 0,
+        "joints": 6,
+        "flights": 1,
+        "species": "Volcanic ram",
+        "counter": 0,
+        "disengage": 0,
+        "p": {
+          "1": -17.30328369140625,
+          "3": 18.140100479125977,
+          "2": 144.77838134765625
+        },
+        "exhales": 1,
+        "span": 46.110382080078125,
+        "cycle": 1,
+        "name": "Caldera",
+        "state": "Clashing",
+        "eye": 0,
+        "rival": "Hoarfrost",
+        "breath": 11,
+        "landings": 0
+      },
+      "2": {
+        "sleep": 0,
+        "clash": 1,
+        "hunt": 0,
+        "joints": 6,
+        "flights": 1,
+        "species": "Glacial wyvern",
+        "counter": 0,
+        "disengage": 0,
+        "p": {
+          "1": 45.84104537963867,
+          "3": 17.846101760864258,
+          "2": 144.71632385253906
+        },
+        "exhales": 1,
+        "span": 47.05298614501953,
+        "cycle": 1,
+        "name": "Hoarfrost",
+        "state": "Clashing",
+        "eye": 0,
+        "rival": "Caldera",
+        "breath": 11,
+        "landings": 0
+      }
+    },
+    "preview": 26.8,
+    "solid": 0,
+    "parts": 477
+  },
+  "Hunt": {
+    "fish": 1,
+    "sparks": 0,
+    "actors": {
+      "1": {
+        "sleep": 0,
+        "clash": 0,
+        "hunt": 1,
+        "joints": 6,
+        "flights": 1,
+        "species": "Storm kite",
+        "counter": 0,
+        "disengage": 0,
+        "p": {
+          "1": 104,
+          "3": 140.98135375976562,
+          "2": 7.720379829406738
+        },
+        "exhales": 1,
+        "span": 44.60107421875,
+        "cycle": 1,
+        "name": "Cumulon",
+        "state": "Snap",
+        "eye": 0.0002641058526933193,
+        "rival": "",
+        "breath": 0,
+        "landings": 0
+      },
+      "3": {
+        "sleep": 0,
+        "clash": 1,
+        "hunt": 0,
+        "joints": 6,
+        "flights": 1,
+        "species": "Volcanic ram",
+        "counter": 0,
+        "disengage": 0,
+        "p": {
+          "1": -160.3839874267578,
+          "3": -8.93178939819336,
+          "2": 316.7215576171875
+        },
+        "exhales": 1,
+        "span": 47.891727447509766,
+        "cycle": 1,
+        "name": "Caldera",
+        "state": "Flying",
+        "eye": 0,
+        "rival": "",
+        "breath": 9,
+        "landings": 0
+      },
+      "2": {
+        "sleep": 0,
+        "clash": 1,
+        "hunt": 0,
+        "joints": 6,
+        "flights": 1,
+        "species": "Glacial wyvern",
+        "counter": 0,
+        "disengage": 0,
+        "p": {
+          "1": 196.3184356689453,
+          "3": -77.84895324707031,
+          "2": 246.6716766357422
+        },
+        "exhales": 1,
+        "span": 51.06577682495117,
+        "cycle": 1,
+        "name": "Hoarfrost",
+        "state": "Flying",
+        "eye": 0,
+        "rival": "",
+        "breath": 0,
+        "landings": 0
+      }
+    },
+    "preview": 36,
+    "solid": 0,
+    "parts": 477
+  },
+  "Sleeping": {
+    "fish": 0,
+    "sparks": 0,
+    "actors": {
+      "1": {
+        "sleep": 0,
+        "clash": 0,
+        "hunt": 1,
+        "joints": 6,
+        "flights": 1,
+        "species": "Storm kite",
+        "counter": 0,
+        "disengage": 0,
+        "p": {
+          "1": 202.90579223632812,
+          "3": 168.5181121826172,
+          "2": 257.19659423828125
+        },
+        "exhales": 2,
+        "span": 51.35842514038086,
+        "cycle": 1,
+        "name": "Cumulon",
+        "state": "Flying",
+        "eye": 0.0002641058526933193,
+        "rival": "",
+        "breath": 9,
+        "landings": 0
+      },
+      "3": {
+        "sleep": 1,
+        "clash": 1,
+        "hunt": 0,
+        "joints": 6,
+        "flights": 1,
+        "species": "Volcanic ram",
+        "counter": 0,
+        "disengage": 0,
+        "p": {
+          "1": -251.74945068359375,
+          "3": -169.21713256835938,
+          "2": 280.10003662109375
+        },
+        "exhales": 1,
+        "span": 21.33922004699707,
+        "cycle": 1,
+        "name": "Caldera",
+        "state": "Sleeping",
+        "eye": 1,
+        "rival": "",
+        "breath": 0,
+        "landings": 1
+      },
+      "2": {
+        "sleep": 1,
+        "clash": 1,
+        "hunt": 0,
+        "joints": 6,
+        "flights": 1,
+        "species": "Glacial wyvern",
+        "counter": 0,
+        "disengage": 0,
+        "p": {
+          "1": 286,
+          "3": -197.22000122070312,
+          "2": 257.1000061035156
+        },
+        "exhales": 1,
+        "span": 21.122344970703125,
+        "cycle": 1,
+        "name": "Hoarfrost",
+        "state": "Sleeping",
+        "eye": 1,
+        "rival": "",
+        "breath": 0,
+        "landings": 1
+      }
+    },
+    "preview": 58,
+    "solid": 0,
+    "parts": 477
+  }
+}

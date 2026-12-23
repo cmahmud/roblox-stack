@@ -1,0 +1,1 @@
+return {enabled=workspace.StreamingEnabled,target=workspace.StreamingTargetRadius,minimum=workspace.StreamingMinRadius,content=workspace:GetAttribute("CC03ValleyField"),peak=workspace:GetAttribute("CC03PeakGrade")}

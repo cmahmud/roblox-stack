@@ -1,0 +1,41 @@
+{
+  "visibility": "PRIVATE",
+  "place": 133744165255328,
+  "universe": 10791243107,
+  "passes": {
+    "2130766771": {
+      "id": 2130766771,
+      "name": "Custom Tag",
+      "isForSale": false,
+      "price": 99
+    },
+    "2130628928": {
+      "id": 2130628928,
+      "name": "Radio",
+      "isForSale": false,
+      "price": 149
+    },
+    "2129926683": {
+      "id": 2129926683,
+      "name": "VIP",
+      "isForSale": false,
+      "price": 399
+    },
+    "2132254734": {
+      "id": 2132254734,
+      "name": "Skip Animation",
+      "isForSale": false,
+      "price": 399
+    }
+  },
+  "read_utc": "2026-12-21T00:17:56.698453+00:00",
+  "hosted_studio_edit": {
+    "studioTimeUtc": "2026-12-21T00:17:48Z",
+    "universe": 10791243107,
+    "editPlaceVersion": 37,
+    "studio": "0.751.0.7511598",
+    "place": 133744165255328
+  },
+  "script_count": 92,
+  "different_script_paths": []
+}

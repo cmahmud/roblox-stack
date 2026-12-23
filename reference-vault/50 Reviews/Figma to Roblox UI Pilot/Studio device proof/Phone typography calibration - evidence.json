@@ -1,0 +1,293 @@
+{
+  "samples": {
+    "rest": {
+      "kicker": {
+        "y": 332,
+        "h": 20,
+        "th": 13,
+        "text": "FIELD NOTE / 01",
+        "tw": 85,
+        "fits": true,
+        "w": 310,
+        "x": 40
+      },
+      "buttonRgb": "28534a",
+      "message": {
+        "y": 406,
+        "h": 24,
+        "th": 18,
+        "text": "Waiting for a signal.",
+        "tw": 139,
+        "fits": true,
+        "w": 310,
+        "x": 40
+      },
+      "caption": {
+        "y": 439,
+        "h": 48,
+        "th": 18,
+        "text": "Test signal",
+        "tw": 78,
+        "fits": true,
+        "w": 282,
+        "x": 54
+      },
+      "title": {
+        "y": 361,
+        "h": 36,
+        "th": 34,
+        "text": "Signal Sample",
+        "tw": 190,
+        "fits": true,
+        "w": 310,
+        "x": 40
+      },
+      "card": {
+        "y": 312,
+        "h": 220,
+        "w": 350,
+        "x": 20
+      },
+      "button": {
+        "y": 439,
+        "h": 48,
+        "w": 310,
+        "x": 40
+      },
+      "viewport": {
+        "y": 763,
+        "x": 390
+      },
+      "reduced": false,
+      "canvas": {
+        "y": -105,
+        "h": 844,
+        "w": 390,
+        "x": 0
+      },
+      "max_geometry_error_px": 0.0,
+      "all_text_fits": true,
+      "state_match": true,
+      "capture": "rest.jpg",
+      "capture_sha256": "c9c26da86cf3dc9735535aef712b2671a2daf68a34f834e4b1eb3ffcbea15f16",
+      "capture_dimensions_px": [
+        499,
+        1080
+      ]
+    },
+    "active": {
+      "kicker": {
+        "y": 332,
+        "h": 20,
+        "th": 13,
+        "text": "FIELD NOTE / 01",
+        "tw": 85,
+        "fits": true,
+        "w": 310,
+        "x": 40
+      },
+      "buttonRgb": "95502a",
+      "message": {
+        "y": 406,
+        "h": 24,
+        "th": 18,
+        "text": "Signal active.",
+        "tw": 93,
+        "fits": true,
+        "w": 310,
+        "x": 40
+      },
+      "caption": {
+        "y": 439,
+        "h": 48,
+        "th": 18,
+        "text": "Reset signal",
+        "tw": 88,
+        "fits": true,
+        "w": 282,
+        "x": 54
+      },
+      "title": {
+        "y": 361,
+        "h": 36,
+        "th": 34,
+        "text": "Signal Sample",
+        "tw": 190,
+        "fits": true,
+        "w": 310,
+        "x": 40
+      },
+      "card": {
+        "y": 312,
+        "h": 220,
+        "w": 350,
+        "x": 20
+      },
+      "button": {
+        "y": 439,
+        "h": 48,
+        "w": 310,
+        "x": 40
+      },
+      "viewport": {
+        "y": 763,
+        "x": 390
+      },
+      "reduced": false,
+      "canvas": {
+        "y": -105,
+        "h": 844,
+        "w": 390,
+        "x": 0
+      },
+      "max_geometry_error_px": 0.0,
+      "all_text_fits": true,
+      "state_match": true,
+      "capture": "active.jpg",
+      "capture_sha256": "e2081f1d09ae5d0384994e72fa1976c1364ad9cd0814259198e234656e68b791",
+      "capture_dimensions_px": [
+        499,
+        1080
+      ]
+    }
+  },
+  "preflight": "2ad2729f030aacf724ba3bf961ed2d1ab796d2086defde9a053410466f68cc0c",
+  "startingDevice": "default",
+  "stopped": true,
+  "simulatorRestored": true,
+  "profile": {
+    "density": 153.3333282470703,
+    "orientation": "Enum.ScreenOrientation.Portrait",
+    "res": {
+      "w": 844,
+      "h": 390
+    },
+    "scale": "Enum.DeviceSimulatorScalingMode.ScaleToPhysicalSize",
+    "dev": "iphone_13"
+  },
+  "activeScaling": {
+    "density": 153.3333282470703,
+    "orientation": "Enum.ScreenOrientation.Portrait",
+    "res": {
+      "w": 844,
+      "h": 390
+    },
+    "scale": "Enum.DeviceSimulatorScalingMode.ActualResolution",
+    "dev": "iphone_13"
+  },
+  "portraitRequestedDuringPlay": {
+    "requested": "Enum.ScreenOrientation.Portrait"
+  },
+  "deviceSignals": {
+    "orientation": "Enum.ScreenOrientation.Portrait",
+    "mouse": true,
+    "touch": true,
+    "viewport": {
+      "y": 763,
+      "x": 390
+    }
+  },
+  "fontExperiment": {
+    "before": {
+      "message": 16,
+      "kicker": 12,
+      "title": 30,
+      "caption": 16
+    },
+    "after": {
+      "message": 18,
+      "kicker": 13,
+      "title": 34,
+      "caption": 18
+    },
+    "ephemeralPlayerGuiOnly": true
+  },
+  "tapInStudio": [
+    195.0,
+    405.0
+  ],
+  "tapSpace": "Measured HUD button center converted to Studio MCP viewport input; iPhone +47 from observed notch offset",
+  "activate": {
+    "tween": "0.4:705135,66.0:92502b,132.7:95502a",
+    "position": "195, 358, 0",
+    "activatedCount": 1,
+    "activatedInput": "Enum.UserInputType.Touch",
+    "touchBegan": 1
+  },
+  "reset": {
+    "tween": "0.5:4d523f,67.0:2b5349,133.4:28534a",
+    "position": "195, 358, 0",
+    "activatedCount": 2,
+    "activatedInput": "Enum.UserInputType.Touch",
+    "touchBegan": 2
+  },
+  "resetChecks": {
+    "kicker": {
+      "y": 332,
+      "h": 20,
+      "th": 13,
+      "text": "FIELD NOTE / 01",
+      "tw": 85,
+      "fits": true,
+      "w": 310,
+      "x": 40
+    },
+    "buttonRgb": "28534a",
+    "message": {
+      "y": 406,
+      "h": 24,
+      "th": 18,
+      "text": "Waiting for a signal.",
+      "tw": 139,
+      "fits": true,
+      "w": 310,
+      "x": 40
+    },
+    "caption": {
+      "y": 439,
+      "h": 48,
+      "th": 18,
+      "text": "Test signal",
+      "tw": 78,
+      "fits": true,
+      "w": 282,
+      "x": 54
+    },
+    "title": {
+      "y": 361,
+      "h": 36,
+      "th": 34,
+      "text": "Signal Sample",
+      "tw": 190,
+      "fits": true,
+      "w": 310,
+      "x": 40
+    },
+    "card": {
+      "y": 312,
+      "h": 220,
+      "w": 350,
+      "x": 20
+    },
+    "button": {
+      "y": 439,
+      "h": 48,
+      "w": 310,
+      "x": 40
+    },
+    "viewport": {
+      "y": 763,
+      "x": 390
+    },
+    "reduced": false,
+    "canvas": {
+      "y": -105,
+      "h": 844,
+      "w": 390,
+      "x": 0
+    },
+    "max_geometry_error_px": 0.0,
+    "all_text_fits": true
+  },
+  "unchanged_on_disk": true
+}

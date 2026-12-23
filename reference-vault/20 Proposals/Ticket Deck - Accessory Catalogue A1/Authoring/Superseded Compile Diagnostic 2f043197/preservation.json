@@ -1,0 +1,10 @@
+{
+  "baselineSha256": "f608a6d58be5be4c41b01a9aa7441cbbd540ca52944d0de8dc52fb3fa3b759c5",
+  "buildSha256": "2f043197e900c1eba28eacc6c9e65c08958be67040353a930aeb4c859960057a",
+  "zipSha256": "375ee6ad7a83504b2e6fbea41e984e6eccb4c9e33383e38142de4a4f4a2e0ec9",
+  "baselineBytes": 84695530,
+  "buildBytes": 84710144,
+  "sameOutsideTicketDeckClient": true,
+  "archiveRoundTrip": true,
+  "noNewPlatformAssetFetchPath": true
+}

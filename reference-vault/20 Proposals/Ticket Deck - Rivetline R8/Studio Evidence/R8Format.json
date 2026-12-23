@@ -1,0 +1,18 @@
+{
+  "source_sha256": "0337c4dc5aca9c607fc71be87162e1df97b2532e5db28efa02a6a567b088b5ef",
+  "fixture_sha256": "200107e848c8e82d709e35c60d2eeb4be0f0ca77f710d1d393f164cd47086045",
+  "headless": {
+    "elapsed_ms": 417,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "amount\t0\t0\namount\t9\t9\namount\t100\t100\namount\t999\t999\namount\t1000\t1,000\namount\t9999\t9,999\namount\t10000\t10,000\namount\t99999\t99,999\namount\t100000\t100,000\namount\t999999\t999,999\namount\t1000000\t1M\namount\t1251000\t1.25M\namount\t999999999\t999.99M\namount\t1000000000\t1B\namount\t1000000000000\t1T\namount\t1000000000000000\t1QD\namount\t1000000000000000000\t1QN\namount\t1e+21\t1SX\namount\t1e+24\t1SP\namount\t1e+27\t1OC\namount\t1e+30\t1NO\namount\t1e+33\t1DC\namount\t9.999999e+23\t999.99SX\namount\t1e+99\t1e99\namount\t1e+303\t1e303\namount\t1e+308\t1e308\namount\t1.7976931348623157e+308\t1.79e308\nPASS\t2106\tamount layouts\t27\tfixed examples\t0.5\tmax horizontal error\t8\twidest glyph count\n",
+        "ms": 416,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/rivetline-r8/qa/R8Format.luau"
+      }
+    ]
+  }
+}

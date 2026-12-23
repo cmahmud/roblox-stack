@@ -1,0 +1,18 @@
+{
+  "place": "/private/tmp/caseclicker-complete-catalogue-a7/Case Clicker - Complete Saved Catalogue - Studio Preserved.rbxlx",
+  "sha256": "7ed090bf64a3ac18cbf317d6c56cb5884ea5054942f735f15b42c24fe79c0c31",
+  "basedOn": "01a5d410afcfd9648d9a9b7d6676e017cd51d9c03e1f7bc2fa2f0db9514a900c",
+  "stagedSourceDonor": "911d44de028a400414c4a251680c0b76ec37b68ec197089053902f7f39d2638e",
+  "verifiedBackup": "/private/tmp/caseclicker-complete-catalogue-a7/Midpoint 01a5 - verified Studio saved backup.rbxlx",
+  "studioSmoothGridNormalizedTextSha256": "cbdd170d0c1e094a31b901a791a675571839086bfa15e4020e3d0992d81ef918",
+  "otherBaselineTerrainSmoothGridNormalizedTextSha256": "210ca6ff711cde8ce3115c7dd8fdbaae42ba4d44cd062d624a9be571c6307337",
+  "inverseEqualsSavedBaseline": true,
+  "sourceCountsBeforeAfter": [
+    65,
+    65
+  ],
+  "changedSourceBodies": [
+    "CCLiveCatalogueL9",
+    "L7CatalogueData09"
+  ]
+}

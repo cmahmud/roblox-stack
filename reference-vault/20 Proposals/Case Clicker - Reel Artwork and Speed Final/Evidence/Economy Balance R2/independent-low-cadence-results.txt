@@ -1,0 +1,12 @@
+earned_clicks_d12_q44 1 18 8 13.62 34946 1942
+earned_clicks_d12_q44 0.75 12 8 17.26 31920 2660
+earned_clicks_d12_q44 1.8 12 8 10.37 31976 2666
+earned_clicks_d12_q44 3.2 12 8 8.23 32191 2683
+earned_clicks_d18_q44 1 18 8 16.53 42534 2364
+earned_clicks_d18_q44 0.75 12 8 21.37 39850 3321
+earned_clicks_d18_q44 1.8 12 8 12.76 39914 3327
+earned_clicks_d18_q44 3.2 12 8 10.09 40150 3346
+earned_clicks_d24_q44 1 18 8 19.1 49396 2745
+earned_clicks_d24_q44 0.75 12 8 25.06 47046 3921
+earned_clicks_d24_q44 1.8 12 8 14.9 47120 3927
+earned_clicks_d24_q44 3.2 12 8 11.74 47373 3948

@@ -1,0 +1,126 @@
+{
+  "after": {
+    "menu": false,
+    "render": "Automatic",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "aim": "155, 55, 265",
+  "drift": 0,
+  "environmentEnd": {
+    "elderRest": false,
+    "event": "None",
+    "reduced": false,
+    "season": "Summer",
+    "time": 17.29972267150879
+  },
+  "environmentStart": {
+    "elderRest": false,
+    "event": "None",
+    "reduced": false,
+    "season": "Summer",
+    "time": 17.29972267150879
+  },
+  "eye": "-9, 261, 54",
+  "finish": {
+    "menu": false,
+    "render": "Level16",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "focusLoss": 0,
+  "fov": 68,
+  "label": "ForegroundAfterprofile-high",
+  "menuSeen": false,
+  "mode": "profile",
+  "ok": true,
+  "original": {
+    "menu": false,
+    "render": "Automatic",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "profile": {
+    "durationMs": 6002,
+    "frames": 361,
+    "khz": 1,
+    "top": {
+      "1": {
+        "inclusiveUs": 49998,
+        "line": 647,
+        "source": "CC08Elders"
+      },
+      "10": {
+        "inclusiveUs": 6622,
+        "line": 21,
+        "source": "CCWorld04Mill"
+      },
+      "11": {
+        "inclusiveUs": 6050,
+        "line": 204,
+        "source": "ChatScript.ChatMain"
+      },
+      "12": {
+        "inclusiveUs": 6037,
+        "line": 33,
+        "source": "CC09Settlements"
+      },
+      "2": {
+        "inclusiveUs": 47013,
+        "line": 188,
+        "source": "CC07Dragons"
+      },
+      "3": {
+        "inclusiveUs": 39146,
+        "line": 172,
+        "source": "CC05WorldMotion"
+      },
+      "4": {
+        "inclusiveUs": 35625,
+        "line": 134,
+        "source": "WildwoodFauna"
+      },
+      "5": {
+        "inclusiveUs": 32946,
+        "line": 68,
+        "name": "pose",
+        "source": "WildwoodFauna"
+      },
+      "6": {
+        "inclusiveUs": 30425,
+        "line": 60,
+        "name": "fly",
+        "source": "WildwoodFauna"
+      },
+      "7": {
+        "inclusiveUs": 26051,
+        "line": 93,
+        "name": "animate",
+        "source": "CC05WorldMotion"
+      },
+      "8": {
+        "inclusiveUs": 11527,
+        "line": 201,
+        "source": "CC09Flyway"
+      },
+      "9": {
+        "inclusiveUs": 9047,
+        "line": 335,
+        "name": "animate",
+        "source": "CC08Elders"
+      }
+    }
+  },
+  "qChanges": 0,
+  "reduced": false,
+  "requestedRender": 16,
+  "restored": true,
+  "scene": "ridge",
+  "stable": true,
+  "start": {
+    "menu": false,
+    "render": "Level16",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  }
+}

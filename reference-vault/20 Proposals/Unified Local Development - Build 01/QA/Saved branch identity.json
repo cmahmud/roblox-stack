@@ -1,0 +1,14 @@
+{
+  "sha256": "3be6def456971918a9ef09629db38affe8b8d5a58a6e091b035ce62ed789a070",
+  "caseCounts": {
+    "Common": 221,
+    "Uncommon": 247,
+    "Rare": 257,
+    "Epic": 254,
+    "Legendary": 207,
+    "Mythical": 261,
+    "Ultimate": 450
+  },
+  "rootMeshParts": 0,
+  "scope": "unpublished one local build, native durable parts, no public asset dependencies"
+}

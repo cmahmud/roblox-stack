@@ -1,0 +1,22 @@
+{
+  "isStudio": true,
+  "errors": [],
+  "place": 0,
+  "boards": 75,
+  "userId": 876031042,
+  "gui": {
+    "1": "TicketDeckV4",
+    "3": "Wisp guide",
+    "2": "TicketDeckLiveCatalogueL9",
+    "5": "CC23Rank_Tix",
+    "4": "CC08 Rain Glass",
+    "7": "CC23Rank_Cash",
+    "6": "CC23Rank_RAP",
+    "9": "TicketTag_876031042",
+    "8": "CC23Rank_Rebirths",
+    "13": "TouchGui",
+    "12": "BubbleChat",
+    "11": "Chat",
+    "10": "Freecam"
+  }
+}

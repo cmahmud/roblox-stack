@@ -1,0 +1,18 @@
+{
+  "source_sha256": "f354a875097cb4f704fc1e8f7295e6ea3566711b68fce0ef7e863178a2db4818",
+  "fixture_sha256": "7b9f7e308456f15e64106efc31c4db1dfe458780a5e15de07b345d94a16b47e3",
+  "headless": {
+    "elapsed_ms": 2783,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "visit\t720p\t90\nvisit\t720p\t100\nvisit\t720p\t115\nvisit\t1080p\t90\nvisit\t1080p\t100\nvisit\t1080p\t115\nvisit\tultrawide\t90\nvisit\tultrawide\t100\nvisit\tultrawide\t115\nvisit\ttablet-P\t90\nvisit\ttablet-P\t100\nvisit\ttablet-P\t115\nvisit\ttablet-L\t90\nvisit\ttablet-L\t100\nvisit\ttablet-L\t115\nvisit\tphone-P\t90\nvisit\tphone-P\t100\nvisit\tphone-P\t115\nvisit\tphone-L\t90\nvisit\tphone-L\t100\nvisit\tphone-L\t115\nvisit\tcompact-L\t90\nvisit\tcompact-L\t100\nvisit\tcompact-L\t115\nvisit\tstudio-regular\t90\nvisit\tstudio-regular\t100\nvisit\tstudio-regular\t115\nvisit\tphone-507x210\t90\nvisit\tphone-507x210\t100\nvisit\tphone-507x210\t115\nvisit\tsmall\t90\nvisit\tsmall\t100\nvisit\tsmall\t115\nvisit\tnarrow\t90\nvisit\tnarrow\t100\nvisit\tnarrow\t115\nPASS\toverlay-specific probes\nminPad\t1.1631607804012276\nminFill\t0.8903933269484611\ndrags\t144\nlow\t5.11776712798619\naccessories\t252\nfocus\t36\nrefits\t36\nduplicates\t144\ntoasts\t108\nvisits\t36\n",
+        "ms": 2782,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/caseclicker-i3/overlay/I3Own.luau"
+      }
+    ]
+  }
+}

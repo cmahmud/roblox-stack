@@ -1,0 +1,48 @@
+{
+  "errors": [],
+  "place": 0,
+  "subscribed": false,
+  "subscriptionReadable": true,
+  "universe": 0,
+  "plus": "Players.p1lr.PlayerGui.TicketDeckV4.SafeCanvas.ShopS1.ShopPanel.ShopScroll.Page.GetRobloxPlus",
+  "quoteLabels": {
+    "1": {
+      "name": "Price",
+      "text": "— · Off sale"
+    },
+    "3": {
+      "name": "Price",
+      "text": "Off sale"
+    },
+    "2": {
+      "name": "Benefit",
+      "text": "Off sale"
+    },
+    "5": {
+      "name": "Benefit",
+      "text": "Off sale"
+    },
+    "4": {
+      "name": "Price",
+      "text": "— · Off sale"
+    },
+    "7": {
+      "name": "Price",
+      "text": "— · Off sale"
+    },
+    "6": {
+      "name": "Price",
+      "text": "Off sale"
+    },
+    "9": {
+      "name": "Caption",
+      "text": "Get Roblox Plus"
+    },
+    "8": {
+      "name": "Price",
+      "text": "— · Off sale"
+    }
+  },
+  "version": "0.751.0.7511598",
+  "buy": []
+}

@@ -1,0 +1,16 @@
+curve,profile,reach,seeds,p50_reached_s,p90_reached_s,median_peak_eligible,median_locked,median_opens
+verified,liquidator,32,32,129501.5286,129697.5857,1000003140.5,0.0,8892.0
+verified,mixed,0,32,,,706172868.0,0.0,12382.5
+verified,collector,0,32,,,312806.0,5836214.5,10224.0
+verified,mobile,0,32,,,107587529.5,0.0,11953.0
+verified,collector_longer_click_reserve,32,32,141935.9,142009.0,1000003829.0,13815146.5,4559.0
+hypothetical_double_increment,liquidator,32,32,65563.9714,65661.8,1000005804.5,0.0,4447.5
+hypothetical_double_increment,mixed,32,32,106310.1375,107463.0625,1000002623.0,0.0,7766.0
+hypothetical_double_increment,collector,0,32,,,256541.5,20384365.5,10265.5
+hypothetical_double_increment,mobile,0,32,,,330253779.0,0.0,12945.5
+hypothetical_double_increment,collector_longer_click_reserve,32,32,74740.8,74741.6,1000008345.0,7275992.0,2393.0
+hypothetical_acceleration,liquidator,32,32,50323.0286,50507.5571,1000016323.0,0.0,3274.5
+hypothetical_acceleration,mixed,32,32,117664.625,119369.8,1000004233.0,0.0,8215.5
+hypothetical_acceleration,collector,0,32,,,312806.0,5836214.5,10224.0
+hypothetical_acceleration,mobile,0,32,,,165130985.5,0.0,12056.0
+hypothetical_acceleration,collector_longer_click_reserve,32,32,60644.1,60678.5,1000016110.0,5621396.0,1896.0

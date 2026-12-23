@@ -1,0 +1,23 @@
+{
+  "identityChecks": {
+    "actors": true,
+    "bank": true,
+    "build": true,
+    "clean": true,
+    "gui": true,
+    "lines": true,
+    "localOnly": true,
+    "routes": true,
+    "scripts": true
+  },
+  "local": true,
+  "path": "Case Clicker - Deepways Polish World Build 11.rbxlx",
+  "sha256": "403609ba4f88b240feaad3ff42c3c1a6d73ffa20046e459e8cca6d6db120b173",
+  "size": 82538615,
+  "solo": false,
+  "status": "Edit",
+  "studioChanged": false,
+  "terrainMatched": true,
+  "testArtifacts": false,
+  "wetGridMatched": true
+}

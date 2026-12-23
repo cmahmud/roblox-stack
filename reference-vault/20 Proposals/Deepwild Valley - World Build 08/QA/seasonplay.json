@@ -1,0 +1,222 @@
+{
+  "Autumn shore": {
+    "visible": {
+      "Seasonal drift": 29
+    },
+    "reflectance": 0.3400000035762787,
+    "rain": {
+      "Veil": 0,
+      "Sheltered": false,
+      "Hour": 17.2,
+      "VisibleStreaks": 0,
+      "RainStrength": 0
+    },
+    "hour": 17.200000762939453,
+    "attributes": {
+      "SeasonalTrees": 300,
+      "SnowPatches": 35,
+      "Event": "None",
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 2,
+      "Season": "Autumn",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Winter shoreline": {
+    "visible": {
+      "Soft seasonal snow": 35,
+      "Seasonal drift": 30,
+      "Shelf ice \u00b7 visual": 41
+    },
+    "reflectance": 0.3400000035762787,
+    "rain": {
+      "Veil": 0,
+      "Sheltered": false,
+      "Hour": 13,
+      "VisibleStreaks": 0,
+      "RainStrength": 0
+    },
+    "hour": 13,
+    "attributes": {
+      "SeasonalTrees": 300,
+      "SnowPatches": 35,
+      "Event": "None",
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 3,
+      "Season": "Winter",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Spring thaw": {
+    "visible": {
+      "Spring blossom": 105,
+      "Seasonal drift": 29
+    },
+    "reflectance": 0.3400000035762787,
+    "rain": {
+      "Veil": 0,
+      "Sheltered": false,
+      "Hour": 15,
+      "VisibleStreaks": 0,
+      "RainStrength": 0
+    },
+    "hour": 15,
+    "attributes": {
+      "SeasonalTrees": 300,
+      "SnowPatches": 35,
+      "Event": "None",
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 4,
+      "Season": "Spring",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Glowing tides": {
+    "visible": {
+      "Reedglass living tide": 31
+    },
+    "reflectance": 0.3400000035762787,
+    "rain": {
+      "Veil": 0,
+      "Sheltered": false,
+      "Hour": 19,
+      "VisibleStreaks": 0,
+      "RainStrength": 0
+    },
+    "hour": 19,
+    "attributes": {
+      "SeasonalTrees": 300,
+      "SnowPatches": 35,
+      "Event": "Glowing tide",
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 5,
+      "Season": "Summer",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Aurora over the valley": {
+    "visible": {
+      "beams": 33
+    },
+    "reflectance": 0.3400000035762787,
+    "rain": {
+      "Veil": 0,
+      "Sheltered": false,
+      "Hour": 1,
+      "VisibleStreaks": 0,
+      "RainStrength": 0
+    },
+    "hour": 1,
+    "attributes": {
+      "SeasonalTrees": 300,
+      "SnowPatches": 35,
+      "Event": "Aurora",
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 5,
+      "Season": "Summer",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Meteor sky": {
+    "visible": [],
+    "reflectance": 0.3400000035762787,
+    "rain": {
+      "Veil": 0,
+      "Sheltered": false,
+      "Hour": 0,
+      "VisibleStreaks": 0,
+      "RainStrength": 0
+    },
+    "hour": 0,
+    "attributes": {
+      "SeasonalTrees": 300,
+      "SnowPatches": 35,
+      "Event": "Meteor shower",
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 5,
+      "Season": "Summer",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Magical storm": {
+    "visible": [],
+    "reflectance": 0.46880000829696655,
+    "rain": {
+      "Veil": 0.92,
+      "Sheltered": false,
+      "Hour": 17.5,
+      "VisibleStreaks": 39,
+      "RainStrength": 0.83
+    },
+    "hour": 17.5,
+    "attributes": {
+      "SeasonalTrees": 300,
+      "SnowPatches": 35,
+      "Event": "Magical storm",
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 5,
+      "Season": "Summer",
+      "Droplets": 10,
+      "Shake": 0
+    }
+  },
+  "Storm indoors": {
+    "visible": [],
+    "reflectance": 0.46880000829696655,
+    "rain": {
+      "Veil": 0.92,
+      "Sheltered": true,
+      "Hour": 17.5,
+      "VisibleStreaks": 0,
+      "RainStrength": 0.83
+    },
+    "hour": 17.5,
+    "attributes": {
+      "SeasonalTrees": 300,
+      "SnowPatches": 35,
+      "Event": "Magical storm",
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 5,
+      "Season": "Summer",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  },
+  "Reduced motion": {
+    "visible": [],
+    "reflectance": 0.46880000829696655,
+    "rain": {
+      "Veil": 0.92,
+      "Sheltered": false,
+      "Hour": 17.5,
+      "VisibleStreaks": 0,
+      "RainStrength": 0.83
+    },
+    "hour": 17.5,
+    "attributes": {
+      "SeasonalTrees": 300,
+      "SnowPatches": 35,
+      "Event": "Magical storm",
+      "Lightning": false,
+      "IcePatches": 41,
+      "SeasonTransitions": 5,
+      "Season": "Summer",
+      "Droplets": 0,
+      "Shake": 0
+    }
+  }
+}

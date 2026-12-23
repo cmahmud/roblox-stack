@@ -1,0 +1,47 @@
+{
+  "sha256": "03689ac0308b1a8fef174317acd2ae88cf62a928d3f9ce3fc11b313b0e8b6b00",
+  "modes": {
+    "plate": {
+      "elapsed_ms": 49,
+      "failed": 0,
+      "passed": 1,
+      "results": [
+        {
+          "log": "tiles\t72\tseconds\t22\tpasses\t3,2,2,3,3,3,4,2\tactive\t45\tsamples\t440\twritesPerSecond\t2285\tmaxMotesPer8\t6\tplateCount\t2\tinvisibleWrites\t0\treducedWrites\t0\tperFrameInstances\t0\tbalance\t0\n",
+          "ms": 49,
+          "passed": true,
+          "seed": 1,
+          "test": "/private/tmp/caseclicker-i2/rarity/checks.luau"
+        }
+      ]
+    },
+    "fallback": {
+      "elapsed_ms": 41,
+      "failed": 0,
+      "passed": 1,
+      "results": [
+        {
+          "log": "tiles\t72\tseconds\t22\tpasses\t3,2,2,3,3,3,4,2\tactive\t45\tsamples\t440\twritesPerSecond\t2285\tmaxMotesPer8\t6\tplateCount\t0\tinvisibleWrites\t0\treducedWrites\t0\tperFrameInstances\t0\tbalance\t0\n",
+          "ms": 41,
+          "passed": true,
+          "seed": 1,
+          "test": "/private/tmp/caseclicker-i2/rarity/checks.luau"
+        }
+      ]
+    },
+    "control": {
+      "elapsed_ms": 48,
+      "failed": 1,
+      "passed": 0,
+      "results": [
+        {
+          "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-i2/rarity/checks.luau:463: negative control: idle clock should not remain subscribed\n/private/tmp/caseclicker-i2/rarity/checks.luau:463\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+          "ms": 47,
+          "passed": false,
+          "seed": 1,
+          "test": "/private/tmp/caseclicker-i2/rarity/checks.luau"
+        }
+      ]
+    }
+  }
+}

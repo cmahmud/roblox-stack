@@ -1,0 +1,3 @@
+New non-Roblox unknown globals: []
+Syntax errors: 0
+Existing standalone Roblox type/require diagnostics outside this gate remain.

@@ -1,0 +1,71 @@
+{
+  "sha256": "30a1c58b56595628a19b0a367d131294b049751a54bf317a2c231d8d92375ea7",
+  "bytes": 38303438,
+  "backupSha256": "aa0ebc9b0937f1e99e233bdbcb06e8d64ecce226ff6108d67831e8b54f22f3af",
+  "world": {
+    "hidden": 0,
+    "trapCaps": 0,
+    "water": 0.3499999940395355,
+    "sources": {
+      "1": "CCWorld04Mill",
+      "3": "TwilightAmbient",
+      "2": "CC05WorldMotion",
+      "5": "WildlightWeather",
+      "4": "BluecapCurrent",
+      "7": "WildwoodFauna",
+      "6": "ReedglassAquatic",
+      "9": "WildlightPartnerAudio",
+      "8": "WildlightSoundscape",
+      "12": "WildlightEpoch",
+      "11": "Goatherd",
+      "10": "CC07Dragons"
+    },
+    "groups": {
+      "dragons": {
+        "solids": 0,
+        "parts": 259
+      },
+      "aquatic": {
+        "solids": 0,
+        "parts": 105
+      },
+      "wildlife": {
+        "solids": 0,
+        "parts": 359
+      },
+      "undergrowth": {
+        "solids": 0,
+        "parts": 397
+      },
+      "sky_set": {
+        "solids": 0,
+        "parts": 0
+      },
+      "ruins": {
+        "solids": 151,
+        "parts": 247
+      }
+    },
+    "clock": 17.5,
+    "world": 7,
+    "old": 6,
+    "parts": 9489
+  },
+  "walks": {
+    "Canopy bridge crossing": {
+      "attempted": 4,
+      "passed": 4,
+      "distance": 50.6
+    },
+    "Keep north watch": {
+      "attempted": 6,
+      "passed": 6,
+      "distance": 73.6
+    },
+    "Keep undercroft south": {
+      "attempted": 4,
+      "passed": 4,
+      "distance": 34.0
+    }
+  }
+}

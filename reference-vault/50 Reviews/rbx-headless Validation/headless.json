@@ -1,0 +1,60 @@
+{
+  "warm_mcp_wall": {
+    "samples_ms": [
+      1.679,
+      1.619,
+      1.803,
+      1.637,
+      1.461,
+      1.63,
+      1.63
+    ],
+    "median_ms": 1.63,
+    "range_ms": [
+      1.461,
+      1.803
+    ]
+  },
+  "fresh_cli_wall": {
+    "samples_ms": [
+      16.773,
+      15.95,
+      17.144,
+      17.669,
+      18.675,
+      18.415,
+      17.035
+    ],
+    "median_ms": 17.144,
+    "range_ms": [
+      15.95,
+      18.675
+    ]
+  },
+  "signature": {
+    "applied": 18000,
+    "rejected": 0,
+    "repeated": 6000,
+    "sum": 320000,
+    "weighted": 5214000
+  },
+  "mcp_tools": 17,
+  "mcp_after_stop": {
+    "sessions": []
+  },
+  "protocol": "2024-11-05",
+  "fresh_cli_last": {
+    "elapsed_ms": 12,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "PAIRED\t320000\t5214000\t18000\t6000\t0\n",
+        "ms": 12,
+        "passed": true,
+        "seed": 1,
+        "test": "<audit-workspace>/proofs/paired-wrapper.test.luau"
+      }
+    ]
+  }
+}

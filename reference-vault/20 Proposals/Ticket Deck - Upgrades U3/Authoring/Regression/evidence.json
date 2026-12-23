@@ -1,0 +1,384 @@
+{
+  "version": "U3",
+  "place_sha256": "e245a8e907613820cd80413ff272f46070b6f56f4af3cc65045611423b2c4220",
+  "client_sha256": "2efe5ac153d24f29c64ec468a3f39203b698317f738df90b8a53c243b279915e",
+  "rbx_headless_sha256": "6df6188b15e269656d604f0889f57cdd155c52dd3ad795702a5453837d1175c5",
+  "compared_u2_same_xml_except_local_client": true,
+  "source_slices": [
+    {
+      "first": 7422,
+      "last": 7506,
+      "sha256": "0304b5562a4c88a7237b9d67b95c602b8dc3c1c0354aefe1f08e7e920536b075",
+      "anchor": "local Model=(function()\n"
+    },
+    {
+      "first": 272,
+      "last": 290,
+      "sha256": "4b97c7fd81ac9910636255951c239b5ebc2187f42287c8a60507511b5cdb7aba",
+      "anchor": "local function compact(v)"
+    },
+    {
+      "first": 1044,
+      "last": 1056,
+      "sha256": "70e2bb2095d913a3d690616e7a0d1949d1c85b6f43b3da31e2103dff66ce8110",
+      "anchor": "local names={\"Common\""
+    },
+    {
+      "first": 1941,
+      "last": 1983,
+      "sha256": "9384ddce8bb6a1a4c8b56607032a40fa0256f30750dac3564484919841bbafc6",
+      "anchor": "local Stack=(function()"
+    },
+    {
+      "first": 1325,
+      "last": 1343,
+      "sha256": "5cb860769406ff5307f93444e98899eb8144f6e4c43ca94a7f4fc4e1b114a82a",
+      "anchor": "local prizeBounds={"
+    },
+    {
+      "first": 1907,
+      "last": 2005,
+      "sha256": "d41143e49e458ad1e5f5400c558afb95d88d0c58aecba0a01eeb37a9fa78888c",
+      "anchor": "local function readout(parent,n,value"
+    },
+    {
+      "first": 2007,
+      "last": 2027,
+      "sha256": "03a4452cf37273d1b6ab39f319f0e10d3c0419f8674c8068796ebc402ac70df1",
+      "anchor": "local function soundMotion(cue,pitch,gain)"
+    },
+    {
+      "first": 2027,
+      "last": 2029,
+      "sha256": "d1f26f9d189df2e2992a2405f2b38f7e18b9f88a01b55ba674c3fa212b998412",
+      "anchor": "local registerInks={"
+    },
+    {
+      "first": 2089,
+      "last": 2158,
+      "sha256": "fc5d67cd07f182a5bac4d614d34d279409f23c273d5d13cb6e26e3e184e7901f",
+      "anchor": "local function registerPlan(w,h)"
+    },
+    {
+      "first": 2302,
+      "last": 2328,
+      "sha256": "63029dfc2b7cb5e8cea494e3fb696bb6f222f01e0a33446e4d2b87485f62aa42",
+      "anchor": "local function syncDecision()"
+    },
+    {
+      "first": 2330,
+      "last": 2369,
+      "sha256": "35e9f63f85034cb20f424acd2f8f9d9f32462f04dc497534f4d8a5e3f974babb",
+      "anchor": "local function drawDecision(w,h,fh,wide,listW)"
+    },
+    {
+      "first": 2432,
+      "last": 2458,
+      "sha256": "61e71836e05359717f1ac89db6d918dcfc11f649915c7b6ae57975ff3076e76a",
+      "anchor": "local ticket={1,2,4"
+    },
+    {
+      "first": 2680,
+      "last": 3174,
+      "sha256": "a3c483525d2c7fa402b9846e932dc4cc5fe1258e6f217fb8541c810a40d48a90",
+      "anchor": "renderStage=function(w,h)"
+    },
+    {
+      "first": 1629,
+      "last": 1907,
+      "sha256": "07829dddc75c0b6a43851f542c7acbc6cb63f2ab2a41a0e1c9711e8bafbe09aa",
+      "anchor": "local OpeningMotion=(function()"
+    },
+    {
+      "first": 2458,
+      "last": 2526,
+      "sha256": "78c2a22d9f2e80d75a6d970047fc205897702a07664defd495e94892d85a79cf",
+      "anchor": "local function glowFx(p,c,n)"
+    },
+    {
+      "first": 2581,
+      "last": 2680,
+      "sha256": "f0e7820103712c438c03abf0188be1b6eb82c331a970d792957180e6aa30f3c0",
+      "anchor": "local framing={"
+    }
+  ],
+  "runs": {
+    "compile": {
+      "args": [
+        "--seed",
+        "117",
+        "--timeout",
+        "15",
+        "--json",
+        "--jobs",
+        "2",
+        "--check",
+        "--project",
+        "/private/tmp/cc-u3-tests/U3-compile-only.rbxlx",
+        "--heap-mib",
+        "256"
+      ],
+      "wall_ms": 3689.7,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 3680,
+        "failed": 0,
+        "passed": 1,
+        "results": [
+          {
+            "log": "Compiled 45 scripts\n",
+            "ms": 3679,
+            "passed": true,
+            "seed": 117,
+            "test": "<check>"
+          }
+        ]
+      },
+      "intentional_failure": null,
+      "fixture_sha256": null
+    },
+    "regression": {
+      "args": [
+        "--seed",
+        "117",
+        "--timeout",
+        "15",
+        "--json",
+        "--jobs",
+        "2",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--repeat",
+        "2",
+        "/private/tmp/cc-u3-tests/generated-regression.luau"
+      ],
+      "wall_ms": 185.2,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 174,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=184692 weighted=7000 RNG=7100 prices=441 Tix upgrades=10004 + formatting & arithmetic boundary\n",
+            "ms": 174,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/cc-u3-tests/generated-regression.luau"
+          },
+          {
+            "log": "PASS: checks=184692 weighted=7000 RNG=7100 prices=441 Tix upgrades=10004 + formatting & arithmetic boundary\n",
+            "ms": 174,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/cc-u3-tests/generated-regression.luau"
+          }
+        ]
+      },
+      "intentional_failure": null,
+      "fixture_sha256": "b72213680edff141b9148673cb87972596b08f4506b385269185d0f14767013a"
+    },
+    "bad-currency": {
+      "args": [
+        "--seed",
+        "117",
+        "--timeout",
+        "15",
+        "--json",
+        "--jobs",
+        "2",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--repeat",
+        "1",
+        "/private/tmp/cc-u3-tests/generated-bad-currency.luau"
+      ],
+      "wall_ms": 35.5,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 25,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/cc-u3-tests/generated-bad-currency.luau:7: Tix-only: want Tix; got Case-Bux\n/private/tmp/cc-u3-tests/generated-bad-currency.luau:4 function expect\n/private/tmp/cc-u3-tests/generated-bad-currency.luau:7 function eq\n/private/tmp/cc-u3-tests/generated-bad-currency.luau:187\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 24,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/cc-u3-tests/generated-bad-currency.luau"
+          }
+        ]
+      },
+      "intentional_failure": "Tix-only",
+      "fixture_sha256": "e28c6757a4703b44b31e42e265ba2a4edbef531ca3c47579f272ae6fb698b9a6"
+    },
+    "extra-draw": {
+      "args": [
+        "--seed",
+        "117",
+        "--timeout",
+        "15",
+        "--json",
+        "--jobs",
+        "2",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--repeat",
+        "1",
+        "/private/tmp/cc-u3-tests/generated-extra-draw.luau"
+      ],
+      "wall_ms": 108.9,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 99,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/cc-u3-tests/generated-extra-draw.luau:7: one weighted draw: want 1; got 2\n/private/tmp/cc-u3-tests/generated-extra-draw.luau:4 function expect\n/private/tmp/cc-u3-tests/generated-extra-draw.luau:7 function eq\n/private/tmp/cc-u3-tests/generated-extra-draw.luau:250\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 99,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/cc-u3-tests/generated-extra-draw.luau"
+          }
+        ]
+      },
+      "intentional_failure": "one weighted draw",
+      "fixture_sha256": "834efbf88f69318a5226a7881ca7410d233389da620a40e8bf61bc6f54a7cfcc"
+    },
+    "motion-controller": {
+      "args": [
+        "--seed",
+        "117",
+        "--timeout",
+        "15",
+        "--json",
+        "--jobs",
+        "2",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--repeat",
+        "2",
+        "/private/tmp/cc-u3-tests/generated-motion-controller.luau"
+      ],
+      "wall_ms": 796.6,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 789,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=63118 simulated frames=22596 normal=140 reduced=140 skipped=140 cancelled=140 plays=560 sell cues=420\n",
+            "ms": 789,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/cc-u3-tests/generated-motion-controller.luau"
+          },
+          {
+            "log": "PASS: checks=63118 simulated frames=22596 normal=140 reduced=140 skipped=140 cancelled=140 plays=560 sell cues=420\n",
+            "ms": 786,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/cc-u3-tests/generated-motion-controller.luau"
+          }
+        ]
+      },
+      "intentional_failure": null,
+      "fixture_sha256": "8536caf8f4dd9910e31a91fab1203f9ae4d8d5e0f11d264aebeeae91be181613"
+    },
+    "view": {
+      "args": [
+        "--seed",
+        "117",
+        "--timeout",
+        "15",
+        "--json",
+        "--jobs",
+        "2",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--repeat",
+        "2",
+        "/private/tmp/cc-u3-tests/generated-view.luau"
+      ],
+      "wall_ms": 512.2,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 504,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=108340 layouts=612 cycles=612 rapid=200 receipts=1732 RNG=1732 normal=612 sales=813 minButtons=52x48 minTitleLineH=16\n",
+            "ms": 498,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/cc-u3-tests/generated-view.luau"
+          },
+          {
+            "log": "PASS: checks=108340 layouts=612 cycles=612 rapid=200 receipts=1732 RNG=1732 normal=612 sales=813 minButtons=52x48 minTitleLineH=16\n",
+            "ms": 504,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/cc-u3-tests/generated-view.luau"
+          }
+        ]
+      },
+      "intentional_failure": null,
+      "fixture_sha256": "776e51ab558d6a735d7cf738d03ce21e66fef245c2cea04d1a5ec3b207749b54"
+    },
+    "bad-payout": {
+      "args": [
+        "--seed",
+        "117",
+        "--timeout",
+        "15",
+        "--json",
+        "--jobs",
+        "2",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--repeat",
+        "1",
+        "/private/tmp/cc-u3-tests/generated-bad-payout.luau"
+      ],
+      "wall_ms": 43.2,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 33,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/cc-u3-tests/generated-bad-payout.luau:7: stack payout: want 70; got 35\n/private/tmp/cc-u3-tests/generated-bad-payout.luau:4 function expect\n/private/tmp/cc-u3-tests/generated-bad-payout.luau:7 function eq\n/private/tmp/cc-u3-tests/generated-bad-payout.luau:1114 function sold\n/private/tmp/cc-u3-tests/generated-bad-payout.luau:1179\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 33,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/cc-u3-tests/generated-bad-payout.luau"
+          }
+        ]
+      },
+      "intentional_failure": "stack payout",
+      "fixture_sha256": "d37d12d6ef272ffcdfab65e9522b1ea65f22e6e55e1dc1e2b98e25ee048b5801"
+    }
+  }
+}

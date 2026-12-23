@@ -1,0 +1,17 @@
+{
+  "sha256": "c58970f7bf9f496ec8bc94f9073a3821a66cc23432ae0669e61e6b97ae4358be",
+  "result": {
+    "elapsed_ms": 54,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "Initial RAP, quantities, distinct stacks\t2768910\t127\t21\nPASS: 7 rarities, 6 sort modes, literal search, filters, independent inspect and picks, equip previews\nPASS: single/whole stack, mixed bulk lock exclusion, tamper, stale, foreign, duplicate and replay protections\nPASS: empty inventory, fresh session restores original fixtures\nPASS: randomized 5000 iterations, applied, ignored\t954\t4046\n",
+        "ms": 53,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/caseclicker-i1/model-test/test.luau"
+      }
+    ]
+  }
+}

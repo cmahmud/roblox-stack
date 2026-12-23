@@ -1,0 +1,212 @@
+{
+  "groups": {
+    "Desktop": [
+      {
+        "mode": "D",
+        "source": "2026-12-16 09-07-33.mov",
+        "start_ms": 1797430053345,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 16.2,
+        "end_sec": 20.783333333333335,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.0,
+          "rms": 0.0,
+          "signalTenths": 0,
+          "audible": false
+        },
+        "intendedCoverage": "Open Inventory, inspect ten-column grid, combine Legendary and Mythical, clear filters"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 09-07-33.mov",
+        "start_ms": 1797430053345,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 23.766666666666666,
+        "end_sec": 28.116666666666667,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.0,
+          "rms": 0.0,
+          "signalTenths": 0,
+          "audible": false
+        },
+        "intendedCoverage": "Contextual tile actions, lock and release, open Drift Visor duplicate sale"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 09-07-33.mov",
+        "start_ms": 1797430053345,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 60.61666666666667,
+        "end_sec": 62.13333333333333,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 3e-05,
+          "rms": 1e-06,
+          "signalTenths": 0,
+          "audible": false
+        },
+        "intendedCoverage": "Enter quantity 2 and see exact 2,050 Case-Bux quote"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 09-07-33.mov",
+        "start_ms": 1797430053345,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 87.05,
+        "end_sec": 89.31666666666666,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.1095,
+          "rms": 0.006824,
+          "signalTenths": 3,
+          "audible": true
+        },
+        "intendedCoverage": "Confirm sale, original sold cue, SOLD +2,050 Case-Bux feedback"
+      }
+    ],
+    "Mobile": [
+      {
+        "mode": "P",
+        "source": "2026-12-16 09-07-33.mov",
+        "start_ms": 1797430053345,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 244.01666666666668,
+        "end_sec": 246.2,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.00113,
+          "rms": 9.1e-05,
+          "signalTenths": 0,
+          "audible": false
+        },
+        "intendedCoverage": "Drift Visor exact value and quantity tooltip in four-column portrait grid"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 09-07-33.mov",
+        "start_ms": 1797430053345,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 282.2,
+        "end_sec": 284.15,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.08136,
+          "rms": 0.002998,
+          "signalTenths": 1,
+          "audible": true
+        },
+        "intendedCoverage": "Open portrait filter picker with original audible tap and 336 matches"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 09-07-33.mov",
+        "start_ms": 1797430053345,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 325.0833333333333,
+        "end_sec": 326.2,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.07986,
+          "rms": 0.003948,
+          "signalTenths": 1,
+          "audible": true
+        },
+        "intendedCoverage": "Close portrait filter picker to return to browsing, with original tap"
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 09-07-33.mov",
+        "start_ms": 1797430053345,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 376.76666666666665,
+        "end_sec": 380.76666666666665,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.07971,
+          "rms": 0.002087,
+          "signalTenths": 1,
+          "audible": true
+        },
+        "intendedCoverage": "Scroll six-column landscape grid and open bulk selection with original tap"
+      }
+    ]
+  },
+  "sourceSha256": {
+    "2026-12-16 09-07-33.mov": "42601ee93b06b2dd04a37871159b21f59f3802f7adc15e1e2dad26413af86e0b"
+  },
+  "edlSha256": "b8988697efd660fe9bdb4de55e6a94c2103193f882f2b15173894f4c29978340"
+}

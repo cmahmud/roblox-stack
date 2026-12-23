@@ -1,0 +1,353 @@
+{
+  "samples": {
+    "rest": {
+      "kicker": {
+        "y": 422,
+        "h": 20,
+        "th": 12,
+        "text": "FIELD NOTE / 01",
+        "tw": 79,
+        "fits": true,
+        "w": 380,
+        "x": 194
+      },
+      "buttonRgb": "28534a",
+      "message": {
+        "y": 496,
+        "h": 24,
+        "th": 16,
+        "text": "Waiting for a signal.",
+        "tw": 124,
+        "fits": true,
+        "w": 380,
+        "x": 194
+      },
+      "caption": {
+        "y": 529,
+        "h": 48,
+        "th": 16,
+        "text": "Test signal",
+        "tw": 70,
+        "fits": true,
+        "w": 352,
+        "x": 208
+      },
+      "title": {
+        "y": 451,
+        "h": 36,
+        "th": 30,
+        "text": "Signal Sample",
+        "tw": 168,
+        "fits": true,
+        "w": 380,
+        "x": 194
+      },
+      "card": {
+        "y": 402,
+        "h": 220,
+        "w": 420,
+        "x": 174
+      },
+      "button": {
+        "y": 529,
+        "h": 48,
+        "w": 380,
+        "x": 194
+      },
+      "viewport": {
+        "y": 1024,
+        "x": 768
+      },
+      "reduced": false,
+      "canvas": {
+        "y": -58,
+        "h": 1024,
+        "w": 768,
+        "x": 0
+      },
+      "max_geometry_error_px": 0.0,
+      "all_text_fits": true,
+      "state_match": true,
+      "capture": "rest.jpg",
+      "capture_sha256": "2ddb1a16aa0645ec82341694e8d4c3908c1e3c30863bc40efb9ed81cf133759a",
+      "capture_dimensions_px": [
+        810,
+        1080
+      ]
+    },
+    "active": {
+      "kicker": {
+        "y": 422,
+        "h": 20,
+        "th": 12,
+        "text": "FIELD NOTE / 01",
+        "tw": 79,
+        "fits": true,
+        "w": 380,
+        "x": 194
+      },
+      "buttonRgb": "95502a",
+      "message": {
+        "y": 496,
+        "h": 24,
+        "th": 16,
+        "text": "Signal active.",
+        "tw": 83,
+        "fits": true,
+        "w": 380,
+        "x": 194
+      },
+      "caption": {
+        "y": 529,
+        "h": 48,
+        "th": 16,
+        "text": "Reset signal",
+        "tw": 78,
+        "fits": true,
+        "w": 352,
+        "x": 208
+      },
+      "title": {
+        "y": 451,
+        "h": 36,
+        "th": 30,
+        "text": "Signal Sample",
+        "tw": 168,
+        "fits": true,
+        "w": 380,
+        "x": 194
+      },
+      "card": {
+        "y": 402,
+        "h": 220,
+        "w": 420,
+        "x": 174
+      },
+      "button": {
+        "y": 529,
+        "h": 48,
+        "w": 380,
+        "x": 194
+      },
+      "viewport": {
+        "y": 1024,
+        "x": 768
+      },
+      "reduced": false,
+      "canvas": {
+        "y": -58,
+        "h": 1024,
+        "w": 768,
+        "x": 0
+      },
+      "max_geometry_error_px": 0.0,
+      "all_text_fits": true,
+      "state_match": true,
+      "capture": "active.jpg",
+      "capture_sha256": "fa39778288b477447a4a9182df45b9b386b7fc85a02a9009521c9d48c5ec4aeb",
+      "capture_dimensions_px": [
+        810,
+        1080
+      ]
+    }
+  },
+  "preflight": "2ad2729f030aacf724ba3bf961ed2d1ab796d2086defde9a053410466f68cc0c",
+  "startingDevice": "default",
+  "stopped": true,
+  "simulatorRestored": true,
+  "profile": {
+    "density": 132,
+    "orientation": "Enum.ScreenOrientation.Portrait",
+    "res": {
+      "w": 1024,
+      "h": 768
+    },
+    "scale": "Enum.DeviceSimulatorScalingMode.ScaleToPhysicalSize",
+    "dev": "ipad_6th_generation"
+  },
+  "activeScaling": {
+    "density": 132,
+    "orientation": "Enum.ScreenOrientation.Portrait",
+    "res": {
+      "w": 1024,
+      "h": 768
+    },
+    "scale": "Enum.DeviceSimulatorScalingMode.ActualResolution",
+    "dev": "ipad_6th_generation"
+  },
+  "portraitRequestedDuringPlay": {
+    "requested": "Enum.ScreenOrientation.Portrait"
+  },
+  "deviceSignals": {
+    "orientation": "Enum.ScreenOrientation.Portrait",
+    "mouse": true,
+    "touch": true,
+    "viewport": {
+      "y": 1024,
+      "x": 768
+    }
+  },
+  "tapInStudio": [
+    384.0,
+    495.0
+  ],
+  "tapSpace": "Measured HUD button center converted to Studio MCP viewport input; iPhone +47 from observed notch offset",
+  "activate": {
+    "tween": "0.7:705135,66.7:92502b,133.1:95502a",
+    "position": "384, 495, 0",
+    "activatedCount": 1,
+    "activatedInput": "Enum.UserInputType.Touch",
+    "touchBegan": 1
+  },
+  "reset": {
+    "tween": "0.5:4d523f,66.8:2b5349,133.0:28534a",
+    "position": "384, 495, 0",
+    "activatedCount": 2,
+    "activatedInput": "Enum.UserInputType.Touch",
+    "touchBegan": 2
+  },
+  "resetChecks": {
+    "kicker": {
+      "y": 422,
+      "h": 20,
+      "th": 12,
+      "text": "FIELD NOTE / 01",
+      "tw": 79,
+      "fits": true,
+      "w": 380,
+      "x": 194
+    },
+    "buttonRgb": "28534a",
+    "message": {
+      "y": 496,
+      "h": 24,
+      "th": 16,
+      "text": "Waiting for a signal.",
+      "tw": 124,
+      "fits": true,
+      "w": 380,
+      "x": 194
+    },
+    "caption": {
+      "y": 529,
+      "h": 48,
+      "th": 16,
+      "text": "Test signal",
+      "tw": 70,
+      "fits": true,
+      "w": 352,
+      "x": 208
+    },
+    "title": {
+      "y": 451,
+      "h": 36,
+      "th": 30,
+      "text": "Signal Sample",
+      "tw": 168,
+      "fits": true,
+      "w": 380,
+      "x": 194
+    },
+    "card": {
+      "y": 402,
+      "h": 220,
+      "w": 420,
+      "x": 174
+    },
+    "button": {
+      "y": 529,
+      "h": 48,
+      "w": 380,
+      "x": 194
+    },
+    "viewport": {
+      "y": 1024,
+      "x": 768
+    },
+    "reduced": false,
+    "canvas": {
+      "y": -58,
+      "h": 1024,
+      "w": 768,
+      "x": 0
+    },
+    "max_geometry_error_px": 0.0,
+    "all_text_fits": true
+  },
+  "reduce": {
+    "tween": "0.1:95502a",
+    "position": "384, 495, 0",
+    "activatedCount": 3,
+    "activatedInput": "Enum.UserInputType.Touch",
+    "touchBegan": 3
+  },
+  "reduceChecks": {
+    "kicker": {
+      "y": 422,
+      "h": 20,
+      "th": 12,
+      "text": "FIELD NOTE / 01",
+      "tw": 79,
+      "fits": true,
+      "w": 380,
+      "x": 194
+    },
+    "buttonRgb": "95502a",
+    "message": {
+      "y": 496,
+      "h": 24,
+      "th": 16,
+      "text": "Signal active.",
+      "tw": 83,
+      "fits": true,
+      "w": 380,
+      "x": 194
+    },
+    "caption": {
+      "y": 529,
+      "h": 48,
+      "th": 16,
+      "text": "Reset signal",
+      "tw": 78,
+      "fits": true,
+      "w": 352,
+      "x": 208
+    },
+    "title": {
+      "y": 451,
+      "h": 36,
+      "th": 30,
+      "text": "Signal Sample",
+      "tw": 168,
+      "fits": true,
+      "w": 380,
+      "x": 194
+    },
+    "card": {
+      "y": 402,
+      "h": 220,
+      "w": 420,
+      "x": 174
+    },
+    "button": {
+      "y": 529,
+      "h": 48,
+      "w": 380,
+      "x": 194
+    },
+    "viewport": {
+      "y": 1024,
+      "x": 768
+    },
+    "reduced": false,
+    "canvas": {
+      "y": -58,
+      "h": 1024,
+      "w": 768,
+      "x": 0
+    },
+    "max_geometry_error_px": 0.0,
+    "all_text_fits": true
+  },
+  "unchanged_on_disk": true
+}

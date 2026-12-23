@@ -1,0 +1,27 @@
+{
+  "before": {
+    "horizontalCandidates": 321798,
+    "maxExtent": [
+      5.879484939281118,
+      1.7799999999659244,
+      3.2437888853390993
+    ],
+    "minCenter": 0.8938020478356733,
+    "minHorizontalBodyFinSeparation": -1.9520004464926874,
+    "tests": 660000
+  },
+  "place": "Case Clicker - Deepways Polish World Build 11.rbxlx",
+  "revised": {
+    "horizontalCandidates": 0,
+    "maxExtent": [
+      5.788432643420807,
+      1.779999983849325,
+      3.6669341628564425
+    ],
+    "minCenter": 2.7890478353476986,
+    "minHorizontalBodyFinSeparation": 0.2758835908372199,
+    "tests": 660000
+  },
+  "revisionFoundInSavedXML": true,
+  "scope": "Offline per-element box support along the center line for 220 s x 50Hz, 2 schools x 5 fish, equal fixed alarm levels 0, .5, 1. Not exact collision volumes; negative separation is a candidate, not proof. No live streaming or staggered fish arrival model."
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "i": 1,
+    "a": 1.12,
+    "b": 7.788,
+    "title": "Common  /  Native opening and reward",
+    "crop": [
+      574,
+      460,
+      2184,
+      1230
+    ],
+    "gain": 1.6
+  },
+  {
+    "i": 1,
+    "a": 7.8180000000000005,
+    "b": 13.054,
+    "title": "Uncommon  /  Native opening and reward",
+    "crop": [
+      574,
+      460,
+      2184,
+      1230
+    ],
+    "gain": 1.6
+  },
+  {
+    "i": 1,
+    "a": 13.084,
+    "b": 18.32,
+    "title": "Rare  /  Native opening and reward",
+    "crop": [
+      574,
+      460,
+      2184,
+      1230
+    ],
+    "gain": 1.6
+  },
+  {
+    "i": 1,
+    "a": 18.35,
+    "b": 23.721,
+    "title": "Epic  /  Native opening and reward",
+    "crop": [
+      574,
+      460,
+      2184,
+      1230
+    ],
+    "gain": 1.6
+  },
+  {
+    "i": 1,
+    "a": 23.751,
+    "b": 29.237,
+    "title": "Legendary  /  Native opening and reward",
+    "crop": [
+      574,
+      460,
+      2184,
+      1230
+    ],
+    "gain": 1.6
+  },
+  {
+    "i": 1,
+    "a": 29.267,
+    "b": 34.753,
+    "title": "Mythical  /  Native opening and reward",
+    "crop": [
+      574,
+      460,
+      2184,
+      1230
+    ],
+    "gain": 1.6
+  },
+  {
+    "i": 1,
+    "a": 34.783,
+    "b": 41.77,
+    "title": "Ultimate  /  Native opening and reward",
+    "crop": [
+      574,
+      460,
+      2184,
+      1230
+    ],
+    "gain": 1.6
+  },
+  {
+    "i": 1,
+    "a": 44.8,
+    "b": 51.35,
+    "title": "Accessibility  /  Skip and Reduced Motion",
+    "crop": [
+      574,
+      460,
+      2184,
+      1230
+    ],
+    "gain": 1.6
+  },
+  {
+    "i": 2,
+    "a": 1.45,
+    "b": 4.55,
+    "title": "Studio Device Simulator  /  iPhone 13 portrait",
+    "crop": [
+      1380,
+      490,
+      572,
+      1166
+    ],
+    "gain": 1.2
+  },
+  {
+    "i": 2,
+    "a": 11.15,
+    "b": 14.2,
+    "title": "Studio Device Simulator  /  iPhone 13 landscape",
+    "crop": [
+      605,
+      543,
+      2120,
+      1034
+    ],
+    "gain": 1.2
+  }
+]

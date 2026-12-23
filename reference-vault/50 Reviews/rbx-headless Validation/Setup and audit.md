@@ -1,0 +1,41 @@
+# rbx-headless: local testing rules and audit
+
+**Decision:** use the commit-pinned runner for trusted, detached fixtures. Keep Roblox Studio as the release authority. Do not start UI or gameplay development from this audit.
+
+## Verified setup
+- Native macOS arm64, Rust 1.100.1 (temporary build toolchain), Xcode and existing Rojo 7.7.1. Built release mode offline after a locked fetch, from Intelfy-Co/rbx-headless v0.6.1 commit dfb54f194115f3f410757e0ebe6c55f076b860e9. Binary SHA-256: 6df6188b15e269656d604f0889f57cdd155c52dd3ad795702a5453837d1175c5.
+- Installed at ~/.local/bin/rbx-headless (symlink to versioned local install). No global PATH, shell, Studio or agent settings changed. The project-only .codex/config.toml declares local stdio using a pinned empty launcher (no arguments, clean environment, no capture, no project reload). Trusted local clients can discover that config; direct stdio handshake and session cleanup were tested, not automatic registration in Dot or T3.
+- CLI starting point: ~/.local/bin/rbx-headless --empty --jobs 2 --heap-mib 128 --timeout 15 --json /absolute/path/to/trusted.test.luau
+- Or use an explicit detached fixture/Rojo path instead of --empty. Never auto-discover a project from an unknown directory. Keep at least one negative control and check exit status and assertion outputs, not just startup success.
+- MCP starting point: initialize, start_server (seed and player count explicit), run bounded execute_luau / simulate_action, inspect simulation_status and authoritative state, stop_server; ensure list_servers is empty. One serial connection per agent; use CLI for sweeps. Do not assume a RemoteEvent acknowledgement is a successful transaction, or expect more than the first returned value; return a named table and verify resulting state.
+- Build 11 was **not played by headless**. On the checksum-verified backup only, compile-only validation parsed the place and compiled 30 scripts in 1.844 s. This does not verify runtime API support, the map or any gameplay.
+
+## Worker decision guide
+| First choice | Good for | Cannot sign off |
+| --- | --- | --- |
+| Headless, trusted fixture | Balance/ownership invariants, prices, inventory capacity, deterministic seeds, duplicate request IDs, mutually exclusive outcomes, cancel/disconnect behavior | UI, camera, input, rendered assets, exact physics, seats/vehicles, streamed terrain |
+| Headless, multiple simulated clients in one worker | Server rules and client-specific deliveries, simple lifecycle and remote behavior | Native peer replication, ordering, delayed/yielding RemoteFunctions, performance at real player count |
+| Headless, independent parallel jobs | Seeds and independent economy scenarios; two jobs normally, four only when appropriate | Shared stores, cross-server races, or real load/latency equivalence |
+| Headless, in-memory DataStore | Retry/backoff, deterministic latency, budget/throttle/outage, preserving data on injected pre-write failures, snapshot replay discipline | Live per-operation quotas, versioning, metadata, UpdateAsync conflict retry, uncertain post-commit delivery, durable persistence |
+| Studio / separately authorized test universe | Actual Play/Server & Clients, network simulation, physics, terrain, UI/device input, service/persistence sign-off on an isolated test universe | Never point tests at production DataStore, purchase APIs or published places. Keep one Studio instance outside necessary native multiplayer. |
+
+- Simulated client separation isn't a security boundary. Code shares the worker’s virtual scheduler. Snapshots replay commands and compare visible outputs; they don't certify hidden state. Explicitly assert shutdown handlers if needed; merely stopping discards that worker.
+- Keep capture, assets, native recording, auto-update skill, network-connected tests, untrusted places/tests, credentials and global MCP approval out of this workflow. Prefer mcp --empty via the private launcher, or a reviewed detached fixture in the CLI. Plain CLI path imports are not confined to the project; MCP disables them. Luau heap cap excludes native allocations; keep concurrency bounded and stop all sessions.
+- For real multiplayer, use [Studio Testing Modes](https://create.roblox.com/docs/studio/testing-modes). Use a separately approved test universe for [real DataStore verification](https://create.roblox.com/docs/cloud-services/data-stores); keep production Studio API access off.
+- Upstream issue [#2](https://github.com/Intelfy-Co/rbx-headless/issues/2) reports yielded RemoteFunction behaviors that can falsely pass. [#1](https://github.com/Intelfy-Co/rbx-headless/issues/1) and [#3](https://github.com/Intelfy-Co/rbx-headless/issues/3) report metadata and startup gaps. These are upstream reports, not local reproductions.
+
+## Source and supply chain
+- [Pinned source](https://github.com/Intelfy-Co/rbx-headless/tree/dfb54f194115f3f410757e0ebe6c55f076b860e9), [Apple Silicon CI](https://github.com/Intelfy-Co/rbx-headless/actions/runs/49390711978/job/152013839152), [release](https://github.com/Intelfy-Co/rbx-headless/releases/tag/v0.6.1). Upstream commit is unsigned; release Mac binary is unnotarized and was not used. No Gatekeeper bypass. CI passed; native recording is separately opt-in and not exercised.
+- Independent review matched all 70 source blobs and 174 registry archives against the commit/lockfile, screened dependency build scripts, and identified nine informational [RustSec](https://github.com/RustSec/advisory-db/tree/7cd1422bbafa6933e799b7fe817d744cbf946ead/crates/heapless) version matches on transitive heapless 0.8.0. No affected path was found in the bounded workload after reviewing actual heap usage; these advisories are not patched in the locked version. Re-audit before accepting an update, broadening inputs, or reusing it outside trusted fixtures. This is not a whole-dependency security certification. MIT top-level license retained; dependent licenses retain their terms.
+- [Runtime limits](https://github.com/Intelfy-Co/rbx-headless/blob/v0.6.1/docs/play.md), [DataStore code](https://github.com/Intelfy-Co/rbx-headless/blob/v0.6.1/src/datastore.luau), [clients](https://github.com/Intelfy-Co/rbx-headless/blob/v0.6.1/src/clients.luau), [MCP docs](https://github.com/Intelfy-Co/rbx-headless/blob/v0.6.1/docs/mcp.md), [Codex MCP config](https://developers.openai.com/codex/mcp/).
+
+## Measured on this Mac
+- The same 24,000 deterministic synthetic operations produced the same signature in the Studio Luau runtime and the headless CLI/MCP: balance 320,000; weighted checksum 5,214,000; 18,000 applied; 6,000 duplicates; zero rejected. This is not Case Clicker gameplay. Guaranteed failing assertion exited 1.
+- Seven measured trials per path after one warmup: fresh headless CLI **17.144 ms** median wall time; already-running headless MCP **1.630 ms** per request wall time; already-open Studio **1.301 ms** native Luau body only (not wall/RPC time). These intervals include different overhead; do not divide them to claim a Studio speedup. No new Studio window and no local cold Studio launch measured.
+- Headless-only scaling: 32 independent runs took **478.670 ms** median with one job, **244.271 ms** with two, **126.698 ms** with four (~3.78× vs one; three trials each). Check accompanying JSON. 100 simulated clients and the upstream DataStore test passed, Rojo checkout passed at four clients, strict lifecycle fixture passed at two clients, and MCP returned two client-tagged results plus snapshot/restore and outage preservation. These are simulator checks, not a production benchmark.
+- [Upstream v0.2.0 result](https://github.com/Intelfy-Co/rbx-headless/blob/v0.6.1/benchmarks/README.md) on M4 Pro: 33.7 ms fresh headless / 2,796 ms fresh Studio; 17.1 ms warm headless / 8.7 ms warm Studio on their private fixture. Their benchmark is useful context, not these local measurements.
+
+## Rollback
+Stop active sessions. Remove only the added rbx-headless server entry/file, the ~/.local/bin/rbx-headless symlink and its versioned install. Restore the pre-edit AGENTS.md from the verified backup if desired. The backup contains the exact final place, ZIP, prior agent guide and a checksum manifest; no previous build was overwritten.
+
+Verified backup: rbx-headless preflight 20261215T002125Z

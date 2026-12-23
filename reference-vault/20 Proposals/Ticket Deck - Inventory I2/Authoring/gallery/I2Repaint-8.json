@@ -1,0 +1,18 @@
+{
+  "source_sha256": "15c59495de6c09022e1d82f51211bda5476cf471772c00ab8170d36aad7d59e7",
+  "fixture_sha256": "8e2fb8757c56dea709b06cc1b409bd43606e2baac0dd479f3d029cbcb80e19c0",
+  "headless": {
+    "elapsed_ms": 715,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "PASS\tphone-P\tbindings\t1008\tdistinct\t336\tpeak\t20\tprojected\t12\toccupancy\t0.891239871137643\t0.9060193055704443\tgap\t0.8770752149601719\tcenter\t0.5048290871191057\tparts by art\t6,9,30,18,11,17,16\n",
+        "ms": 714,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/caseclicker-i2/gallery/I2Repaint-8.luau"
+      }
+    ]
+  }
+}

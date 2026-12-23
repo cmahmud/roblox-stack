@@ -1,0 +1,14 @@
+{
+  "elapsed_ms": 36,
+  "failed": 0,
+  "passed": 1,
+  "results": [
+    {
+      "log": "Checkout passed for\t4\tplayers\n",
+      "ms": 12,
+      "passed": true,
+      "seed": 1,
+      "test": "<audit-workspace>/src/examples/shop/checkout.test.luau"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "command": [
+    "~/.local/opt/rbx-headless/0.6.1-dfb54f1/rbx-headless",
+    "--empty",
+    "--strict",
+    "--seed",
+    "117",
+    "--timeout",
+    "15",
+    "--jobs",
+    "2",
+    "--heap-mib",
+    "64",
+    "--repeat",
+    "2",
+    "--json",
+    "/tmp/cc-u2-rules/Batch.spec.luau.isolated.luau"
+  ],
+  "exit": 0,
+  "wall_ms": 241.2,
+  "module_sha256": "a353a94452a789dd764d17139067ad467c5a42307eb25c46d9ecee4bcb824a55",
+  "report": {
+    "elapsed_ms": 235,
+    "failed": 0,
+    "passed": 2,
+    "results": [
+      {
+        "log": "U2_BATCH_OK\t32272\t1086\t727093\n",
+        "ms": 234,
+        "passed": true,
+        "seed": 117,
+        "test": "/tmp/cc-u2-rules/Batch.spec.luau.isolated.luau"
+      },
+      {
+        "log": "U2_BATCH_OK\t32272\t1086\t727093\n",
+        "ms": 234,
+        "passed": true,
+        "seed": 118,
+        "test": "/tmp/cc-u2-rules/Batch.spec.luau.isolated.luau"
+      }
+    ]
+  }
+}

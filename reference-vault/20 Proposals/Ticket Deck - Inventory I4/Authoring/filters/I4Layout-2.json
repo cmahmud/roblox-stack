@@ -1,0 +1,18 @@
+{
+  "source_sha256": "7dd2bf2ece0c7fb30b5350d138d93b790048ca303b14fdf808efed73da184c78",
+  "fixture_sha256": "3edfc6fa959aced40bf86d9f853ecbd070a416f780aaed50e526583ec09c8734",
+  "headless": {
+    "elapsed_ms": 2628,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "GRID\t1080p\t90\t10\t115\t40\t40\t472\nGRID\t1080p\t100\t10\t128\t40\t40\t524\nGRID\t1080p\t115\t10\t147\t40\t40\t603\nGRID\tultrawide\t90\t10\t150\t40\t40\t615\nGRID\tultrawide\t100\t10\t167\t40\t40\t686\nGRID\tultrawide\t115\t10\t192\t40\t40\t786\nGRID\tphone-P\t90\t4\t82\t20\t20\t422\nGRID\tphone-P\t100\t4\t84\t20\t20\t423\nGRID\tphone-P\t115\t3\t109\t12\t12\t423\nGRID\tcompact-L\t90\t2\t112\t4\t4\t120\nGRID\tcompact-L\t100\t2\t112\t4\t4\t118\nGRID\tcompact-L\t115\t2\t112\t2\t2\t114\nBOUND\t24\t24\t78\t0.822947118465919\t0.8870700486695559\t0.9089577465614832\t82\t15\t13\t48\t25\t40\t8\t16\t0\nPASS\t24\tprofile variants\t78\tprojected silhouettes\t24\tpremature clicks blocked\n",
+        "ms": 2628,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/caseclicker-i4/filters/I4Layout-2.luau"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "backup": "11ba0bc61adfa7a1bc32cd91180f00e0b4f0c1a9b2419f2ca1b633018a162864",
+  "place": "26cc0c2d0558f0dc84d408a44914fc70fdc30bfd6b500b1df2b6e12e04f98bdb",
+  "zip": "099cb78a44c17553ccac974c04d65e7bf0bd184085b6b9d5ea821fc5ef96fdbb",
+  "patches": {
+    "wallet": "023b069befcc2d32fdcbde03c63c575141c5e495e5468b595754c75c09e8968c",
+    "palette": "ea827a2dbaafee68c0e28bb923939d3849485e99b89899fef6377b099aad2209",
+    "skip": "033679d82cd337857e30e365e9f81a226661dcc5789cfe560b5f23610d6504c3"
+  },
+  "changed_xml_sources": 1
+}

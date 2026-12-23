@@ -1,0 +1,7421 @@
+{
+ "missing": {
+  "1001652667": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1001652667",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Stylish Scientist Fedora",
+   "price": 500
+  },
+  "100928975": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "100928975",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Classic Blue Fedora",
+   "price": 0
+  },
+  "100930816": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "100930816",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 300,
+   "lowestResalePrice": 0,
+   "name": "Soccer Fedora",
+   "price": 300
+  },
+  "100932455": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "100932455",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 375,
+   "lowestResalePrice": 0,
+   "name": "Alpine Fedora",
+   "price": 375
+  },
+  "101338411950236": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "101338411950236",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Korblox Pactbreaker - Sword",
+   "price": null
+  },
+  "101734094": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "101734094",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Korblox Flying Oblivion Horn",
+   "price": 1000
+  },
+  "101971531": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "101971531",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2013 New Year's Top Hat",
+   "price": 0
+  },
+  "101971587": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "101971587",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2013 New Year's Crown",
+   "price": 0
+  },
+  "102008252731800": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "102008252731800",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 5000,
+   "lowestResalePrice": 0,
+   "name": "Bloxy Cola Jetpack",
+   "price": 5000
+  },
+  "102618321": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "102618321",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Rabbit Ears",
+   "price": 95
+  },
+  "1032939247": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1032939247",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Nerf Zombie Strike Fedora",
+   "price": 0
+  },
+  "1033102108": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1033102108",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Wild Green Fedora",
+   "price": 500
+  },
+  "10472779": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "10472779",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 50,
+   "lowestResalePrice": 0,
+   "name": "Bloxy Cola",
+   "price": 50
+  },
+  "10648581073": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "10648581073",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Black Fedora",
+   "price": 0
+  },
+  "106535543": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "106535543",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sweetheart Fedora",
+   "price": 0
+  },
+  "10724703650": {
+   "assetType": 61,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "10724703650",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Keeping Time Face",
+   "price": null
+  },
+  "1076556276": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1076556276",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Creepy Fedora",
+   "price": 0
+  },
+  "108010652855471": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "108010652855471",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1,
+   "lowestResalePrice": 0,
+   "name": "World Builder Hammer",
+   "price": 1
+  },
+  "108146956": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "108146956",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Uncle Sean's Fedora",
+   "price": 0
+  },
+  "108147498": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "108147498",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 350,
+   "lowestResalePrice": 0,
+   "name": "Spring Chicken Fedora",
+   "price": 350
+  },
+  "108149902": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "108149902",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1262,
+   "lowestResalePrice": 0,
+   "name": "Fried Chicken Fedora",
+   "price": 1262
+  },
+  "108153884": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "108153884",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Lucky Clover Hammer",
+   "price": 0
+  },
+  "10898293472": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_intern"
+   ],
+   "id": "10898293472",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Best International Hit",
+   "price": 0
+  },
+  "110553215242091": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_antlers"
+   ],
+   "id": "110553215242091",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Golden Antlers Mask",
+   "price": 0
+  },
+  "110891941": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "110891941",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Bunny Ears",
+   "price": 0
+  },
+  "110892235": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "110892235",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Chicago BLOXcon Black Fedora",
+   "price": 0
+  },
+  "110892352": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "110892352",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "London BLOXcon White Fedora",
+   "price": 0
+  },
+  "110892385": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus",
+    "kw_fedora"
+   ],
+   "id": "110892385",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New York BLOXcon Black Fedora",
+   "price": 0
+  },
+  "110892406": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus",
+    "kw_fedora"
+   ],
+   "id": "110892406",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New York BLOXcon White Fedora",
+   "price": 0
+  },
+  "110892656": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "110892656",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Chicago BLOXcon White Fedora",
+   "price": 0
+  },
+  "111233368930573": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "111233368930573",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1,
+   "lowestResalePrice": 0,
+   "name": "Sparkling Robux Shades",
+   "price": 1
+  },
+  "111903758": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "111903758",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Time Keeper's Topper",
+   "price": 1000
+  },
+  "113325664": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "113325664",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Recycled Cardboard Fedora",
+   "price": 0
+  },
+  "113328346": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "113328346",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Silver Braid Fedora",
+   "price": 500
+  },
+  "114497168870087": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "114497168870087",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Undead Fedora",
+   "price": 0
+  },
+  "11453642": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "11453642",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 375,
+   "lowestResalePrice": 0,
+   "name": "Korblox Mandible Helmet",
+   "price": 375
+  },
+  "114696292651772": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "114696292651772",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1,
+   "lowestResalePrice": 0,
+   "name": "Time Travel Schoolpack",
+   "price": 1
+  },
+  "1149579371": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1149579371",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Rockin' Fedora",
+   "price": 500
+  },
+  "115303663": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "115303663",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 475,
+   "lowestResalePrice": 0,
+   "name": "Leisure Fedora",
+   "price": 475
+  },
+  "11588522740": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "11588522740",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Lunar New Year Rabbit Pal",
+   "price": 0
+  },
+  "115991807": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "115991807",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "ROBLOX Black Pinstripe Fedora",
+   "price": 0
+  },
+  "116109904627748": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time",
+    "kw_fedora"
+   ],
+   "id": "116109904627748",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 50000,
+   "lowestResalePrice": 0,
+   "name": "Birthday Time Fedora",
+   "price": 50000
+  },
+  "11629691234": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "11629691234",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Formal Holiday Fedora",
+   "price": 0
+  },
+  "11644040612": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "11644040612",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Year Kadomatsu",
+   "price": 0
+  },
+  "116777895": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "116777895",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2017 New Year's Hat",
+   "price": 0
+  },
+  "116791503": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "116791503",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "The Crook Fedora",
+   "price": 0
+  },
+  "117137997018260": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "117137997018260",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Korblox Pactbreaker - Helmet",
+   "price": null
+  },
+  "11714032174": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "11714032174",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Year\u2019s Eve Clock Backpack",
+   "price": 0
+  },
+  "117962217954484": {
+   "assetType": 88,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "117962217954484",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 30,
+   "lowestResalePrice": 0,
+   "name": "Cloud Nine Sparkles",
+   "price": 30
+  },
+  "118280219": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "118280219",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Good Time Glasses",
+   "price": 500
+  },
+  "119": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "119",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 200,
+   "lowestResalePrice": 0,
+   "name": "Disenchanted Korblox Squire",
+   "price": 200
+  },
+  "119085577": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "119085577",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Bizarre Sparkle Shades",
+   "price": 500
+  },
+  "120753818": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_antlers"
+   ],
+   "id": "120753818",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Antler Headphones",
+   "price": 0
+  },
+  "120755966": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "120755966",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Headphones",
+   "price": 0
+  },
+  "120759620": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "120759620",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 350,
+   "lowestResalePrice": 0,
+   "name": "Stars and Stripes Fedora",
+   "price": 350
+  },
+  "1213": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "1213",
+   "isOffSale": null,
+   "itemRestrictions": [
+    "Live"
+   ],
+   "itemType": "Bundle",
+   "lowestPrice": 150,
+   "lowestResalePrice": 0,
+   "name": "It's Go Time!",
+   "price": 150
+  },
+  "1213261902": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1213261902",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Winterpunk Fedora",
+   "price": 0
+  },
+  "1215364535": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1215364535",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 250,
+   "lowestResalePrice": 0,
+   "name": "Dragon's Hoard Fedora",
+   "price": 250
+  },
+  "122021150352896": {
+   "assetType": 88,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "122021150352896",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 30,
+   "lowestResalePrice": 0,
+   "name": "Honeycomb Sparkles",
+   "price": 30
+  },
+  "122329611": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus",
+    "kw_fedora"
+   ],
+   "id": "122329611",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Chicago News Man Fedora",
+   "price": 0
+  },
+  "122330194": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "122330194",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Chicago News Man Cane",
+   "price": 0
+  },
+  "12272003653": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "12272003653",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Lunar New Year Collar",
+   "price": 0
+  },
+  "12272128485": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "12272128485",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Mobster Fedora",
+   "price": 0
+  },
+  "123134886": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "123134886",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "BLOXY 2013",
+   "price": 0
+  },
+  "123722585142559": {
+   "assetType": 88,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "123722585142559",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 30,
+   "lowestResalePrice": 0,
+   "name": "Supernova Sparkles",
+   "price": 30
+  },
+  "1241206466": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "1241206466",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "name": "2018 New Years Shades",
+   "price": 95
+  },
+  "1241493": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "1241493",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Fait Lux: The Life and Times of a Builderman",
+   "price": 0
+  },
+  "125861039": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "125861039",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "name": "New York Cap",
+   "price": 95
+  },
+  "125862415": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "125862415",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Camouflage Fedora",
+   "price": 1000
+  },
+  "127505532": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "127505532",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 115,
+   "lowestResalePrice": 0,
+   "name": "Korblox Mage Apprentice",
+   "price": 115
+  },
+  "127506105": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "127506105",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Korblox Mage Staff",
+   "price": 1000
+  },
+  "12857726790": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "12857726790",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Hammer Head",
+   "price": 0
+  },
+  "129128777823562": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "129128777823562",
+   "isOffSale": true,
+   "itemRestrictions": [
+    "Live"
+   ],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Starry Eyes Sparkling",
+   "price": 0
+  },
+  "129554183": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "129554183",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Adventure Time Jake Hat",
+   "price": 0
+  },
+  "129567372929245": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "129567372929245",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1,
+   "lowestResalePrice": 0,
+   "name": "2027 New Year\u2019s Ball Hat",
+   "price": 1
+  },
+  "130106418": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "130106418",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Virtual BLOXcon Fedora",
+   "price": 0
+  },
+  "130106590": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "130106590",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "ROBLOX Gray Pinstripe Fedora",
+   "price": 0
+  },
+  "130838539405667": {
+   "assetType": 45,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "130838539405667",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2025 New Year's Diamond Chains",
+   "price": 0
+  },
+  "131360032": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "131360032",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Deadly Fedora",
+   "price": 0
+  },
+  "131592085": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "131592085",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Headless Horseman's New Head",
+   "price": 0
+  },
+  "1317": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "1317",
+   "isOffSale": null,
+   "itemRestrictions": [
+    "Live"
+   ],
+   "itemType": "Bundle",
+   "lowestPrice": 75,
+   "lowestResalePrice": 0,
+   "name": "I <3 New Site Theme",
+   "price": 75
+  },
+  "132007634": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "132007634",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Opened Gift of the Halloween Fedora",
+   "price": 0
+  },
+  "13207169": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "13207169",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 150,
+   "lowestResalePrice": 0,
+   "name": "Stone Hammer",
+   "price": 150
+  },
+  "132123116": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "132123116",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Spiderweb Fedora",
+   "price": 500
+  },
+  "132574219": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "132574219",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Jack O Lantern Fedora",
+   "price": 0
+  },
+  "1360039144": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "1360039144",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 8000,
+   "lowestResalePrice": 0,
+   "name": "Red Sparkle Time Bandana",
+   "price": 8000
+  },
+  "1380768476": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1380768476",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 250,
+   "lowestResalePrice": 0,
+   "name": "Solid Copper Fedora",
+   "price": 250
+  },
+  "139610147": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "139610147",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Deathspeaker Hood",
+   "price": 0
+  },
+  "139618490": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "139618490",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Wanwood Fedora",
+   "price": 0
+  },
+  "140468952": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "140468952",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 100,
+   "lowestResalePrice": 0,
+   "name": "New Years Fireworks",
+   "price": 100
+  },
+  "140469207": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "140469207",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2014 New Years Tiara",
+   "price": 0
+  },
+  "140469316": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "140469316",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 250,
+   "lowestResalePrice": 0,
+   "name": "2014 New Years Top Hat",
+   "price": 250
+  },
+  "140469940": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "140469940",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2014 New Years Party Hat",
+   "price": 0
+  },
+  "140490745": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "140490745",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eccentric Time Keeper's Top Hat",
+   "price": 0
+  },
+  "140490812": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "140490812",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eccentric Time Keeper's Sword",
+   "price": 0
+  },
+  "143667005": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_domino"
+   ],
+   "id": "143667005",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Winter Games 2014 Snowman Domino King",
+   "price": 0
+  },
+  "144980552": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "144980552",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Year Horse Mask",
+   "price": 0
+  },
+  "144980658": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "144980658",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Happy New Year Horse",
+   "price": 0
+  },
+  "1469987740": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "1469987740",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "The 5th Annual Bloxy Award",
+   "price": 0
+  },
+  "147180013": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "147180013",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Time Amethyst Bow Tie",
+   "price": 0
+  },
+  "147180200": {
+   "assetType": 41,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "147180200",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Time Ruby Shaggy",
+   "price": 0
+  },
+  "14901241425": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "14901241425",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Father Time Noob Hat",
+   "price": 0
+  },
+  "14901251262": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "14901251262",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Golden 2024 Fedora",
+   "price": 0
+  },
+  "149639245": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "149639245",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Happy Time Magic Shamrock Hat",
+   "price": 0
+  },
+  "151313337": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "151313337",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Blockhaak's Press Pass Fedora",
+   "price": 500
+  },
+  "1513248618": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1513248618",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 600,
+   "lowestResalePrice": 0,
+   "name": "Celtic Knot Fedora",
+   "price": 600
+  },
+  "15144069558320": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "15144069558320",
+   "isOffSale": null,
+   "itemRestrictions": [
+    "Live"
+   ],
+   "itemType": "Bundle",
+   "lowestPrice": 250,
+   "lowestResalePrice": 0,
+   "name": "Bad News Face",
+   "price": 250
+  },
+  "15168273317": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "15168273317",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Autumn Knit Fedora",
+   "price": 0
+  },
+  "15168410247": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "15168410247",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Harvester's Fedora",
+   "price": 0
+  },
+  "15177415": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "15177415",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 475,
+   "lowestResalePrice": 0,
+   "name": "Korblox Deathspeaker",
+   "price": 475
+  },
+  "151786477": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "151786477",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Neon Blue Checkerboard Fedora",
+   "price": 0
+  },
+  "152173291": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "152173291",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Opened Violet  Basket of Equal Cosmic Time",
+   "price": 0
+  },
+  "152192183": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "152192183",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 300,
+   "lowestResalePrice": 0,
+   "name": "Nawlins Fedora",
+   "price": 300
+  },
+  "15254904188": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "15254904188",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Roblox Innovation Awards 23 Wide Brim Fedora",
+   "price": 0
+  },
+  "15255782082": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_antlers"
+   ],
+   "id": "15255782082",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Snow-Packed Moose Antler Goggles",
+   "price": 0
+  },
+  "152822815": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "152822815",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Opened Sparkle Basket of Bunny Time",
+   "price": 0
+  },
+  "1532311127": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_eggmin"
+   ],
+   "id": "1532311127",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eggmin Launcher 2018",
+   "price": 0
+  },
+  "15363973457": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "15363973457",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Gingerbread Holiday Checkered Fedora",
+   "price": 0
+  },
+  "153955463": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "153955463",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Spring Fedora",
+   "price": 0
+  },
+  "153956149": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "153956149",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Maker Fedora UK 2014",
+   "price": 0
+  },
+  "153956237": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "153956237",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Lehigh Valley Maker Fedora 2014",
+   "price": 0
+  },
+  "154": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "154",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 4500,
+   "lowestResalePrice": 0,
+   "name": "Korblox Lord of Death",
+   "price": 4500
+  },
+  "15417075593": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "15417075593",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Lunar New Year Dragon",
+   "price": 0
+  },
+  "154415191": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "154415191",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Happy Time Spring Flower Hat",
+   "price": 0
+  },
+  "154818905": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "154818905",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1945,
+   "lowestResalePrice": 0,
+   "name": "Dr. Atomic's New and Improved Quantodrome",
+   "price": 1945
+  },
+  "155505082": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "155505082",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sun's Gold Wizard of Time",
+   "price": 0
+  },
+  "1556177176": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_eggmin"
+   ],
+   "id": "1556177176",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eggmin 2018",
+   "price": 0
+  },
+  "1560604139": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "1560604139",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 100,
+   "lowestResalePrice": 0,
+   "name": "New Improved Joke Book",
+   "price": 100
+  },
+  "156467855": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "156467855",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 800,
+   "lowestResalePrice": 0,
+   "name": "Korblox Bone Mace",
+   "price": 800
+  },
+  "156485928": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "156485928",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 275,
+   "lowestResalePrice": 0,
+   "name": "Korblox Berserker",
+   "price": 275
+  },
+  "15694198434": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "15694198434",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Party TIme Night Cap",
+   "price": 0
+  },
+  "1587173768": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "1587173768",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Korblox Oracle",
+   "price": 500
+  },
+  "1587174344": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "1587174344",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Korblox Cleaver",
+   "price": 750
+  },
+  "159": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "159",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Korblox Hunter",
+   "price": 1000
+  },
+  "15913848": {
+   "assetType": 41,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "15913848",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 580,
+   "lowestResalePrice": 0,
+   "name": "Father Time",
+   "price": 580
+  },
+  "161246509": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "161246509",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Southwest Straw Fedora",
+   "price": 0
+  },
+  "162979146": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "162979146",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "BLOXY 2014",
+   "price": 0
+  },
+  "164203067": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_antlers"
+   ],
+   "id": "164203067",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Brown Antler Headphones",
+   "price": 500
+  },
+  "1645046253": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1645046253",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 400,
+   "lowestResalePrice": 0,
+   "name": "Recycled Jeans Fedora",
+   "price": 400
+  },
+  "16477686138": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "16477686138",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Valkyrie Wings",
+   "price": 0
+  },
+  "16580496865": {
+   "assetType": 67,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "16580496865",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Korblox Deathwalker - Cape",
+   "price": null
+  },
+  "16580499833": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "16580499833",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Korblox Deathwalker - Helmet",
+   "price": null
+  },
+  "16580501745": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "16580501745",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Korblox Deathwalker - Left Pauldron",
+   "price": null
+  },
+  "16580503696": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "16580503696",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Korblox Deathwalker - Right Pauldron",
+   "price": null
+  },
+  "16580506579": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "16580506579",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Korblox Deathwalker - Scythe",
+   "price": null
+  },
+  "16580510733": {
+   "assetType": 72,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "16580510733",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Korblox Deathwalker - Skirt",
+   "price": null
+  },
+  "1678744365": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1678744365",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Red Striped Fedora",
+   "price": 0
+  },
+  "168167560": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "168167560",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Valkyrie Shades",
+   "price": 0
+  },
+  "168167624": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "168167624",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 350,
+   "lowestResalePrice": 0,
+   "name": "Fedora and Shades",
+   "price": 350
+  },
+  "16820347032": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "16820347032",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Black and Brown Striped Fedora",
+   "price": 0
+  },
+  "16972665680": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "16972665680",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sparkling Sapphire Butterfly Wings",
+   "price": 0
+  },
+  "17266399676": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_domino"
+   ],
+   "id": "17266399676",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Extra Domino Top Hat",
+   "price": 0
+  },
+  "173783355": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "173783355",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Slender Fedora",
+   "price": 500
+  },
+  "17408016": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_intern"
+   ],
+   "id": "17408016",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Hood of the International Order of Buildmasters",
+   "price": 0
+  },
+  "1743907384": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "1743907384",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 800,
+   "lowestResalePrice": 0,
+   "name": "Happy Time Magic Flower Bow Tie",
+   "price": 800
+  },
+  "1744158065": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "1744158065",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Fine Feline Fedora",
+   "price": 0
+  },
+  "1744231390": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "1744231390",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "name": "Sleepy Time Cap",
+   "price": 95
+  },
+  "1744240420": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_federation"
+   ],
+   "id": "1744240420",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Ceremonial Guard of the Lord of the Federation",
+   "price": 1000
+  },
+  "174431898": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "174431898",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sorcus' Lightning Fedora",
+   "price": 0
+  },
+  "174748890": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "174748890",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Leaf Banded Fedora",
+   "price": 0
+  },
+  "17514347127": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "17514347127",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Treasure Finder - Fedora",
+   "price": 0
+  },
+  "17517203503": {
+   "assetType": 65,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "17517203503",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Timeless Valkyrie - Armor",
+   "price": 0
+  },
+  "17517204632": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "17517204632",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Timeless Valkyrie - Bow & Arrow",
+   "price": 0
+  },
+  "17517208004": {
+   "assetType": 41,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "17517208004",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Timeless Valkyrie - Hair",
+   "price": 0
+  },
+  "17517212417": {
+   "assetType": 72,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "17517212417",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Timeless Valkyrie - Skirt",
+   "price": 0
+  },
+  "1772368364": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "1772368364",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "name": "Space Battle Time",
+   "price": 95
+  },
+  "177424294": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "177424294",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New York at Night",
+   "price": 0
+  },
+  "178393748": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "178393748",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Cyan Leopard Fedora",
+   "price": 500
+  },
+  "178393796": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "178393796",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 275,
+   "lowestResalePrice": 0,
+   "name": "Zebra Fedora",
+   "price": 275
+  },
+  "179414981": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "179414981",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 250,
+   "lowestResalePrice": 0,
+   "name": "Korblox Defender",
+   "price": 250
+  },
+  "181": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "181",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 5000,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Time Bundle",
+   "price": 5000
+  },
+  "181434601": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "181434601",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Ghost Fedora",
+   "price": 0
+  },
+  "184746879": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "184746879",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Peacock Feathered Fedora",
+   "price": 0
+  },
+  "184748365": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "184748365",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Goldfinch Fedora",
+   "price": 0
+  },
+  "184749788": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "184749788",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Mysterious Blue Band Fedora",
+   "price": 0
+  },
+  "1868161479": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "1868161479",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Hard Times Henry Violin",
+   "price": 0
+  },
+  "1868172439": {
+   "assetType": 41,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "1868172439",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Hard Times Henry Hair",
+   "price": 0
+  },
+  "186867645": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_tablet"
+   ],
+   "id": "186867645",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Tablet of Akmenrah",
+   "price": 0
+  },
+  "187504849": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "187504849",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Golden Feather Fedora",
+   "price": 0
+  },
+  "18758135817": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "18758135817",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Chick Spring Fedora",
+   "price": 0
+  },
+  "18758156620": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "18758156620",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Duckling Spring Fedora",
+   "price": 0
+  },
+  "189": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "189",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eccentric Time Keeper",
+   "price": 0
+  },
+  "192": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "192",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 17000,
+   "lowestResalePrice": 0,
+   "name": "Korblox Deathspeaker",
+   "price": 17000
+  },
+  "192557913": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "192557913",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Sparkling Angel Wings",
+   "price": 1000
+  },
+  "192566857": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "192566857",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Checkered Fedora",
+   "price": 750
+  },
+  "193772607": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "193772607",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Hunter's Bow",
+   "price": 0
+  },
+  "196240259": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "196240259",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Hunter's Hood",
+   "price": 0
+  },
+  "20044773": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "20044773",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2010 New Year's Party Hat",
+   "price": 0
+  },
+  "2019501856": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2019501856",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Quicksilver Fedora",
+   "price": 500
+  },
+  "208": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "208",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "ROBLOX Staff of Olden Times",
+   "price": 0
+  },
+  "214": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "214",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Chicago News Man",
+   "price": 0
+  },
+  "215762943": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "215762943",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Neon Pink Snake Fedora",
+   "price": 0
+  },
+  "217901892": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "217901892",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "The Sands of Time",
+   "price": 0
+  },
+  "221290585": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "221290585",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Wild Red Fedora",
+   "price": 500
+  },
+  "22152211": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "22152211",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Happy New Year Lantern",
+   "price": 0
+  },
+  "222765961593732": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "222765961593732",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 29000,
+   "lowestResalePrice": 0,
+   "name": "Korblox Pactbreaker",
+   "price": 29000
+  },
+  "223752762": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "223752762",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 250,
+   "lowestResalePrice": 0,
+   "name": "Korblox Elder",
+   "price": 250
+  },
+  "223785065": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "223785065",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 400,
+   "lowestResalePrice": 0,
+   "name": "Korblox Ice Claws",
+   "price": 400
+  },
+  "223800426": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "223800426",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Lord of Death Sword",
+   "price": 0
+  },
+  "223825761": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "223825761",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Lord of Death Helm",
+   "price": 0
+  },
+  "223825893": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "223825893",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Lord of Death Cloak",
+   "price": 0
+  },
+  "2257513597": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "2257513597",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 125,
+   "lowestResalePrice": 0,
+   "name": "Korblox Centurian",
+   "price": 125
+  },
+  "2257516278": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "2257516278",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 600,
+   "lowestResalePrice": 0,
+   "name": "Korblox Cursed Shield",
+   "price": 600
+  },
+  "226187049": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "226187049",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Saint Patrick's Sparkling Top Hat",
+   "price": 1000
+  },
+  "2274599746": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2274599746",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Forest Floor Fedora",
+   "price": 0
+  },
+  "228449373": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "228449373",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Spring Flower Fedora",
+   "price": 500
+  },
+  "228590119": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_admin"
+   ],
+   "id": "228590119",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Admin Bunny Ears of Mischief",
+   "price": 0
+  },
+  "229747532": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_admin"
+   ],
+   "id": "229747532",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Admin Egg of Mischief",
+   "price": 0
+  },
+  "230758501": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "230758501",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Opened Korblox Basket of the Frozen Dark",
+   "price": 0
+  },
+  "2316680311": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2316680311",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 250,
+   "lowestResalePrice": 0,
+   "name": "Azul Tigre Fedora",
+   "price": 250
+  },
+  "232746775": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "232746775",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Epic Duck Fedora",
+   "price": 0
+  },
+  "233253311": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "233253311",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Grand Marshal",
+   "price": 0
+  },
+  "234": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "234",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Skeleton",
+   "price": 0
+  },
+  "236398824": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "236398824",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Mo' Benjamins Mo Problems Fedora",
+   "price": 0
+  },
+  "236403905": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "236403905",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Sinister Korblox Wings",
+   "price": 1000
+  },
+  "2397727478": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2397727478",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Firestripe Fedora",
+   "price": 0
+  },
+  "2397738333": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2397738333",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Skeleton Fedora",
+   "price": 0
+  },
+  "241544038": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "241544038",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 275,
+   "lowestResalePrice": 0,
+   "name": "Le Tigre Fedora",
+   "price": 275
+  },
+  "241672043": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "241672043",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "The Artist Fedora",
+   "price": 500
+  },
+  "244": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "244",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Korblox Mage",
+   "price": 750
+  },
+  "247094355836740": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "247094355836740",
+   "isOffSale": null,
+   "itemRestrictions": [
+    "Live"
+   ],
+   "itemType": "Bundle",
+   "lowestPrice": 250,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Time Sparkle Eyes",
+   "price": 250
+  },
+  "2470984019": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2470984019",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Pumpkin Fedora",
+   "price": 0
+  },
+  "2517351226": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "2517351226",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox: Savage General - Helmet",
+   "price": 0
+  },
+  "2525919807": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2525919807",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Neon Purple Checkerboard Fedora",
+   "price": 0
+  },
+  "2525921881": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2525921881",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Blue Neon Lights Fedora",
+   "price": 0
+  },
+  "2525926874": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2525926874",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Gaudy Neon Fedora",
+   "price": 0
+  },
+  "253488163": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "253488163",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Cool Color Band Fedora",
+   "price": 0
+  },
+  "253493209": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "253493209",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Blue and White Banded Fedora",
+   "price": 0
+  },
+  "2535093595": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2535093595",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Green Leopard Fedora",
+   "price": 500
+  },
+  "2535841957": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "2535841957",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox: Dark Warlock - Hat",
+   "price": 0
+  },
+  "2535860601": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "2535860601",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox: Dark Warlock -  Helmet",
+   "price": 0
+  },
+  "256": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "256",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 2000,
+   "lowestResalePrice": 0,
+   "name": "Korblox General",
+   "price": 2000
+  },
+  "2565914585": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2565914585",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 100,
+   "lowestResalePrice": 0,
+   "name": "Breakfast Fedora",
+   "price": 100
+  },
+  "2606178615": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2606178615",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 300,
+   "lowestResalePrice": 0,
+   "name": "Treasure Hoard Fedora",
+   "price": 300
+  },
+  "261827326": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "261827326",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Dawn of Time Goggles",
+   "price": 0
+  },
+  "2620418902": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2620418902",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Ski Lodge Fedora",
+   "price": 500
+  },
+  "2620449942": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_antlers"
+   ],
+   "id": "2620449942",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 400,
+   "lowestResalePrice": 0,
+   "name": "Antler Headphones",
+   "price": 400
+  },
+  "2620455513": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2620455513",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 400,
+   "lowestResalePrice": 0,
+   "name": "S'mores Fedora",
+   "price": 400
+  },
+  "2620473507": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "2620473507",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 119,
+   "lowestResalePrice": 0,
+   "name": "2019 New Year's Hat",
+   "price": 119
+  },
+  "2620477453": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "2620477453",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 55,
+   "lowestResalePrice": 0,
+   "name": "New Years Kitty",
+   "price": 55
+  },
+  "2620479420": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2620479420",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 450,
+   "lowestResalePrice": 0,
+   "name": "Quake Fedora",
+   "price": 450
+  },
+  "262390812": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "262390812",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 350,
+   "lowestResalePrice": 0,
+   "name": "Neon Green Fedora",
+   "price": 350
+  },
+  "264295013": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "264295013",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Tie Band Fedora",
+   "price": 0
+  },
+  "264332662": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "264332662",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "All the Buttons Fedora",
+   "price": 0
+  },
+  "2644010558": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2644010558",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Knit Fedora",
+   "price": 0
+  },
+  "2705833373": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2705833373",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 400,
+   "lowestResalePrice": 0,
+   "name": "Neon Feather Fedora",
+   "price": 400
+  },
+  "2706152650": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2706152650",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 400,
+   "lowestResalePrice": 0,
+   "name": "Dessert Fedora",
+   "price": 400
+  },
+  "271": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "271",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 550,
+   "lowestResalePrice": 0,
+   "name": "Korblox Warrior",
+   "price": 550
+  },
+  "273052457652316": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "273052457652316",
+   "isOffSale": true,
+   "itemRestrictions": [
+    "Live",
+    "LimitedUnique"
+   ],
+   "itemType": "Bundle",
+   "lowestPrice": 29000,
+   "lowestResalePrice": 29000,
+   "name": "The First Time I Ever Played ROBLOX...",
+   "price": 6
+  },
+  "2758794374": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "2758794374",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "The 6th Annual Bloxy Award",
+   "price": 0
+  },
+  "2758795153": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "2758795153",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "DIY Golden Bloxy Shades",
+   "price": 0
+  },
+  "2758796406": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "2758796406",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "DIY Golden Bloxy Wings",
+   "price": 0
+  },
+  "2758798071": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "2758798071",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Showtime Bloxy Popcorn Hat",
+   "price": 0
+  },
+  "2775927187": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "2775927187",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New England Patriots - Helmet",
+   "price": 0
+  },
+  "2775943022": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2775943022",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Traveler\u2019s Fedora",
+   "price": 0
+  },
+  "2804660059": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "2804660059",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 55,
+   "lowestResalePrice": 0,
+   "name": "Happy New Year Pig",
+   "price": 55
+  },
+  "2830573557": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2830573557",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 200,
+   "lowestResalePrice": 0,
+   "name": "Compact Back Time Machine",
+   "price": 200
+  },
+  "2845941219": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_federation"
+   ],
+   "id": "2845941219",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Firstblade of the Federation",
+   "price": 0
+  },
+  "2845994810": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "2845994810",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Valkyrie Sword",
+   "price": 0
+  },
+  "2846244645": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846244645",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Purple Sparkle Time Popcollar",
+   "price": 0
+  },
+  "2846245131": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846245131",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Orange Sparkle Time Popcollar",
+   "price": 0
+  },
+  "2846245544": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846245544",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Red Sparkle Time Popcollar",
+   "price": 0
+  },
+  "2846246054": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846246054",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Pink Sparkle Time Popcollar",
+   "price": 0
+  },
+  "2846246685": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846246685",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Black Sparkle Time Popcollar",
+   "price": 0
+  },
+  "2846248488": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846248488",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Green Sparkle Time Popcollar",
+   "price": 0
+  },
+  "2846249029": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846249029",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Teal Sparkle Time Popcollar",
+   "price": 0
+  },
+  "2846249458": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846249458",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "White Sparkle Time Popcollar",
+   "price": 0
+  },
+  "2846249860": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846249860",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sky Blue Sparkle Time Popcollar",
+   "price": 0
+  },
+  "2846250483": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "2846250483",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Midnight Blue Sparkle Time Popcollar",
+   "price": 0
+  },
+  "286525448": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "286525448",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 300,
+   "lowestResalePrice": 0,
+   "name": "Faux Viridian Fedora",
+   "price": 300
+  },
+  "2880927524": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "2880927524",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 300,
+   "lowestResalePrice": 0,
+   "name": "Shooting Star Fedora",
+   "price": 300
+  },
+  "2906731343": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_admin"
+   ],
+   "id": "2906731343",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Admin Pizza Launcher",
+   "price": 0
+  },
+  "2907261642": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "2907261642",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 100,
+   "lowestResalePrice": 0,
+   "name": "Korblox Oracle",
+   "price": 100
+  },
+  "2907635580": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "2907635580",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Valkyrie of the Splintered Skies - Glorious Wings",
+   "price": 0
+  },
+  "29844043": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "29844043",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Tweedsuit's Neon Pink Fedora",
+   "price": 500
+  },
+  "300406334": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "300406334",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 350,
+   "lowestResalePrice": 0,
+   "name": "Fall Leaves Fedora",
+   "price": 350
+  },
+  "3016206805": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "3016206805",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Scrambling Egg of Time",
+   "price": 0
+  },
+  "3033908130": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3033908130",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - France",
+   "price": 0
+  },
+  "3033910400": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3033910400",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Germany",
+   "price": 0
+  },
+  "3039392931": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_eggmin"
+   ],
+   "id": "3039392931",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eggmin Launcher 2019",
+   "price": 0
+  },
+  "3039540516": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_eggmin"
+   ],
+   "id": "3039540516",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eggmin 2019",
+   "price": 0
+  },
+  "315604600": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "315604600",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Green Neon Lights Fedora",
+   "price": 0
+  },
+  "319226": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "319226",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 29000,
+   "lowestResalePrice": 0,
+   "name": "Korblox Deathwalker",
+   "price": 29000
+  },
+  "319643599": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "319643599",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Disenchanted Korblox Squire Hat",
+   "price": 0
+  },
+  "32199127": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_intern"
+   ],
+   "id": "32199127",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Interns Rock! Baseball Cap",
+   "price": 0
+  },
+  "32199225": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_intern"
+   ],
+   "id": "32199225",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Solid Gold Pyramid of Interns",
+   "price": 0
+  },
+  "32199868": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_intern"
+   ],
+   "id": "32199868",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "ROBLOX Interns 2010 Mug",
+   "price": 0
+  },
+  "330294398": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "330294398",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Korblox Collar",
+   "price": 500
+  },
+  "334102482": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_antlers"
+   ],
+   "id": "334102482",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Antler Headrow",
+   "price": 0
+  },
+  "334107613": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "334107613",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Time Bandana of the Year",
+   "price": 0
+  },
+  "334107896": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "334107896",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Time Shutter Shades",
+   "price": 0
+  },
+  "335078129": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "335078129",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2016 New Years Hat",
+   "price": 0
+  },
+  "335078344": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "335078344",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Years Tiara",
+   "price": 0
+  },
+  "335078902": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "335078902",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 350,
+   "lowestResalePrice": 0,
+   "name": "Sophisticated Blue Fedora",
+   "price": 350
+  },
+  "335079402": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "335079402",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Korblox Ice King",
+   "price": 1000
+  },
+  "335079769": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "335079769",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2016 New Years Glasses",
+   "price": 0
+  },
+  "3372221027": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "3372221027",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Watermelon Fedora",
+   "price": 0
+  },
+  "3381829880": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "3381829880",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Flamingo Fedora",
+   "price": 0
+  },
+  "33866846": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "33866846",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 600,
+   "lowestResalePrice": 0,
+   "name": "Gravitational Radiation Hammer v0.01",
+   "price": 600
+  },
+  "3398308134": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3398308134",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Canada",
+   "price": 0
+  },
+  "3409612660": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3409612660",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - USA",
+   "price": 0
+  },
+  "342869414": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "342869414",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "BLOXY 2015",
+   "price": 0
+  },
+  "3438342658": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3438342658",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Argentina",
+   "price": 0
+  },
+  "3443038622": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3443038622",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Peru",
+   "price": 0
+  },
+  "346678454": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "346678454",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Black and White Striped Fedora",
+   "price": 500
+  },
+  "3499972183": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3499972183",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Colombia",
+   "price": 0
+  },
+  "3564153972": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "3564153972",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Pirate Flag Fedora",
+   "price": 0
+  },
+  "35882630539088": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "35882630539088",
+   "isOffSale": true,
+   "itemRestrictions": [
+    "Live"
+   ],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sparkling's Friendly Wink",
+   "price": 0
+  },
+  "3618037398": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "3618037398",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New England Patriots - Helmet",
+   "price": 0
+  },
+  "3618070316": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "3618070316",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Orleans Saints - Helmet",
+   "price": 0
+  },
+  "3618096158": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "3618096158",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New York Giants - Helmet",
+   "price": 0
+  },
+  "3618112516": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "3618112516",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New York Jets - Helmet",
+   "price": 0
+  },
+  "362": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "362",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "NFL Super Bowl LIII - New England Patriots",
+   "price": 0
+  },
+  "365632052": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "365632052",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Blue Carlos Santiago Fedora",
+   "price": 750
+  },
+  "3656493304": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3656493304",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - South Korea",
+   "price": 0
+  },
+  "3662265036": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3662265036",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Indonesia",
+   "price": 0
+  },
+  "367784664": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "367784664",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Nickelodeon Slime Fedora",
+   "price": 0
+  },
+  "3690445461": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "3690445461",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Forge Hammer",
+   "price": 0
+  },
+  "3690473292": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "3690473292",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Dominus Palliolum",
+   "price": 0
+  },
+  "3690553085": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "3690553085",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Nap Time Pirate",
+   "price": 0
+  },
+  "3690599622": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "3690599622",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Black Dominus Palliolum",
+   "price": 0
+  },
+  "3690607941": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "3690607941",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Chew Whistle",
+   "price": 0
+  },
+  "374252": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "374252",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Timeless Valkyrie",
+   "price": 0
+  },
+  "3756290584": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_federation"
+   ],
+   "id": "3756290584",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 200,
+   "lowestResalePrice": 0,
+   "name": "Backpack of the Federation",
+   "price": 200
+  },
+  "3756496643": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "3756496643",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 95,
+   "lowestResalePrice": 0,
+   "name": "Pizza Time Cap",
+   "price": 95
+  },
+  "375817887": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "375817887",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Neon Green Fedora with Brilliant Band",
+   "price": 0
+  },
+  "375821613": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "375821613",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Cyan Tropical Fedora",
+   "price": 0
+  },
+  "378": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "378",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 2200,
+   "lowestResalePrice": 0,
+   "name": "Korblox: Savage General",
+   "price": 2200
+  },
+  "380566339": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_eggmin"
+   ],
+   "id": "380566339",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eggmin",
+   "price": 0
+  },
+  "3822880197": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3822880197",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Ukraine",
+   "price": 0
+  },
+  "383222049": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_eggmin"
+   ],
+   "id": "383222049",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Mini Eggmin Shoulder Friend",
+   "price": 0
+  },
+  "383223655": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_eggmin"
+   ],
+   "id": "383223655",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Mini Eggmin Ears",
+   "price": 0
+  },
+  "38322858": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "38322858",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 850,
+   "lowestResalePrice": 0,
+   "name": "Neon Blue Fedora",
+   "price": 850
+  },
+  "383605978": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "383605978",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 350,
+   "lowestResalePrice": 0,
+   "name": "Spring Crochet Fedora",
+   "price": 350
+  },
+  "385892209": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "385892209",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Tix Fedora",
+   "price": 0
+  },
+  "390970263": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "390970263",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Tix Bow Tie",
+   "price": 0
+  },
+  "391": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "391",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 2200,
+   "lowestResalePrice": 0,
+   "name": "Korblox: Dark Warlock",
+   "price": 2200
+  },
+  "3940375351": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3940375351",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Philippines",
+   "price": 0
+  },
+  "395205954": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "395205954",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Korblox Ice Dragon",
+   "price": 1000
+  },
+  "3992084515": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "3992084515",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Vietnam",
+   "price": 0
+  },
+  "4047554959": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4047554959",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Brazil",
+   "price": 0
+  },
+  "4094878701": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4094878701",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Mexico",
+   "price": 0
+  },
+  "4154538250": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4154538250",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Chile",
+   "price": 0
+  },
+  "417456127": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "417456127",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 5000,
+   "lowestResalePrice": 0,
+   "name": "Golden Sparkling Wings",
+   "price": 5000
+  },
+  "4246228452": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4246228452",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Spain",
+   "price": 0
+  },
+  "425121973": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "425121973",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Blue Banded Straw Fedora",
+   "price": 0
+  },
+  "4324158403": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4324158403",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Japan",
+   "price": 0
+  },
+  "43245080": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "43245080",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2011 New Year's Fireworks",
+   "price": 0
+  },
+  "4375203492": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "4375203492",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Festive Fedora",
+   "price": 0
+  },
+  "4381707497": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4381707497",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Turkey",
+   "price": 0
+  },
+  "4391384843": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4391384843",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Russia",
+   "price": 0
+  },
+  "4489239608": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4489239608",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - United Kingdom",
+   "price": 0
+  },
+  "45177979": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "45177979",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 300,
+   "lowestResalePrice": 0,
+   "name": "Sledge Hammer",
+   "price": 300
+  },
+  "452": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_valkyrie"
+   ],
+   "id": "452",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Valkyrie of the Splintered Skies",
+   "price": 500
+  },
+  "45513203": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "45513203",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1000,
+   "lowestResalePrice": 0,
+   "name": "Star Hammer",
+   "price": 1000
+  },
+  "4584029953": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4584029953",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Poland",
+   "price": 0
+  },
+  "4584042059": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4584042059",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Netherlands",
+   "price": 0
+  },
+  "459": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "459",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Red Sparkle Time Lobster Person",
+   "price": 0
+  },
+  "4619597156": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "4619597156",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Happy New Year Rat",
+   "price": 0
+  },
+  "4622081834": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4622081834",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - China",
+   "price": 0
+  },
+  "4645400486": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4645400486",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Australia",
+   "price": 0
+  },
+  "4645404679": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora",
+    "kw_intern"
+   ],
+   "id": "4645404679",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "International Fedora - Thailand",
+   "price": 0
+  },
+  "4645838003": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "4645838003",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Time Tourist Backpack",
+   "price": 0
+  },
+  "4645973080": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "4645973080",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Dr Time Goggles",
+   "price": 0
+  },
+  "4645974936": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "4645974936",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sparkling Starslide Hat",
+   "price": 0
+  },
+  "4645996307": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "4645996307",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Sinking Ship Fedora",
+   "price": 0
+  },
+  "4646306072": {
+   "assetType": 61,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "4646306072",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 80,
+   "lowestResalePrice": 0,
+   "name": "Keeping Time",
+   "price": 80
+  },
+  "4657304831": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "4657304831",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Dr Time Goggles: REDUX",
+   "price": 0
+  },
+  "4771619789": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_eggmin"
+   ],
+   "id": "4771619789",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eggmin Cannon 9000",
+   "price": 0
+  },
+  "4771625250": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_eggmin"
+   ],
+   "id": "4771625250",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eleggtrifying Eggmin of 2020",
+   "price": 0
+  },
+  "4771629457": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "4771629457",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "FabergEgg of the New Decade",
+   "price": 0
+  },
+  "4786872252": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "4786872252",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Eggcentric Time Capsule",
+   "price": 0
+  },
+  "4786876425": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "4786876425",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Time Traveler's Egg",
+   "price": 0
+  },
+  "478707595": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "478707595",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 275,
+   "lowestResalePrice": 0,
+   "name": "All-Seeing Golem's Hammer",
+   "price": 275
+  },
+  "4811755352": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "4811755352",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "The 7th Annual Bloxy Award",
+   "price": 0
+  },
+  "492856900": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "492856900",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Fall Leaves Fedora",
+   "price": 0
+  },
+  "5": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_federation"
+   ],
+   "id": "5",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Lord of the Federation",
+   "price": 0
+  },
+  "501761204": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_federation"
+   ],
+   "id": "501761204",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Lady of the Federation Necklace",
+   "price": 0
+  },
+  "5108138013": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "5108138013",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Neons Visor",
+   "price": 0
+  },
+  "5122364409": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_antlers"
+   ],
+   "id": "5122364409",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Springtime Antlers",
+   "price": 0
+  },
+  "5122365846": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "5122365846",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Younite Hammer",
+   "price": 0
+  },
+  "51242738": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_antlers"
+   ],
+   "id": "51242738",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 150,
+   "lowestResalePrice": 0,
+   "name": "Antler King",
+   "price": 150
+  },
+  "51757126": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "51757126",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Korblox: Spiked Arm Bracer",
+   "price": 500
+  },
+  "51757162": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "51757162",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Korblox: Berserker's Claymore",
+   "price": 750
+  },
+  "51760061": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "51760061",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 800,
+   "lowestResalePrice": 0,
+   "name": "Korblox: DeathSpeaker's Zombie Creator",
+   "price": 800
+  },
+  "520991097": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "520991097",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Opened Terrible Gift of Korblox Ancients",
+   "price": 0
+  },
+  "522094442": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "522094442",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Zombie Fedora",
+   "price": 500
+  },
+  "5239836822": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "5239836822",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Bloxy Cola Splash Hat",
+   "price": 0
+  },
+  "525262304": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "525262304",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Ice Dragon Wings",
+   "price": 0
+  },
+  "52543556": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "52543556",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 675,
+   "lowestResalePrice": 0,
+   "name": "Feathered Fedora",
+   "price": 675
+  },
+  "53130850": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "53130850",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 450,
+   "lowestResalePrice": 0,
+   "name": "Brighteyes' Sparkling Shillelagh",
+   "price": 450
+  },
+  "534488204": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "534488204",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 200,
+   "lowestResalePrice": 0,
+   "name": "Neon Equinox Fedora",
+   "price": 200
+  },
+  "536": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "536",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New England Patriots Uniform",
+   "price": 0
+  },
+  "53623248": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "53623248",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 125,
+   "lowestResalePrice": 0,
+   "name": "Builderman's Hammer of Shimmering Light",
+   "price": 125
+  },
+  "537": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "537",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Orleans Saints Uniform",
+   "price": 0
+  },
+  "538": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "538",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New York Giants Uniform",
+   "price": 0
+  },
+  "539": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "539",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New York Jets Uniform",
+   "price": 0
+  },
+  "549055389": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "549055389",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Very Handy Fedora",
+   "price": 500
+  },
+  "549914888": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "549914888",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "4th Annual Bloxy Award",
+   "price": 0
+  },
+  "561853027": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "561853027",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Frozen Solid Fedora",
+   "price": 0
+  },
+  "59806354": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "59806354",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Korblox Evil Eye",
+   "price": 750
+  },
+  "59848509": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "59848509",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 450,
+   "lowestResalePrice": 0,
+   "name": "Korblox Battlefield Trap",
+   "price": 450
+  },
+  "62242344": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "62242344",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 850,
+   "lowestResalePrice": 0,
+   "name": "Checkered Neon Green Fedora",
+   "price": 850
+  },
+  "6318201095": {
+   "assetType": 45,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "6318201095",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "8th Annual Bloxys Voter\u2019s Pin",
+   "price": 0
+  },
+  "6375710342": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "6375710342",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Happy New Year Ox",
+   "price": 0
+  },
+  "6531962725": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "6531962725",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Bloxy Builder\u2019s Helmet",
+   "price": 0
+  },
+  "6532654082": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "6532654082",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Dual Wings of the Dominus",
+   "price": 0
+  },
+  "6590403005": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "6590403005",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Feathered Felt Fedora",
+   "price": 0
+  },
+  "6590418556": {
+   "assetType": 45,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "6590418556",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Tarnished Dominus Lapel Pin",
+   "price": 0
+  },
+  "6590424077": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "6590424077",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Handy Hammer Necklace",
+   "price": 0
+  },
+  "6593040985": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "6593040985",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "More Spring Crochet Fedora",
+   "price": 0
+  },
+  "6594617455": {
+   "assetType": 45,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "6594617455",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Golden Bloxy Lapel Pin",
+   "price": 0
+  },
+  "6653135288": {
+   "assetType": 41,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_domino"
+   ],
+   "id": "6653135288",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Domino Deckard - Hair",
+   "price": 0
+  },
+  "6653135932": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_domino"
+   ],
+   "id": "6653135932",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Domino Deckard - Hat",
+   "price": 0
+  },
+  "67": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "67",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Hard Times Henry ",
+   "price": 0
+  },
+  "67312159": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "67312159",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 600,
+   "lowestResalePrice": 0,
+   "name": "Two Tone Fedora",
+   "price": 600
+  },
+  "6736649175": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_intern"
+   ],
+   "id": "6736649175",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Best International Hit",
+   "price": 0
+  },
+  "67996343": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "67996343",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Big Ad Man Fedora",
+   "price": 0
+  },
+  "68259041": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "68259041",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Happy New Year 2012",
+   "price": 0
+  },
+  "68259065": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "68259065",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Happy New Years 2012",
+   "price": 0
+  },
+  "6829765905": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_domino"
+   ],
+   "id": "6829765905",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Domino Top Hat",
+   "price": 0
+  },
+  "68539623": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "68539623",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Korblox Sword and Shield",
+   "price": 750
+  },
+  "6909110247": {
+   "assetType": 43,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_bloxy"
+   ],
+   "id": "6909110247",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Bloxy Chain of the Director\u2019s Cut",
+   "price": 0
+  },
+  "6971068380": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "6971068380",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "White Flamingo Fedora",
+   "price": 0
+  },
+  "71422327": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "71422327",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Hammer of Eternal Frost",
+   "price": 0
+  },
+  "717": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "717",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Golden Korblox General",
+   "price": 0
+  },
+  "718": {
+   "assetType": null,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_domino"
+   ],
+   "id": "718",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Bundle",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Domino Deckard",
+   "price": 0
+  },
+  "73030805068953": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "73030805068953",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 20000,
+   "lowestResalePrice": 0,
+   "name": "Arcane Fedora",
+   "price": 20000
+  },
+  "743687369": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "743687369",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Green LAZER Hammer",
+   "price": 0
+  },
+  "743689317": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_clockwork"
+   ],
+   "id": "743689317",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Dark Clockwork Wings of Destiny",
+   "price": 0
+  },
+  "745793544": {
+   "assetType": 41,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "745793544",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 180,
+   "lowestResalePrice": 0,
+   "name": "Starshine Sparkle Warrior",
+   "price": 180
+  },
+  "77359892": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "77359892",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 650,
+   "lowestResalePrice": 0,
+   "name": "Brown Wool Fedora",
+   "price": 650
+  },
+  "78558447054376": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_tablet"
+   ],
+   "id": "78558447054376",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1,
+   "lowestResalePrice": 0,
+   "name": "Back Tablet",
+   "price": 1
+  },
+  "7870921232": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "7870921232",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Year Tiger",
+   "price": 0
+  },
+  "8011546326": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "8011546326",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2022 New Year's Countdown Hat",
+   "price": 0
+  },
+  "8011570046": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "8011570046",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2022 New Year's Celebration Hat",
+   "price": 0
+  },
+  "8011584416": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "8011584416",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2022 New Year's Clock Pal",
+   "price": 0
+  },
+  "8011589266": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "8011589266",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "2022 New Year's Confetti Popper Hat",
+   "price": 0
+  },
+  "80576952": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "80576952",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 775,
+   "lowestResalePrice": 0,
+   "name": "Time Bomb",
+   "price": 775
+  },
+  "81166116503881": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "81166116503881",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Neon Pink Striped Fedora",
+   "price": 0
+  },
+  "81330766": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "81330766",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 600,
+   "lowestResalePrice": 0,
+   "name": "Time Watch",
+   "price": 600
+  },
+  "8150997914": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_domino"
+   ],
+   "id": "8150997914",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Golden Domino Sword",
+   "price": 0
+  },
+  "81689019": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "81689019",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Servant",
+   "price": 0
+  },
+  "81722693": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "81722693",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 225,
+   "lowestResalePrice": 0,
+   "name": "Korblox Mage",
+   "price": 225
+  },
+  "81847637": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_federation"
+   ],
+   "id": "81847637",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "The Federal Reserve",
+   "price": 0
+  },
+  "8259438084": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "8259438084",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Rockin' Rocker Fedora",
+   "price": 0
+  },
+  "83908812950675": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_admin"
+   ],
+   "id": "83908812950675",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Admin Smashed Pumpkin",
+   "price": 0
+  },
+  "85595358191154": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "85595358191154",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1,
+   "lowestResalePrice": 0,
+   "name": "Opened Blossoming Gift of New Beginnings",
+   "price": 1
+  },
+  "85946475181831": {
+   "assetType": 46,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "85946475181831",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1,
+   "lowestResalePrice": 0,
+   "name": "Aspara-Bash War Hammer",
+   "price": 1
+  },
+  "8906338625": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "8906338625",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Purple Tropical Fedora",
+   "price": 0
+  },
+  "890874107": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_dominus"
+   ],
+   "id": "890874107",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "New Leaf Headphones",
+   "price": 0
+  },
+  "904508863": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "904508863",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Bastille Day Fedora",
+   "price": 0
+  },
+  "904512862": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "904512862",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Camp Leader Fedora",
+   "price": 500
+  },
+  "90592189825048": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "90592189825048",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1,
+   "lowestResalePrice": 0,
+   "name": "Biter Fedora",
+   "price": 1
+  },
+  "90982032": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "90982032",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Time Burglar",
+   "price": 750
+  },
+  "90994970": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "90994970",
+   "isOffSale": true,
+   "itemRestrictions": [
+    "Collectible"
+   ],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": 0,
+   "name": "Leopard Fedora",
+   "price": 1000
+  },
+  "915269200": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "915269200",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Bombastic Fedora",
+   "price": 0
+  },
+  "928825102": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "928825102",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Shades",
+   "price": 0
+  },
+  "928858418": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "928858418",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Shoulder Bird",
+   "price": 0
+  },
+  "928909852": {
+   "assetType": 42,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_sparkle_time"
+   ],
+   "id": "928909852",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 8000,
+   "lowestResalePrice": 0,
+   "name": "Sparkle Time Bandana",
+   "price": 8000
+  },
+  "928913005": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "928913005",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 500,
+   "lowestResalePrice": 0,
+   "name": "Viridian Banded Fedora",
+   "price": 500
+  },
+  "93068051": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "93068051",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Black and Green Striped Fedora",
+   "price": 0
+  },
+  "94262026272980": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_admin"
+   ],
+   "id": "94262026272980",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 1,
+   "lowestResalePrice": 0,
+   "name": "Spiral Horns of the Admin",
+   "price": 1
+  },
+  "95951011": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "95951011",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Skeleton Head",
+   "price": 0
+  },
+  "95951270": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "95951270",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Korblox Bone & Arrow",
+   "price": 750
+  },
+  "96092647": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "96092647",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Korblox Skeleton Wraith",
+   "price": 0
+  },
+  "972189904": {
+   "assetType": 19,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_ban_hammer"
+   ],
+   "id": "972189904",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 750,
+   "lowestResalePrice": 0,
+   "name": "Future Hammer",
+   "price": 750
+  },
+  "98450218": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "98450218",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 200,
+   "lowestResalePrice": 0,
+   "name": "Korblox General",
+   "price": 200
+  },
+  "98458442723462": {
+   "assetType": 44,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_korblox"
+   ],
+   "id": "98458442723462",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": null,
+   "lowestResalePrice": null,
+   "name": "Korblox Pactbreaker - Pauldron",
+   "price": null
+  },
+  "987025991": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "987025991",
+   "isOffSale": null,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 450,
+   "lowestResalePrice": 0,
+   "name": "Great Detective Fedora",
+   "price": 450
+  },
+  "99266506": {
+   "assetType": 8,
+   "creatorName": "Roblox",
+   "found_by": [
+    "kw_fedora"
+   ],
+   "id": "99266506",
+   "isOffSale": true,
+   "itemRestrictions": [],
+   "itemType": "Asset",
+   "lowestPrice": 0,
+   "lowestResalePrice": 0,
+   "name": "Holiday Fedora",
+   "price": 0
+  }
+ },
+ "offsale": [
+  "3690599622",
+  "3690473292",
+  "6532654082",
+  "6590418556",
+  "8011546326",
+  "177424294",
+  "110892385",
+  "538",
+  "3618070316",
+  "890874107",
+  "3618096158",
+  "129567372929245",
+  "12272003653",
+  "68259041",
+  "101971587",
+  "3618037398",
+  "122329611",
+  "3618112516",
+  "537",
+  "68259065",
+  "144980552",
+  "8011570046",
+  "8011584416",
+  "101971531",
+  "122330194",
+  "131592085",
+  "22152211",
+  "43245080",
+  "130838539405667",
+  "11588522740",
+  "11714032174",
+  "362",
+  "15417075593",
+  "214",
+  "116777895",
+  "140469940",
+  "539",
+  "5108138013",
+  "335078344",
+  "536",
+  "110892406",
+  "2775927187",
+  "20044773",
+  "110891941",
+  "144980658",
+  "85595358191154",
+  "7870921232",
+  "6375710342",
+  "4619597156",
+  "140469207",
+  "335078129",
+  "335079769",
+  "8011589266",
+  "11644040612",
+  "4771629457",
+  "374252",
+  "2907635580",
+  "17517204632",
+  "17517203503",
+  "16477686138",
+  "17517212417",
+  "168167560",
+  "17517208004",
+  "2845994810",
+  "718",
+  "8150997914",
+  "6653135288",
+  "6653135932",
+  "6829765905",
+  "143667005",
+  "17266399676",
+  "459",
+  "147180013",
+  "2846249860",
+  "2846250483",
+  "2846248488",
+  "334107613",
+  "2846245544",
+  "334107896",
+  "2846249029",
+  "2846244645",
+  "147180200",
+  "2846246685",
+  "2846246054",
+  "2846245131",
+  "152822815",
+  "2846249458",
+  "67",
+  "208",
+  "189",
+  "1868172439",
+  "10724703650",
+  "1241493",
+  "4786876425",
+  "4657304831",
+  "116109904627748",
+  "152173291",
+  "129554183",
+  "14901241425",
+  "4645838003",
+  "140490745",
+  "4786872252",
+  "261827326",
+  "149639245",
+  "154415191",
+  "1868161479",
+  "140490812",
+  "3690553085",
+  "155505082",
+  "114696292651772",
+  "217901892",
+  "3016206805",
+  "129128777823562",
+  "15694198434",
+  "4645973080",
+  "273052457652316",
+  "111233368930573",
+  "3690607941",
+  "16972665680",
+  "4645974936",
+  "390970263",
+  "35882630539088",
+  "417456127",
+  "5",
+  "2845941219",
+  "501761204",
+  "81847637",
+  "334102482",
+  "5122364409",
+  "110553215242091",
+  "15255782082",
+  "120753818",
+  "743689317",
+  "130106590",
+  "6971068380",
+  "114497168870087",
+  "2644010558",
+  "2525919807",
+  "184749788",
+  "18758156620",
+  "264295013",
+  "1032939247",
+  "100928975",
+  "90592189825048",
+  "116791503",
+  "17514347127",
+  "236398824",
+  "110892352",
+  "375821613",
+  "215762943",
+  "93068051",
+  "2397738333",
+  "174748890",
+  "2274599746",
+  "139618490",
+  "2397727478",
+  "132007634",
+  "161246509",
+  "3381829880",
+  "15168273317",
+  "67996343",
+  "253488163",
+  "110892235",
+  "73030805068953",
+  "12272128485",
+  "132574219",
+  "561853027",
+  "1213261902",
+  "232746775",
+  "15363973457",
+  "131360032",
+  "904508863",
+  "3564153972",
+  "130106418",
+  "315604600",
+  "264332662",
+  "15254904188",
+  "115991807",
+  "11629691234",
+  "3372221027",
+  "99266506",
+  "153956237",
+  "184748365",
+  "8259438084",
+  "153956149",
+  "6590403005",
+  "181434601",
+  "385892209",
+  "2470984019",
+  "81166116503881",
+  "110892656",
+  "2775943022",
+  "106535543",
+  "15168410247",
+  "1744158065",
+  "16820347032",
+  "153955463",
+  "253493209",
+  "492856900",
+  "90994970",
+  "14901251262",
+  "915269200",
+  "4375203492",
+  "1678744365",
+  "1076556276",
+  "375817887",
+  "184746879",
+  "4645996307",
+  "174431898",
+  "187504849",
+  "2525926874",
+  "151786477",
+  "2525921881",
+  "6593040985",
+  "108146956",
+  "367784664",
+  "8906338625",
+  "113325664",
+  "10648581073",
+  "18758135817",
+  "425121973",
+  "319226",
+  "928858418",
+  "717",
+  "233253311",
+  "193772607",
+  "2517351226",
+  "98458442723462",
+  "16580501745",
+  "319643599",
+  "520991097",
+  "230758501",
+  "525262304",
+  "928825102",
+  "95951011",
+  "234",
+  "120755966",
+  "2535860601",
+  "16580503696",
+  "16580506579",
+  "101338411950236",
+  "16580499833",
+  "16580510733",
+  "117137997018260",
+  "223825893",
+  "222765961593732",
+  "223825761",
+  "196240259",
+  "223800426",
+  "96092647",
+  "139610147",
+  "81689019",
+  "16580496865",
+  "2535841957",
+  "85946475181831",
+  "108010652855471",
+  "6590424077",
+  "5122365846",
+  "12857726790",
+  "743687369",
+  "71422327",
+  "108153884",
+  "3690445461",
+  "186867645",
+  "78558447054376",
+  "6736649175",
+  "32199225",
+  "10898293472",
+  "32199868",
+  "32199127",
+  "17408016",
+  "229747532",
+  "228590119",
+  "2906731343",
+  "83908812950675",
+  "94262026272980",
+  "6909110247",
+  "6594617455",
+  "5239836822",
+  "6531962725",
+  "342869414",
+  "123134886",
+  "162979146",
+  "2758798071",
+  "102008252731800",
+  "549914888",
+  "4811755352",
+  "1469987740",
+  "2758794374",
+  "2758795153",
+  "6318201095",
+  "2758796406",
+  "383222049",
+  "380566339",
+  "1556177176",
+  "4771619789",
+  "3039540516",
+  "1532311127",
+  "3039392931",
+  "383223655",
+  "4771625250"
+ ],
+ "restricted": [
+  "273052457652316"
+ ]
+}

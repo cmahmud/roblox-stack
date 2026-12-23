@@ -1,0 +1,14 @@
+PASS fixture.luau (seed 1, 4839 ms)
+PASSED	66	viewport profiles;	84	selector paths;	462	tier choices;	3596	frames;	206	mock receipts
+PASS qa.luau (seed 1, 54 ms)
+OpeningMotion OK	7007	samples; 42 natural runs; 3 lifecycle controls; largest per-run tick count	13
+PASS sound-qa.luau (seed 1, 32 ms)
+Common	ticks	8	last tick to seat ms	483	finish	2.64	notes	18
+Uncommon	ticks	8	last tick to seat ms	483	finish	2.76	notes	18
+Rare	ticks	8	last tick to seat ms	500	finish	2.75	notes	18
+Epic	ticks	8	last tick to seat ms	500	finish	2.91	notes	18
+Legendary	ticks	8	last tick to seat ms	500	finish	3.04	notes	19
+Mythical	ticks	8	last tick to seat ms	517	finish	3.03	notes	19
+Ultimate	ticks	8	last tick to seat ms	517	finish	3.23	notes	19
+PASS	42	13-step live-profile simulations, nine pooled voices, muted + stopped + destroyed + retained + confirmed-sale cancellation checks
+3/3 passed in 4840 ms

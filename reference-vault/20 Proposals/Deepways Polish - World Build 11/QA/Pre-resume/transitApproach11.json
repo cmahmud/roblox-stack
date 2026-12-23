@@ -1,0 +1,139 @@
+{
+  "access": {
+    "bypass": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 3153,
+      "maxDown": 0,
+      "maxUp": 0
+    },
+    "cableIce": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 201,
+      "maxDown": -0.1399993896484375,
+      "maxUp": 0.07000732421875
+    },
+    "castle": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 204,
+      "maxDown": -0.31915283203125,
+      "maxUp": 0.3333282470703125
+    },
+    "cedar": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 366,
+      "maxDown": -0.02500009536743164,
+      "maxUp": 0.7989835739135742
+    },
+    "deepA": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 96,
+      "maxDown": -5.626678466796875e-05,
+      "maxUp": 0
+    },
+    "deepB": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 96,
+      "maxDown": -5.626678466796875e-05,
+      "maxUp": 0
+    },
+    "eastCaldera": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 204,
+      "maxDown": -0.31915283203125,
+      "maxUp": 0.3333282470703125
+    },
+    "fern": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 357,
+      "maxDown": -0.02187514305114746,
+      "maxUp": 0.023682594299316406
+    },
+    "glass": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 204,
+      "maxDown": -0.31915283203125,
+      "maxUp": 0.3333282470703125
+    },
+    "liftCable": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 369,
+      "maxDown": -0.041290283203125,
+      "maxUp": 0.125
+    },
+    "lodge": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 261,
+      "maxDown": 0,
+      "maxUp": 0.029998779296875
+    },
+    "lodgeExit": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 177,
+      "maxDown": -0.3212738037109375,
+      "maxUp": 0.3355560302734375
+    },
+    "mineLift": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 219,
+      "maxDown": -0.035454750061035156,
+      "maxUp": 0.03771495819091797
+    },
+    "mineVillage": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 192,
+      "maxDown": -2.384185791015625e-06,
+      "maxUp": 0.1100301742553711
+    },
+    "packetA": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 141,
+      "maxDown": -1.1920928955078125e-06,
+      "maxUp": 0.49884629249572754
+    },
+    "packetB": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 435,
+      "maxDown": -1.9073486328125e-06,
+      "maxUp": 0.21207809448242188
+    },
+    "snow": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 234,
+      "maxDown": 0,
+      "maxUp": 0.0200042724609375
+    },
+    "snowExit": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 177,
+      "maxDown": -0.3212738037109375,
+      "maxUp": 0.3355560302734375
+    },
+    "westCaldera": {
+      "bad": 0,
+      "blocked": 0,
+      "count": 204,
+      "maxDown": -0.31915283203125,
+      "maxUp": 0.3333282470703125
+    }
+  },
+  "bad": 0,
+  "checks": 7290
+}

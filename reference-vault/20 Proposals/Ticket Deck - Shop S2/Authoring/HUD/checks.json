@@ -1,0 +1,33 @@
+{
+  "client_sha256": "5d50b34e749decf5757bd47fa41cebd3ff1b362a52d88667d3c94a216624cf63",
+  "fixture_sha256": "1bf4bf55cad06511c6f06db7606db73c2152484f57a67e8c149dec1896753cdc",
+  "scope": "Detached mock HUD and controls. No renderer, fonts, Studio, audio or physical device test.",
+  "test": {
+    "elapsed_ms": 94,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "PASS geometries: 180 layout/scales, 360 mint positions, 15 screens\nPASS idle, 15m preview, extension x2, refresh after stall, modal suppression, >1h, expiry\n",
+        "ms": 93,
+        "passed": true,
+        "seed": 1,
+        "test": "<fixture>/mock.luau"
+      }
+    ]
+  },
+  "negative_control": {
+    "elapsed_ms": 21,
+    "failed": 1,
+    "passed": 0,
+    "results": [
+      {
+        "log": "exit status: 2\nruntime error: <fixture>/mock.luau:1885: ShopLuckSeconds expected 898 got 900\n<fixture>/mock.luau:1879 function expect\n<fixture>/mock.luau:1885 function attr\n<fixture>/mock.luau:1956 function checkClock\n<fixture>/mock.luau:1965\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+        "ms": 21,
+        "passed": false,
+        "seed": 1,
+        "test": "<fixture>/mock.luau"
+      }
+    ]
+  }
+}

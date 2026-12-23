@@ -1,0 +1,3 @@
+PASS <check> (seed 1, 1882 ms)
+Compiled 90 scripts
+1/1 passed in 1882 ms

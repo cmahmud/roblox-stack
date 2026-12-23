@@ -1,0 +1,2 @@
+Independent parent replay from disk: 24/24 unit tests and 2,160 deterministic ledger comparisons passed (1,634 applied, 421 exact replays, 105 refusals); SHA256 of core_model.py 73d07b6674c2e6dfbac2e16447a548979c1e1038fa8672556486613419f4dc02.
+Isolated oracle only. No live-server, persistent-store or cross-session concurrency claim.

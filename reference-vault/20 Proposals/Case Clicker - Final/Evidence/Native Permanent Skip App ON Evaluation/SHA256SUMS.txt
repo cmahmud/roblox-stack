@@ -1,0 +1,2 @@
+bf4d0704b7d829598009bb66f8634fee5ba6d636976b2a4deb9c18ff85ee9295  Native Permanent Skip OFF - verified before app-on evaluation.rbxlx
+2ccbe6e8499c56b1d74403c8b0d15fe9ae4bc1cb6e07186fe54da94961cd77a7  Classic Case RNG - Native Permanent Skip App ON Evaluation.rbxlx

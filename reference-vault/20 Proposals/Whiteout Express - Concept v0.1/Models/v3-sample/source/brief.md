@@ -1,0 +1,1 @@
+B: broad arched eaves, thin piping and dark carriage base. C: warm light against blue snow. Replace the old neon flat panels with honey boarding, padded red quilts and bottle-green coachwork. Preserve four bays around the wider through route.

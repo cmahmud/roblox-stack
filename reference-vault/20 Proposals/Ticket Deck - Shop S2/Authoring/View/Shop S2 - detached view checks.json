@@ -1,0 +1,33 @@
+{
+  "sha256": "17b534273f8c3d77ce6a94cd8975c81063ec6e52ca16470807438595daffdbde",
+  "model_sha256": "463bd0aaac1eb038b23e46e53204d69bbe9685034f2bee2650bd134c904c94dd",
+  "note": "S2 view only; S1 model, tag and art stubs. Isolated control/state & logical layout; no claim of rendered Studio or native touch tests.",
+  "result": {
+    "elapsed_ms": 5712,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "S2 extra checks: configs, foil tests, previews, previews no scroll, code views no scroll, price checks\t114\t114\t570\t570\t114\t1482\nview checks\t373747\tactions\t6498\tlayouts\t6612\tdevices/scales\t114\theader rights\t12180\tscrolling devices\t45\n",
+        "ms": 5712,
+        "passed": true,
+        "seed": 1,
+        "test": "<fixture>/CheckS2UI.luau"
+      }
+    ]
+  },
+  "negative_control": {
+    "elapsed_ms": 16,
+    "failed": 1,
+    "passed": 0,
+    "results": [
+      {
+        "log": "exit status: 2\nruntime error: <fixture>/CheckS2UI.luau:1257: 1223x559@90 stale dock\n<fixture>/CheckS2UI.luau:1257 function verify\n<fixture>/CheckS2UI.luau:1289 function layout\n<fixture>/CheckS2UI.luau:1328\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+        "ms": 16,
+        "passed": false,
+        "seed": 1,
+        "test": "<fixture>/CheckS2UI.luau"
+      }
+    ]
+  }
+}

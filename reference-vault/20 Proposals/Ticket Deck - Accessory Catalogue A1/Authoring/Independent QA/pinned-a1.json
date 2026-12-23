@@ -1,0 +1,301 @@
+{
+  "candidate_sha256": "ff4a7e04945552b9407c93ae0f944b1e4233fe2c1db1e100aa1ede7b0a09f04b",
+  "sha_backup": "f608a6d58be5be4c41b01a9aa7441cbbd540ca52944d0de8dc52fb3fa3b759c5",
+  "backup_distinct_inode": true,
+  "rbx_headless_sha256": "6df6188b15e269656d604f0889f57cdd155c52dd3ad795702a5453837d1175c5",
+  "static": {
+    "unchanged_xml_except_target_client": true,
+    "untouched_contracts": {
+      "shop_model": true,
+      "settings_predicate": true,
+      "rebirth_commit": true
+    },
+    "client_sha256": "4e424210bd99afc98688184f705f51e246a2fcc2490a5363254e38f185d4ce23",
+    "cases_qty_present": true,
+    "settings_present": true
+  },
+  "tests": [
+    {
+      "name": "place-compile",
+      "fixture_sha256": "ff4a7e04945552b9407c93ae0f944b1e4233fe2c1db1e100aa1ede7b0a09f04b",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "20",
+        "--check",
+        "--project",
+        "/private/tmp/caseclicker-accessory-a1/qa/tmpm7x6djjp/Compile Only.rbxlx",
+        "--heap-mib",
+        "256"
+      ],
+      "wall_ms": 4366.0,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 4143,
+        "failed": 0,
+        "passed": 1,
+        "results": [
+          {
+            "log": "Compiled 45 scripts\n",
+            "ms": 4143,
+            "passed": true,
+            "seed": 1,
+            "test": "<check>"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "a1-database-inventory",
+      "fixture_sha256": "23b09d367812c6b434f7259bc64d27c8b8e59e768ca6ce8031b1fa05bc4c2062",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "20",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "325",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-accessory-a1/qa/tmpfufhe_op/a1-database-inventory.luau"
+      ],
+      "wall_ms": 39.3,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 27,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS:\t1029\tcatalogue records\t22\tresearch\t0\tinventory\t22\tstress\t337\n",
+            "ms": 26,
+            "passed": true,
+            "seed": 325,
+            "test": "/private/tmp/caseclicker-accessory-a1/qa/tmpfufhe_op/a1-database-inventory.luau"
+          },
+          {
+            "log": "PASS:\t1029\tcatalogue records\t22\tresearch\t0\tinventory\t22\tstress\t337\n",
+            "ms": 27,
+            "passed": true,
+            "seed": 326,
+            "test": "/private/tmp/caseclicker-accessory-a1/qa/tmpfufhe_op/a1-database-inventory.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "a1-cases-receipt",
+      "fixture_sha256": "85fb67adfd9125e240cf285c6228fbed8675f96c95e8230d633c26100c7bd7ab",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "20",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "325",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-accessory-a1/qa/tmpoqm3zjks/a1-cases-receipt.luau"
+      ],
+      "wall_ms": 39.0,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 29,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS:\t4459\tcases exact draws\t147\taccepted receipts\t147\tone stack per action\n",
+            "ms": 29,
+            "passed": true,
+            "seed": 325,
+            "test": "/private/tmp/caseclicker-accessory-a1/qa/tmpoqm3zjks/a1-cases-receipt.luau"
+          },
+          {
+            "log": "PASS:\t4459\tcases exact draws\t147\taccepted receipts\t147\tone stack per action\n",
+            "ms": 29,
+            "passed": true,
+            "seed": 326,
+            "test": "/private/tmp/caseclicker-accessory-a1/qa/tmpoqm3zjks/a1-cases-receipt.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-forged-rights",
+      "fixture_sha256": "68a5d5909bde4eef9b961d4d7e20cf5a7396c103f39e039451bc3c79cfeba557",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "20",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "325",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-accessory-a1/qa/tmpy3kk3yik/bad-forged-rights.luau"
+      ],
+      "wall_ms": 36.8,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 26,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-accessory-a1/qa/tmpy3kk3yik/bad-forged-rights.luau:5: forged original does not carry registry identity expected false, got true\n/private/tmp/caseclicker-accessory-a1/qa/tmpy3kk3yik/bad-forged-rights.luau:5 function eq\n/private/tmp/caseclicker-accessory-a1/qa/tmpy3kk3yik/bad-forged-rights.luau:775\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 26,
+            "passed": false,
+            "seed": 325,
+            "test": "/private/tmp/caseclicker-accessory-a1/qa/tmpy3kk3yik/bad-forged-rights.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-extra-draw",
+      "fixture_sha256": "31316cf8eca194f129f65706fd9609ef4299897928d96dadec86e683ff3cf35a",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "20",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "325",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-accessory-a1/qa/tmpdfz39flx/bad-extra-draw.luau"
+      ],
+      "wall_ms": 37.9,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 26,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-accessory-a1/qa/tmpdfz39flx/bad-extra-draw.luau:5: one draw, even for big stacks expected 1, got 2\n/private/tmp/caseclicker-accessory-a1/qa/tmpdfz39flx/bad-extra-draw.luau:5 function eq\n/private/tmp/caseclicker-accessory-a1/qa/tmpdfz39flx/bad-extra-draw.luau:684\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 26,
+            "passed": false,
+            "seed": 325,
+            "test": "/private/tmp/caseclicker-accessory-a1/qa/tmpdfz39flx/bad-extra-draw.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-stale-case-item",
+      "fixture_sha256": "6eaf7713e6b835da0a1162c168f8e6216675b4c423bad552aca32ff7dee2acb1",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "20",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "325",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-accessory-a1/qa/tmpaamfai4m/bad-stale-case-item.luau"
+      ],
+      "wall_ms": 37.1,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 26,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-accessory-a1/qa/tmpaamfai4m/bad-stale-case-item.luau:5: reward canonical id expected original:harbor-cap, got stale\n/private/tmp/caseclicker-accessory-a1/qa/tmpaamfai4m/bad-stale-case-item.luau:5 function eq\n/private/tmp/caseclicker-accessory-a1/qa/tmpaamfai4m/bad-stale-case-item.luau:688\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 25,
+            "passed": false,
+            "seed": 325,
+            "test": "/private/tmp/caseclicker-accessory-a1/qa/tmpaamfai4m/bad-stale-case-item.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "a1-mounted-catalogue-4000",
+      "fixture_sha256": "3dd1d352223cd71a2652f33e5216bd28df6d003e19a28b6b025b1956db6762cf",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "20",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "325",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-accessory-a1/qa/tmpgaogcbzi/a1-mounted-catalogue-4000.luau"
+      ],
+      "wall_ms": 174.3,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 159,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS:\t702\tviewport geometries\t9\tsynthetic metadata\t4000\tbounded page item renders\t333\n",
+            "ms": 159,
+            "passed": true,
+            "seed": 325,
+            "test": "/private/tmp/caseclicker-accessory-a1/qa/tmpgaogcbzi/a1-mounted-catalogue-4000.luau"
+          },
+          {
+            "log": "PASS:\t702\tviewport geometries\t9\tsynthetic metadata\t4000\tbounded page item renders\t333\n",
+            "ms": 159,
+            "passed": true,
+            "seed": 326,
+            "test": "/private/tmp/caseclicker-accessory-a1/qa/tmpgaogcbzi/a1-mounted-catalogue-4000.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "Desktop": {
+    "file": "Inventory I4 - Desktop Gameplay.mp4",
+    "size": 8977691,
+    "sha256": "e0635a3ffa84cfd65c3b916f89d6d185c2edbe1ca4eee1205c4db83656074ef3",
+    "frames": 763,
+    "decoded": 763,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.716666666666667,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        2.677
+      ],
+      [
+        138,
+        1.688
+      ],
+      [
+        267,
+        1.976
+      ],
+      [
+        283,
+        2.04
+      ],
+      [
+        405,
+        1.963
+      ],
+      [
+        528,
+        1.502
+      ],
+      [
+        544,
+        1.532
+      ],
+      [
+        582,
+        1.534
+      ],
+      [
+        619,
+        1.481
+      ],
+      [
+        635,
+        1.526
+      ],
+      [
+        695,
+        1.939
+      ],
+      [
+        755,
+        1.931
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "D",
+        "source": "2026-12-16 09-07-33.mov",
+        "sourceStart": 16.2,
+        "sourceEnd": 20.783333333333335,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 0,
+        "endFrame": 275,
+        "verifiedSound": {
+          "peak": 0.0,
+          "rms": 0.0,
+          "signalTenths": 0,
+          "audible": false,
+          "sourceEnvelopeCorrelation": null,
+          "offsetMs": null,
+          "limitation": "quiet source cut retained; no new audio"
+        },
+        "intendedCoverage": "Open Inventory, inspect ten-column grid, combine Legendary and Mythical, clear filters"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 09-07-33.mov",
+        "sourceStart": 23.766666666666666,
+        "sourceEnd": 28.116666666666667,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 275,
+        "endFrame": 536,
+        "verifiedSound": {
+          "peak": 0.0,
+          "rms": 0.0,
+          "signalTenths": 0,
+          "audible": false,
+          "sourceEnvelopeCorrelation": null,
+          "offsetMs": null,
+          "limitation": "quiet source cut retained; no new audio"
+        },
+        "intendedCoverage": "Contextual tile actions, lock and release, open Drift Visor duplicate sale"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 09-07-33.mov",
+        "sourceStart": 60.61666666666667,
+        "sourceEnd": 62.13333333333333,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 536,
+        "endFrame": 627,
+        "verifiedSound": {
+          "peak": 0.00018,
+          "rms": 7e-06,
+          "signalTenths": 0,
+          "audible": false,
+          "sourceEnvelopeCorrelation": null,
+          "offsetMs": null,
+          "limitation": "quiet source cut retained; no new audio"
+        },
+        "intendedCoverage": "Enter quantity 2 and see exact 2,050 Case-Bux quote"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 09-07-33.mov",
+        "sourceStart": 87.05,
+        "sourceEnd": 89.31666666666666,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 627,
+        "endFrame": 763,
+        "verifiedSound": {
+          "peak": 0.43567,
+          "rms": 0.027215,
+          "signalTenths": 3,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Confirm sale, original sold cue, SOLD +2,050 Case-Bux feedback"
+      }
+    ],
+    "sourceFileSha256": {
+      "2026-12-16 09-07-33.mov": "42601ee93b06b2dd04a37871159b21f59f3802f7adc15e1e2dad26413af86e0b"
+    }
+  },
+  "Mobile": {
+    "file": "Inventory I4 - Mobile Gameplay.mp4",
+    "size": 5169812,
+    "sha256": "64c8f0ecd8748abeba8c055fe70a2ba919b979f0fec07a458297257f08788564",
+    "frames": 555,
+    "decoded": 555,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 9.25,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        3.029
+      ],
+      [
+        66,
+        2.81
+      ],
+      [
+        123,
+        2.735
+      ],
+      [
+        139,
+        2.835
+      ],
+      [
+        189,
+        1.769
+      ],
+      [
+        240,
+        1.731
+      ],
+      [
+        256,
+        1.76
+      ],
+      [
+        282,
+        2.655
+      ],
+      [
+        307,
+        2.637
+      ],
+      [
+        323,
+        0.908
+      ],
+      [
+        435,
+        0.893
+      ],
+      [
+        547,
+        0.913
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "P",
+        "source": "2026-12-16 09-07-33.mov",
+        "sourceStart": 244.01666666666668,
+        "sourceEnd": 246.2,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 0,
+        "endFrame": 131,
+        "verifiedSound": {
+          "peak": 0.00412,
+          "rms": 0.00033,
+          "signalTenths": 0,
+          "audible": false,
+          "sourceEnvelopeCorrelation": null,
+          "offsetMs": null,
+          "limitation": "quiet source cut retained; no new audio"
+        },
+        "intendedCoverage": "Drift Visor exact value and quantity tooltip in four-column portrait grid"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 09-07-33.mov",
+        "sourceStart": 282.2,
+        "sourceEnd": 284.15,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 131,
+        "endFrame": 248,
+        "verifiedSound": {
+          "peak": 0.32352,
+          "rms": 0.011937,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Open portrait filter picker with original audible tap and 336 matches"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 09-07-33.mov",
+        "sourceStart": 325.0833333333333,
+        "sourceEnd": 326.2,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 248,
+        "endFrame": 315,
+        "verifiedSound": {
+          "peak": 0.32019,
+          "rms": 0.015822,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Close portrait filter picker to return to browsing, with original tap"
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 09-07-33.mov",
+        "sourceStart": 376.76666666666665,
+        "sourceEnd": 380.76666666666665,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "fromFrame": 315,
+        "endFrame": 555,
+        "verifiedSound": {
+          "peak": 0.3158,
+          "rms": 0.008356,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Scroll six-column landscape grid and open bulk selection with original tap"
+      }
+    ],
+    "sourceFileSha256": {
+      "2026-12-16 09-07-33.mov": "42601ee93b06b2dd04a37871159b21f59f3802f7adc15e1e2dad26413af86e0b"
+    }
+  }
+}

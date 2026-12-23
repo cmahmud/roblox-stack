@@ -1,0 +1,296 @@
+{
+  "sha256": "95d1debdaa7a7446014221ed565b99b8fd86d19cd7ba01c14ba2e572bf963363",
+  "bytes": 20775691,
+  "backupSha256": "ef7a4a34bc99ada4f66e29a8aa9ad57e31f6ac0430986778cd4331871c27d7bd",
+  "nativePartAudit": {
+    "hidden": 0,
+    "groups": {
+      "buttress": 35,
+      "falls": 305,
+      "hamlet": 329,
+      "woods": 318,
+      "farshore": 67,
+      "spilllip": 6,
+      "lake": 226,
+      "linkwest": 41,
+      "Stratified foothills": 6,
+      "Land routes": 186
+    },
+    "tags": {
+      "Ripple": {
+        "bad": 0,
+        "count": 18
+      },
+      "Spin": {
+        "bad": 0,
+        "count": 16
+      },
+      "Sway": {
+        "bad": 0,
+        "count": 72
+      },
+      "Fall": {
+        "bad": 0,
+        "count": 34
+      },
+      "Glow": {
+        "bad": 0,
+        "count": 17
+      },
+      "Bob": {
+        "bad": 0,
+        "count": 48
+      }
+    },
+    "oldScripts": {
+      "1": "CCWorld04Mill",
+      "2": "CC05WorldMotion"
+    },
+    "count": 5362,
+    "mesh": 0,
+    "terrain": {
+      "1": {
+        "y": -4,
+        "x": 48,
+        "z": 157,
+        "part": "Terrain",
+        "mat": "Water"
+      },
+      "3": {
+        "y": -4,
+        "x": 0,
+        "z": -183,
+        "part": "Terrain",
+        "mat": "Water"
+      },
+      "2": {
+        "y": -4,
+        "x": 100,
+        "z": 141,
+        "part": "Terrain",
+        "mat": "Water"
+      },
+      "5": {
+        "y": 257.8096923828125,
+        "x": 145,
+        "z": -250,
+        "part": "Terrain",
+        "mat": "Rock"
+      },
+      "4": {
+        "y": 17.7449951171875,
+        "x": 145,
+        "z": 230,
+        "part": "Terrain",
+        "mat": "Rock"
+      },
+      "7": {
+        "y": 3.782958984375,
+        "x": 18,
+        "z": -160,
+        "part": "Terrain",
+        "mat": "Grass"
+      },
+      "6": {
+        "y": 222.71728515625,
+        "x": -220,
+        "z": -178,
+        "part": "Terrain",
+        "mat": "Snow"
+      },
+      "9": {
+        "y": 23,
+        "x": -123,
+        "z": 17,
+        "part": "Hamlet smithy terrace",
+        "mat": "Ground"
+      },
+      "8": {
+        "y": 2,
+        "x": -96,
+        "z": 17,
+        "part": "Hamlet forecourt",
+        "mat": "Ground"
+      },
+      "10": {
+        "y": 51,
+        "x": -155,
+        "z": 17,
+        "part": "Hamlet loft terrace",
+        "mat": "Ground"
+      }
+    }
+  },
+  "walks": {
+    "Bellflower climb": {
+      "attempted": 10,
+      "passed": 10,
+      "distance": 238.8
+    },
+    "Headwater walk": {
+      "attempted": 5,
+      "passed": 5,
+      "distance": 83.9
+    },
+    "Falls round trip": {
+      "attempted": 12,
+      "passed": 12,
+      "distance": 184.7
+    },
+    "East lake shore": {
+      "attempted": 6,
+      "passed": 6,
+      "distance": 227.2
+    },
+    "Springline bridge": {
+      "attempted": 5,
+      "passed": 5,
+      "distance": 78.5
+    },
+    "Runoff safe approach": {
+      "attempted": 5,
+      "passed": 5,
+      "distance": 84.4
+    },
+    "Across the far hillside": {
+      "attempted": 4,
+      "passed": 4,
+      "distance": 90.3
+    },
+    "Secret camera walk": {
+      "attempted": 6,
+      "passed": 6,
+      "distance": 65.1
+    }
+  },
+  "playMotion": {
+    "fall animation": {
+      "Ripple": {
+        "total": 18,
+        "bad": 0,
+        "moved": 0
+      },
+      "Spin": {
+        "total": 16,
+        "bad": 0,
+        "moved": 16
+      },
+      "Sway": {
+        "total": 72,
+        "bad": 0,
+        "moved": 16
+      },
+      "Fall": {
+        "total": 34,
+        "bad": 0,
+        "moved": 34
+      },
+      "Glow": {
+        "total": 17,
+        "bad": 0,
+        "moved": 10
+      },
+      "Bob": {
+        "total": 48,
+        "bad": 0,
+        "moved": 0
+      }
+    },
+    "lake animation": {
+      "Ripple": {
+        "total": 18,
+        "bad": 0,
+        "moved": 18
+      },
+      "Spin": {
+        "total": 16,
+        "bad": 0,
+        "moved": 16
+      },
+      "Sway": {
+        "total": 72,
+        "bad": 0,
+        "moved": 66
+      },
+      "Fall": {
+        "total": 34,
+        "bad": 0,
+        "moved": 34
+      },
+      "Glow": {
+        "total": 17,
+        "bad": 0,
+        "moved": 3
+      },
+      "Bob": {
+        "total": 48,
+        "bad": 0,
+        "moved": 48
+      }
+    },
+    "cliff animation": {
+      "Ripple": {
+        "total": 18,
+        "bad": 0,
+        "moved": 0
+      },
+      "Spin": {
+        "total": 16,
+        "bad": 0,
+        "moved": 16
+      },
+      "Sway": {
+        "total": 72,
+        "bad": 0,
+        "moved": 34
+      },
+      "Fall": {
+        "total": 34,
+        "bad": 0,
+        "moved": 34
+      },
+      "Glow": {
+        "total": 17,
+        "bad": 0,
+        "moved": 3
+      },
+      "Bob": {
+        "total": 48,
+        "bad": 0,
+        "moved": 0
+      }
+    },
+    "grove animation": {
+      "Ripple": {
+        "total": 18,
+        "bad": 0,
+        "moved": 18
+      },
+      "Spin": {
+        "total": 16,
+        "bad": 0,
+        "moved": 16
+      },
+      "Sway": {
+        "total": 72,
+        "bad": 0,
+        "moved": 35
+      },
+      "Fall": {
+        "total": 34,
+        "bad": 0,
+        "moved": 34
+      },
+      "Glow": {
+        "total": 17,
+        "bad": 0,
+        "moved": 4
+      },
+      "Bob": {
+        "total": 48,
+        "bad": 0,
+        "moved": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "bad": 0,
+  "lanes": {
+    "Boat": {
+      "bad": 0
+    },
+    "Cable": {
+      "bad": 0
+    },
+    "Caldera": {
+      "bad": 0
+    },
+    "Castle": {
+      "bad": 0
+    },
+    "Lift": {
+      "bad": 0
+    },
+    "Mine": {
+      "bad": 0
+    },
+    "Pass": {
+      "bad": 0
+    },
+    "Scenic": {
+      "bad": 0
+    },
+    "Summit": {
+      "bad": 0
+    },
+    "Undercroft": {
+      "bad": 0
+    }
+  },
+  "lines": 10,
+  "ok": true,
+  "rays": 18495,
+  "sweeps": 40
+}

@@ -1,0 +1,272 @@
+{
+  "Desktop": [
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 33,
+      "end": 429,
+      "mode": "D",
+      "note": "Gear entry; Skip is blocked without ownership; immediate 90\u2013115% HUD scale",
+      "outputFrame": 0
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 1770,
+      "end": 2124,
+      "mode": "D",
+      "note": "Transparency, overhead RAP, docked wallet and category reset",
+      "outputFrame": 396
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 2268,
+      "end": 2526,
+      "mode": "D",
+      "note": "SFX, world, and radio in-game samples at full master volume",
+      "outputFrame": 750
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 3213,
+      "end": 3996,
+      "mode": "D",
+      "note": "Master 0 silences samples, then restoring Master 100 makes them audible again",
+      "outputFrame": 1008
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 7338,
+      "end": 7737,
+      "mode": "D",
+      "note": "SFX 0 blocks only its sample; other channels still play; restore SFX",
+      "outputFrame": 1791
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 12870,
+      "end": 13059,
+      "mode": "D",
+      "note": "Type 100 as the maximum per-copy RAP",
+      "outputFrame": 2190
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 13629,
+      "end": 13839,
+      "mode": "D",
+      "note": "Allow Common; explicit no-sales Auto-Sell preview consent",
+      "outputFrame": 2379
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 15207,
+      "end": 15543,
+      "mode": "D",
+      "note": "Sample matches exact cap AND rarity; locked/protected/over-cap/unlisted are kept and wallet unchanged",
+      "outputFrame": 2589
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 16806,
+      "end": 17100,
+      "mode": "D",
+      "note": "Cancel and confirm Restore Defaults; previews return to default; Performance tab",
+      "outputFrame": 2925
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 17997,
+      "end": 18189,
+      "mode": "D",
+      "note": "Performance Low preset switches off decorative effects",
+      "outputFrame": 3219
+    },
+    {
+      "file": "2026-12-17 15-56-51.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 21480,
+      "end": 21870,
+      "mode": "D",
+      "note": "Mock Shop no-charge Preview ownership and Settings Skip activation",
+      "outputFrame": 3411
+    }
+  ],
+  "Mobile": [
+    {
+      "file": "2026-12-17 16-11-29.mov",
+      "crop": [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "start": 33,
+      "end": 165,
+      "mode": "L",
+      "note": "iPhone 17 Pro landscape: unobstructed dock gear opens Settings",
+      "outputFrame": 0
+    },
+    {
+      "file": "2026-12-17 16-11-29.mov",
+      "crop": [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "start": 657,
+      "end": 768,
+      "mode": "L",
+      "note": "Landscape: switch tabs with original interaction cues",
+      "outputFrame": 132
+    },
+    {
+      "file": "2026-12-17 16-11-29.mov",
+      "crop": [
+        1148,
+        778,
+        1284,
+        610
+      ],
+      "start": 1147,
+      "end": 1180,
+      "mode": "L",
+      "note": "Landscape Interface before native rotation",
+      "outputFrame": 243
+    },
+    {
+      "file": "2026-12-17 16-11-29.mov",
+      "crop": [
+        1472,
+        526,
+        616,
+        1147
+      ],
+      "start": 1218,
+      "end": 1326,
+      "mode": "P",
+      "note": "Portrait after rotation retains Interface, with all four tabs and dock separate",
+      "outputFrame": 276
+    },
+    {
+      "file": "2026-12-17 16-11-29.mov",
+      "crop": [
+        1472,
+        526,
+        616,
+        1147
+      ],
+      "start": 1995,
+      "end": 2136,
+      "mode": "P",
+      "note": "Portrait scale control and Audio navigation",
+      "outputFrame": 384
+    },
+    {
+      "file": "2026-12-17 16-11-29.mov",
+      "crop": [
+        1472,
+        526,
+        616,
+        1147
+      ],
+      "start": 3255,
+      "end": 3456,
+      "mode": "P",
+      "note": "Portrait master slider adjustment to 67%",
+      "outputFrame": 525
+    },
+    {
+      "file": "2026-12-17 16-11-29.mov",
+      "crop": [
+        1472,
+        526,
+        616,
+        1147
+      ],
+      "start": 4611,
+      "end": 4746,
+      "mode": "P",
+      "note": "Restore defaults opens a separate portrait confirmation",
+      "outputFrame": 726
+    },
+    {
+      "file": "2026-12-17 16-11-29.mov",
+      "crop": [
+        1472,
+        526,
+        616,
+        1147
+      ],
+      "start": 5562,
+      "end": 5880,
+      "mode": "P",
+      "note": "Cancel then confirm defaults; return to General and reopen using the gear",
+      "outputFrame": 861
+    }
+  ]
+}

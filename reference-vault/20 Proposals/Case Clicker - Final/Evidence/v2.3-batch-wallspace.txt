@@ -1,0 +1,7 @@
+PASS bench0.luau (seed 1, 39 ms)
+full shape JSON bytes (not Roblox wire compression)	0	save JSON bytes	0	max distinct	0
+1/1 passed in 39 ms
+PASS bench140.luau (seed 1, 1341 ms)
+full shape JSON bytes (not Roblox wire compression)	196633	save JSON bytes	87127	max distinct	836
+1/1 passed in 1341 ms
+wall worker ms {0: [39.0, 39.0, 37.0], 140: [1341.0, 1346.0, 1359.0]} paired incremental ms/open (includes JSON encode for network and save; 20 per case each run) 9.336

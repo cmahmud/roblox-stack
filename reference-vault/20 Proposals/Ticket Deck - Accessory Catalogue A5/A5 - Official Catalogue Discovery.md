@@ -1,0 +1,13 @@
+# A5 — Official Catalogue Discovery
+
+From **Inventory → List → Roblox Search** in a local unpublished Studio Play session, submit a name, exact numeric asset ID, or empty search. Select All + off sale or Classic Limiteds and use arrows to move through results. Local List preserves the existing pinned entries, six native thumbnails and two local mannequin checks. New results are reference-only, not drops, playable items, Roblox ownership, or rights to copy models. Catalogue search is not an original Case Clicker roster.
+
+- Verified A4 backup place SHA-256: `0aaf51e157a9c8482a7ab4432d49e89609533f4ac6db8c0e92c54d088b4023e2`.
+- A5 place: `96cce104bcce72c596ab543acf8f2a354d0a5b74ba83b13fb0a948df4a03a9a1`; ZIP: `feb4ccbf71b75d9cf35e0e3c5a5680132f57c412ce14243c6ceb903a754e271f`. Exactly one script changed; 45 scripts compile; 562 mocked catalogue and request-boundary assertions passed. Independent source review found no changes to Case drops, equip, inventory, Economy, Trading or Marketplace.
+- 41 verified official metadata references (including [Eggmin Bunny Ears](https://catalog.roblox.com/v1/catalog/items/383223827/details?itemType=Asset), ID 383223827), plus two existing sample rows and 22 playable originals. Eggmin's exact Roblox User/1 type 8 result was observed 2026-12-18 18:28 UTC, off sale with no resellers or classic Limited flags. No inference about staff-only availability. The 33 remaining historical leads are not verified.
+- [Official native API](https://create.roblox.com/docs/reference/engine/classes/AvatarEditorService) and [search parameters](https://create.roblox.com/docs/reference/engine/datatypes/CatalogSearchParams). Verify Roblox User 1 and exact type/ID; return lean metadata through native SearchCatalogAsync and one-ID GetBatchItemDetailsAsync. One request in flight, 8/60 seconds, six retained pages of up to 30 provider rows each. No automatic retry, durable cursors, off-platform model copies, asset uploads, or display/equipment permission automatically assigned to new results. [Roblox Terms](https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use) apply.
+- Native Studio verification tracked separately. Marketplace M1 remains paused.
+
+## Native Studio handoff
+
+At 18:35 UTC on December 18, the exact A5 place was in official desktop Studio Play. Inventory → List showed 65 entries and the Roblox Search action was visible. The owner activity guard fired before the first live lookup; the build was left open for owner review. Live results, paging with real service responses, and mobile layout remain unverified. The previously paused M1 Play session was stopped without saving. Exact M1/A5 checksums were unchanged after the switch.

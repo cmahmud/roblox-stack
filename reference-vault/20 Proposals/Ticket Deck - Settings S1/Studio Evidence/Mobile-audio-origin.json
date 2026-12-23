@@ -1,0 +1,82 @@
+[
+  {
+    "mode": "L",
+    "description": "iPhone 17 Pro landscape: unobstructed dock gear opens Settings",
+    "sourceStartSec": 0.55,
+    "outputStartSec": 0.0,
+    "originalPeakdB": -20.81768035888672,
+    "exportPeakdB": -20.81768035888672,
+    "audioEnvelopeCorr": 1.0,
+    "audioBlocksAbove45dBRMS": 11
+  },
+  {
+    "mode": "L",
+    "description": "Landscape: switch tabs with original interaction cues",
+    "sourceStartSec": 10.95,
+    "outputStartSec": 2.2,
+    "originalPeakdB": -19.108217239379883,
+    "exportPeakdB": -19.108217239379883,
+    "audioEnvelopeCorr": 1.0,
+    "audioBlocksAbove45dBRMS": 18
+  },
+  {
+    "mode": "L",
+    "description": "Landscape Interface before native rotation",
+    "sourceStartSec": 19.116666666666667,
+    "outputStartSec": 4.05,
+    "originalPeakdB": -19.12096405029297,
+    "exportPeakdB": -19.12096405029297,
+    "audioEnvelopeCorr": 0.9999999999999998,
+    "audioBlocksAbove45dBRMS": 9
+  },
+  {
+    "mode": "P",
+    "description": "Portrait after rotation retains Interface, with all four tabs and dock separate",
+    "sourceStartSec": 20.3,
+    "outputStartSec": 4.6,
+    "originalPeakdB": -160.0,
+    "exportPeakdB": -160.0,
+    "audioEnvelopeCorr": null,
+    "audioBlocksAbove45dBRMS": 0
+  },
+  {
+    "mode": "P",
+    "description": "Portrait scale control and Audio navigation",
+    "sourceStartSec": 33.25,
+    "outputStartSec": 6.4,
+    "originalPeakdB": -19.13638687133789,
+    "exportPeakdB": -19.13638687133789,
+    "audioEnvelopeCorr": 1.0,
+    "audioBlocksAbove45dBRMS": 9
+  },
+  {
+    "mode": "P",
+    "description": "Portrait master slider adjustment to 67%",
+    "sourceStartSec": 54.25,
+    "outputStartSec": 8.75,
+    "originalPeakdB": -68.52263641357422,
+    "exportPeakdB": -68.52263641357422,
+    "audioEnvelopeCorr": null,
+    "audioBlocksAbove45dBRMS": 0
+  },
+  {
+    "mode": "P",
+    "description": "Restore defaults opens a separate portrait confirmation",
+    "sourceStartSec": 76.85,
+    "outputStartSec": 12.1,
+    "originalPeakdB": -22.60906410217285,
+    "exportPeakdB": -22.60906410217285,
+    "audioEnvelopeCorr": 1.0,
+    "audioBlocksAbove45dBRMS": 7
+  },
+  {
+    "mode": "P",
+    "description": "Cancel then confirm defaults; return to General and reopen using the gear",
+    "sourceStartSec": 92.7,
+    "outputStartSec": 14.35,
+    "originalPeakdB": -19.135080337524414,
+    "exportPeakdB": -19.135080337524414,
+    "audioEnvelopeCorr": 0.9999999999999998,
+    "audioBlocksAbove45dBRMS": 54
+  }
+]

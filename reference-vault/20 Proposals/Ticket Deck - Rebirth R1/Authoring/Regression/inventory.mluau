@@ -1,0 +1,63 @@
+local checks=0
+local function eq(got,want,msg)
+    checks+=1
+    assert(got==want,msg..": expected "..tostring(want).." got "..tostring(got))
+end
+local B=1000000000
+local count=0
+local function makeInventory(big)
+    local inventory=InventoryModel.new()
+    inventory.rows={
+        [1]={quantity=2,value=400000000,locked=false,equipped=true,id=1},
+        [2]={quantity=1,value=200000000,locked=false,equipped=false,id=2},
+        [3]={quantity=1,value=1000000000000,locked=true,equipped=true,id=3},
+        [4]={quantity=15,value=10000000,locked=true,equipped=false,id=4},
+    }
+    if big then
+        inventory.rows[1].quantity=9007199254740991
+        inventory.rows[1].value=3
+    end
+    inventory.picked={[1]=true,[2]=true,[3]=true}
+    inventory.selected=1
+    return inventory
+end
+local expectedLarge="27021597964222973"
+for _,big in ipairs({false,true}) do
+    for i=1,14 do
+        local inventory=makeInventory(big)
+        local initial=inventory:rebirthSnapshot()
+        eq(initial.rap,big and expectedLarge or B,"eligible exact unlocked RAP")
+        eq(initial.unlockedStacks,2,"counts unlocked stacks")
+        eq(initial.lockedStacks,2,"counts locked stacks")
+        local staleSale=inventory:quote({2})
+        local lockedEquipped=inventory.rows[3]
+        local lockedUsual=inventory.rows[4]
+        eq(inventory:rebirthReset(initial),true,"accept current rebirth quote")
+        eq(inventory.rows[1],nil,"unlocked equipped removed")
+        eq(inventory.rows[2],nil,"unlocked unequipped removed")
+        eq(inventory.rows[3],lockedEquipped,"locked equipped retained")
+        eq(inventory.rows[4],lockedUsual,"locked unequipped retained")
+        eq(lockedEquipped.equipped,true,"retained equip setting")
+        eq(lockedUsual.equipped,false,"retained not-equipped setting")
+        eq(next(inventory.picked),nil,"clears picked state")
+        eq(inventory.selected,nil,"clears stale selection")
+        eq(inventory:rebirthSnapshot().rap,0,"no eligible unlocked RAP after reset")
+        eq(inventory:sell(staleSale),false,"invalidates pre-existing sale quote")
+        eq(inventory:rebirthReset(initial),false,"does not reset against stale snapshot")
+        count+=1
+    end
+end
+local inv=makeInventory(false)
+local old=inv:rebirthSnapshot()
+inv:lock({1},true)
+eq(inv:rebirthReset(old),false,"must revalidate changed lock state")
+eq(inv.rows[1].locked,true,"prevents stale reset from deleting newly locked")
+eq(inv.rows[2]~=nil,true,"no partial deletion on stale reset")
+local v=inv:rebirthSnapshot()
+eq(v.rap,200000000,"recompute unlocked contribution")
+inv:lock({1},false)
+eq(inv:rebirthReset(v),false,"must revalidate changed unlock state")
+local fresh=inv:rebirthSnapshot()
+eq(fresh.rap,B,"reopen quote includes newly unlocked")
+print("PASS: checks="..checks.." engaged_inventory_cycles="..count)
+

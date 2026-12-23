@@ -1,0 +1,218 @@
+{
+  "missing": [],
+  "passed": [
+    "Boat",
+    "Cable",
+    "Caldera",
+    "Castle",
+    "Lift",
+    "Mine",
+    "Pass",
+    "Scenic",
+    "Summit",
+    "Undercroft"
+  ],
+  "routes": {
+    "Boat": {
+      "evidence": "multiplayer-network.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Boat",
+      "maxOffset": 3.6500091552734375,
+      "observed": 100,
+      "origin": "B",
+      "pass": true,
+      "seat": 100,
+      "seatGood": 100,
+      "stand": 100,
+      "standAir": 0,
+      "standGood": 100,
+      "total": 100
+    },
+    "Cable": {
+      "evidence": "multiplayer-network.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Cable",
+      "maxOffset": 3.6500163078308105,
+      "observed": 155,
+      "origin": "B",
+      "pass": true,
+      "seat": 155,
+      "seatGood": 155,
+      "stand": 155,
+      "standAir": 0,
+      "standGood": 155,
+      "total": 155
+    },
+    "Caldera": {
+      "evidence": "multiplayer-network.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Caldera",
+      "maxOffset": 3.650017023086548,
+      "observed": 250,
+      "origin": "B",
+      "pass": true,
+      "seat": 250,
+      "seatGood": 250,
+      "stand": 251,
+      "standAir": 0,
+      "standGood": 251,
+      "total": 250
+    },
+    "Castle": {
+      "evidence": "multiplayer-network.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Castle",
+      "maxOffset": 3.6500015258789062,
+      "observed": 190,
+      "origin": "A",
+      "pass": true,
+      "seat": 189,
+      "seatGood": 189,
+      "stand": 190,
+      "standAir": 0,
+      "standGood": 190,
+      "total": 190
+    },
+    "Lift": {
+      "evidence": "multiplayer-network.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Lift",
+      "maxOffset": 3.649993896484375,
+      "observed": 65,
+      "origin": "B",
+      "pass": true,
+      "seat": 65,
+      "seatGood": 65,
+      "stand": 65,
+      "standAir": 0,
+      "standGood": 65,
+      "total": 65
+    },
+    "Mine": {
+      "evidence": "transitMulti11.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Mine",
+      "maxOffset": 3.649993896484375,
+      "observed": 70,
+      "origin": "B",
+      "pass": true,
+      "seat": 70,
+      "seatGood": 70,
+      "stand": 70,
+      "standAir": 0,
+      "standGood": 70,
+      "total": 70
+    },
+    "Pass": {
+      "evidence": "multiplayer-network.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Pass",
+      "maxOffset": 3.6499521732330322,
+      "observed": 170,
+      "origin": "A",
+      "pass": true,
+      "seat": 170,
+      "seatGood": 170,
+      "stand": 170,
+      "standAir": 0,
+      "standGood": 170,
+      "total": 170
+    },
+    "Scenic": {
+      "evidence": "multiplayer-network.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Scenic",
+      "maxOffset": 3.6500089168548584,
+      "observed": 175,
+      "origin": "B",
+      "pass": true,
+      "seat": 176,
+      "seatGood": 176,
+      "stand": 175,
+      "standAir": 0,
+      "standGood": 175,
+      "total": 175
+    },
+    "Summit": {
+      "evidence": "multiplayer-network.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Summit",
+      "maxOffset": 3.6500256061553955,
+      "observed": 285,
+      "origin": "A",
+      "pass": true,
+      "seat": 285,
+      "seatGood": 285,
+      "stand": 284,
+      "standAir": 0,
+      "standGood": 284,
+      "total": 285
+    },
+    "Undercroft": {
+      "evidence": "multiplayer-network.json",
+      "exit": {
+        "seat": true,
+        "stand": true
+      },
+      "floor": "WoodPlanks/WoodPlanks",
+      "line": "Undercroft",
+      "maxOffset": 3.649993896484375,
+      "observed": 285,
+      "origin": "A",
+      "pass": true,
+      "seat": 284,
+      "seatGood": 284,
+      "stand": 285,
+      "standAir": 0,
+      "standGood": 285,
+      "total": 285
+    }
+  },
+  "scope": "Two Roblox Studio clients on one Mac and a local test server. Includes previously logged Mine, one direction per line. Each ride stages once at the landing, then uses normal Humanoid movement, native seat, client and authoritative server observations and dry exits. Does not certify public networking, a full return trip on each client line, all seat combinations or every platform.",
+  "sourceSHA": "de364bd8417fbb4fc9a33ba2d8ae9ae67cec5f9a8c88285596e831b6735ff795",
+  "totals": {
+    "observed": 1745,
+    "seat": 1744,
+    "seatGood": 1744,
+    "stand": 1745,
+    "standAir": 0,
+    "standGood": 1745,
+    "total": 1745
+  }
+}

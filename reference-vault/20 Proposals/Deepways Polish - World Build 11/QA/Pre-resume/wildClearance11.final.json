@@ -1,0 +1,223 @@
+{
+  "other": 6291,
+  "place": "Case Clicker - Deepways Polish World Build 11.rbxlx",
+  "routes": {
+    "Butterfly1": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Butterfly10": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Butterfly2": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Butterfly3": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Butterfly4": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Butterfly5": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Butterfly6": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Butterfly7": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Butterfly8": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Butterfly9": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.27,
+      "samples": 384
+    },
+    "Ember": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.8,
+      "samples": 961
+    },
+    "Moth1": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Moth10": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Moth2": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Moth3": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Moth4": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Moth5": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Moth6": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Moth7": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Moth8": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Moth9": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.48,
+      "samples": 1080
+    },
+    "Rime": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 1.8,
+      "samples": 961
+    },
+    "Swift1:0": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Swift1:1": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Swift2:0": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Swift2:1": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Swift3:0": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Swift3:1": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Swift4:0": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Swift4:1": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Swift5:0": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Swift5:1": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 0.8,
+      "samples": 340
+    },
+    "Tempest": {
+      "candidateCount": 1,
+      "candidates": {
+        "non-solid:CC05 Expansion/farshore/Heavy cottage gable": [
+          1.733,
+          [
+            68.5,
+            29.4,
+            265.0
+          ],
+          0
+        ]
+      },
+      "radius": 1.8,
+      "samples": 961
+    },
+    "Vesper": {
+      "candidateCount": 0,
+      "candidates": {},
+      "radius": 8,
+      "samples": 1400
+    }
+  },
+  "samples": 22323,
+  "scope": "Sampled actor core vs saved static part OBB, not live terrain or exact mesh contact. Excludes dragons/other actor geometry, reports a candidate if margin overlaps.",
+  "solids": 4684
+}

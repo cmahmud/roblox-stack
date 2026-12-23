@@ -1,0 +1,208 @@
+{
+  "ash": {
+    "alpineEV": 0.05958880458069889,
+    "ambient": "83819d",
+    "ash": 0.7190589273038778,
+    "clock": 22,
+    "drops": 0,
+    "event": "Meteor shower",
+    "exposure": 0.22541119158267975,
+    "gradeBrightness": -9.875494697553222e-07,
+    "gradeContrast": 3.160158257742296e-06,
+    "gradeDepth": 6.583662953089495e-05,
+    "motes": 56,
+    "rain": 0,
+    "refl": 0.4000000059604645,
+    "roof": false,
+    "season": "Spring",
+    "sky": 0,
+    "snow": 0.040266552598106464,
+    "streaks": 0,
+    "tide": 0
+  },
+  "cave": {
+    "Cooled raft": {
+      "moved": 18,
+      "n": 18
+    },
+    "Current": {
+      "moved": 36,
+      "n": 36
+    },
+    "Molten thread": {
+      "moved": 12,
+      "n": 12
+    },
+    "grade": {
+      "alpineEV": 0,
+      "ambient": "8a85a0",
+      "ash": 0,
+      "clock": 21,
+      "drops": 0,
+      "event": "Magical storm",
+      "exposure": 0.35961249470710754,
+      "gradeBrightness": -0.014722153544425964,
+      "gradeContrast": 0.047110892832279205,
+      "gradeDepth": 0.9814769256772972,
+      "motes": 0,
+      "rain": 0.94,
+      "refl": 0.4690000116825104,
+      "roof": true,
+      "season": "Autumn",
+      "sky": 0,
+      "snow": 0,
+      "streaks": 0,
+      "tide": 0
+    },
+    "rotorTurn": 0
+  },
+  "lake": {
+    "alpineEV": 0.002212726720959046,
+    "ambient": "857e9a",
+    "ash": 0.005437727759202123,
+    "clock": 6,
+    "drops": 0,
+    "event": "Glowing tide",
+    "exposure": 0.3167502284049988,
+    "gradeBrightness": -4.863379921005162e-09,
+    "gradeContrast": 1.5562816813030622e-08,
+    "gradeDepth": 3.2422533991849565e-07,
+    "motes": 0,
+    "rain": 0,
+    "refl": 0.4675000011920929,
+    "roof": false,
+    "season": "Summer",
+    "sky": 0,
+    "snow": 0.0002612723414609524,
+    "streaks": 0,
+    "tide": 31
+  },
+  "outdoors": {
+    "alpineEV": 0.011482758386629897,
+    "ambient": "7c7c98",
+    "ash": 0.09025769390596806,
+    "clock": 0,
+    "drops": 12,
+    "event": "Magical storm",
+    "exposure": 0.25531724095344543,
+    "gradeBrightness": -6.910324401587786e-08,
+    "gradeContrast": 2.2113037800863822e-07,
+    "gradeDepth": 4.606882836779031e-06,
+    "motes": 7,
+    "rain": 0.94,
+    "refl": 0.4690000116825104,
+    "roof": false,
+    "season": "Spring",
+    "sky": 0,
+    "snow": 0.004336708284406348,
+    "streaks": 46,
+    "tide": 0
+  },
+  "quiet": {
+    "alpineEV": 0.005040655345529246,
+    "ambient": "7c7c98",
+    "ash": 0.02828055363384741,
+    "clock": 0,
+    "drops": 0,
+    "event": "Magical storm",
+    "exposure": 0.26175934076309204,
+    "gradeBrightness": -1.8352194430804047e-08,
+    "gradeContrast": 5.8727021468030216e-08,
+    "gradeDepth": 1.2234795893088005e-06,
+    "motes": 0,
+    "rain": 0.94,
+    "refl": 0.4690000116825104,
+    "roof": false,
+    "season": "Spring",
+    "sky": 0,
+    "snow": 0.001358826111370374,
+    "streaks": 0,
+    "tide": 0
+  },
+  "reduced": {
+    "Cooled raft": {
+      "moved": 0,
+      "n": 18
+    },
+    "Current": {
+      "moved": 0,
+      "n": 36
+    },
+    "Molten thread": {
+      "moved": 0,
+      "n": 12
+    },
+    "rotorTurn": 0
+  },
+  "snow": {
+    "alpineEV": 0.535372346420119,
+    "ambient": "a19799",
+    "ash": 0,
+    "blend": 1,
+    "clock": 14,
+    "drops": 0,
+    "event": "None",
+    "exposure": -0.29275232553482056,
+    "gradeBrightness": -3.1194758776109666e-05,
+    "gradeContrast": 9.982323535950854e-05,
+    "gradeDepth": 0.0020796506617886752,
+    "motes": 76,
+    "rain": 0,
+    "refl": 0.4000000059604645,
+    "roof": false,
+    "season": "Winter",
+    "sky": 0,
+    "snow": 0.9760461359946565,
+    "streaks": 0,
+    "tide": 0
+  },
+  "starlace": {
+    "Flow": {
+      "moved": 34,
+      "n": 34
+    },
+    "Scattered foam": {
+      "moved": 17,
+      "n": 17
+    },
+    "fog": 6,
+    "grade": {
+      "alpineEV": 0,
+      "ambient": "8c86a2",
+      "ash": 0,
+      "clock": 19.799999237060547,
+      "drops": 0,
+      "event": "Aurora",
+      "exposure": 0.33981823921203613,
+      "gradeBrightness": 0,
+      "gradeContrast": 0,
+      "gradeDepth": 0,
+      "motes": 0,
+      "rain": 0,
+      "refl": 0.4000000059604645,
+      "roof": false,
+      "season": "Autumn",
+      "sky": 33,
+      "snow": 0,
+      "streaks": 0,
+      "tide": 0
+    },
+    "rotorTurn": 0.13921912014484406,
+    "stock": 3
+  },
+  "waterwheel": {
+    "Ripple": {
+      "moved": 9,
+      "n": 9
+    },
+    "Spray": {
+      "moved": 18,
+      "n": 18
+    },
+    "Streak": {
+      "moved": 18,
+      "n": 18
+    },
+    "rotorTurn": 0.14528723061084747
+  }
+}

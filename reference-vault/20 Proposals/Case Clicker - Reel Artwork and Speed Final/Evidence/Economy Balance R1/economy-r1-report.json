@@ -1,0 +1,573 @@
+{
+  "verifiedSource": {
+    "buildSha256": "10e2512e39ab5fb5e55ed2012da9b9a009fa6bcb194635bc22424dcf64b9cbe3",
+    "sourceSha256": "1dd08d7993725a2cf15b2aa0613fdd53471d253db073962b641fdbc3e7722f0e",
+    "tableSha256": "0e96fde1c502890f516d492f85e0e3001f2f54d9e3c8e4486f02b89eeb699edc",
+    "manifestRows": 1949,
+    "caseConfigurations": 7,
+    "characterThresholds": [
+      0,
+      20,
+      60,
+      120,
+      220,
+      400,
+      650,
+      950,
+      1400,
+      2000,
+      2800,
+      3500,
+      5000,
+      7500,
+      12000,
+      18000,
+      25000,
+      35000,
+      50000,
+      75000,
+      100000,
+      250000
+    ]
+  },
+  "rules": {
+    "wallet": 10000,
+    "rebirth": 1000000000,
+    "studiedSpeed": [
+      8,
+      3
+    ],
+    "smallerDurationActualReducedMotion": 0.2,
+    "oneDrawPerStack": true,
+    "untilHours": 48.0,
+    "clickAndAnimationTimesAreSequential": true,
+    "inputOverheadAssumedSeconds": 1.8,
+    "upgradeInputOverheadAssumedSeconds": 1.0
+  },
+  "analyticClickOnly": [
+    {
+      "curve": {
+        "key": "verified",
+        "base": 10,
+        "increment": 5,
+        "square_divisor": 0
+      },
+      "level": 1411,
+      "taps": 281536,
+      "caseBuxPerClick": 7065,
+      "upgradeCostTotal": 498083000,
+      "hoursAt2": 39.102222222222224,
+      "hoursAt3_5": 22.344126984126984,
+      "hoursAt5": 15.640888888888888,
+      "proofStopLevel": 2828
+    },
+    {
+      "curve": {
+        "key": "hypothetical_double_increment",
+        "base": 10,
+        "increment": 10,
+        "square_divisor": 0
+      },
+      "level": 1409,
+      "taps": 141081,
+      "caseBuxPerClick": 14100,
+      "upgradeCostTotal": 496672500,
+      "hoursAt2": 19.594583333333333,
+      "hoursAt3_5": 11.196904761904761,
+      "hoursAt5": 7.837833333333333,
+      "proofStopLevel": 2828
+    },
+    {
+      "curve": {
+        "key": "hypothetical_acceleration",
+        "base": 10,
+        "increment": 5,
+        "square_divisor": 100
+      },
+      "level": 1885,
+      "taps": 99597,
+      "caseBuxPerClick": 44967,
+      "upgradeCostTotal": 888777500,
+      "hoursAt2": 13.832916666666666,
+      "hoursAt3_5": 7.90452380952381,
+      "hoursAt5": 5.533166666666666,
+      "proofStopLevel": 3221
+    }
+  ],
+  "firstKeptOutcomeCosmetics": [
+    {
+      "case": "Common",
+      "conditionalOnKeepingFirstStack": {
+        "wool": 15.8273,
+        "stone": 0.0,
+        "neon": 0.0,
+        "top_neon": 0.0
+      },
+      "minFirstValue": 12,
+      "maxFirstValue": 178
+    },
+    {
+      "case": "Uncommon",
+      "conditionalOnKeepingFirstStack": {
+        "wool": 76.6187,
+        "stone": 0.0,
+        "neon": 0.0,
+        "top_neon": 0.0
+      },
+      "minFirstValue": 12,
+      "maxFirstValue": 178
+    },
+    {
+      "case": "Rare",
+      "conditionalOnKeepingFirstStack": {
+        "wool": 100.0,
+        "stone": 0.0,
+        "neon": 0.0,
+        "top_neon": 0.0
+      },
+      "minFirstValue": 60,
+      "maxFirstValue": 438
+    },
+    {
+      "case": "Epic",
+      "conditionalOnKeepingFirstStack": {
+        "wool": 100.0,
+        "stone": 3.5305,
+        "neon": 0.0,
+        "top_neon": 0.0
+      },
+      "minFirstValue": 107,
+      "maxFirstValue": 905
+    },
+    {
+      "case": "Legendary",
+      "conditionalOnKeepingFirstStack": {
+        "wool": 100.0,
+        "stone": 54.4265,
+        "neon": 0.0,
+        "top_neon": 0.0
+      },
+      "minFirstValue": 263,
+      "maxFirstValue": 1750
+    },
+    {
+      "case": "Mythical",
+      "conditionalOnKeepingFirstStack": {
+        "wool": 100.0,
+        "stone": 92.6523,
+        "neon": 0.0,
+        "top_neon": 0.0
+      },
+      "minFirstValue": 543,
+      "maxFirstValue": 5350
+    },
+    {
+      "case": "Ultimate",
+      "conditionalOnKeepingFirstStack": {
+        "wool": 100.0,
+        "stone": 97.0609,
+        "neon": 0.0,
+        "top_neon": 0.0
+      },
+      "minFirstValue": 543,
+      "maxFirstValue": 5350
+    }
+  ],
+  "profiles": [
+    {
+      "profile": "liquidator",
+      "inputs": {
+        "key": "liquidator",
+        "rate": 3.5,
+        "batch": 32,
+        "reserve": 2,
+        "click_cap": 1450,
+        "keep": "sell_all",
+        "reduced": false
+      },
+      "seedCount": 80,
+      "first_open": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "first_repeat": {
+        "reached": 80,
+        "p10Seconds": 30.6429,
+        "p50Seconds": 30.6429,
+        "p90Seconds": 30.6429
+      },
+      "wool": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "stone": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "neon": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "top_neon": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "speed_1": {
+        "reached": 80,
+        "p10Seconds": 11.8,
+        "p50Seconds": 11.8,
+        "p90Seconds": 11.8
+      },
+      "speed_50": {
+        "reached": 80,
+        "p10Seconds": 26592.0857,
+        "p50Seconds": 26978.7286,
+        "p90Seconds": 27433.8571
+      },
+      "first_rebirth": {
+        "reached": 80,
+        "p10Seconds": 129301.3714,
+        "p50Seconds": 129517.5286,
+        "p90Seconds": 129769.7286
+      },
+      "peakEligibleMedian": 1000003144.5,
+      "opensMedian": 8892.0,
+      "stallsMedian": 0.0,
+      "cashMedian": 1000003144.5,
+      "heldMedian": 0.0,
+      "lockedMedian": 0.0,
+      "clickRankMedian": 1450.0,
+      "speedRankMedian": 50.0,
+      "earnedByClickMedian": 1530391700.0,
+      "quicksellMedian": 27970726.0,
+      "spentCasesMedian": 31099000.0,
+      "spentUpgradesMedian": 527262500.0
+    },
+    {
+      "profile": "mixed",
+      "inputs": {
+        "key": "mixed",
+        "rate": 3.2,
+        "batch": 26,
+        "reserve": 2.5,
+        "click_cap": 650,
+        "keep": "keep_one",
+        "reduced": false
+      },
+      "seedCount": 80,
+      "first_open": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "first_repeat": {
+        "reached": 80,
+        "p10Seconds": 28.625,
+        "p50Seconds": 28.625,
+        "p90Seconds": 28.625
+      },
+      "wool": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "stone": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "neon": {
+        "reached": 80,
+        "p10Seconds": 172.225,
+        "p50Seconds": 297.0,
+        "p90Seconds": 457.425
+      },
+      "top_neon": {
+        "reached": 80,
+        "p10Seconds": 8713.4,
+        "p50Seconds": 9371.925,
+        "p90Seconds": 10032.45
+      },
+      "speed_1": {
+        "reached": 80,
+        "p10Seconds": 10.8,
+        "p50Seconds": 10.8,
+        "p90Seconds": 10.8
+      },
+      "speed_50": {
+        "reached": 80,
+        "p10Seconds": 54160.25,
+        "p50Seconds": 56507.25,
+        "p90Seconds": 58738.8
+      },
+      "first_rebirth": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "peakEligibleMedian": 710822489.5,
+      "opensMedian": 12397.5,
+      "stallsMedian": 0.0,
+      "cashMedian": 708975299.5,
+      "heldMedian": 1842803.5,
+      "lockedMedian": 0.0,
+      "clickRankMedian": 650.0,
+      "speedRankMedian": 50.0,
+      "earnedByClickMedian": 821879580.0,
+      "quicksellMedian": 34683205.0,
+      "spentCasesMedian": 40583900.0,
+      "spentUpgradesMedian": 107062500.0
+    },
+    {
+      "profile": "collector",
+      "inputs": {
+        "key": "collector",
+        "rate": 2.5,
+        "batch": 18,
+        "reserve": 4,
+        "click_cap": 360,
+        "keep": "lock_upper",
+        "reduced": false
+      },
+      "seedCount": 80,
+      "first_open": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "first_repeat": {
+        "reached": 80,
+        "p10Seconds": 28.7,
+        "p50Seconds": 28.7,
+        "p90Seconds": 28.7
+      },
+      "wool": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "stone": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "neon": {
+        "reached": 80,
+        "p10Seconds": 283.2,
+        "p50Seconds": 452.2,
+        "p90Seconds": 519.8
+      },
+      "top_neon": {
+        "reached": 80,
+        "p10Seconds": 9699.5,
+        "p50Seconds": 10409.3,
+        "p90Seconds": 10916.3
+      },
+      "speed_1": {
+        "reached": 80,
+        "p10Seconds": 11.8,
+        "p50Seconds": 11.8,
+        "p90Seconds": 11.8
+      },
+      "speed_50": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "first_rebirth": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "peakEligibleMedian": 312947.5,
+      "opensMedian": 10224.0,
+      "stallsMedian": 0.0,
+      "cashMedian": 6708.5,
+      "heldMedian": 6139599.5,
+      "lockedMedian": 5833366.0,
+      "clickRankMedian": 6.0,
+      "speedRankMedian": 1.0,
+      "earnedByClickMedian": 7215615.0,
+      "quicksellMedian": 3814681.5,
+      "spentCasesMedian": 11021225.0,
+      "spentUpgradesMedian": 11500.0
+    },
+    {
+      "profile": "mobile",
+      "inputs": {
+        "key": "mobile",
+        "rate": 1.8,
+        "batch": 14,
+        "reserve": 3,
+        "click_cap": 220,
+        "keep": "keep_one",
+        "reduced": false
+      },
+      "seedCount": 80,
+      "first_open": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "first_repeat": {
+        "reached": 80,
+        "p10Seconds": 29.2778,
+        "p50Seconds": 29.2778,
+        "p90Seconds": 29.2778
+      },
+      "wool": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "stone": {
+        "reached": 80,
+        "p10Seconds": 9.8,
+        "p50Seconds": 9.8,
+        "p90Seconds": 9.8
+      },
+      "neon": {
+        "reached": 80,
+        "p10Seconds": 274.9667,
+        "p50Seconds": 467.2222,
+        "p90Seconds": 572.0889
+      },
+      "top_neon": {
+        "reached": 80,
+        "p10Seconds": 16058.4,
+        "p50Seconds": 17281.8444,
+        "p90Seconds": 18644.1111
+      },
+      "speed_1": {
+        "reached": 80,
+        "p10Seconds": 11.8,
+        "p50Seconds": 11.8,
+        "p90Seconds": 11.8
+      },
+      "speed_50": {
+        "reached": 80,
+        "p10Seconds": 82113.3,
+        "p50Seconds": 85779.5889,
+        "p90Seconds": 88786.1111
+      },
+      "first_rebirth": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "peakEligibleMedian": 107067696.5,
+      "opensMedian": 11944.5,
+      "stallsMedian": 0.0,
+      "cashMedian": 105171617.0,
+      "heldMedian": 1894854.5,
+      "lockedMedian": 0.0,
+      "clickRankMedian": 220.0,
+      "speedRankMedian": 50.0,
+      "earnedByClickMedian": 124072060.0,
+      "quicksellMedian": 29197242.0,
+      "spentCasesMedian": 34547600.0,
+      "spentUpgradesMedian": 13430000.0
+    },
+    {
+      "profile": "mixed_reduced_motion",
+      "inputs": {
+        "key": "mixed_reduced_motion",
+        "rate": 3.2,
+        "batch": 26,
+        "reserve": 2.5,
+        "click_cap": 650,
+        "keep": "keep_one",
+        "reduced": true
+      },
+      "seedCount": 80,
+      "first_open": {
+        "reached": 80,
+        "p10Seconds": 2.0,
+        "p50Seconds": 2.0,
+        "p90Seconds": 2.0
+      },
+      "first_repeat": {
+        "reached": 80,
+        "p10Seconds": 12.125,
+        "p50Seconds": 12.125,
+        "p90Seconds": 12.125
+      },
+      "wool": {
+        "reached": 80,
+        "p10Seconds": 2.0,
+        "p50Seconds": 2.0,
+        "p90Seconds": 2.0
+      },
+      "stone": {
+        "reached": 80,
+        "p10Seconds": 2.0,
+        "p50Seconds": 2.0,
+        "p90Seconds": 2.0
+      },
+      "neon": {
+        "reached": 80,
+        "p10Seconds": 63.75,
+        "p50Seconds": 144.75,
+        "p90Seconds": 235.875
+      },
+      "top_neon": {
+        "reached": 80,
+        "p10Seconds": 5006.75,
+        "p50Seconds": 5381.375,
+        "p90Seconds": 5786.375
+      },
+      "speed_1": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "speed_50": {
+        "reached": 0,
+        "p10Seconds": null,
+        "p50Seconds": null,
+        "p90Seconds": null
+      },
+      "first_rebirth": {
+        "reached": 80,
+        "p10Seconds": 159456.5625,
+        "p50Seconds": 160400.6875,
+        "p90Seconds": 161773.9375
+      },
+      "peakEligibleMedian": 1000001802.5,
+      "opensMedian": 15778.5,
+      "stallsMedian": 0.0,
+      "cashMedian": 998157325.0,
+      "heldMedian": 1843987.5,
+      "lockedMedian": 0.0,
+      "clickRankMedian": 650.0,
+      "speedRankMedian": 0.0,
+      "earnedByClickMedian": 1111049455.0,
+      "quicksellMedian": 45321562.5,
+      "spentCasesMedian": 52451550.0,
+      "spentUpgradesMedian": 105787500.0
+    }
+  ]
+}

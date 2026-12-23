@@ -1,0 +1,48 @@
+{
+  "Desktop": [
+    {
+      "file": "2026-12-17 15-03-04.mov",
+      "crop": [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "start": 56,
+      "end": 1210,
+      "mode": "D",
+      "note": "Continuous final-build official Studio Play: overview 1.5B and 36 Tix; inspect and cancel protective dialog; reopen and approve first +1; hover precise 37.5; approved mock QA restores eligibility for next +2 and 39 Tix; inspect two retained locked accessories and retained Multi-Open Lv3 with standard upgrades reset",
+      "outputFrame": 0
+    }
+  ],
+  "Mobile": [
+    {
+      "file": "2026-12-17 15-04-13.mov",
+      "crop": [
+        1520,
+        525,
+        552,
+        1106
+      ],
+      "start": 687,
+      "end": 1084,
+      "mode": "P",
+      "note": "Final V3 iPhone 13 Studio portrait: exactly 1B eligible threshold, open reset-and-keep confirmation, confirm +1 Tix to 40 and play original Rebirth cue",
+      "outputFrame": 0
+    },
+    {
+      "file": "2026-12-17 15-04-13.mov",
+      "crop": [
+        680,
+        552,
+        2198,
+        1078
+      ],
+      "start": 1086,
+      "end": 1338,
+      "mode": "L",
+      "note": "Final V3 iPhone 13 Studio landscape: same newly rendered ticket and +1 reward retain state during rotation, then close back to character and game controls",
+      "outputFrame": 397
+    }
+  ]
+}

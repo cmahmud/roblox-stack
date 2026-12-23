@@ -1,0 +1,254 @@
+[
+  {
+    "scene": "Ridge",
+    "design": "Ticket Deck v2",
+    "device": "Desktop",
+    "min": 9.84,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "Ticket Deck v2",
+    "device": "Portrait",
+    "min": 9.84,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "Ticket Deck v2",
+    "device": "Landscape",
+    "min": 9.84,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "Long Take",
+    "device": "Desktop",
+    "min": 10.26,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "Long Take",
+    "device": "Portrait",
+    "min": 9.89,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "Long Take",
+    "device": "Landscape",
+    "min": 7.06,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "The Assay Book",
+    "device": "Desktop",
+    "min": 10.44,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "The Assay Book",
+    "device": "Portrait",
+    "min": 11.03,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "The Assay Book",
+    "device": "Landscape",
+    "min": 10.81,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "Switchback",
+    "device": "Desktop",
+    "min": 10.44,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "Switchback",
+    "device": "Portrait",
+    "min": 11.1,
+    "failed": {}
+  },
+  {
+    "scene": "Ridge",
+    "design": "Switchback",
+    "device": "Landscape",
+    "min": 11.1,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "Ticket Deck v2",
+    "device": "Desktop",
+    "min": 8.78,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "Ticket Deck v2",
+    "device": "Portrait",
+    "min": 9.84,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "Ticket Deck v2",
+    "device": "Landscape",
+    "min": 9.84,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "Long Take",
+    "device": "Desktop",
+    "min": 8.21,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "Long Take",
+    "device": "Portrait",
+    "min": 9.0,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "Long Take",
+    "device": "Landscape",
+    "min": 7.8,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "The Assay Book",
+    "device": "Desktop",
+    "min": 8.78,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "The Assay Book",
+    "device": "Portrait",
+    "min": 10.4,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "The Assay Book",
+    "device": "Landscape",
+    "min": 10.26,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "Switchback",
+    "device": "Desktop",
+    "min": 8.78,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "Switchback",
+    "device": "Portrait",
+    "min": 10.4,
+    "failed": {}
+  },
+  {
+    "scene": "Moonhollow",
+    "design": "Switchback",
+    "device": "Landscape",
+    "min": 11.59,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "Ticket Deck v2",
+    "device": "Desktop",
+    "min": 8.33,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "Ticket Deck v2",
+    "device": "Portrait",
+    "min": 8.33,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "Ticket Deck v2",
+    "device": "Landscape",
+    "min": 8.33,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "Long Take",
+    "device": "Desktop",
+    "min": 7.27,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "Long Take",
+    "device": "Portrait",
+    "min": 7.6,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "Long Take",
+    "device": "Landscape",
+    "min": 6.74,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "The Assay Book",
+    "device": "Desktop",
+    "min": 8.33,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "The Assay Book",
+    "device": "Portrait",
+    "min": 8.33,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "The Assay Book",
+    "device": "Landscape",
+    "min": 8.33,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "Switchback",
+    "device": "Desktop",
+    "min": 8.33,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "Switchback",
+    "device": "Portrait",
+    "min": 8.33,
+    "failed": {}
+  },
+  {
+    "scene": "White",
+    "design": "Switchback",
+    "device": "Landscape",
+    "min": 8.33,
+    "failed": {}
+  }
+]

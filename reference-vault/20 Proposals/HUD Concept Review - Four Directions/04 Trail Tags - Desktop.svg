@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810">
+<rect x="14" y="204" width="4" height="381" fill="#26292B" opacity="1"/>
+<rect x="14" y="141" width="134" height="27" fill="#F4E9C9" opacity="0.98"/>
+<polygon points="21,148 36,148 36,160 21,160 23,154" fill="#76C6F2" opacity="1"/>
+<text x="28.8" y="154" fill="#192522" dominant-baseline="central" text-anchor="middle" font-family="Avenir Next Condensed" font-size="10" font-weight="600">T</text>
+<text x="43" y="154" fill="#262824" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="11" font-weight="600">TIX</text>
+<text x="140" y="154" fill="#262824" dominant-baseline="central" text-anchor="end" font-family="Menlo" font-size="14" font-weight="600">36</text>
+<rect x="14" y="168" width="134" height="27" fill="#F4E9C9" opacity="0.98"/>
+<polygon points="21,175 36,175 36,187 21,187 23,181" fill="#83DDA0" opacity="1"/>
+<text x="28.8" y="181" fill="#192522" dominant-baseline="central" text-anchor="middle" font-family="Avenir Next Condensed" font-size="10" font-weight="600">$</text>
+<text x="43" y="181" fill="#262824" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="11" font-weight="600">CASE-BUX</text>
+<text x="140" y="181" fill="#262824" dominant-baseline="central" text-anchor="end" font-family="Menlo" font-size="14" font-weight="600">10,000</text>
+<polygon points="18,204 176,204 184,212 184,240 176,248 18,248" fill="#83DDA0" opacity="1"/>
+<rect x="18" y="204" width="3" height="44" fill="#475C4D" opacity="1"/>
+<polygon points="32,217.66666666666666 42.833333333333336,226.83333333333334 37.833333333333336,227.66666666666666 40.333333333333336,232.66666666666666 37,234.33333333333334 34.5,229.33333333333334 31.166666666666668,232.66666666666666" fill="#202329" opacity="1"/>
+<polyline points="36.166666666666664,217.66666666666666 39.5,216.83333333333334 40.333333333333336,219.33333333333334" fill="none" stroke="#202329" stroke-width="1.25" stroke-linejoin="round"/>
+<text x="54" y="220" fill="#202329" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="15" font-weight="600">Click for Case-Bux</text>
+<text x="54" y="235" fill="#202329" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="10" font-weight="600">10 per click</text>
+<polygon points="18,252 152,252 160,260 160,288 152,296 18,296" fill="#F3DC80" opacity="1"/>
+<rect x="18" y="252" width="3" height="44" fill="#5C5238" opacity="1"/>
+<polyline points="34.5,269.8333333333333 34.5,266.5 39.5,266.5 39.5,269.8333333333333" fill="none" stroke="#202329" stroke-width="1.8333333333333333" stroke-linejoin="round"/>
+<polygon points="32.833333333333336,269 41.166666666666664,269 43.66666666666667,272.3333333333333 43.66666666666667,281.5 30.333333333333332,281.5 30.333333333333332,272.3333333333333" fill="#202329" opacity="1"/>
+<rect x="32.833333333333336" y="274" width="8.333333333333334" height="5" fill="#F3DC80" opacity="1"/>
+<rect x="35.333333333333336" y="274.8333333333333" width="3.3333333333333335" height="1.6666666666666667" fill="#202329" opacity="1"/>
+<text x="54" y="274" fill="#202329" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="16" font-weight="600">Inventory</text>
+<polygon points="23,300 127,300 135,308 135,336 127,344 23,344" fill="#FF9188" opacity="1"/>
+<rect x="23" y="300" width="3" height="44" fill="#563B3C" opacity="1"/>
+<polygon points="33.666666666666664,316.1666666666667 47.833333333333336,316.1666666666667 50.33333333333333,318.6666666666667 50.33333333333333,327.8333333333333 33.666666666666664,327.8333333333333" fill="#202329" opacity="1"/>
+<rect x="33.666666666666664" y="320.3333333333333" width="16.666666666666668" height="1.6666666666666667" fill="#FF9188" opacity="1"/>
+<rect x="37" y="318.6666666666667" width="2.5" height="5" fill="#FF9188" opacity="1"/>
+<rect x="44.5" y="318.6666666666667" width="2.5" height="5" fill="#FF9188" opacity="1"/>
+<rect x="37.833333333333336" y="321.1666666666667" width="0.8333333333333334" height="1.6666666666666667" fill="#202329" opacity="1"/>
+<rect x="45.333333333333336" y="321.1666666666667" width="0.8333333333333334" height="1.6666666666666667" fill="#202329" opacity="1"/>
+<text x="59" y="322" fill="#202329" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="16" font-weight="600">Cases</text>
+<polygon points="125,302 133,310 125,310" fill="#202329" opacity="1"/>
+<polygon points="18,348 122,348 130,356 130,384 122,392 18,392" fill="#76C6F2" opacity="1"/>
+<rect x="18" y="348" width="3" height="44" fill="#3C5265" opacity="1"/>
+<polygon points="29.5,365.8333333333333 39.5,365.8333333333333 39.5,362.5 45.33333333333333,367.5 39.5,371.6666666666667 39.5,368.3333333333333 29.5,368.3333333333333" fill="#202329" opacity="1"/>
+<polygon points="44.5,374.1666666666667 34.5,374.1666666666667 34.5,377.5 28.666666666666668,372.5 34.5,368.3333333333333 34.5,371.6666666666667 44.5,371.6666666666667" fill="#202329" opacity="1"/>
+<text x="54" y="370" fill="#202329" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="16" font-weight="600">Trade</text>
+<polygon points="18,396 118,396 126,404 126,432 118,440 18,440" fill="#96D873" opacity="1"/>
+<rect x="18" y="396" width="3" height="44" fill="#465A3A" opacity="1"/>
+<polygon points="31.166666666666668,410.5 42.833333333333336,410.5 46.16666666666667,416.3333333333333 44.5,418.8333333333333 42,417.1666666666667 39.5,418.8333333333333 37,417.1666666666667 34.5,418.8333333333333 32,417.1666666666667 29.5,418.8333333333333 27.833333333333332,416.3333333333333" fill="#202329" opacity="1"/>
+<rect x="30.333333333333332" y="419.6666666666667" width="13.333333333333334" height="5.833333333333333" fill="#202329" opacity="1"/>
+<rect x="35.333333333333336" y="419.6666666666667" width="3.3333333333333335" height="5.833333333333333" fill="#96D873" opacity="1"/>
+<polyline points="34.5,411.3333333333333 33.666666666666664,415.5" fill="none" stroke="#96D873" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="39.5,411.3333333333333 40.333333333333336,415.5" fill="none" stroke="#96D873" stroke-width="1" stroke-linejoin="round"/>
+<text x="54" y="418" fill="#202329" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="16" font-weight="600">Shop</text>
+<polygon points="18,444 154,444 162,452 162,480 154,488 18,488" fill="#E3A5D7" opacity="1"/>
+<rect x="18" y="444" width="3" height="44" fill="#5E4260" opacity="1"/>
+<polygon points="28.666666666666668,465.1666666666667 37,458.5 45.33333333333333,465.1666666666667 42,466.8333333333333 37,462.6666666666667 32,466.8333333333333" fill="#202329" opacity="1"/>
+<polygon points="28.666666666666668,471.8333333333333 37,465.1666666666667 45.33333333333333,471.8333333333333 42,473.5 37,469.3333333333333 32,473.5" fill="#202329" opacity="1"/>
+<text x="54" y="466" fill="#202329" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="16" font-weight="600">Upgrades</text>
+<polygon points="18,492 178,492 186,500 186,528 178,536 18,536" fill="#B99FEC" opacity="1"/>
+<rect x="18" y="492" width="3" height="44" fill="#514468" opacity="1"/>
+<polygon points="28.666666666666668,511.5 36.166666666666664,505.6666666666667 44.5,505.6666666666667 45.33333333333333,514 37,522.3333333333334 28.666666666666668,514.8333333333334" fill="#202329" opacity="1"/>
+<rect x="39.5" y="508.1666666666667" width="3.3333333333333335" height="3.3333333333333335" fill="#B99FEC" opacity="1"/>
+<polyline points="31.166666666666668,513.1666666666666 35.333333333333336,517.3333333333334 38.666666666666664,514" fill="none" stroke="#B99FEC" stroke-width="1.3333333333333333" stroke-linejoin="round"/>
+<text x="54" y="514" fill="#202329" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="16" font-weight="600">Marketplace</text>
+<polygon points="18,540 134,540 142,548 142,576 134,584 18,584" fill="#77DCD7" opacity="1"/>
+<rect x="18" y="540" width="3" height="44" fill="#3B5757" opacity="1"/>
+<polyline points="43.66666666666667,558.6666666666666 41.166666666666664,555.3333333333334 36.166666666666664,554.5 32,556.1666666666666 29.5,560.3333333333334 30.333333333333332,565.3333333333334 33.666666666666664,568.6666666666666 38.666666666666664,569.5 42.833333333333336,566.1666666666666 43.66666666666667,562.8333333333334" fill="none" stroke="#202329" stroke-width="2.0833333333333335" stroke-linejoin="round"/>
+<polygon points="41.166666666666664,556.1666666666666 45.33333333333333,555.3333333333334 45.33333333333333,561.1666666666666 40.333333333333336,560.3333333333334" fill="#202329" opacity="1"/>
+<polygon points="36.166666666666664,557.8333333333334 37.833333333333336,560.3333333333334 41.166666666666664,560.3333333333334 38.666666666666664,562.8333333333334 39.5,566.1666666666666 36.166666666666664,563.6666666666666 33.666666666666664,566.1666666666666 34.5,562.8333333333334 32,560.3333333333334 35.333333333333336,560.3333333333334" fill="#202329" opacity="1"/>
+<text x="54" y="562" fill="#202329" dominant-baseline="central" text-anchor="start" font-family="Avenir Next Condensed" font-size="16" font-weight="600">Rebirth</text>
+</svg>

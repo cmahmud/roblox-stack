@@ -1,0 +1,1 @@
+{"elapsed_ms":4378,"failed":0,"passed":1,"results":[{"log":"PASSED\t66\tviewport profiles;\t78\tselector paths;\t462\ttier choices;\t14682\tframes;\t207\tmock receipts\n","ms":4378,"passed":true,"seed":1,"test":"work/integrated-test.luau"}]}

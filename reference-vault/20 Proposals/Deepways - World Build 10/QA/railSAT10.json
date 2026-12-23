@@ -1,0 +1,236 @@
+{
+  "verified": true,
+  "routes": {
+    "Summit": {
+      "length": 319.188,
+      "solids": 16,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": -0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": -0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    },
+    "Pass": {
+      "length": 172.977,
+      "solids": 9,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    },
+    "Castle": {
+      "length": 211.811,
+      "solids": 9,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    },
+    "Caldera": {
+      "length": 277.395,
+      "solids": 16,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    },
+    "Scenic": {
+      "length": 99.86,
+      "solids": 9,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    },
+    "Mine": {
+      "length": 60.0,
+      "solids": 9,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": -0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": -0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    },
+    "Cable": {
+      "length": 162.373,
+      "solids": 16,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": -0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": -0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    },
+    "Boat": {
+      "length": 81.0,
+      "solids": 9,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    },
+    "Lift": {
+      "length": 52.6,
+      "solids": 12,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": -0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": -0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    },
+    "Undercroft": {
+      "length": 420.0,
+      "solids": 9,
+      "hits": 0,
+      "first": [],
+      "boarding": [
+        {
+          "station": "A",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        },
+        {
+          "station": "B",
+          "gap": 0.125,
+          "step": 0.0,
+          "blockedBy": [],
+          "ok": true
+        }
+      ]
+    }
+  },
+  "solidCount": 4483,
+  "hitCount": 0,
+  "bodyChecks": 28800,
+  "boardingFailures": 0,
+  "crossTraffic": [],
+  "authoringParts": {
+    "rail": 550,
+    "railSpan": 343
+  },
+  "transit08": "c611887e2e9d8dd36e648bb3e9f00f72b9c91031d9ca0a2b14087b3bef446bed",
+  "unchangedTransit": true
+}

@@ -1,0 +1,118 @@
+{
+  "available": true,
+  "durationMs": 6013,
+  "functionCount": 130,
+  "nodeCount": 164,
+  "rows": {
+    "1": {
+      "line": 647,
+      "source": "PlayerScripts.CC08Elders",
+      "us": 147432
+    },
+    "10": {
+      "line": 335,
+      "name": "animate",
+      "source": "PlayerScripts.CC08Elders",
+      "us": 22261
+    },
+    "11": {
+      "line": 201,
+      "source": "PlayerScripts.CC09Flyway",
+      "us": 17267
+    },
+    "12": {
+      "line": 134,
+      "source": "PlayerScripts.WildwoodFauna",
+      "us": 17092
+    },
+    "13": {
+      "line": 299,
+      "source": "PlayerScripts.CC10Brood",
+      "us": 15931
+    },
+    "14": {
+      "line": 60,
+      "name": "fly",
+      "source": "PlayerScripts.WildwoodFauna",
+      "us": 12038
+    },
+    "15": {
+      "line": 68,
+      "name": "pose",
+      "source": "PlayerScripts.WildwoodFauna",
+      "us": 12038
+    },
+    "16": {
+      "line": 361,
+      "name": "queryViewport",
+      "source": "PlayerScripts.PlayerModule.CameraModule.ZoomController.Popper",
+      "us": 11314
+    },
+    "17": {
+      "name": "popper",
+      "source": "PlayerScripts.PlayerModule.CameraModule.ZoomController.Popper",
+      "us": 11314
+    },
+    "18": {
+      "name": "queryViewport",
+      "source": "PlayerScripts.PlayerModule.CameraModule.ZoomController.Popper",
+      "us": 11314
+    },
+    "19": {
+      "line": 453,
+      "name": "Popper",
+      "source": "PlayerScripts.PlayerModule.CameraModule.ZoomController.Popper",
+      "us": 11314
+    },
+    "2": {
+      "line": 172,
+      "source": "PlayerScripts.CC05WorldMotion",
+      "us": 90046
+    },
+    "20": {
+      "line": 98,
+      "name": "Update",
+      "source": "PlayerScripts.PlayerModule.CameraModule.ZoomController",
+      "us": 11314
+    },
+    "3": {
+      "line": 93,
+      "name": "animate",
+      "source": "PlayerScripts.CC05WorldMotion",
+      "us": 72411
+    },
+    "4": {
+      "line": 303,
+      "source": "PlayerScripts.TwilightAmbient",
+      "us": 52041
+    },
+    "5": {
+      "line": 188,
+      "source": "PlayerScripts.CC07Dragons",
+      "us": 47551
+    },
+    "6": {
+      "line": 21,
+      "source": "PlayerScripts.CCWorld04Mill",
+      "us": 43105
+    },
+    "7": {
+      "line": 232,
+      "name": "flutter",
+      "source": "PlayerScripts.TwilightAmbient",
+      "us": 39488
+    },
+    "8": {
+      "line": 554,
+      "name": "Update",
+      "source": "PlayerScripts.PlayerModule.CameraModule",
+      "us": 29595
+    },
+    "9": {
+      "line": 192,
+      "source": "PlayerScripts.PlayerModule.CameraModule",
+      "us": 29595
+    }
+  },
+  "source": "ScriptProfilerService 1 kHz"
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "robloxAssetId": "1055296",
+    "expectedName": "Teapot Turret",
+    "observedUtc": "2026-12-18T05:51:25.955208+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/1055296/details?itemType=Asset",
+    "statusCode": 200,
+    "responseSha256": "50fdce36b3892362a654780c2b2257d356f7bc131a38180458c0fa87bd323103",
+    "outcome": "verified metadata only"
+  },
+  {
+    "robloxAssetId": "89171071",
+    "expectedName": "Boss White Hat",
+    "observedUtc": "2026-12-18T05:51:26.684570+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/89171071/details?itemType=Asset",
+    "statusCode": 200,
+    "responseSha256": "2c4912d44578793bed21ec40ce5f18901eb9e6276c5000d257cc5c309b30d35c",
+    "outcome": "verified metadata only"
+  },
+  {
+    "robloxAssetId": "48545806",
+    "expectedName": "Dominus Frigidus",
+    "observedUtc": "2026-12-18T05:51:27.401117+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/48545806/details?itemType=Asset",
+    "statusCode": 200,
+    "responseSha256": "0ca8fcce7ed4558da3e40847c874bb6dd73cd1707b1de485d43364528dadc235",
+    "outcome": "verified metadata only"
+  },
+  {
+    "robloxAssetId": "1031429",
+    "expectedName": "Domino Crown",
+    "observedUtc": "2026-12-18T05:51:28.117767+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/1031429/details?itemType=Asset",
+    "statusCode": 200,
+    "responseSha256": "7f69c485a0bb9046bb1e1334bf3d8098b97b9b5ff7774cc8a35dc1cc3964a2db",
+    "outcome": "verified metadata only"
+  },
+  {
+    "robloxAssetId": "382881117",
+    "expectedName": "Tix Wings",
+    "observedUtc": "2026-12-18T05:51:28.826171+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/382881117/details?itemType=Asset",
+    "statusCode": 200,
+    "responseSha256": "6a70666952b5372b220e74bb1df501b3d3c3f8d81266874da9323367d7922040",
+    "outcome": "verified metadata only"
+  },
+  {
+    "robloxAssetId": "6845619373",
+    "expectedName": "Sparks' Winner Wings",
+    "observedUtc": "2026-12-18T05:51:29.534492+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/6845619373/details?itemType=Asset",
+    "statusCode": 200,
+    "responseSha256": "361e38df96fa5e7e173f34bba092a800e4ccc7446ebf697475011d7740c37cfc",
+    "outcome": "verified metadata only"
+  },
+  {
+    "robloxAssetId": "169602388",
+    "expectedName": "Intern Racing Chair 2014",
+    "observedUtc": "2026-12-18T05:51:30.318210+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/169602388/details?itemType=Asset",
+    "statusCode": 200,
+    "responseSha256": "f853525fd6a49e58bd893111b67ff3250fc76a9a684ce687153fd8b589aadb4d",
+    "outcome": "verified metadata only"
+  },
+  {
+    "robloxAssetId": "72082328",
+    "expectedName": "Red Sparkle Time Fedora",
+    "observedUtc": "2026-12-18T05:51:31.021603+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/72082328/details?itemType=Asset",
+    "statusCode": 200,
+    "responseSha256": "d805c645ef924420c1b3d839b027607239cbc933f321997ce5e681adc8756615",
+    "outcome": "verified metadata only"
+  },
+  {
+    "robloxAssetId": "5731050224",
+    "expectedName": "Gold Crown of O’s",
+    "observedUtc": "2026-12-18T05:51:31.787543+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/5731050224/details?itemType=Asset",
+    "statusCode": 200,
+    "responseSha256": "ead62b62a6d56922037febf2f7ecc5d9647259a63dc32da5b0d07a8e54554944",
+    "outcome": "verified metadata only"
+  },
+  {
+    "robloxAssetId": "28551880",
+    "expectedName": "Bluesteel Top Hat",
+    "observedUtc": "2026-12-18T05:51:32.518064+00:00",
+    "metadataSource": "https://catalog.roblox.com/v1/catalog/items/28551880/details?itemType=Asset",
+    "statusCode": 404,
+    "outcome": "unverified; stopped at first error or limit",
+    "errorType": "HTTPError"
+  }
+]

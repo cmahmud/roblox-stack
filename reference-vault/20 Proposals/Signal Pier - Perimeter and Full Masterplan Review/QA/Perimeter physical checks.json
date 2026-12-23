@@ -1,0 +1,485 @@
+{
+  "attempts": [
+    {
+      "last": {
+        "1": 10.995978355407715,
+        "3": 32.48920822143555,
+        "2": 3.782240867614746
+      },
+      "jumpRise": 0.0004329681396484375,
+      "furthestOutside": -1.0241775512695312,
+      "distance": 1.2511301040649414,
+      "status": "physically-reached-edge",
+      "minY": 3.7336671352386475,
+      "edge": "South forecourt",
+      "mode": "walk",
+      "index": 1
+    },
+    {
+      "last": {
+        "1": 10.604462623596191,
+        "3": 32.478851318359375,
+        "2": 3.7991464138031006
+      },
+      "jumpRise": 8.878260612487793,
+      "furthestOutside": -0.9111175537109375,
+      "distance": 1.2806047201156616,
+      "status": "physically-reached-edge",
+      "minY": 3.6886980533599854,
+      "edge": "South forecourt",
+      "mode": "jump",
+      "index": 1
+    },
+    {
+      "last": {
+        "1": 37.520023345947266,
+        "3": 1.8923836946487427,
+        "2": 3.7964260578155518
+      },
+      "jumpRise": 0.0020494461059570312,
+      "furthestOutside": -1.0277061462402344,
+      "distance": 1.2206785678863525,
+      "status": "physically-reached-edge",
+      "minY": 3.7735185623168945,
+      "edge": "East deck",
+      "mode": "walk",
+      "index": 2
+    },
+    {
+      "last": {
+        "1": 37.56379318237305,
+        "3": 1.8564212322235107,
+        "2": 3.799703359603882
+      },
+      "jumpRise": 0.0003783702850341797,
+      "furthestOutside": -1.0056991577148438,
+      "distance": 1.2637965679168701,
+      "status": "physically-reached-edge",
+      "minY": 3.7428903579711914,
+      "edge": "East deck",
+      "mode": "jump",
+      "index": 2
+    },
+    {
+      "last": {
+        "1": 26.72755241394043,
+        "3": -31.37064552307129,
+        "2": 3.788120985031128
+      },
+      "jumpRise": 0.0602262020111084,
+      "furthestOutside": -1.0711307525634766,
+      "distance": 1.194618821144104,
+      "status": "physically-reached-edge",
+      "minY": 3.7165820598602295,
+      "edge": "North main deck east",
+      "mode": "walk",
+      "index": 3
+    },
+    {
+      "last": {
+        "1": 26.75382423400879,
+        "3": -31.398630142211914,
+        "2": 3.7914187908172607
+      },
+      "jumpRise": 0.056601524353027344,
+      "furthestOutside": -1.0126323699951172,
+      "distance": 1.2210344076156616,
+      "status": "physically-reached-edge",
+      "minY": 3.7453832626342773,
+      "edge": "North main deck east",
+      "mode": "jump",
+      "index": 3
+    },
+    {
+      "obstacle": "Selective individual brick bond",
+      "status": "seating or structure blocks dry starting stance",
+      "edge": "East freight apron",
+      "mode": "walk",
+      "index": 4
+    },
+    {
+      "last": {
+        "1": 13.838846206665039,
+        "3": -41.26500701904297,
+        "2": 3.808170795440674
+      },
+      "jumpRise": 0.009694099426269531,
+      "furthestOutside": -1.24908447265625,
+      "distance": 0.8062348365783691,
+      "status": "physically-reached-edge",
+      "minY": 3.7550578117370605,
+      "edge": "Freight apron east shoulder",
+      "mode": "walk",
+      "index": 5
+    },
+    {
+      "obstacle": "Brick office mass",
+      "status": "seating or structure blocks dry starting stance",
+      "edge": "Freight platform east",
+      "mode": "walk",
+      "index": 6
+    },
+    {
+      "obstacle": "Brick office mass",
+      "status": "seating or structure blocks dry starting stance",
+      "edge": "Freight platform north",
+      "mode": "walk",
+      "index": 7
+    },
+    {
+      "obstacle": "Brick office mass",
+      "status": "seating or structure blocks dry starting stance",
+      "edge": "Freight platform west",
+      "mode": "walk",
+      "index": 8
+    },
+    {
+      "last": {
+        "1": -4.631686210632324,
+        "3": -41.790321350097656,
+        "2": 3.7953548431396484
+      },
+      "jumpRise": 0.0009622573852539062,
+      "furthestOutside": -1.0296783447265625,
+      "distance": 1.3204349279403687,
+      "status": "physically-reached-edge",
+      "minY": 3.759094715118408,
+      "edge": "Freight apron west shoulder",
+      "mode": "walk",
+      "index": 9
+    },
+    {
+      "last": {
+        "1": -5.00535249710083,
+        "3": -36.60805892944336,
+        "2": 3.7999448776245117
+      },
+      "jumpRise": 0.00023436546325683594,
+      "furthestOutside": -1.0353484153747559,
+      "distance": 1.2459301948547363,
+      "status": "physically-reached-edge",
+      "minY": 3.7741260528564453,
+      "edge": "West freight apron",
+      "mode": "walk",
+      "index": 10
+    },
+    {
+      "last": {
+        "1": -9.451757431030273,
+        "3": -31.090105056762695,
+        "2": 3.832456111907959
+      },
+      "jumpRise": 0.1446530818939209,
+      "furthestOutside": -1.1165218353271484,
+      "distance": 0.9147791862487793,
+      "status": "physically-reached-edge",
+      "minY": 3.7453832626342773,
+      "edge": "North fountain court",
+      "mode": "walk",
+      "index": 11
+    },
+    {
+      "last": {
+        "1": -9.289393424987793,
+        "3": -31.45092010498047,
+        "2": 3.7918012142181396
+      },
+      "jumpRise": 9.136988639831543,
+      "furthestOutside": -0.8699798583984375,
+      "distance": 1.2863463163375854,
+      "status": "physically-reached-edge",
+      "minY": 3.7023894786834717,
+      "edge": "North fountain court",
+      "mode": "jump",
+      "index": 11
+    },
+    {
+      "last": {
+        "1": -18.46242332458496,
+        "3": -28.22307586669922,
+        "2": 3.8056728839874268
+      },
+      "jumpRise": 0.007280111312866211,
+      "furthestOutside": -1.0430335998535156,
+      "distance": 1.2179914712905884,
+      "status": "physically-reached-edge",
+      "minY": 3.7700138092041016,
+      "edge": "Fountain outer west",
+      "mode": "walk",
+      "index": 12
+    },
+    {
+      "last": {
+        "1": -17.12751007080078,
+        "3": -24.611318588256836,
+        "2": 3.7787094116210938
+      },
+      "jumpRise": 0,
+      "furthestOutside": -1.0452022552490234,
+      "distance": 1.1594202518463135,
+      "status": "physically-reached-edge",
+      "minY": 3.7284133434295654,
+      "edge": "Fountain ledge south return",
+      "mode": "walk",
+      "index": 13
+    },
+    {
+      "last": {
+        "1": -13.705459594726562,
+        "3": -11.807093620300293,
+        "2": 3.7949817180633545
+      },
+      "jumpRise": 0.00040602684020996094,
+      "furthestOutside": -1.014540672302246,
+      "distance": 1.336817979812622,
+      "status": "physically-reached-edge",
+      "minY": 3.76070499420166,
+      "edge": "Main deck west",
+      "mode": "walk",
+      "index": 14
+    },
+    {
+      "last": {
+        "1": -17.28026580810547,
+        "3": 3.6485595703125,
+        "2": 4.1514892578125
+      },
+      "jumpRise": 1.259216070175171,
+      "furthestOutside": -1.0152068138122559,
+      "distance": 1.2750581502914429,
+      "status": "physically-reached-edge",
+      "minY": 3.7263941764831543,
+      "edge": "Berth south return",
+      "mode": "walk",
+      "index": 15
+    },
+    {
+      "last": {
+        "1": -19.10726547241211,
+        "3": 6.372501373291016,
+        "2": 3.921567440032959
+      },
+      "jumpRise": 0.13224244117736816,
+      "furthestOutside": -1.1403751373291016,
+      "distance": 1.0666723251342773,
+      "status": "physically-reached-edge",
+      "minY": 3.789324998855591,
+      "edge": "Berth south",
+      "mode": "walk",
+      "index": 16
+    },
+    {
+      "last": {
+        "1": -21.61505889892578,
+        "3": 9.111656188964844,
+        "2": 3.7089080810546875
+      },
+      "jumpRise": 0.007009029388427734,
+      "furthestOutside": -1.048607349395752,
+      "distance": 1.18004310131073,
+      "status": "physically-reached-edge",
+      "minY": 3.669248104095459,
+      "edge": "Gangway south edge",
+      "mode": "walk",
+      "index": 17
+    },
+    {
+      "last": {
+        "1": -21.638202667236328,
+        "3": 9.115041732788086,
+        "2": 3.7389919757843018
+      },
+      "jumpRise": 6.196687698364258,
+      "furthestOutside": -0.842073917388916,
+      "distance": 1.1786565780639648,
+      "status": "physically-reached-edge",
+      "minY": 3.5702641010284424,
+      "edge": "Gangway south edge",
+      "mode": "jump",
+      "index": 17
+    },
+    {
+      "obstacle": "Glazing",
+      "status": "seating or structure blocks dry starting stance",
+      "edge": "Ferry port forward",
+      "mode": "walk",
+      "index": 18
+    },
+    {
+      "obstacle": "Glazing",
+      "status": "seating or structure blocks dry starting stance",
+      "edge": "Ferry bow east",
+      "mode": "walk",
+      "index": 19
+    },
+    {
+      "last": {
+        "1": -27.08926773071289,
+        "3": -2.9811506271362305,
+        "2": 3.6654741764068604
+      },
+      "jumpRise": 0.08614921569824219,
+      "furthestOutside": -1.1799824237823486,
+      "distance": 0.6370934844017029,
+      "status": "physically-reached-edge",
+      "minY": 3.568199634552002,
+      "edge": "Ferry bow tip",
+      "mode": "walk",
+      "index": 20
+    },
+    {
+      "last": {
+        "1": -28.590120315551758,
+        "3": -2.1639983654022217,
+        "2": 3.5726397037506104
+      },
+      "jumpRise": 0,
+      "furthestOutside": -0.9949002265930176,
+      "distance": 1.120355248451233,
+      "status": "physically-reached-edge",
+      "minY": 3.558148145675659,
+      "edge": "Ferry bow west",
+      "mode": "walk",
+      "index": 21
+    },
+    {
+      "obstacle": "Bench bracket",
+      "status": "seating or structure blocks dry starting stance",
+      "edge": "Ferry outboard side",
+      "mode": "walk",
+      "index": 22
+    },
+    {
+      "obstacle": "Seat plank",
+      "status": "seating or structure blocks dry starting stance",
+      "edge": "Ferry stern",
+      "mode": "walk",
+      "index": 23
+    },
+    {
+      "last": {
+        "1": -24.06742286682129,
+        "3": 14.788697242736816,
+        "2": 3.5675811767578125
+      },
+      "jumpRise": 0,
+      "furthestOutside": -1.007150650024414,
+      "distance": 1.2428250312805176,
+      "status": "physically-reached-edge",
+      "minY": 3.559924602508545,
+      "edge": "Ferry port aft",
+      "mode": "walk",
+      "index": 24
+    },
+    {
+      "last": {
+        "1": -21.599943161010742,
+        "3": 10.252494812011719,
+        "2": 3.698277711868286
+      },
+      "jumpRise": 0.011252641677856445,
+      "furthestOutside": -1.0888299942016602,
+      "distance": 1.2450960874557495,
+      "status": "physically-reached-edge",
+      "minY": 3.6570160388946533,
+      "edge": "Gangway north edge",
+      "mode": "walk",
+      "index": 25
+    },
+    {
+      "last": {
+        "1": -21.609725952148438,
+        "3": 10.237664222717285,
+        "2": 3.69461727142334
+      },
+      "jumpRise": 0.017568588256835938,
+      "furthestOutside": -1.0287837982177734,
+      "distance": 1.2296808958053589,
+      "status": "physically-reached-edge",
+      "minY": 3.6474969387054443,
+      "edge": "Gangway north edge",
+      "mode": "jump",
+      "index": 25
+    },
+    {
+      "last": {
+        "1": -19.220178604125977,
+        "3": 15.898406028747559,
+        "2": 3.7917633056640625
+      },
+      "jumpRise": 0.0024383068084716797,
+      "furthestOutside": -1.0295848846435547,
+      "distance": 1.1703526973724365,
+      "status": "physically-reached-edge",
+      "minY": 3.764425754547119,
+      "edge": "Berth north",
+      "mode": "walk",
+      "index": 26
+    },
+    {
+      "last": {
+        "1": -18.0289249420166,
+        "3": 18.370046615600586,
+        "2": 3.7342164516448975
+      },
+      "jumpRise": 0.005573749542236328,
+      "furthestOutside": -1.0489654541015625,
+      "distance": 1.2235963344573975,
+      "status": "physically-reached-edge",
+      "minY": 3.7082018852233887,
+      "edge": "Berth north return",
+      "mode": "walk",
+      "index": 27
+    },
+    {
+      "last": {
+        "1": -13.502798080444336,
+        "3": 25.435104370117188,
+        "2": 3.7348856925964355
+      },
+      "jumpRise": 0,
+      "furthestOutside": -1.0155467987060547,
+      "distance": 1.1946632862091064,
+      "status": "physically-reached-edge",
+      "minY": 3.7215216159820557,
+      "edge": "Main deck southwest",
+      "mode": "walk",
+      "index": 28
+    },
+    {
+      "last": {
+        "1": -13.556488037109375,
+        "3": 25.439043045043945,
+        "2": 3.800001621246338
+      },
+      "jumpRise": 0.0006766319274902344,
+      "furthestOutside": -1.0189800262451172,
+      "distance": 1.2466697692871094,
+      "status": "physically-reached-edge",
+      "minY": 3.7215216159820557,
+      "edge": "Main deck southwest",
+      "mode": "jump",
+      "index": 28
+    }
+  ],
+  "gangway": {
+    "boarded": {
+      "y": 3.5799875259399414,
+      "x": -24.66292381286621,
+      "floor": "Wood",
+      "z": 9.649999618530273,
+      "minY": 3.5797197818756104,
+      "error": 0.9370761871337905,
+      "intended": -25.6
+    },
+    "returned": {
+      "y": 3.7896838188171387,
+      "x": -18.96359634399414,
+      "floor": "Wood",
+      "z": 9.631662368774414,
+      "minY": 3.579054355621338,
+      "error": 0.9235963439941415,
+      "intended": -18.04
+    }
+  }
+}

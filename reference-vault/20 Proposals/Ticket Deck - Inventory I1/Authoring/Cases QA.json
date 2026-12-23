@@ -1,0 +1,16 @@
+{
+  "elapsed_ms": 7875,
+  "failed": 0,
+  "passed": 1,
+  "results": [
+    {
+      "log": "PASS\t12507\tsettle frame checks\t2.463300000000004\tminimum gap px\t1.0162500000000136\tmaximum projected center drift px\t1.9551999999999907\tmax inter-frame center jump\t231\trotated confirmations\n",
+      "ms": 7875,
+      "passed": true,
+      "seed": 1,
+      "test": "/private/tmp/caseclicker-i1/casescheck/sweep.luau"
+    }
+  ],
+  "source_sha256": "54ca5ba5ceb05f7e92934ad860f045e1bd3c08f01501ab7a6221f5ffb42b1f95",
+  "fixture_sha256": "0ce1084a46e3c5f730013e57af212f5941ca1895b3676fe52d9c82fa2c0f6b51"
+}

@@ -1,0 +1,59 @@
+{
+  "Eruption": {
+    "phase": 5.7,
+    "visible": 27,
+    "audio": {
+      "Weather bed": {
+        "loaded": true,
+        "playing": true,
+        "gain": 0.27456915378570557,
+        "position": 0.415
+      },
+      "Transient": {
+        "loaded": true,
+        "playing": true,
+        "gain": 0.3100000023841858,
+        "position": 0.522
+      }
+    },
+    "active": true
+  },
+  "Avalanche": {
+    "phase": 4.7,
+    "visible": 25,
+    "audio": {
+      "Weather bed": {
+        "loaded": true,
+        "playing": true,
+        "gain": 0.41999998688697815,
+        "position": 0.595
+      },
+      "Transient": {
+        "loaded": true,
+        "playing": false,
+        "gain": 0,
+        "position": 0
+      }
+    },
+    "active": true
+  },
+  "Geyser": {
+    "phase": 3.8,
+    "visible": 25,
+    "audio": {
+      "Weather bed": {
+        "loaded": true,
+        "playing": true,
+        "gain": 0.27000001072883606,
+        "position": 1.146
+      },
+      "Transient": {
+        "loaded": true,
+        "playing": true,
+        "gain": 0.25999999046325684,
+        "position": 0.731
+      }
+    },
+    "active": true
+  }
+}

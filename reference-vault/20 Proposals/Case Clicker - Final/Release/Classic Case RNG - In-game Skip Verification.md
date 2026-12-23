@@ -1,0 +1,13 @@
+# Classic Case RNG — in-game Skip verification
+
+Owner decision, 2026-12-20: build and verify an in-game permanent unlock before launch. Preserve instant reward and Open Again, using the exact published private launch v5 as baseline (608180bb580248c2d5bba2cb8db0d8192f4ef1203ce76c13ccf4f7025d1effdd). The new SKU is not the old Roblox pass; leave 2129963654 off sale. Do not publish, change audience, create an active offer or charge Robux during offline development. No mobile testing.
+
+## Gates
+- Exact v5 hash, byte-verified backup, separate candidate, focused diff and full regression suite. No change to item pools, economy, Free Open or client reveal pacing.
+- The server uses Roblox policy for fresh purchase authorization and paid use. Restricted, unknown, pending or error must not grant the paid speed advantage. The earn-only case path remains available during policy or receipt-storage failure.
+- Shop discloses the exact possible outcomes and actual numerical odds from the same live draw model, per case and at current Luck. Check redirected duplicate tickets, zero and max Luck, totals, Multi-Open independent draws, stale disclosures, and accessible case paths. Charge only after explicit user action and current eligibility.
+- Product checkout must be Roblox-supported and unavailable outside the verified path. Prove that ineligible and already-paid users cannot incur a new charge; a local button check or refusing receipt application is not proof. Resolve cross-server/double-prompt behavior and recovery for any unexpected paid receipt.
+- Durable once-only entitlement: no grant on a client/prompt signal; verify exact SKU/player receipt, acknowledge only committed delivery, replay safely, rejoin across servers, no duplicate perk, defer on DataStore failure.
+- Desktop hosted acceptance on the separate launch universe: eligible instant Open Again, restricted earn-only path, true quotes, owner-only Admin, and valid existing passes. Re-submit the paid-random-items answer once the offer and controls reflect it; keep private until separately authorized. No live Robux transaction without explicit approval.
+
+Roblox sources: [content ratings](https://create.roblox.com/docs/production/promotion/content-ratings), [paid random items](https://create.roblox.com/docs/production/monetization/paid-random-items), [Shop visibility](https://create.roblox.com/docs/production/monetization/shop#list-or-unlist-items), [developer products](https://create.roblox.com/docs/production/monetization/developer-products), [MarketplaceService](https://create.roblox.com/docs/reference/engine/classes/MarketplaceService).

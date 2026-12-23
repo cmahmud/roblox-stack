@@ -1,0 +1,60 @@
+{
+  "model_sha256": "463bd0aaac1eb038b23e46e53204d69bbe9685034f2bee2650bd134c904c94dd",
+  "spec_sha256": "aadd86549fef9a28099e48bf3989e002e4a41c9d07a144481107817bb59024f3",
+  "tests": [
+    {
+      "name": "current S1",
+      "expected_failure": null,
+      "source_sha256": "239f01b572c815a10a0a5b5bf015239802fe1ac12c8fc2633d404cde141889d0",
+      "passed": 1,
+      "failed": 0,
+      "log": "PASS Shop S1: 3136 checks; 13 products; 1024 mixed extension/replay events.\n",
+      "error": ""
+    },
+    {
+      "name": "overpriced pass",
+      "expected_failure": "catalog mismatch skip",
+      "source_sha256": "fb1ecc77d92e7a5b9da230a3e86bd809f216d9f209d69e2733ad90b537d24931",
+      "passed": 0,
+      "failed": 1,
+      "log": "exit status: 2\nruntime error: <fixture>/IsolatedShop.luau:190: catalog mismatch skip\n<fixture>/IsolatedShop.luau:190 function check\n<fixture>/IsolatedShop.luau:215\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+      "error": ""
+    },
+    {
+      "name": "missing VIP gate",
+      "expected_failure": "requires_vip status",
+      "source_sha256": "69d8cc06d9af7af9d09dae402fa96d744544b8d5887624dbeb8e668169096d40",
+      "passed": 0,
+      "failed": 1,
+      "log": "exit status: 2\nruntime error: <fixture>/IsolatedShop.luau:190: requires_vip status got preview\n<fixture>/IsolatedShop.luau:190 function check\n<fixture>/IsolatedShop.luau:194 function status\n<fixture>/IsolatedShop.luau:232\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+      "error": ""
+    },
+    {
+      "name": "restart instead of extend",
+      "expected_failure": "extend at commit not quote",
+      "source_sha256": "63db10c3134279755e82f0c7491abc487ce15e1bb09ac1117c65f91006a5b452",
+      "passed": 0,
+      "failed": 1,
+      "log": "exit status: 2\nruntime error: <fixture>/IsolatedShop.luau:190: extend at commit not quote\n<fixture>/IsolatedShop.luau:190 function check\n<fixture>/IsolatedShop.luau:288\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+      "error": ""
+    },
+    {
+      "name": "shared receipt identity bypass",
+      "expected_failure": "stale status",
+      "source_sha256": "0adef636aabe19180269780ced482023c9147fa8ad5440bb70bc92887d10b6dd",
+      "passed": 0,
+      "failed": 1,
+      "log": "exit status: 2\nruntime error: <fixture>/IsolatedShop.luau:190: stale status got done\n<fixture>/IsolatedShop.luau:190 function check\n<fixture>/IsolatedShop.luau:194 function status\n<fixture>/IsolatedShop.luau:240\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+      "error": ""
+    },
+    {
+      "name": "repeated code rewards",
+      "expected_failure": "used status",
+      "source_sha256": "ba18dcffe517cbfb2e17a91b58995759ad0b4cd3c6f59f38211dcf8dd931ddfe",
+      "passed": 0,
+      "failed": 1,
+      "log": "exit status: 2\nruntime error: <fixture>/IsolatedShop.luau:190: used status got redeemed\n<fixture>/IsolatedShop.luau:190 function check\n<fixture>/IsolatedShop.luau:194 function status\n<fixture>/IsolatedShop.luau:339\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+      "error": ""
+    }
+  ]
+}

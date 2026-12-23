@@ -1,0 +1,16 @@
+{
+  "base": "48a87113727decd9e1aa3aa5a7fc3be8b975e0dbe1bd4437ac099f0c3ecebad6",
+  "sha": "f5b2f28368f54dd80698be8791a50a46cab52140a4c8bd3a43454b83dcc260c0",
+  "scripts": 92,
+  "changed": [
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4"
+  ],
+  "transforms": [
+    {
+      "patch": "apply_reel.py",
+      "changed": [
+        "StarterPlayer/StarterPlayerScripts/TicketDeckV4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+New globals: []
+New non-Roblox unknown globals: []
+Syntax errors: 0
+Standalone type diagnostics outside this gate remain.

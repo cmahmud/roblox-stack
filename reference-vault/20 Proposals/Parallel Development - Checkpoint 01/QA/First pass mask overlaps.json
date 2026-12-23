@@ -1,0 +1,84 @@
+[
+  {
+    "width": 40,
+    "height": 32,
+    "largestPairs": [
+      [
+        0.9355670103092784,
+        "Uncommon",
+        "Legendary"
+      ],
+      [
+        0.905693950177936,
+        "Common",
+        "Epic"
+      ],
+      [
+        0.8932926829268293,
+        "Rare",
+        "Ultimate"
+      ],
+      [
+        0.8725165562913907,
+        "Epic",
+        "Ultimate"
+      ],
+      [
+        0.8507462686567164,
+        "Common",
+        "Ultimate"
+      ],
+      [
+        0.8386243386243386,
+        "Uncommon",
+        "Rare"
+      ],
+      [
+        0.8369987063389392,
+        "Rare",
+        "Legendary"
+      ]
+    ]
+  },
+  {
+    "width": 64,
+    "height": 52,
+    "largestPairs": [
+      [
+        0.935278030993619,
+        "Uncommon",
+        "Legendary"
+      ],
+      [
+        0.9169370538611291,
+        "Common",
+        "Epic"
+      ],
+      [
+        0.9016393442622951,
+        "Rare",
+        "Ultimate"
+      ],
+      [
+        0.8758131283264341,
+        "Epic",
+        "Ultimate"
+      ],
+      [
+        0.8553816974869607,
+        "Rare",
+        "Legendary"
+      ],
+      [
+        0.8272189349112427,
+        "Common",
+        "Ultimate"
+      ],
+      [
+        0.8255494505494505,
+        "Uncommon",
+        "Rare"
+      ]
+    ]
+  }
+]

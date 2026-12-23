@@ -1,0 +1,18 @@
+{
+  "place": "/private/tmp/caseclicker-complete-catalogue-a7/Case Clicker - Complete Saved Catalogue.rbxlx",
+  "sha256": "911d44de028a400414c4a251680c0b76ec37b68ec197089053902f7f39d2638e",
+  "backup": "/private/tmp/caseclicker-complete-catalogue-a7/Midpoint - verified original backup.rbxlx",
+  "backupSha256": "a7bd567fb65036c1a026081b3c26e3ac40a8742e8fa7e99ed76175f8f944900a",
+  "manifest": "/private/tmp/caseclicker-complete-catalogue-a7/catalogue-expansion-manifest.json",
+  "manifestSha256": "540f59b65987604d01b973817398ed92aa55341722454de9bcdc6273f3a4bf83",
+  "existingVerified": 2573,
+  "addedVintage": 114,
+  "addedSeparateVerifiedNameTwins": 5,
+  "catalogueOfficial": 2692,
+  "historicalNoAssetId": 71,
+  "runtimeWithPositiveArchivedRap": 2320,
+  "catalogueWithoutPositiveArchivedRap": 372,
+  "sessionRewardsUnchanged": 1949,
+  "sourceClassConflictsInAdditions": 3,
+  "trimmedScope": "Two source bodies only; all case, wearable, other sources and all other XML bytes preserved."
+}

@@ -1,0 +1,13 @@
+{
+  "departed": true,
+  "elapsed": 5.6966514166560955,
+  "floor": "WoodPlanks",
+  "heldChecks": 28,
+  "heldSeconds": 1.8675542499986477,
+  "line": "Mine",
+  "ok": true,
+  "position": "0.0024261474609375, 3, 9.754673957824707",
+  "releaseSeconds": 0.5646507916972041,
+  "side": "A",
+  "stagingMoves": 1
+}

@@ -1,0 +1,14 @@
+{
+  "place": "Case Clicker - Main Balanced Cases and Characters.rbxlx",
+  "sha256": "284b0785910de9cbe5f1273461dd96b8943b4ac09de94b3af83ccb7893933b5d",
+  "donor_sha256": "74c8198b19a0953ed9fd3093cd14a4eea475d6d680da4bb7a1c57509e0c0abe0",
+  "rollback_sha256": "7ac2c0d8a8ecc4934d554fcc881716366132db81bbdd41af1fbdbca9d1f47d55",
+  "starter_case_bux": 10000,
+  "starter_tix": 0,
+  "starting_inventory": 0,
+  "default_seconds": 8,
+  "ranked_official_refs": 1949,
+  "unobtainable_in_pool": 0,
+  "colors": 22,
+  "offline_scripts": 65
+}

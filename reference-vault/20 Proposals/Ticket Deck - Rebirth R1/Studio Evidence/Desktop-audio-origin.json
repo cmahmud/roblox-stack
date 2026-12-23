@@ -1,0 +1,12 @@
+[
+  {
+    "mode": "D",
+    "description": "Continuous final-build official Studio Play: overview 1.5B and 36 Tix; inspect and cancel protective dialog; reopen and approve first +1; hover precise 37.5; approved mock QA restores eligibility for next +2 and 39 Tix; inspect two retained locked accessories and retained Multi-Open Lv3 with standard upgrades reset",
+    "sourceStartSec": 0.9333333333333333,
+    "outputStartSec": 0.0,
+    "originalPeakdB": -19.132850646972656,
+    "exportPeakdB": -19.07140350341797,
+    "audioEnvelopeCorr": 0.9999561838996129,
+    "audioBlocksAbove45dBRMS": 106
+  }
+]

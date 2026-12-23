@@ -1,0 +1,24 @@
+{
+  "model_sha256": "75ce99763c965c0041cefdeb0b6c9a4b0ed406dc92db6388fed499dcb5c4f518",
+  "spec_sha256": "9c1122a4721177c1fb477288988a6325bd467f679f4447e9e3becf27cd190839",
+  "native": "PASS Shop S1 fallback: 1781 checks, 340 native shapes over 16 icons",
+  "icons": {
+    "skip": 26,
+    "unobtainables": 18,
+    "vip": 20,
+    "double": 24,
+    "radio": 20,
+    "tag": 18,
+    "luck15": 25,
+    "luck30": 27,
+    "bux19": 17,
+    "bux49": 23,
+    "bux99": 21,
+    "bux249": 24,
+    "bux499": 29,
+    "redeem": 23,
+    "gift": 20,
+    "owned": 5
+  },
+  "preview_distinct_rasters": 48
+}

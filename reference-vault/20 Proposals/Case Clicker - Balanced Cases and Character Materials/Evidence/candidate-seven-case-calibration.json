@@ -1,0 +1,262 @@
+{
+  "scope": "Detached provisional session-only balance proposal; not runtime authorization or a real Roblox item grant.",
+  "provisionalStartingCaseBux": 10000,
+  "startingTix": 0,
+  "openingSeconds": 8,
+  "rebirthEligibleWealth": 1000000000,
+  "rebirthConversion": "1 Tix per 1B; retained remainder",
+  "multiOpen": "one weighted asset selection; all copies of that asset; quote price × quantity; cap is current Tix multi-open level",
+  "coverageSha256": "cd593fa598411123ed3fa02e15d0c147d87bbf90c28d1ec9dc2349edc860adb3",
+  "masterSha256": "b72c45f3710ec2e82fc266fb8e841cdf11945ffcfbaf6307ef54687980d237df",
+  "count": 1949,
+  "perRarityCount": [
+    278,
+    278,
+    279,
+    278,
+    279,
+    278,
+    279
+  ],
+  "perRarityMeanValues": [
+    16.0,
+    80.0,
+    142.00358422939067,
+    350.00359712230215,
+    724.0,
+    1400.0,
+    4280.0
+  ],
+  "assetTypes": {
+    "8": 1518,
+    "42": 151,
+    "46": 65,
+    "44": 48,
+    "47": 12,
+    "43": 90,
+    "45": 20,
+    "41": 45
+  },
+  "highestConfiguredCaseBuxValue": 5350,
+  "referencePolicy": "Positive dated Roblox R$ observations only. Observed date is retrieval UTC, not effective date. Internal unitValue is not Roblox RAP.",
+  "selectionPolicy": "Stable sorted (snapshot RAP Robux, numeric asset ID), equal-count quantiles. No no-price inference, no authored approval, no same Robux-to-Case-Bux rate.",
+  "cases": [
+    {
+      "case": "Common",
+      "caseId": 1,
+      "price": 25,
+      "rarityWeights": [
+        90,
+        9,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "oneDrawPerItemByRarity": [
+        25110,
+        2511,
+        278,
+        0,
+        0,
+        0,
+        0
+      ],
+      "oneDrawTickets": 7756200,
+      "currentStockExpectedPayout": 91.5,
+      "proposedMeanPayout": 23.020035842293908,
+      "proposedMeanExact": "642259/27900",
+      "proposedRtpPercent": 92.08014336917563,
+      "lossPercent": 90.0,
+      "profitPercent": 10.0,
+      "candidateCount": 835
+    },
+    {
+      "case": "Uncommon",
+      "caseId": 2,
+      "price": 75,
+      "rarityWeights": [
+        25,
+        70,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "oneDrawPerItemByRarity": [
+        6975,
+        19530,
+        1390,
+        0,
+        0,
+        0,
+        0
+      ],
+      "oneDrawTickets": 7756200,
+      "currentStockExpectedPayout": 117.9,
+      "proposedMeanPayout": 67.10017921146954,
+      "proposedMeanExact": "374419/5580",
+      "proposedRtpPercent": 89.46690561529272,
+      "lossPercent": 50.431654676258994,
+      "profitPercent": 47.805755395683455,
+      "candidateCount": 835
+    },
+    {
+      "case": "Rare",
+      "caseId": 3,
+      "price": 150,
+      "rarityWeights": [
+        0,
+        25,
+        70,
+        5,
+        0,
+        0,
+        0
+      ],
+      "oneDrawPerItemByRarity": [
+        0,
+        6975,
+        19460,
+        1395,
+        0,
+        0,
+        0
+      ],
+      "oneDrawTickets": 7756200,
+      "currentStockExpectedPayout": 135.05,
+      "proposedMeanPayout": 136.9026888166886,
+      "proposedMeanExact": "212368927/1551240",
+      "proposedRtpPercent": 91.26845921112572,
+      "lossPercent": 67.40143369175627,
+      "profitPercent": 31.594982078853047,
+      "candidateCount": 835
+    },
+    {
+      "case": "Epic",
+      "caseId": 4,
+      "price": 350,
+      "rarityWeights": [
+        0,
+        0,
+        25,
+        70,
+        5,
+        0,
+        0
+      ],
+      "oneDrawPerItemByRarity": [
+        0,
+        0,
+        6950,
+        19530,
+        1390,
+        0,
+        0
+      ],
+      "oneDrawTickets": 7756200,
+      "currentStockExpectedPayout": 191.45,
+      "proposedMeanPayout": 316.7034140429592,
+      "proposedMeanExact": "122820751/387810",
+      "proposedRtpPercent": 90.48668972655976,
+      "lossPercent": 59.74820143884892,
+      "profitPercent": 39.74820143884892,
+      "candidateCount": 836
+    },
+    {
+      "case": "Legendary",
+      "caseId": 5,
+      "price": 750,
+      "rarityWeights": [
+        0,
+        0,
+        0,
+        25,
+        70,
+        5,
+        0
+      ],
+      "oneDrawPerItemByRarity": [
+        0,
+        0,
+        0,
+        6975,
+        19460,
+        1395,
+        0
+      ],
+      "oneDrawTickets": 7756200,
+      "currentStockExpectedPayout": 251.7,
+      "proposedMeanPayout": 664.3008992805755,
+      "proposedMeanExact": "3693513/5560",
+      "proposedRtpPercent": 88.57345323741008,
+      "lossPercent": 64.89247311827957,
+      "profitPercent": 34.85663082437276,
+      "candidateCount": 835
+    },
+    {
+      "case": "Mythical",
+      "caseId": 6,
+      "price": 1500,
+      "rarityWeights": [
+        0,
+        0,
+        0,
+        0,
+        25,
+        70,
+        5
+      ],
+      "oneDrawPerItemByRarity": [
+        0,
+        0,
+        0,
+        0,
+        6950,
+        19530,
+        1390
+      ],
+      "oneDrawTickets": 7756200,
+      "currentStockExpectedPayout": 326.1,
+      "proposedMeanPayout": 1375.0,
+      "proposedMeanExact": "1375",
+      "proposedRtpPercent": 91.66666666666666,
+      "lossPercent": 69.82014388489208,
+      "profitPercent": 29.928057553956833,
+      "candidateCount": 836
+    },
+    {
+      "case": "Ultimate",
+      "caseId": 7,
+      "price": 3500,
+      "rarityWeights": [
+        0,
+        0,
+        0,
+        0,
+        10,
+        27,
+        63
+      ],
+      "oneDrawPerItemByRarity": [
+        0,
+        0,
+        0,
+        0,
+        2780,
+        7533,
+        17514
+      ],
+      "oneDrawTickets": 7756200,
+      "currentStockExpectedPayout": 407.15,
+      "proposedMeanPayout": 3146.8,
+      "proposedMeanExact": "15734/5",
+      "proposedRtpPercent": 89.90857142857142,
+      "lossPercent": 45.58064516129032,
+      "profitPercent": 54.41935483870968,
+      "candidateCount": 836
+    }
+  ]
+}

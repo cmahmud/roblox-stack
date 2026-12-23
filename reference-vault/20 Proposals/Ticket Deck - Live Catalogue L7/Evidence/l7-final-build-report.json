@@ -1,0 +1,47 @@
+{
+  "place": "Ticket Deck v4 - Live Catalogue L7 Final Review.rbxlx",
+  "sha256": "0fa5ab912534bc5b998c3c870635f17b00d65d72723bdf07a13d50e2fa5fd4df",
+  "baseline_sha256": "00f18537e268230c81e629713a90b0f89ea7659aa79ad7059b9f52dc23527979",
+  "master_sha256": "b72c45f3710ec2e82fc266fb8e841cdf11945ffcfbaf6307ef54687980d237df",
+  "receipt_ledger_sha256": "c0854463665a6a7f98f87d4ff141926c9d3567a393f778555c140953fb0ef42b",
+  "baseline_byte_inverse_verified": true,
+  "retained": 489,
+  "new_verified": 2084,
+  "verified": 2573,
+  "unresolved_excluded": 71,
+  "rap_positive_receipt_matches": 2320,
+  "no_rap": 253,
+  "conflicts_without_quote": [
+    "76059498",
+    "76063110"
+  ],
+  "classic_status_counts": {
+    "Limited": 1152,
+    "Not limited": 155,
+    "Limited U": 1263,
+    "Unknown": 2,
+    "Modern collectible": 1
+  },
+  "role_counts_from_audit": {
+    "prize": 33,
+    "admin": 1,
+    "staff": 2,
+    "event": 3
+  },
+  "legacy_count": 25,
+  "snapshot_first_utc": "2026-12-19T01:26:22Z",
+  "snapshot_last_utc": "2026-12-19T02:37:45Z",
+  "catalogue_script_bytes": 52077,
+  "expected_script_count": 55,
+  "data_module_bytes": {
+    "L7CatalogueData01": 54117,
+    "L7CatalogueData02": 55136,
+    "L7CatalogueData03": 55364,
+    "L7CatalogueData04": 54429,
+    "L7CatalogueData05": 55127,
+    "L7CatalogueData06": 55117,
+    "L7CatalogueData07": 53861,
+    "L7CatalogueData08": 44684,
+    "L7CatalogueData09": 1477
+  }
+}

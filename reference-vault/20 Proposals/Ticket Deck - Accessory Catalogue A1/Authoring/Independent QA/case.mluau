@@ -1,0 +1,90 @@
+
+#DATA#
+local Settings=(function()
+#SETTINGS#
+end)()
+local balance=0
+local instant=true
+local vv={Value=0}
+local upgrade={model={quote=function() return {value=1} end}}
+local index,receipt,quantity,itemIndex=1,0,1,1
+local ticket,winner={},1
+local state,resultVersion,stampReceipt,noAskReceipt="Reward",1,0,nil
+local saleErrorReceipt,autoPreviewText
+local settings={model=Settings.new({skipOwned=true})}
+local MAX=9007199254740991
+local calls=0
+local forced=1
+local Random={new=function()
+  return {NextInteger=function(_,a,b) calls+=1;expect(a==1 and forced<=b,"test draw in ticket interval");return forced end}
+end}
+local function active(name) return state==name end
+local function saleConfirmEnabled() return settings.model:get("saleConfirm") end
+local function setSaleConfirmEnabled(x) return settings.model:set("saleConfirm",x) end
+local function event() end
+local function showReward() end
+local function halt() end
+local function rebuild() end
+local function soundMotion() end
+#STACK_AND_QTY#
+local function quote() return currentStack and currentStack.total or 0 end
+#SAMPLE#
+#AWARD#
+local function ticketFor(tier,id)
+  local w=odds[tier]
+  local n=1
+  for i=1,id-1 do n+=w[i] end
+  return n
+end
+for tier=1,7 do
+  index=tier
+  for won=1,7 do
+    forced=ticketFor(tier,won)
+    local id=Catalogue.find(pool[won].id)
+    expect(id and id.rarity==won,"original canonical lookup")
+    for _,count in ipairs({1,100,1000000}) do
+      upgrade.model.quote=function() return {value=count} end
+      local cost=costs[tier]*count
+      local drawn,oldReceipt=calls,receipt
+      setCaseBux(cost-1)
+      eq(nextSample(count,receipt),false,"insufficient funds does not draw")
+      eq(calls,drawn,"insufficient funds preserves random state")
+      eq(receipt,oldReceipt,"insufficient funds preserves prior receipt")
+      eq(balance,cost-1,"insufficient funds preserves wallet")
+      setCaseBux(cost)
+      expect(settings.model:set("autoSellRarities",{[won]=true}),"explicit rarity filter")
+      expect(settings.model:set("autoSellMaxRap",id.inGameRap),"inclusive RAP cap")
+      expect(settings.model:set("autoSell",true),"deliberate enable")
+      instant=(count~=100)
+      eq(nextSample(count,receipt),true,"finite affordable order draws")
+      eq(calls,drawn+1,"one draw, even for big stacks")
+      eq(receipt,oldReceipt+1,"advances once");eq(currentStack.count,count,"keep chosen quantity")
+      eq(currentStack.unit,id.inGameRap,"canonical mock RAP")
+      eq(currentStack.total,id.inGameRap*count,"stack accounting")
+      eq(sf:GetAttribute("MockQuantity"),count,"quantity telemetry")
+      eq(sf:GetAttribute("MockCatalogueId"),id.id,"reward canonical id")
+      eq(sf:GetAttribute("MockOutcome"),id.name,"reward canonical name")
+      eq(sf:GetAttribute("MockOpeningCost"),cost,"total quote")
+      eq(sf:GetAttribute("MockPayout"),0,"Auto-Sell preview cannot settle")
+      eq(balance,0,"Auto-Sell preview cannot credit")
+      eq(sf:GetAttribute("SettingsAutoSellLast"),"would-sell","Auto-Sell uses actual item rarity, inclusive RAP")
+      local other=won%7+1
+      expect(settings.model:set("autoSellRarities",{[other]=true}),"alternate rarity")
+      eq(settings.model:get("autoSell"),false,"filter change disarms preview")
+      expect(settings.model:set("autoSell",true),"re-enable alternate rarity")
+      local reason,w=settings.model:shouldAutoSell({rarity=won,unitRap=id.inGameRap,locked=false,protected=false})
+      eq(reason,false,"other rarity does not match");eq(w,"rarity","reason is rarity")
+      state="Reward";resultVersion+=1
+      setSaleConfirmEnabled(false)
+      award("Quicksold",oldReceipt,resultVersion,quote())
+      eq(balance,0,"stale result cannot pay")
+      award("Quicksold",receipt,resultVersion,quote())
+      eq(state,"Sold","sold stays visible")
+      eq(balance,count*id.inGameRap,"exact combined payout")
+      award("Quicksold",receipt,resultVersion,quote())
+      eq(balance,count*id.inGameRap,"duplicate click cannot pay twice")
+    end
+  end
+end
+print("PASS:",checks,"cases exact draws",calls,"accepted receipts",receipt,"one stack per action")
+

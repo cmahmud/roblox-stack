@@ -1,0 +1,18 @@
+{
+  "source_sha256": "7dd2bf2ece0c7fb30b5350d138d93b790048ca303b14fdf808efed73da184c78",
+  "fixture_sha256": "7fb9d4e7eff63e4cfdcc5973308601023a911907c5907d5805930c91892ad1de",
+  "headless": {
+    "elapsed_ms": 580,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "PASS\t3072\t1032192\t987666440557\t1935684823151511\t336\t987666440076\t1935684820667181\t21\n",
+        "ms": 580,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/caseclicker-i4/filters/I4Matrix.luau"
+      }
+    ]
+  }
+}

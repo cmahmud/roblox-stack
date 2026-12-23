@@ -1,0 +1,523 @@
+{
+  "initial": {
+    "Castle": {
+      "position": "130, 157.5399932861328, -624",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 0
+    },
+    "Lift": {
+      "position": "245, 9.9399995803833, -31",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 9.5367431640625e-07
+    },
+    "Caldera": {
+      "position": "-224, 197.5399932861328, -594",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 0
+    },
+    "Pass": {
+      "position": "315, 201.5399932861328, -552",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 0
+    },
+    "Cable": {
+      "position": "235, 62.540000915527344, -52",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 0
+    },
+    "Boat": {
+      "position": "74, -2.809999942779541, 120",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 4.76837158203125e-07
+    },
+    "Summit": {
+      "position": "336, 265.5400085449219, -205",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 0
+    },
+    "Scenic": {
+      "position": "-4, -2.809999942779541, 126",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 4.76837158203125e-07
+    },
+    "Mine": {
+      "position": "168, 9.9399995803833, -18",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 9.5367431640625e-07
+    },
+    "Undercroft": {
+      "position": "-300, 11.539999961853027, -612",
+      "phase": "A",
+      "trips": 0,
+      "ready": true,
+      "servoError": 9.5367431640625e-07
+    }
+  },
+  "seat": {
+    "finished": true,
+    "name": "seat",
+    "positioned": 1,
+    "rides": {
+      "1": {
+        "air": 197,
+        "checkpoints": {
+          "19": {
+            "y": 3.3299503326416016,
+            "cart": 118.3056640625,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "18": {
+            "y": 3.3299503326416016,
+            "cart": 111.01713562011719,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "9": {
+            "y": 3.3299503326416016,
+            "cart": -133.71534729003906,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "1": {
+            "y": 3.3299503326416016,
+            "cart": -299.9728088378906,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "15": {
+            "y": 3.3299503326416016,
+            "cart": 58.12559509277344,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "3": {
+            "y": 3.3299503326416016,
+            "cart": -285.77099609375,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "2": {
+            "y": 3.3299503326416016,
+            "cart": -295.7626647949219,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "5": {
+            "y": 3.3299503326416016,
+            "cart": -250.49069213867188,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "4": {
+            "y": 3.3299503326416016,
+            "cart": -270.860595703125,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "7": {
+            "y": 3.3299503326416016,
+            "cart": -197.92742919921875,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "6": {
+            "y": 3.3299503326416016,
+            "cart": -226.0360870361328,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "14": {
+            "y": 3.3299503326416016,
+            "cart": 31.714492797851562,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "8": {
+            "y": 3.3299503326416016,
+            "cart": -167.05714416503906,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "16": {
+            "y": 3.3299503326416016,
+            "cart": 80.62664031982422,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "17": {
+            "y": 3.3299503326416016,
+            "cart": 98.25005340576172,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "13": {
+            "y": 3.3299503326416016,
+            "cart": 1.6250005960464478,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "12": {
+            "y": 3.3299503326416016,
+            "cart": -30.482128143310547,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "11": {
+            "y": 3.3299503326416016,
+            "cart": -64.893798828125,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          },
+          "10": {
+            "y": 3.3299503326416016,
+            "cart": -99.13199615478516,
+            "z": -1.25,
+            "phase": "Outbound",
+            "seat": "SeatR",
+            "ground": "Air",
+            "x": 3.649993896484375
+          }
+        },
+        "seated": 197,
+        "board": {
+          "y": 3.3299503326416016,
+          "cart": -300.0003662109375,
+          "z": -1.25,
+          "phase": "A",
+          "seat": "SeatR",
+          "ground": "Air",
+          "x": 3.649993896484375
+        },
+        "seat": true,
+        "arrived": true,
+        "disembarked": true,
+        "modeVerified": true,
+        "start": "A",
+        "arrival": {
+          "y": 3.3299503326416016,
+          "cart": 119.98236083984375,
+          "z": -1.25,
+          "phase": "B",
+          "seat": "SeatR",
+          "ground": "Air",
+          "x": 3.649993896484375
+        },
+        "count": 197,
+        "exit": {
+          "y": 3.4589834213256836,
+          "cart": 120,
+          "z": 9.3797607421875,
+          "phase": "B",
+          "seat": "-",
+          "ground": "WoodPlanks",
+          "x": 0.08090972900390625
+        },
+        "target": "B",
+        "minimum": 3.3299503326416016,
+        "stage": "done",
+        "maximum": 3.6499977111816406
+      }
+    },
+    "passed": true,
+    "walk": {
+      "1": {
+        "floor": "WoodPlanks",
+        "remaining": 0.7714858055114746,
+        "to": "up A",
+        "pos": "-300, 14.99852180480957, -599.978515625"
+      },
+      "3": {
+        "floor": "WoodPlanks",
+        "remaining": 1.0098991394042969,
+        "to": "center aisle B",
+        "pos": "120.93659973144531, 14.97681713104248, -612.1669921875"
+      },
+      "2": {
+        "floor": "WoodPlanks",
+        "remaining": 0.9532475471496582,
+        "to": "walk aboard A",
+        "pos": "-300, 14.999061584472656, -610.8767700195312"
+      },
+      "5": {
+        "floor": "WoodPlanks",
+        "remaining": 0.8986260294914246,
+        "to": "off B",
+        "pos": "120.01509857177734, 15.010526657104492, -598.8284301757812"
+      },
+      "4": {
+        "floor": "WoodPlanks",
+        "remaining": 0.923777163028717,
+        "to": "disembark B",
+        "pos": "120.0809097290039, 14.999999046325684, -602.6202392578125"
+      },
+      "6": {
+        "floor": "Pavement",
+        "remaining": 0.8655732870101929,
+        "to": "down B",
+        "pos": "120.00141906738281, 10.9993896484375, -590.5613403320312"
+      }
+    }
+  },
+  "seat lines": {
+    "Castle": {
+      "position": "-63.77867126464844, 194.80511474609375, -624",
+      "phase": "Inbound",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    },
+    "Lift": {
+      "position": "245, 9.939998626708984, -31",
+      "phase": "LastA",
+      "trips": 2,
+      "ready": true,
+      "servoError": 9.5367431640625e-07
+    },
+    "Caldera": {
+      "position": "-498, 161.5399932861328, -570",
+      "phase": "B",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    },
+    "Pass": {
+      "position": "196.2584991455078, 166.9398193359375, -608.6184692382812",
+      "phase": "Inbound",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    },
+    "Cable": {
+      "position": "260.4355163574219, 135.21286010742188, -113.16633605957031",
+      "phase": "Inbound",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    },
+    "Boat": {
+      "position": "74, -2.809999942779541, 120",
+      "phase": "A",
+      "trips": 2,
+      "ready": true,
+      "servoError": 4.76837158203125e-07
+    },
+    "Summit": {
+      "position": "315, 201.5399932861328, -517",
+      "phase": "B",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    },
+    "Scenic": {
+      "position": "40.94613265991211, -2.809999465942383, 195.91619873046875",
+      "phase": "Inbound",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    },
+    "Mine": {
+      "position": "168, 9.9399995803833, -18",
+      "phase": "A",
+      "trips": 2,
+      "ready": true,
+      "servoError": 9.5367431640625e-07
+    },
+    "Undercroft": {
+      "position": "120, 11.539999961853027, -612",
+      "phase": "B",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    }
+  },
+  "span": {
+    "finished": true,
+    "name": "span",
+    "positioned": 1,
+    "rides": [],
+    "passed": true,
+    "walk": {
+      "1": {
+        "floor": "WoodPlanks",
+        "remaining": 0.8318653106689453,
+        "to": "east ascent",
+        "pos": "-521.332763671875, 146.83934020996094, -353.2053527832031"
+      },
+      "3": {
+        "floor": "WoodPlanks",
+        "remaining": 0.7143797278404236,
+        "to": "span 2",
+        "pos": "-593.4183349609375, 147.05711364746094, -404.58526611328125"
+      },
+      "2": {
+        "floor": "WoodPlanks",
+        "remaining": 0.766508162021637,
+        "to": "span 1",
+        "pos": "-557.369140625, 147.05711364746094, -378.89068603515625"
+      },
+      "5": {
+        "floor": "WoodPlanks",
+        "remaining": 0.8769711256027222,
+        "to": "span 4",
+        "pos": "-665.2993774414062, 147.05870056152344, -455.819580078125"
+      },
+      "4": {
+        "floor": "WoodPlanks",
+        "remaining": 0.9289136528968811,
+        "to": "span 3",
+        "pos": "-629.2503662109375, 147.05711364746094, -430.1250915527344"
+      },
+      "6": {
+        "floor": "WoodPlanks",
+        "remaining": 0.842336118221283,
+        "to": "west descent",
+        "pos": "-687.3361206054688, 138.9263458251953, -471.5265808105469"
+      }
+    }
+  },
+  "span lines": {
+    "Castle": {
+      "position": "130, 157.5399932861328, -624",
+      "phase": "A",
+      "trips": 2,
+      "ready": true,
+      "servoError": 0
+    },
+    "Lift": {
+      "position": "245, 62.540000915527344, -31",
+      "phase": "B",
+      "trips": 3,
+      "ready": true,
+      "servoError": 0
+    },
+    "Caldera": {
+      "position": "-349.60760498046875, 181.03680419921875, -582.9978637695312",
+      "phase": "Inbound",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    },
+    "Pass": {
+      "position": "315, 201.5399932861328, -552",
+      "phase": "A",
+      "trips": 2,
+      "ready": true,
+      "servoError": 0
+    },
+    "Cable": {
+      "position": "235, 62.540000915527344, -52",
+      "phase": "A",
+      "trips": 2,
+      "ready": true,
+      "servoError": 0
+    },
+    "Boat": {
+      "position": "74, -2.802093029022217, 194.437255859375",
+      "phase": "Outbound",
+      "trips": 2,
+      "ready": true,
+      "servoError": 0
+    },
+    "Summit": {
+      "position": "320.4137268066406, 218.0389404296875, -436.567626953125",
+      "phase": "Inbound",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    },
+    "Scenic": {
+      "position": "-4, -2.809999942779541, 126",
+      "phase": "A",
+      "trips": 2,
+      "ready": true,
+      "servoError": 4.76837158203125e-07
+    },
+    "Mine": {
+      "position": "228, 9.9399995803833, -18",
+      "phase": "B",
+      "trips": 3,
+      "ready": true,
+      "servoError": 9.5367431640625e-07
+    },
+    "Undercroft": {
+      "position": "65.86663818359375, 11.539999961853027, -612",
+      "phase": "Inbound",
+      "trips": 1,
+      "ready": true,
+      "servoError": 0
+    }
+  }
+}

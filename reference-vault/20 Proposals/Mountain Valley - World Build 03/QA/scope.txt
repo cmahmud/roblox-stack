@@ -1,0 +1,25 @@
+{
+  "sha256": "1c8bf21927df5ec23f974fd5ce75670fa6fe984cfe665e50fbb66c135764dde4",
+  "untouchedBuild02": "e9f44cad91106dcadd3345fbe6c392ada0efccc6572a31e5dfe00bd31db05065",
+  "unchangedRuntimeSource": [
+    "CCGame",
+    "CCSocialServer",
+    "CCInterface",
+    "CCWeatherServer"
+  ],
+  "referencedRoots": {
+    "CCWorld03LowerShore": 208,
+    "Greenfinch": 175,
+    "CCCaseModels": 1904
+  },
+  "preservedCaseModels": {
+    "Common": 221,
+    "Uncommon": 247,
+    "Rare": 257,
+    "Epic": 254,
+    "Legendary": 207,
+    "Mythical": 261,
+    "Ultimate": 450
+  },
+  "capturedExternalMeshParts": 0
+}

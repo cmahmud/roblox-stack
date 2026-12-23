@@ -1,0 +1,41 @@
+{
+  "seven": {
+    "Legendary": 207,
+    "Ultimate": 450,
+    "Common": 221,
+    "Epic": 254,
+    "Mythical": 261,
+    "Uncommon": 247,
+    "Rare": 257
+  },
+  "economy": {
+    "checks": {
+      "20": "Rebirth retained locked worn, reset Bux and retained unused Tix plus mock award",
+      "19": "Stale rebirth preview refused",
+      "18": "Self trade rejected",
+      "9": "Equipped the selected copy",
+      "1": "Fresh QA fixture 1000 / 7 / 12",
+      "15": "Own eligible copy listed",
+      "3": "Common -25 exact, extra copy once",
+      "2": "Seven case rows",
+      "5": "Changed payload refused",
+      "4": "Exact replay preserves 975 / 13",
+      "7": "Exact quicksell at 100% RAP: +80, no fee",
+      "6": "Locked sibling payout refused",
+      "14": "Manual double exactly two distinct receipts",
+      "8": "Quicksell replay invariant",
+      "16": "Own listing purchase refused",
+      "17": "Unlist releases copy",
+      "13": "Manual multi uses Tix",
+      "12": "Click awards new power",
+      "11": "Click power increased with Case-Bux",
+      "10": "Locked the equipped copy"
+    },
+    "ending": {
+      "tix": 10,
+      "copies": 2,
+      "rebirths": 1,
+      "bux": 0
+    }
+  }
+}

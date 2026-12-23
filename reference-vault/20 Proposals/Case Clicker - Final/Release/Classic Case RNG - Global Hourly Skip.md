@@ -1,0 +1,19 @@
+# Classic Case RNG – global eligible hourly Skip candidate
+
+- Candidate: `Studio Test Build/Classic Case RNG - Global Hourly Skip.rbxlx`, SHA-256 `8de93fff17c95745ba077d0ba61df53b2811b35a56a7d41a0f08e1dab65ca65a`.
+- Exact pre-change backup: `Backups/Hourly p1lr pilot v10 - verified before global hourly.rbxlx`, SHA-256 `7e5624159335c1f9b79c30ec5769b65a29492ba83bb3fe870f7c80d46a4bc71b`.
+- Exactly two lines in Bootstrap: global hourly offer approval true, owner-only pilot off. The reverse is byte-identical to v10. The native/permanent Skip offer remains OFF, and there are no changes to pacing, rewards, probabilities or any other script/asset.
+
+In-game hourly checkout uses product 3749185044 only for the hosted launch universe 10791834547/root 119592737653995. The client and server require an actual Roblox price of exactly **50 Robux**, platform On Sale, actual published case odds and matching current Luck odds version, an active loaded session, and a fresh authoritative Roblox policy response explicitly allowing paid random items. The platform still must keep this product **Unlisted**, with any pricing optimization/regional pricing off. Existing legacy native ownership prevents redundant spending. Every genuine distinct receipt extends paid access by exactly 3,600 seconds, persisted across rejoin; replay does not extend. Earn-only opening and instant eligible Skip are unchanged.
+
+## Verification
+
+Existing lints, retired QA checks, exact source reversal, all 92 compiled scripts, 35/35 headless suites, and no new LSP unknown globals or syntax errors. The exact native-game remote entry points were driven with simulated Roblox services, including actual case tables and odds. Both an ordinary eligible user and eligible owner reached the simulated purchase prompt, while a restricted user was denied even after seeing odds. Also tested policy failure, wrong world, Studio, stale luck, price mismatch, platform OFF, duplicate receipt IDs, and intentionally leaving the pilot-only flag on as a failing control. This is not a hosted Roblox payment test. No platform sale state, media, Studio file or published build was changed by the local builder.
+
+See `Evidence/Global Hourly Skip/`, [[Classic Case RNG - Hourly p1lr Pilot]] and [[Classic Case RNG - Hourly Skip Checkout OFF]].
+
+Independent review reconfirmed the exact SHA and two rollout flags. Required 50 Robux quote, policy/odds gates and once-only receipt credit passed independent smoke; no real purchase was tested. The native permanent Skip pass stays off sale: [Roblox documents native passes as always listed](https://create.roblox.com/docs/production/monetization/shop#list-or-unlist-items), while no documented per-buyer precharge gate protects the exterior Store checkout.
+
+### Live hourly Skip, 2026-12-21 04:18 UTC
+
+Published public Classic Case RNG place 119592737653995 (universe 10791834547) v12; exact reviewed SHA-256 `8de93fff17c95745ba077d0ba61df53b2811b35a56a7d41a0f08e1dab65ca65a`. Creator Dashboard published-only history confirmed v12; Studio read-back matched 92/92 source lengths and CRC32. Official Open Cloud PATCH 204 and GET 200 show hourly product 3749185044 on sale at fixed 50 Robux, no managed pricing; Shop catalog confirms Unlisted. Submitted the existing affirmative paid random reward-rate declaration with resulting age/location-specific IARC variants. Permanent pass 2129963654 confirmed off sale; no documented native website pre-charge eligibility/odds control. Neither underlying opening mechanic nor receipt handling was changed. No Robux purchase completed; native delivered receipt unverified. The live client joined an already-occupied server and did not prove the v12 native prompt. Rollback for sales is to turn off the product without removing its receipt route. Previous hosted version v10 and its exact backup preserved.

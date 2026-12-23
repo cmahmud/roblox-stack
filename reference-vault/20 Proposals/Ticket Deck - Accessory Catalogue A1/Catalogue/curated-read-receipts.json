@@ -1,0 +1,78 @@
+[
+  {
+    "assetId": "10468797",
+    "source": "https://catalog.roblox.com/v1/catalog/items/10468797/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:05.269057+00:00",
+    "http": 200,
+    "responseSha256": "6473cc4b7f913cd4f8fc54747ea4361f53ca9bed8c8635e4de42bb2037928c6f"
+  },
+  {
+    "assetId": "98253569",
+    "source": "https://catalog.roblox.com/v1/catalog/items/98253569/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:05.897576+00:00",
+    "http": 200,
+    "responseSha256": "436167cec9de5cc9542d02309fabf050f5066e69178194396fa39b4b241601e1"
+  },
+  {
+    "assetId": "97886188",
+    "source": "https://catalog.roblox.com/v1/catalog/items/97886188/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:06.484140+00:00",
+    "http": 200,
+    "responseSha256": "6f53fe755281f9744a26afe5f6160efbe5f6432b6b05d0e3e8c29eb5a14da7c9"
+  },
+  {
+    "assetId": "99254437",
+    "source": "https://catalog.roblox.com/v1/catalog/items/99254437/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:07.080464+00:00",
+    "http": 200,
+    "responseSha256": "a6ff5defdc204801197c475fe1ec9eb84fe107e5d8e88a79cb11d9fd6865d86f"
+  },
+  {
+    "assetId": "264611665",
+    "source": "https://catalog.roblox.com/v1/catalog/items/264611665/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:07.689788+00:00",
+    "http": 200,
+    "responseSha256": "5b862aea1184e0714d0028f84bef8e2d95c581557b0725e19100f232caa56f16"
+  },
+  {
+    "assetId": "1235488",
+    "source": "https://catalog.roblox.com/v1/catalog/items/1235488/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:08.260133+00:00",
+    "http": 200,
+    "responseSha256": "201190a09339211088d2fa5e29b1ee7b3ca42edfb60a9f5afed25b0f6807abe4"
+  },
+  {
+    "assetId": "172309919",
+    "source": "https://catalog.roblox.com/v1/catalog/items/172309919/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:08.822053+00:00",
+    "http": 200,
+    "responseSha256": "988476e4cd0863c89b0e6dba5eb36deefbf7a2b1e525bd0421d462afdc3e4d99"
+  },
+  {
+    "assetId": "1323384",
+    "source": "https://catalog.roblox.com/v1/catalog/items/1323384/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:09.430354+00:00",
+    "http": 200,
+    "responseSha256": "d28ee3d21c28b9e2587f4cbf7e1a98b87db860bb362c3cd824764716d1ba1cd9"
+  },
+  {
+    "assetId": "628771505",
+    "source": "https://catalog.roblox.com/v1/catalog/items/628771505/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:10.063910+00:00",
+    "http": 200,
+    "responseSha256": "2b9cbd09afd8f0f7e4d9e51c034271e7150fc97784c92a6ce519c61f1356e7a5"
+  },
+  {
+    "assetId": "193659065",
+    "source": "https://catalog.roblox.com/v1/catalog/items/193659065/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:10.656613+00:00",
+    "http": 200,
+    "responseSha256": "e9d577b89f31b2f67e08fc79b6ed861221f68869970fd5b735723ab29cb211f9"
+  },
+  {
+    "assetId": "6845619373",
+    "source": "https://catalog.roblox.com/v1/catalog/items/6845619373/details?itemType=Asset",
+    "observedUtc": "2026-12-18T01:48:11.255352+00:00",
+    "http": 429
+  }
+]

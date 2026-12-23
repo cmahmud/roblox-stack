@@ -1,0 +1,25 @@
+{
+  "clients": [
+    {
+      "caller": 1,
+      "quote": 15
+    },
+    {
+      "caller": 2,
+      "quote": 15
+    }
+  ],
+  "changed": {
+    "n": 7
+  },
+  "restored": {
+    "n": 4
+  },
+  "outage": {
+    "after": 4,
+    "committed": false
+  },
+  "cleanup": {
+    "sessions": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "checks": "PASS runtime adapter 1500 checks",
+  "verified_icons": 16,
+  "module_sha256": "cecf21d47000b09960d4febc20ec9d1be95908300234795cb6850094bb0becce",
+  "runtime_doubles": true,
+  "readback_scope": "Real per-sprite byte roundtrip in packager; adapter unit test has stubbed Roblox APIs. Verify actual Studio runtime independently.",
+  "rejected_invalid_variants": [
+    "digest",
+    "sprite order",
+    "off atlas",
+    "duplicate",
+    "blank"
+  ]
+}

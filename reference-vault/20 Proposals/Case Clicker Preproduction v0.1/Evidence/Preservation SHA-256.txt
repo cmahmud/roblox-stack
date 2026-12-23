@@ -1,0 +1,41 @@
+7e7da0c9c2dd7d89f12bcf6e4450157eeab614e022afa4cf5f61e8e3a5cb5018  UI Prototypes/Case Designs/Case Designs - Keystone.rbxl
+4eea26234ea3fcaf1385da1cf9eb67be2206b1b57b7fb068ce6edb4563c2151a  UI Prototypes/Case Designs/Case Clicker - Heritage Fidelity Study.rbxl
+e61c97cd20201f37b4dd4444268dc37884e2f6201434473a57b6e251276e4ca1  UI Prototypes/Case Designs/Case Clicker - Common Slice v1.rbxl
+02fc6834d6f049022106bad947cd98742626d1ada8eb8855f0bbc3dcf73ac0bc  UI Prototypes/Case Designs/Case Designs.rbxl
+e53572c3502a7589bae5106716dc329b2ed6191b7ddf7557f4ab52bfd5da3066  UI Prototypes/Case Designs/Case Clicker - Heritage Gallery Pass.rbxl
+2dc9f523c0a196ff9ef81dd3ad5fa15056d94e9aee83ba85dc84320f70e964d3  UI Prototypes/Case Designs/Case Clicker - Heritage Study.rbxl
+5e35b6888302966ed376cc16944b61da61dc3a0b02cabeae5492d2f5bbd4c9b2  UI Prototypes/Case Designs/Case Designs - Polished R2.rbxl
+10fcca3675e27e837a2a84ac96c40d62a1424264d181b1ddceaec460d1313ef4  UI Prototypes/Case Designs/Case Designs - Three Direction Study.rbxl
+5ab916740ae32ad01c98852db39495d0ae9fe8bfc42aedb8becdaa69f759cd97  UI Prototypes/Case Designs/Case Study ABC - Keystone R2.rbxl
+1cd64c2ae13e516fdfd6c06e9787fe33048e62cafaa1bcedb0028e3be5c6c564  UI Prototypes/Case Designs/Studio Recovery - Place1 A - 2026-12-14.rbxl
+ab75824455ad0426a4b4cc7ad00ab0d0d9b98863455352856b23289160bd2c80  UI Prototypes/Case Designs/Case Clicker - Heritage Footage Pass.rbxl
+ed613576f1cd0d8661d7d50a5141fc97c08563aa18f35d3e988d9d2ea52fdb3e  UI Prototypes/Case Designs/Case Clicker - Heritage Art Pass.rbxl
+0d21648915827be7e46bf89789400db8142ca610cc9855ddcd8bd964b8e87d13  UI Prototypes/Blender Case Color Benchmarks/Case Clicker - Color Benchmarks.blend
+68fb6c0f70e2f89530df20988b75b26bf8e54a68c972b583aca8982b084cf239  UI Prototypes/Case Study ABC.rbxl
+aa2aa7914edc3ca05b13da87ed5373df56fa1a2af2f57b687ccf9d1f84929043  UI Prototypes/Blender Case Benchmarks/Case Clicker - Blender Benchmarks.blend
+b3c88e8c1b3e82941c6b49942cbc6b4fc438b7932887d813669316c549c6341c  UI Prototypes/Three Direction Study Evidence/Three Directions - Ultimate Mesh Comparison.blend
+68fb6c0f70e2f89530df20988b75b26bf8e54a68c972b583aca8982b084cf239  UI Prototypes/Studio Cleanup Snapshot 2026-12-14/Case Study ABC.rbxl
+9c9dd3f3add3da7dedaf8d2c68b0f25f063c51ff7da0bab7aa2c74275166f01c  UI Prototypes/Studio Cleanup Snapshot 2026-12-14/Autosave - Template_95206881_AutoRecovery_1_20261107_141616.rbxl
+7e7da0c9c2dd7d89f12bcf6e4450157eeab614e022afa4cf5f61e8e3a5cb5018  UI Prototypes/Studio Cleanup Snapshot 2026-12-14/Case Designs - Keystone.rbxl
+2dc9f523c0a196ff9ef81dd3ad5fa15056d94e9aee83ba85dc84320f70e964d3  UI Prototypes/Studio Cleanup Snapshot 2026-12-14/Case Clicker - Heritage Study.rbxl
+82896aa0da4f25de7e08430538371b35126743c8f39083f3b2e9207ec03914de  UI Prototypes/Studio Cleanup Snapshot 2026-12-14/Autosave - Template_95206881_AutoRecovery_1.rbxl
+5ab916740ae32ad01c98852db39495d0ae9fe8bfc42aedb8becdaa69f759cd97  UI Prototypes/Studio Cleanup Snapshot 2026-12-14/Case Study ABC - Keystone R2.rbxl
+75f4217bf8fc0838841e4c695659451bd6f020fc3af1a18e29131b7d15cd52bd  UI Prototypes/Keystone Case Study/Case Clicker - Keystone.blend
+140becdb6596254a27911aedfd6ec22f991137d2c5ad7a4e695d0925343fba5e  UI Prototypes/Heritage Art Pass Review/Common 3D Study/Common - Blender Refinement.blend
+78c9ea5052bf18b51c9c6cf85ef81e9508955411581debbfb58d27c6bcf85192  UI Prototypes/Case Study ABC - Studio Recovery 2026-12-14.rbxl
+cc1086814ded51e480530cc7d68e276947ab6f80d9e7df24575d15635ccab12a  UI Prototypes/Keystone R2 and Concept A Review/Case Clicker - Keystone R2.blend
+09d6d90306233ba5b66bcb5873f4465ba0b0be59c9137b78a6bdbfb5ae193b3a  UI Prototypes/Heritage Fidelity Review/Cobalt Study/Cobalt - Blender.blend
+47ce7e55b9353553454c287cc943b00e18f8716f868962130b8b86d457982650  Project Knowledge/10 Decisions/DEC-006.md
+3f005d04916a930e96daf9eacca088316a00cd9765032dc869029cd5f08cc632  Project Knowledge/10 Decisions/DEC-002.md
+0e185975fa89c98235f934d870c7b51c2ecda73da35495877a7c05bf6f4d58a8  Project Knowledge/10 Decisions/DEC-012.md
+1a8e6d1d412fe129c93b1191bb8946305b21419dd314e811fd8adc6a943a819d  Project Knowledge/10 Decisions/DEC-003.md
+4f2ecc5139c13168ec5c5c124733719717e3a1236b75c6d8e813dfd9ca88d90b  Project Knowledge/10 Decisions/DEC-013.md
+bd6f7e6d0f9079e78a321717736efa5ba0b5cc393d4520cc61b9366f104888ee  Project Knowledge/10 Decisions/DEC-007.md
+ad53ed6c354a04c5a1ca95aa5299437f7df6c04dd93109b9391365e7b58b7d97  Project Knowledge/10 Decisions/DEC-008.md
+ce9fab4dd2171ea060c66f76c12d3ba22504aeffc4218a5406c6fe0edee75c45  Project Knowledge/10 Decisions/DEC-009.md
+4ddf73dcce4a58c4662e02d307a4da53e74760a5a1e32fbd1d3ea6cf293a6d88  Project Knowledge/10 Decisions/DEC-010.md
+cb55f27a9209e10d04ab0e514ef0444ed76ab3884c1d8d976d4ae9bc902d561d  Project Knowledge/10 Decisions/DEC-004.md
+b26415e77d14818ffed7b41aa3ab157ac1ee60a1aa0e2aa9ef359267cb048875  Project Knowledge/10 Decisions/DEC-014.md
+25e52993e625e724b3c59863d1481a3089cd280eb54681071ba3f2a8395ae042  Project Knowledge/10 Decisions/DEC-005.md
+cc8cd07d8b48a96f3749a1dd68460ebb1dedd17ace8a3dc11d87ddef18b1b295  Project Knowledge/10 Decisions/DEC-001.md
+d76ca5e52d193754660a352847ea7e0520a4d2b15410ac8a9af3baab61095638  Project Knowledge/10 Decisions/DEC-011.md

@@ -1,0 +1,34 @@
+{
+  "Rivetline R8 - Desktop Gameplay.mp4": {
+    "size": 6765544,
+    "frames": 970,
+    "duration": 16.166666666666668,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 60.0,
+    "sampleRate": 48000,
+    "audioChannels": 2,
+    "audioPeak": 0.26861572265625,
+    "audioRms": 0.017924399313244764,
+    "blocksWithSignal": 64,
+    "blocks": 161
+  },
+  "Rivetline R8 - Mobile Gameplay.mp4": {
+    "size": 5171080,
+    "frames": 1321,
+    "duration": 22.016666666666666,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 60.0,
+    "sampleRate": 48000,
+    "audioChannels": 2,
+    "audioPeak": 0.2581787109375,
+    "audioRms": 0.012103442884820596,
+    "blocksWithSignal": 51,
+    "blocks": 220
+  }
+}

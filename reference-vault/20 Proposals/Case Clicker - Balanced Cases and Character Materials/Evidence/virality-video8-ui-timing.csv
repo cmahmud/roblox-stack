@@ -1,0 +1,5 @@
+﻿target_id,source_seconds,target_seconds,interval_seconds,event,item,amount,currency,evidence,status,anchor
+sui-r2,211.0,0.17391299999999887,0.1739,panel_visible,Upgrades,,,Panel entering from behind the dock; three primary rows visible,unknown,visible start
+sui-r3,211.26087,0.43478300000001013,0.2609,full_register,Upgrades,,,Near peak height; visible white geometry and fifth row,unknown,visible start
+sui-r4,211.478261,0.6521740000000023,0.2174,panel_leaving,Upgrades,,,Panel is already sliding down; not a sale or upgrade,unknown,visible start
+sui-r5,212.0,1.1739129999999989,0.5217,panel_closed,Upgrades,,,Back to world; wallet unchanged in sampled frames,unknown,visible start

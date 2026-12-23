@@ -1,0 +1,151 @@
+{
+  "castleLodge": {
+    "errors": 0,
+    "lightCount": 11,
+    "routes": {
+      "Hall": {
+        "issues": [],
+        "maxFloorError": 0.3199920654296875,
+        "samples": 258,
+        "stepChange": 0.4399871826171875
+      },
+      "Inn": {
+        "issues": [],
+        "maxFloorError": 0.480010986328125,
+        "samples": 153,
+        "stepChange": 0.4000244140625
+      },
+      "Parapet": {
+        "issues": [],
+        "maxFloorError": 0.70001220703125,
+        "samples": 348,
+        "stepChange": 0.70001220703125
+      },
+      "Windmill": {
+        "issues": [],
+        "maxFloorError": 0.3419952392578125,
+        "samples": 180,
+        "stepChange": 0.4499969482421875
+      }
+    },
+    "solid": 406,
+    "total": 885
+  },
+  "dressing": {
+    "pieces": 176,
+    "unsafe": 0
+  },
+  "gallery": {
+    "firstIssues": [],
+    "floorAndHeadroomChecks": 1451,
+    "worstFloorDelta": 0.13614845275878906
+  },
+  "inPlay": false,
+  "ok": true,
+  "reedglass": {
+    "failures": 0,
+    "length": 173.66563034057617,
+    "pieces": 224,
+    "points": 903,
+    "rigs": {
+      "1": "Moon ray 1 142.24795532226562, -23.600000381469727, 144.51205444335938",
+      "2": "Moon ray 2 155.3420867919922, -23, 183.95713806152344",
+      "3": "Moon ray 3 95.09809112548828, -11.5, 143.96665954589844",
+      "4": "Lantern bell 1 136.00686645507812, -19, 133.0907440185547",
+      "5": "Lantern bell 2 146.97772216796875, -25.700000762939453, 143.253662109375",
+      "6": "Lantern bell 3 148.81309509277344, -22, 161.9939422607422",
+      "7": "Lantern bell 4 138.01116943359375, -19.799999237060547, 178.3152618408203",
+      "8": "Lantern bell 5 152.0912628173828, -23.5, 185.5135040283203",
+      "9": "Lantern bell 6 96.35577392578125, -9.800000190734863, 179.96665954589844"
+    },
+    "roof": 3,
+    "solid": 0,
+    "wet": 903
+  },
+  "separateVisualChecks": "Floor and head rays exclude characters; ornamental trim is nonquery. Recheck actual imagery.",
+  "totalWalkSamples": 4694,
+  "villages": {
+    "issues": [],
+    "lights": 20,
+    "obstructions": 0,
+    "ok": true,
+    "parts": 936,
+    "routes": {
+      "Archive behind gate": {
+        "maxStep": 0.36562538146972656,
+        "samples": 39
+      },
+      "Bakery": {
+        "maxStep": 0.3899993896484375,
+        "samples": 93
+      },
+      "Bellflower middle": {
+        "maxStep": 0,
+        "samples": 114
+      },
+      "Bellflower upper": {
+        "maxStep": 0.032001495361328125,
+        "samples": 153
+      },
+      "Gateside": {
+        "maxStep": 0.410003662109375,
+        "samples": 45
+      },
+      "Glazier": {
+        "maxStep": 0.3900012969970703,
+        "samples": 78
+      },
+      "Haul E/W": {
+        "maxStep": 0,
+        "samples": 411
+      },
+      "Haul N/S": {
+        "maxStep": 0,
+        "samples": 261
+      },
+      "Library": {
+        "maxStep": 0.410003662109375,
+        "samples": 66
+      },
+      "Mill": {
+        "maxStep": 0.4099998474121094,
+        "samples": 90
+      },
+      "Ochre flags": {
+        "maxStep": 0,
+        "samples": 114
+      },
+      "Outfitters": {
+        "maxStep": 0.410003662109375,
+        "samples": 69
+      },
+      "Rainbell forecourt": {
+        "maxStep": 0.2599983215332031,
+        "samples": 54
+      },
+      "Rainbell inner room": {
+        "maxStep": 0.2599983215332031,
+        "samples": 45
+      },
+      "Red Hart": {
+        "maxStep": 0.0449981689453125,
+        "samples": 303
+      },
+      "Rest": {
+        "maxStep": 0.3900012969970703,
+        "samples": 66
+      },
+      "Sluice": {
+        "maxStep": 0.4050006866455078,
+        "samples": 57
+      },
+      "Tavern to rooms": {
+        "maxStep": 0.4099998474121094,
+        "samples": 246
+      }
+    },
+    "samples": 2304,
+    "seats": 4,
+    "unsafe": 0
+  }
+}

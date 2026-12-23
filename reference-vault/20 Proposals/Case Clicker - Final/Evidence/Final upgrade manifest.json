@@ -1,0 +1,20 @@
+{
+  "baselineSHA": "ef395e16e81ce9ce8010b2a915d27a63a8a4ca0dc583b279998af779b0175369",
+  "versions": [
+    {
+      "version": "1.1",
+      "change": "Shop display only",
+      "predecessor": "ef395e16e81ce9ce8010b2a915d27a63a8a4ca0dc583b279998af779b0175369",
+      "sha256": "b17026fb61e68754f76c0fa4a68d295ae0367dae58b5fb3262c375469dd48f49",
+      "sourceSha256": "728a49b71704ce3053839ffe40f1e74b739d14a2951042d814970646910faad6"
+    },
+    {
+      "version": "1.2",
+      "change": "Earned Equip",
+      "predecessor": "b17026fb61e68754f76c0fa4a68d295ae0367dae58b5fb3262c375469dd48f49",
+      "sha256": "62606b9f5e6690638123c338a477f55c5f7b84f906e4572300206f839e0b060f",
+      "sourceSha256": "0a4b6b293859a0f8fa780ce14728f6b1c15edae0646a94abd5b17944d5a23d74"
+    }
+  ],
+  "reverseExact": true
+}

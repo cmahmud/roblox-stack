@@ -1,0 +1,12 @@
+{
+  "backup": "26cc0c2d0558f0dc84d408a44914fc70fdc30bfd6b500b1df2b6e12e04f98bdb",
+  "place": "1aee968d72fa2581309439e1377576f46383781ba593a148f08246b6abd50679",
+  "zip": "f51d2b987ca3cb3abaf014dbb29a2ec04f8a3367db495d14e8a74c6c01999f0a",
+  "patches": {
+    "hud": "c5f80b4322e8cbc103b7f5cc896332bd841f95405c3271cfb267ba4cec1d22d2",
+    "cases": "5c6099b112974693550829ebab8f6b01d080feffa09b8a93a8b87577d350f16e",
+    "model": "c42ec0138d357ee4082f36dcb29edea2baabca56fceac56d58ede446c3f3b24c",
+    "inventory": "21c8216045b1edb56537b4e37662043a1aa8b9080193805d695d81d0c99b28f4"
+  },
+  "changed_xml_sources": 1
+}

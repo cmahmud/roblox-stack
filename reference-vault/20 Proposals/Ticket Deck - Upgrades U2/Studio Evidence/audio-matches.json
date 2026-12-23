@@ -1,0 +1,220 @@
+{
+  "D": [
+    {
+      "file": "Upgrades U2 - Desktop Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 2.55,
+      "matches": [
+        {
+          "timeSec": 0.5825,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99953
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U2 - Desktop Gameplay.mp4",
+      "fromSec": 2.55,
+      "toSec": 8.4,
+      "matches": [
+        {
+          "timeSec": 3.5088,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99908
+        },
+        {
+          "timeSec": 4.5968,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99821
+        },
+        {
+          "timeSec": 6.2898,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99945
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U2 - Desktop Gameplay.mp4",
+      "fromSec": 8.4,
+      "toSec": 16.5,
+      "matches": [
+        {
+          "timeSec": 12.8941,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.88,
+          "correlation": 0.93525
+        },
+        {
+          "timeSec": 13.259,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.7,
+          "correlation": 0.99663
+        },
+        {
+          "timeSec": 13.3774,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.624,
+          "correlation": 0.97844
+        },
+        {
+          "timeSec": 13.527,
+          "sample": "action_jump.mp3",
+          "nearestPlaybackSpeed": 1.624,
+          "correlation": 0.9954
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U2 - Desktop Gameplay.mp4",
+      "fromSec": 16.5,
+      "toSec": 22.05,
+      "matches": []
+    },
+    {
+      "file": "Upgrades U2 - Desktop Gameplay.mp4",
+      "fromSec": 22.05,
+      "toSec": 28.9,
+      "matches": [
+        {
+          "timeSec": 24.3443,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.9493
+        },
+        {
+          "timeSec": 25.539,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.94778
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U2 - Desktop Gameplay.mp4",
+      "fromSec": 28.9,
+      "toSec": 36.75,
+      "matches": [
+        {
+          "timeSec": 30.7029,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99999
+        },
+        {
+          "timeSec": 33.7297,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.5,
+          "correlation": 0.9727
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U2 - Desktop Gameplay.mp4",
+      "fromSec": 36.75,
+      "toSec": 45.1,
+      "matches": [
+        {
+          "timeSec": 38.4775,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.97585
+        },
+        {
+          "timeSec": 39.6629,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.25,
+          "correlation": 0.97448
+        },
+        {
+          "timeSec": 41.0589,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.94815
+        },
+        {
+          "timeSec": 42.2558,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.0,
+          "correlation": 0.97612
+        }
+      ]
+    }
+  ],
+  "P": [
+    {
+      "file": "Upgrades U2 - Mobile Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 6.45,
+      "matches": [
+        {
+          "timeSec": 0.4412,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.0,
+          "correlation": 0.97606
+        },
+        {
+          "timeSec": 1.1322,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.94723
+        },
+        {
+          "timeSec": 1.9962,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.97419
+        },
+        {
+          "timeSec": 2.7234,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.12,
+          "correlation": 0.97604
+        },
+        {
+          "timeSec": 3.6496,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.94812
+        },
+        {
+          "timeSec": 4.6429,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.25,
+          "correlation": 0.97413
+        }
+      ]
+    }
+  ],
+  "L": [
+    {
+      "file": "Upgrades U2 - Mobile Gameplay.mp4",
+      "fromSec": 6.45,
+      "toSec": 14.85,
+      "matches": [
+        {
+          "timeSec": 9.5235,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.94818
+        },
+        {
+          "timeSec": 10.7288,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.97449
+        },
+        {
+          "timeSec": 12.2452,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.12,
+          "correlation": 0.97493
+        }
+      ]
+    }
+  ]
+}

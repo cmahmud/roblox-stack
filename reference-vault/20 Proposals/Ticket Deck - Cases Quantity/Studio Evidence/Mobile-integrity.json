@@ -1,0 +1,170 @@
+{
+  "file": "Cases Quantity R1 - Mobile Gameplay.mp4",
+  "size": 12868379,
+  "sha256": "5d6b09fdabe197b6508185857b4b08d1ba3a055442813451092ef4f60b729924",
+  "frames": 882,
+  "decoded": 882,
+  "decodedCadence": "Every decoded PTS matched sequence 0..N-1 in 1/60s units",
+  "stream": {
+    "duration": 14.7,
+    "soun": {
+      "channels": 2,
+      "end": 14.7,
+      "format": "aac ",
+      "rate": 48000,
+      "samples": 88,
+      "start": 0,
+      "uniquePTS": 88
+    },
+    "vide": {
+      "end": 14.7,
+      "format": "avc1",
+      "fps": 60,
+      "height": 1080,
+      "maxStepErrorMs": 16.666666666666668,
+      "samples": 886,
+      "start": 0,
+      "uniquePTS": 884,
+      "width": 1920
+    }
+  },
+  "sourceVsExportFrameMAE": [
+    [
+      5,
+      0.339
+    ],
+    [
+      24,
+      0.342
+    ],
+    [
+      49,
+      0.352
+    ],
+    [
+      74,
+      0.368
+    ],
+    [
+      93,
+      0.296
+    ],
+    [
+      104,
+      0.312
+    ],
+    [
+      146,
+      0.269
+    ],
+    [
+      193,
+      0.274
+    ],
+    [
+      240,
+      0.259
+    ],
+    [
+      282,
+      0.249
+    ],
+    [
+      293,
+      0.24
+    ],
+    [
+      357,
+      0.251
+    ],
+    [
+      426,
+      0.258
+    ],
+    [
+      495,
+      0.264
+    ],
+    [
+      558,
+      0.262
+    ],
+    [
+      569,
+      0.798
+    ],
+    [
+      590,
+      0.794
+    ],
+    [
+      616,
+      0.793
+    ],
+    [
+      642,
+      0.796
+    ],
+    [
+      663,
+      0.824
+    ],
+    [
+      674,
+      0.826
+    ],
+    [
+      722,
+      0.78
+    ],
+    [
+      775,
+      0.772
+    ],
+    [
+      828,
+      0.78
+    ],
+    [
+      876,
+      0.78
+    ]
+  ],
+  "audioLevels": [
+    {
+      "mode": "P",
+      "fromSec": 0.0,
+      "toSec": 1.65,
+      "peakdB": -28.97,
+      "rmsdB": -53.68
+    },
+    {
+      "mode": "P",
+      "fromSec": 1.65,
+      "toSec": 4.8,
+      "peakdB": -24.01,
+      "rmsdB": -50.77
+    },
+    {
+      "mode": "P",
+      "fromSec": 4.8,
+      "toSec": 9.4,
+      "peakdB": -20.97,
+      "rmsdB": -43.55
+    },
+    {
+      "mode": "L",
+      "fromSec": 9.4,
+      "toSec": 11.15,
+      "peakdB": -57.14,
+      "rmsdB": -81.71
+    },
+    {
+      "mode": "L",
+      "fromSec": 11.15,
+      "toSec": 14.7,
+      "peakdB": -20.99,
+      "rmsdB": -44.98
+    }
+  ]
+}

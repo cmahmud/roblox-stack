@@ -1,0 +1,204 @@
+{
+  "actors": {
+    "1": {
+      "center": "129, -16.600000381469727, 132.60000610351562",
+      "pos": "130.87554931640625, -16.600000381469727, 133.7760467529297",
+      "radius": "2.200000047683716, 0, 2.25"
+    },
+    "2": {
+      "center": "141.5, -28.600000381469727, 138.60000610351562",
+      "pos": "142.54702758789062, -28.600000381469727, 140.14549255371094",
+      "radius": "1.7999999523162842, 0, 1.899999976158142"
+    },
+    "3": {
+      "center": "151, -21.700000762939453, 157",
+      "pos": "150.87950134277344, -21.700000762939453, 161.794189453125",
+      "radius": "2.450000047683716, 0, 4.800000190734863"
+    },
+    "4": {
+      "center": "139.8000030517578, -15.75, 177",
+      "pos": "138.97329711914062, -15.75, 178.65927124023438",
+      "radius": "1.2999999523162842, 0, 2.1500000953674316"
+    },
+    "5": {
+      "center": "155, -16.600000381469727, 186.60000610351562",
+      "pos": "152.5244598388672, -16.600000381469727, 185.50991821289062",
+      "radius": "2.8499999046325684, 0, 2.200000047683716"
+    },
+    "6": {
+      "center": "97, -9.800000190734863, 176",
+      "pos": "96.35577392578125, -9.800000190734863, 179.96665954589844",
+      "radius": "5, 0, 4"
+    }
+  },
+  "bank": true,
+  "build": 11,
+  "clean": true,
+  "gui": 0,
+  "lines": {
+    "Boat": {
+      "dwell": 10,
+      "travel": 10
+    },
+    "Cable": {
+      "dwell": 10,
+      "travel": 15.5
+    },
+    "Caldera": {
+      "dwell": 10,
+      "travel": 25
+    },
+    "Castle": {
+      "dwell": 10,
+      "travel": 19
+    },
+    "Lift": {
+      "dwell": 10,
+      "travel": 6.5
+    },
+    "Mine": {
+      "dwell": 10,
+      "travel": 7
+    },
+    "Pass": {
+      "dwell": 10,
+      "travel": 17
+    },
+    "Scenic": {
+      "dwell": 10,
+      "travel": 17.5
+    },
+    "Summit": {
+      "dwell": 10,
+      "travel": 28.5
+    },
+    "Undercroft": {
+      "dwell": 11.5,
+      "travel": 28.5
+    }
+  },
+  "localOnly": true,
+  "routes": 10,
+  "scripts": {
+    "BluecapCurrent": {
+      "bytes": 2261,
+      "class": "LocalScript"
+    },
+    "CC05WorldMotion": {
+      "bytes": 7935,
+      "class": "LocalScript"
+    },
+    "CC07Dragons": {
+      "bytes": 7784,
+      "class": "LocalScript"
+    },
+    "CC08Elders": {
+      "bytes": 23671,
+      "class": "LocalScript"
+    },
+    "CC08Lanternfold": {
+      "bytes": 5673,
+      "class": "LocalScript"
+    },
+    "CC08Seasons": {
+      "bytes": 15752,
+      "class": "LocalScript"
+    },
+    "CC08SoundingCaves": {
+      "bytes": 5709,
+      "class": "LocalScript"
+    },
+    "CC08TempleClient": {
+      "bytes": 6809,
+      "class": "LocalScript"
+    },
+    "CC08TempleServer": {
+      "bytes": 3207,
+      "class": "Script"
+    },
+    "CC09Climate": {
+      "bytes": 5334,
+      "class": "LocalScript"
+    },
+    "CC09Flyway": {
+      "bytes": 10511,
+      "class": "LocalScript"
+    },
+    "CC09Settlements": {
+      "bytes": 2661,
+      "class": "LocalScript"
+    },
+    "CC10 Living": {
+      "bytes": 8474,
+      "class": "LocalScript"
+    },
+    "CC10Brood": {
+      "bytes": 11862,
+      "class": "LocalScript"
+    },
+    "CC10Deepways": {
+      "bytes": 7657,
+      "class": "LocalScript"
+    },
+    "CC10Earthsong": {
+      "bytes": 17054,
+      "class": "LocalScript"
+    },
+    "CC10StoneAir": {
+      "bytes": 1326,
+      "class": "LocalScript"
+    },
+    "CCWorld04Mill": {
+      "bytes": 2510,
+      "class": "LocalScript"
+    },
+    "Cistern10": {
+      "bytes": 5358,
+      "class": "Script"
+    },
+    "Goatherd": {
+      "bytes": 4203,
+      "class": "Script"
+    },
+    "ReedglassAquatic": {
+      "bytes": 5930,
+      "class": "LocalScript"
+    },
+    "Transit08": {
+      "bytes": 6856,
+      "class": "Script"
+    },
+    "TwilightAmbient": {
+      "bytes": 11325,
+      "class": "LocalScript"
+    },
+    "Village10Client": {
+      "bytes": 4693,
+      "class": "LocalScript"
+    },
+    "Village10Server": {
+      "bytes": 2716,
+      "class": "Script"
+    },
+    "WildlightEpoch": {
+      "bytes": 486,
+      "class": "Script"
+    },
+    "WildlightPartnerAudio": {
+      "bytes": 3723,
+      "class": "LocalScript"
+    },
+    "WildlightSoundscape": {
+      "bytes": 7127,
+      "class": "LocalScript"
+    },
+    "WildlightWeather": {
+      "bytes": 8846,
+      "class": "LocalScript"
+    },
+    "WildwoodFauna": {
+      "bytes": 6692,
+      "class": "LocalScript"
+    }
+  }
+}

@@ -1,0 +1,143 @@
+PASS ./rc1_instantcue_test.luau (seed 1, 13 ms)
+PASS rc1_instantcue_test: rarities 1..7, large indices, 1949-item sweep, fallbacks, and 2/2 failing controls verified.
+PASS ./rc2a_bootstrap_test.luau (seed 1, 74 ms)
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=save_ok bytes=2289 releaseLock=true saveSeq=2
+PASS rc2a_bootstrap_test: Bootstrap remote bindings, flag on/off, coalescing, spam throttle, SetSetting delta & cleanup passed
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+PASS one SellAll RemoteEvent produced one StateDelta at exactly one full payout; next empty sale paid zero
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=601 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=601 retryIn=2
+[R6Spawn] event=create_failed attempt=3 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=601 retryIn=4
+[R6Spawn] event=create_failed attempt=4 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=601 retryIn=8
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=23001 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=23001 retryIn=2
+[R6Spawn] event=create_failed attempt=3 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=23001 retryIn=4
+PASS ./rc2a_pure_modules_test.luau (seed 1, 30 ms)
+PASS rc2a_pure_modules_test: all Shared/Config & parity checks passed (loaded from canonical place)
+PASS ./rc2a_server_core_test.luau (seed 1, 35 ms)
+PASS rc2a_server_core_test: all NetRouter/Service & v1.6.1 fix checks passed (loaded from canonical place)
+PASS ./rc2b_presenter_protocol_test.luau (seed 1, 36 ms)
+PASS rc2b_presenter_protocol_test: OpenCase reelStrip, OpenAgain shortfall, Rebirth stale quote, Sell/Lock, CaseDisplayCatalog, P1/P2 fixes & monotonic stateRev passed
+PASS ./rc2b_state_stream_test.luau (seed 1, 167 ms)
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+[PlayerData] event=load_new saveSeq=1 schemaVersion=1
+PASS rc2b_state_stream_test: v1.7.5 events-only intents, RebirthCommit ack-first, watermark, exact 30s Retry deadline & failing controls passed
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=701 retryIn=1
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=702 retryIn=1
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=2
+[R6Spawn] event=create_failed attempt=3 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=4
+[R6Spawn] event=create_failed attempt=4 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=8
+[R6Spawn] event=create_failed attempt=5 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=15
+[R6Spawn] event=create_failed attempt=6 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=703 retryIn=30
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=704 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=704 retryIn=2
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=705 retryIn=1
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=706 retryIn=1
+[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session
+[R6Spawn] event=create_failed attempt=1 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=707 retryIn=1
+[R6Spawn] event=create_failed attempt=2 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=707 retryIn=2
+[R6Spawn] event=create_failed attempt=3 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=707 retryIn=4
+[R6Spawn] event=create_failed attempt=4 err=ServerScriptService/Services/R6SpawnService:146: attempt to call missing method 'CreateHumanoidModelFromDescription' of table userId=707 retryIn=8
+PASS ./rc3_persistence_test.luau (seed 1, 45 ms)
+PASS rc3_persistence_test: defaults, round-trip w/ exact fraction, fail-closed + failing control, live lock conflict, expired takeover, concurrent write guard, BindToClose flush, v0->v1 migration + backup, future version reject, replay dedupe after rejoin, size guard, stack cap, budget throttle, Studio notice, PII/redaction gate, v1.9.1 positive-ownership stale save, strict validation+quarantine, atomic migration race, dirty-rev save race, hosted fail-closed, departed-player orphan release, faithful UpdateAsync contention, v1.9.2 rapid rejoin/generation isolation, strict safe-integer/decimal rejection & expanded error redaction passed
+PASS v22_state_tests: committed action counts, safe saturation, Studio-only negative adapter routing, shutdown and recovery
+PASS ./rc5_entitlements_test.luau (seed 1, 38 ms)
+PASS rc5_entitlements_test: universe fail-closed, lookup backoff, retired QA negative checks, purchase re-check, skip gating, VIP+tag, filter fail-closed, 60s cooldown, radio validation/rate-limit, additive persistence, and 2/2 failing controls verified.
+[PlayerData] event=persistence_unavailable reason=NO_ADAPTER_HOSTED
+PASS ./rc6_server_equip_test.luau (seed 1, 28 ms)
+PASS rc6_server_equip_test: v2.0.2 sync single-flight, stateless baseline AppearanceReconciler (equip->unequip->re-equip during yield, baseline A preservation, lagging read-back retry, sell/respawn during yield, detach retry backoff, persistent asset failure + notice, cleanup) & 6 old-bug failing controls verified
+PASS ./v193_boot_test.luau (seed 1, 26 ms)
+PASS v193_boot_test: positive boot bound all remotes; v1.9.2 control caught RunService:WaitForChild('Shared')
+PASS ./v213_r6_spawn_test.luau (seed 1, 27 ms)
+[PASS] spawn uses R6 and fires CharacterAdded consumers once
+[PASS] respawn after death waits RespawnTime and replaces with R6
+[PASS] creation failure retries with backoff and recovers
+[PASS] player removing cancels pending retry
+[PASS] pre-existing R6 character adopted then respawns after death
+[PASS] team and neutral SpawnLocation selection
+[PASS] no spawn after shutdown begins
+[PASS] failing control: R15 character is rejected by EquipService
+ALL 8 v2.1.3 R6 spawn tests PASSED
+PASS ./v215_mp_style_test.luau (seed 1, 23 ms)
+[PASS] normalizeValue handles edge inputs
+[PASS] server totals matches prior client InventoryModel:totals formula (unlocked + locked)
+[PASS] attribute updates on load, open, sell, and rebirthReset
+[PASS] throttles/coalesces rapid mutations to <= 2/s and skips unchanged values
+[PASS] clearPlayer cancels pending coalesced write
+[PASS] failing control: client-spoofed attribute is overwritten; old formula yields 0 for others
+[PASS] R6SpawnService assigns non-black default BodyColors matching ClassicStyle tier-0
+[PASS] leave-during-yield creates no publisher state (Bootstrap + InventoryService guards)
+[PASS] late Head binds and paints; replaced Head rebinds and disconnects on removal
+PASS v215_mp_style_test: 9/9
+PASS ./v231_actions_test.luau (seed 1, 40 ms)
+PASS 10 distinct rows within 225ms plus Sell All at 275ms, simulated 250ms acks; FIFO, payout once, prior copies/locked/worn kept, replay real or none, stale wear and confirmation protection
+PASS ./v231_brand_pool_test.luau (seed 1, 81 ms)
+PASS v231 all draw slots, old owned rows, filtered reel, tier reachability, both roll paths, RTP bands and deliberate failing control
+PASS ./v231_leaderboard_retry_test.luau (seed 1, 34 ms)
+PASS durable save ordering, detached retries, MemoryStore recovery, interleaved two-server lease, TTL/late callback and owner-checked release, max-safe RAP/Tix and Studio isolation
+PASS ./v231_receipt_gap_test.luau (seed 1, 27 ms)
+PASS lost acknowledgment followed by late server commit after timeout; production gap suppression, real snapshot/timeout path, paused FIFO survives short and long recovery, exact once, no unknown payout FX; drop control failed as expected
+PASS ./v232_art_test.luau (seed 1, 54 ms)
+PASS v232_art: paced preloads intact, cold motion never gated, 14 early-moving reels and preserved brake, legacy-hold negative control, actual receipt/repeat metrics, immediate reward, picture-only veil timeout and late thumbnail swap
+PASS ./v233_faberge_test.luau (seed 1, 40 ms)
+PASS 16 exact classification changes, all identical slot indices and art candidates, unit values/locks/equips restored, mutant rejected; old-to-new saved-profile retired ID/name/value/quantity, lock and equip retention for 73 levels, no grants to fresh profile; memory only
+PASS ./v233_shop_test.luau (seed 1, 53 ms)
+Shop PASS: scoped client API, cache/coalescing, retries/backoff, reopen & stale suppression, personalized refresh, missing quote, preserved buying guard, Plus hidden/subscription-change wiring/no automatic prompt, failing control
+PASS ./v23_batch_test.luau (seed 1, 168 ms)
+highestUnit	49112142	maximum exact opening	183400659
+quantity	1	groups	1	CPU	0
+quantity	10	groups	9	CPU	0
+quantity	1000	groups	325	CPU	0
+quantity	183400659	groups	777	CPU	0
+case=1 luck=0 samples=3000000 expectedRTP=137.9987% simulatedRTP=137.9464% 1SE=0.0858pp
+case=1 luck=100 samples=3000000 expectedRTP=186.4353% simulatedRTP=186.3773% 1SE=0.1485pp
+case=2 luck=0 samples=3000000 expectedRTP=137.9994% simulatedRTP=137.8446% 1SE=0.0788pp
+case=2 luck=100 samples=3000000 expectedRTP=178.2540% simulatedRTP=178.3258% 1SE=0.1073pp
+case=3 luck=0 samples=3000000 expectedRTP=137.9994% simulatedRTP=137.9960% 1SE=0.0735pp
+case=3 luck=100 samples=3000000 expectedRTP=173.3953% simulatedRTP=173.5134% 1SE=0.0942pp
+case=4 luck=0 samples=3000000 expectedRTP=138.0649% simulatedRTP=138.0670% 1SE=0.0774pp
+case=4 luck=100 samples=3000000 expectedRTP=169.5513% simulatedRTP=169.4011% 1SE=0.0987pp
+case=5 luck=0 samples=3000000 expectedRTP=138.3640% simulatedRTP=138.3840% 1SE=0.0758pp
+case=5 luck=100 samples=3000000 expectedRTP=156.1639% simulatedRTP=156.0564% 1SE=0.0861pp
+case=6 luck=0 samples=3000000 expectedRTP=138.0651% simulatedRTP=137.8849% 1SE=0.2621pp
+case=6 luck=100 samples=3000000 expectedRTP=194.6278% simulatedRTP=194.7342% 1SE=0.4038pp
+case=7 luck=0 samples=3000000 expectedRTP=138.0065% simulatedRTP=138.1034% 1SE=0.2168pp
+case=7 luck=100 samples=3000000 expectedRTP=172.4822% simulatedRTP=172.1184% 1SE=0.2440pp
+PASS multi native module quantity, rarest tie-break, exact grants/debit, stale receipts, scoped sales, 42M samples and unchanged RTP
+PASS ./v23_daily_test.luau (seed 1, 28 ms)
+PASS v23_daily: authoritative midnight, 50 duplicate days, replay, rollover, 7-day wrap, gap, migration, conservation, negative Studio adapter and save/rejoin
+PASS daily mounted UI fixture: badge, layout bounds, server payout receipt, tap coalescing, UTC countdown, reduced/normal presentation
+PASS ./v23_rapid_actions_test.luau (seed 1, 39 ms)
+PASS 50 rapid click-power purchases; one charge/level each; balance	9362500
+PASS 50 rapid permanent upgrades; one charge/level each; whole Tix	93375
+PASS 50 rapid opens (1 OpenCase + 49 OpenAgain); 50 copies and exactly 125000 debited
+PASS 50 rapid sells with exact payout, no duplicate response, no remaining items; balance	9382032
+PASS click at 100/s; 1000 attempted, accepted	123	and balance	2337
+PASS known failing control: identical router with deliberately permissive test config rejected
+PASS ./v23_review_r1_test.luau (seed 1, 36 ms)
+PASS deferred taps, queue bound, cancellation/no auto-retry, scoped repeat and sales, stale quote, worn roster, compact replays and legacy direct sale
+PASS ./v23_sellall_test.luau (seed 1, 56 ms)
+PASS sale rows	1	1	4	56
+PASS sale rows	100	97	5323	422495
+PASS sale rows	2081	2078	2172537	3040873181
+PASS selected subset, stale quote, invalid IDs, overflow atomicity, no duplicate decrement, client dispatch wiring
+PASS Inventory Sell All consumes only sold grouped receipt units and cannot sell reacquired stock
+24/24 passed in 625 ms

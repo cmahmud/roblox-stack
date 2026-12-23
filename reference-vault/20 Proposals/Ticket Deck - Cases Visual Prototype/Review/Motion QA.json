@@ -1,0 +1,52 @@
+{
+  "verifiedUTC": "2026-12-16T09:16:30.392314+00:00",
+  "name": "Ticket Deck - Cases A and B - motion study.mp4",
+  "sha256": "5e864eb707bc2cd99621c151ab4a1b8af4a0d5c16ce1ef8b3151988fae81bb2a",
+  "frames": 555,
+  "durationSec": 18.5,
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "resolution": "HD 1080",
+  "frameToJpegMeanChannelError": {
+    "30": 2.8499,
+    "90": 2.8234,
+    "159": 2.7968,
+    "225": 3.0187,
+    "274": 2.9691,
+    "309": 2.7862,
+    "390": 3.1046,
+    "459": 2.9409,
+    "534": 2.899
+  },
+  "framesWithVisualChange": {
+    "reel": 72,
+    "hinge": 36,
+    "touch": 72
+  },
+  "preMuxPcmPeakInt16": 9137,
+  "assetChecksums": {
+    "Common-00.png": "6b16581fcbf39eaab5cab9efffe62c38cd6ed18d9ec19f24c1fb68771711028f",
+    "Common-01.png": "cdb87451545157c1df1b0810ce9399efd977925b293b5b5639e2fe7a549b66c4",
+    "Common-02.png": "ae79e057c0d29c269d1a10cd0b0c3b12928a7349ed65afb873938e84f49e8232",
+    "Common-03.png": "c4eedc5ad75392fe23a6e045cf8040c3d7221a3db01c873c89b3c654558808b7",
+    "Common-04.png": "17e5c3381f2dd3ba26a3e0732330cfa9062b7435448b81e3312b1512052bb11c",
+    "Common-05.png": "ad2f59183755bc909b4876c8d72411c02fe671d56f14aa7856af1f29e5301e6a",
+    "Common-06.png": "59fff965aedc4b175a1877ac2f18f0a9fa348d71e442fd82b62096f959f27af7",
+    "Common-07.png": "4378042a3056a4e7712b34932f1414271ebd41f474b66651f6e7c93fd5284e9b",
+    "Common-08.png": "8c02109cd48cd07a24bf2a8741373f00e31a0dceb10bad12e9e2917dcd814919",
+    "Common-09.png": "744746add01723815682c13046e12f116ec791a56011cd9296482d86222af2c8",
+    "Common-10.png": "b7bf02ad4b92d1a1bb26a6c748d59d81fa5109de4b216835d03f64599981f2ab",
+    "Common-11.png": "3ad97aa17dc0a84fc39ab07f5cb068586b7381bc2299ef00c65767f26dc60fba",
+    "Common-12.png": "ffe854b7648673a5a2039d69f7bd1a6d6d4ede2c0c4f6d1986839df8d028e36c",
+    "01-Common.png": "7fa590327fb8069a79aac8700772e92fc619d5aadd3e9836c00e0b7ab7ffd06c",
+    "02-Uncommon.png": "b04eb1640c5e74c364db5e0286e35cbfc5ca07db75d37ce0684684354ac7782b",
+    "03-Rare.png": "7c145792881a5a38ac7c9160fed2444aec6b2918ca8315644b25a46da5ffa570",
+    "04-Epic.png": "ef6c6c5c25a5e2823a8607d1163a93137e6cca098e9a694b27fb0025f22afc0d",
+    "05-Legendary.png": "8df1e334c8cc1c0d0f403a62ed3b74f30946a56b987f493208cd33c4a7376f8a",
+    "06-Mythical.png": "a20bc2d3960e8fc923d6430f4674d1d00b7becda30c597420ce03ee541f9ad1b",
+    "07-Ultimate.png": "1cb8afd51c48675ca46c43ca6f5e278293b7406949b65b963422acceb68b5cfb"
+  }
+}

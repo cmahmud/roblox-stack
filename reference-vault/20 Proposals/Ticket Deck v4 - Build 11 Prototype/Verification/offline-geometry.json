@@ -1,0 +1,1 @@
+{"elapsed_ms":14,"failed":0,"passed":1,"results":[{"log":"TD4_OFFLINE 66 geometry cases and seven amount formats passed. Real device GUI metrics not tested by this harness.\n","ms":14,"passed":true,"seed":1,"test":"geometry.luau"}]}

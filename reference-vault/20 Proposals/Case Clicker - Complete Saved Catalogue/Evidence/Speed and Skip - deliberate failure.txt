@@ -1,0 +1,12 @@
+FAIL /private/tmp/caseclicker-midpoint-studio-qa/speed-skip-negative.luau (seed 1, 23 ms)
+exit status: 2
+runtime error: /private/tmp/caseclicker-midpoint-studio-qa/speed-skip-negative.luau:3267: assertion failed!
+/private/tmp/caseclicker-midpoint-studio-qa/speed-skip-negative.luau:3267
+server:437
+
+stack traceback:
+	[C]: in ?
+	[C]: in function 'error'
+	scheduler:166: in function 'run'
+	server:426: in function <server:424>
+0/1 passed in 23 ms

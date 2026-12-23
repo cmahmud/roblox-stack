@@ -1,0 +1,18 @@
+{
+  "source_sha256": "7dd2bf2ece0c7fb30b5350d138d93b790048ca303b14fdf808efed73da184c78",
+  "fixture_sha256": "8083074db55967bb557455b508ea5ca2b80350f1832e5f5c871618bc5ae1e160",
+  "headless": {
+    "elapsed_ms": 1188,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "PASS\tadvisory stress\t51\tconfigs, distinct concerns\t0\n",
+        "ms": 1187,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/caseclicker-i4/filters/I4Atypical.luau"
+      }
+    ]
+  }
+}

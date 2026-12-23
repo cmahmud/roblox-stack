@@ -1,0 +1,6 @@
+video_seconds,event,item,evidence,run_id,segment
+210.826087,start,Neutral world,"No Upgrades panel yet in local video 8; screen visible",video8,ui
+211.000000,panel_visible,Upgrades,"Panel entering from behind the dock; three primary rows visible",video8,ui
+211.260870,full_register,Upgrades,"Near peak height; visible white geometry and fifth row",video8,ui
+211.478261,panel_leaving,Upgrades,"Panel is already sliding down; not a sale or upgrade",video8,ui
+212.000000,panel_closed,Upgrades,"Back to world; wallet unchanged in sampled frames",video8,ui

@@ -1,0 +1,104 @@
+{
+  "Caldera": {
+    "added": 24,
+    "collidable": 0,
+    "newOBBContacts": {},
+    "LeftWing": "TTTTWWWWRRRR",
+    "RightWing": "TTTTWWWWRRRR",
+    "actor1": {
+      "maxSpeed": 57.5,
+      "peakYawDegSec": 95.7,
+      "peakYawAt": 38.08
+    },
+    "actor3": {
+      "maxSpeed": 67.8,
+      "peakYawDegSec": 96.2,
+      "peakYawAt": 58.08
+    },
+    "actor2": {
+      "maxSpeed": 39.7,
+      "peakYawDegSec": 89.8,
+      "peakYawAt": 43.08
+    }
+  },
+  "Hoarfrost": {
+    "added": 27,
+    "collidable": 0,
+    "newOBBContacts": {},
+    "LeftWing": "TTTTWWWWRRRR",
+    "RightWing": "TTTTWWWWRRRR",
+    "actor2": {
+      "maxSpeed": 49.9,
+      "peakYawDegSec": 72.0,
+      "peakYawAt": 43.08
+    },
+    "actor1": {
+      "maxSpeed": 81.5,
+      "peakYawDegSec": 62.6,
+      "peakYawAt": 38.08
+    },
+    "actor3": {
+      "maxSpeed": 58.9,
+      "peakYawDegSec": 82.3,
+      "peakYawAt": 58.08
+    }
+  },
+  "Cumulon": {
+    "added": 29,
+    "collidable": 0,
+    "newOBBContacts": {},
+    "LeftWing": "TTTTWWWWRRRR",
+    "RightWing": "TTTTWWWWRRRR",
+    "actor3": {
+      "maxSpeed": 34.0,
+      "peakYawDegSec": 108.4,
+      "peakYawAt": 25.7
+    },
+    "actor2": {
+      "maxSpeed": 52.4,
+      "peakYawDegSec": 109.6,
+      "peakYawAt": 16.15
+    },
+    "actor1": {
+      "maxSpeed": 48.8,
+      "peakYawDegSec": 83.0,
+      "peakYawAt": 29.87
+    }
+  },
+  "pair00": {
+    "minimum": 62.0,
+    "t": 27.52
+  },
+  "pair01": {
+    "minimum": 71.4,
+    "t": 28.28
+  },
+  "pair02": {
+    "minimum": 128.8,
+    "t": 27.7
+  },
+  "pair10": {
+    "minimum": 62.0,
+    "t": 27.52
+  },
+  "pair11": {
+    "minimum": 75.6,
+    "t": 30.05
+  },
+  "pair12": {
+    "minimum": 99.3,
+    "t": 24.03
+  },
+  "pair20": {
+    "minimum": 62.0,
+    "t": 27.52
+  },
+  "pair21": {
+    "minimum": 130.5,
+    "t": 27.62
+  },
+  "pair22": {
+    "minimum": 61.4,
+    "t": 28.63
+  }
+}

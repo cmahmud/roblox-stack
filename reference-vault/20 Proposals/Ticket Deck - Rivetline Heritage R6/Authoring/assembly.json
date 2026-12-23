@@ -1,0 +1,14 @@
+{
+  "backup": "e422318ed0d6896e13d7c926ed550c14ac3fb86353730f7265412ac2cf2f0f6c",
+  "place": "ab48b7d099850050f18fc1c892349f2e46cf97a9ce8c3ca44bc98acbf9d98f71",
+  "zip": "e7df15fbec7675fefeacf5cf59fcb90bcd50948a08a6f568d8c5d1ea4f3aa380",
+  "patches": {
+    "register": "0daf0f8ba6684c21d5d3f52fd684d044a729c09f15a92e7412a9bbed072ec3a7",
+    "stage": "d8bfe6bcb908d07b73920fc49de5f0ec772d8792f7363ee7502e0d1d113a2973",
+    "rewards": "30288fabe799476f0f2f650c7c32d2d726adabdbe11ce25418ecb01806e1c650",
+    "hud": "e56e6ea9fbc54c65f7124335afd4305e374c046e7d3d88dbb076c343c6994117",
+    "reel_atlas": "db4723db213b732a5695602547e3b58d0090b9df5ab6c53a338b199d5d77ffbb",
+    "presentation_finish": "84dc2ec82cca9814fd3628a9c819795ad2fa1921a131c8f0730ca7ce29c7059e"
+  },
+  "changed_xml_sources": 1
+}

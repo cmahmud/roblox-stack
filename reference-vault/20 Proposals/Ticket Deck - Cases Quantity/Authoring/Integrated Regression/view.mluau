@@ -1,0 +1,275 @@
+
+local function n(name)
+    local a=panel:FindFirstChild(name,true)
+    expect(a,name.." absent in "..state)
+    return a
+end
+local function click(name)
+    local a=n(name)
+    expect(a.Activated.fn and a.Active~=false,name.." is disabled")
+    a.Activated.fn()
+end
+local function typeQty(s)
+    local fld=n("CaseQuantityInput")
+    fld.Text=s
+    local props=fld.properties and fld.properties.Text
+    expect(props and props.fn,"quantity input isn't wired")
+    props.fn()
+end
+local function fresh(tier,level,w,skip)
+    state="Select"
+    index=tier
+    balance=w
+    sf.Balance=w
+    upgrade.model.levels.multi=level
+    instant=skip
+    rebuild()
+end
+local function entered()
+    click("PreviewOpen")
+    eq(state,"Quantity","opening starts with quantity")
+    eq(sf.CaseState,"Quantity","quantity indicator")
+end
+local function outcome(was, count, cash, skip)
+    if not skip then
+        eq(state,"Opening","normal starts animation")
+        local a=animation
+        a.callbacks.frame({phase="hinge",reelFrame=0,settle=0})
+        a.callbacks.frame({phase="reel",reelFrame=.55,settle=.10})
+        a.callbacks.frame({phase="settle",reelFrame=1,settle=1})
+        a.callbacks.complete("done")
+        a.callbacks.complete("stale")
+        eq(sf.CaseCompletion,"done","stale animation completion ignored")
+    end
+    eq(state,"Reward","reward stage")
+    eq(sf.MockQuantity,count,"quantity persisted in receipt")
+    eq(receipt,was+1,"exactly one receipt")
+    eq(rolls,receipt,"one weighted draw")
+    eq(sf.MockOpeningCost,costs[index]*count,"correct opening cost")
+    eq(sf.MockUnitValue,pool[itemIndex][3],"winning unit's value")
+    eq(sf.MockValue,pool[itemIndex][3]*count,"combined RAP")
+    eq(balance,cash-costs[index]*count,"one exact debit")
+    eq(sf.Balance,balance,"shared wallet")
+    local amount=n("Amount").Text
+    expect(string.find(amount,compact(sf.MockValue),1,true),"combined RAP visible")
+    expect(not string.find(string.lower(amount),"each",1,true),"no separate unit RAP")
+    expect(not string.find(amount," ea ",1,true),"no unit RAP alias")
+    if not confirms then eq(n("Quicksell"):FindFirstChild("Caption",true).Text,"SELL","compact sell label") end
+    if skip then
+        eq(sf.CaseCompletion,"instant")
+        eq(panel:FindFirstChild("ModelBench"),nil)
+    end
+    return balance
+end
+local function sold(kind)
+    eq(state,"Sold")
+    eq(sf.CaseState,"Sold")
+    eq(sf.MockPayout,pool[itemIndex][3]*quantity,"stack payout")
+    eq(n("SoldLabel").Text,"SOLD")
+    local txt=n("Payout").Text
+    expect(txt:find(compact(sf.MockPayout),1,true),"payout visible")
+    for _,name in ipairs({"OpenAgain","Quicksell","Equip","Keep"}) do
+        local b=n(name)
+        if name~="OpenAgain" then
+            eq(b.Active,false,"sold action blocked")
+            eq(b.Activated.fn,nil,"spent action inert")
+        else
+            expect(b.Active and b.Activated.fn,"can repeat or adjust amount")
+        end
+    end
+end
+local function qbox()
+    local fld=n("CaseQuantityInput")
+    eq(type(fld.Text),"string")
+    return fld
+end
+local layouts, repetitions, expectedRolls=0,0,0
+local minW,minH=1e6,1e6
+local function bounds()
+    local controls={"CaseQuantityMinus","CaseQuantityPlus","CaseQuantityMax","ConfirmQuantity","CancelQuantity"}
+    for _,name in ipairs(controls) do
+        local b=n(name)
+        minW=math.min(minW,b.w);minH=math.min(minH,b.h)
+        expect(b.w>=44 and b.h>=44,name.." touch target "..b.w.."x"..b.h)
+        local a,bottom=b.x,b.y+b.h
+        local child=b.Parent
+        while child and child~=panel do a+=child.x or 0;bottom+=child.y or 0;child=child.Parent end
+        expect(panel.x+a>=0 and panel.x+a+b.w<=root.AbsoluteSize.X,name.." outside X")
+        expect(panel.y+bottom<=root.AbsoluteSize.Y,name.." outside Y")
+    end
+    layouts+=1
+end
+for _,d in ipairs({{1280,720},{1920,1080},{2560,1440},{3840,2160},{3440,1440},{1024,768,true},{768,1024,true},{320,568,true},{568,320,true},{375,667,true},{667,375,true},{390,844,true},{844,390,true},{430,932,true},{932,430,true},{280,653,true},{653,280,true}}) do
+    root.AbsoluteSize.X=d[1];root.AbsoluteSize.Y=d[2]-52;deck.Position.Y.Offset=root.AbsoluteSize.Y-82;UIS.TouchEnabled=not not d[3]
+    for _,p in ipairs({90,100,115}) do
+        pref=p
+        for _,skip in ipairs({true,false}) do
+            local initial=10007
+            fresh(1,1000,initial,skip)
+            local was=receipt
+            entered()
+            bounds()
+            local fld=qbox()
+            eq(tonumber(fld.Text),1,"initial selection 1")
+            click("CaseQuantityPlus")
+            eq(tonumber(qbox().Text),2,"step +1")
+            click("CaseQuantityMinus")
+            eq(tonumber(qbox().Text),1,"step -1")
+            click("CaseQuantityMax")
+            eq(tonumber(qbox().Text),400,"Max affordability")
+            typeQty("0")
+            for _,s in ipairs({"","0","-1","1.1","1e3","1,000","9007199254740992","1001","401"}) do
+                typeQty(s)
+                local tmp=n("ConfirmQuantity")
+                expect(not tmp.Active,"invalid confirm "..s)
+                if tmp.Activated.fn then tmp.Activated.fn() end
+                eq(receipt,was,"reject malformed/unaffordable")
+                eq(balance,initial)
+            end
+            typeQty("007")
+            eq(sf.MockPickerQuantity,7,"typed exact count")
+            eq(sf.MockPickerCost,175,"dynamic total")
+            expect(n("QuantityTotal").Text:find("175",1,true),"dynamic total shown")
+            local accept=n("ConfirmQuantity").Activated.fn
+            draw=101-math.max(rolls%100,1)
+            click("ConfirmQuantity")
+            outcome(was,7,initial,skip)
+            local b=balance
+            local version=resultVersion
+            accept()
+            eq(resultVersion,version,"retired picker cannot run")
+            eq(balance,b,"stale receipt callback cannot charge")
+            local sell=n("Quicksell").Activated.fn
+            click("Quicksell")
+            sold()
+            local total=sf.MockPayout
+            b+=total
+            eq(balance,b,"one exact full-stack credit")
+            sell()
+            eq(balance,b,"retired sell can't credit")
+            local btn=n("OpenAgain")
+            draw=1
+            click("OpenAgain")
+            eq(b-costs[index]*7,outcome(was+1,7,b,skip),"repeat same amount")
+            sell()
+            eq(state,"Reward","repeat outlet stale receipt")
+            eq(sf.MockPayout,0)
+            repetitions+=1
+            expectedRolls+=2
+        end
+    end
+end
+local function finishAmounts()
+    for _,skip in ipairs({true,false}) do
+        local was=receipt
+        fresh(1,1000,152,skip)
+        entered()
+        click("CaseQuantityMax")
+        eq(tonumber(qbox().Text),6,"MAX below level")
+        click("ConfirmQuantity")
+        outcome(was,6,152,skip)
+        local original=n("ItemName").Text
+        local previous=receipt
+        click("OpenAgain")
+        eq(state,"Quantity","insufficient opens picker")
+        eq(receipt,previous,"no draw accepted")
+        eq(balance,2,"no debit while unaffordable")
+        click("CancelQuantity")
+        eq(state,"Reward","cancel restores outcome")
+        eq(n("ItemName").Text,original,"still same stack")
+        eq(receipt,previous)
+        expectedRolls+=1
+    end
+end
+finishAmounts()
+fresh(1,1000000000000,9007199254740991,true)
+entered()
+click("CaseQuantityMax")
+eq(tonumber(qbox().Text),1000000000000,"MAX respects high level")
+local old=receipt
+draw=100
+click("ConfirmQuantity")
+outcome(old,1000000000000,9007199254740991,true)
+local before=balance
+local sale=n("Quicksell").Activated.fn
+click("Quicksell")
+eq(state,"Reward","reject wallet overflow (not SOLD)")
+expect(n("Unboxed").Text:find("wallet limit",1,true),"overflow has feedback")
+eq(sf.MockPayout,0,"overflow no quote stamped")
+eq(balance,before,"no partial credit")
+sale()
+eq(balance,before,"idempotent overflow rejection")
+expectedRolls+=1
+fresh(1,10,260,true)
+entered();typeQty("10")
+local stale=n("ConfirmQuantity").Activated.fn
+balance=249;sf.Balance=249
+local rr=receipt
+stale()
+eq(receipt,rr,"revalidate actual balance when committing quantity")
+eq(balance,249,"revalidation before debit")
+state="Select"
+rebuild()
+entered();typeQty("3")
+upgrade.model.levels.multi=2
+local oldQuote=n("ConfirmQuantity").Activated.fn
+oldQuote()
+eq(receipt,rr,"revalidate current level")
+eq(balance,249,"outdated level doesn't debit")
+eq(rolls,expectedRolls,"one full roll total")
+-- Sell confirmation is not silently bypassed; cancelling opts out of nothing.
+fresh(7,10,35000,true)
+confirms=true
+entered();click("CaseQuantityMax")
+local zReceipt=receipt;draw=1
+click("ConfirmQuantity")
+outcome(zReceipt,10,35000,true)
+click("Quicksell")
+eq(state,"Confirm","protected full-stack sale")
+click("DontAskAgain")
+local retired=n("ConfirmSale").Activated.fn
+retired()
+eq(state,"Confirm","guard until confirmation arms")
+eq(balance,0,"unarmed has no payout")
+click("CancelSale")
+flush()
+eq(state,"Reward")
+eq(confirms,true,"cancel keeps preference")
+click("Quicksell")
+click("DontAskAgain")
+flush()
+click("ConfirmSale")
+sold()
+eq(confirms,false,"confirmed opt-out")
+eq(balance,350,"unlocks correct mock payout")
+retired()
+eq(balance,350,"old confirmation inert")
+click("OpenAgain")
+eq(state,"Quantity","SOLD fallback to picker")
+eq(tonumber(qbox().Text),10,"retains previously chosen quantity")
+eq(n("CaseQuantityMax").Active,false,"zero affordable MAX is disabled")
+eq(n("ConfirmQuantity").Active,false,"zero affordable confirm is disabled")
+click("CancelQuantity")
+sold()
+eq(balance,350,"SOLD held during fallback and restored")
+eq(receipt,zReceipt+1,"no extra receipt for fallback")
+expectedRolls+=1
+
+-- Changing device dimensions while entering a quantity cannot reset the typed value,
+-- cause an opening, or preserve an unsafe submit callback for the old input mount.
+fresh(1,500,2500,true)
+entered();typeQty("29")
+local obsolete=n("ConfirmQuantity").Activated.fn
+root.AbsoluteSize.X=390;root.AbsoluteSize.Y=792
+rebuild()
+eq(qbox().Text,"29","layout rebind retains typed text")
+local reflowReceipt=receipt
+obsolete();eq(receipt,reflowReceipt,"stale orientation activity")
+eq(balance,2500,"no stale debit")
+draw=1
+click("ConfirmQuantity")
+outcome(reflowReceipt,29,2500,true)
+expectedRolls+=1
+eq(rolls,expectedRolls,"one full roll total after deep scenarios")
+print("PASS: checks="..checks.." picker_layouts="..layouts.." repeated="..repetitions.." draws="..rolls.." normal_controller="..started.." min_touch="..minW.."x"..minH)
+

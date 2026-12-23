@@ -1,0 +1,325 @@
+[
+  {
+    "name": "roblox-dev-skill",
+    "repo": "https://github.com/MSayib/roblox-dev-skill",
+    "commit": "b0e07a352a16d66967dea62d11c6d0d1fb563be4",
+    "license": "MIT",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": "SKILL.md",
+        "to": "SKILL.md"
+      },
+      {
+        "from": "references",
+        "to": "references"
+      },
+      {
+        "from": "docs",
+        "to": "docs"
+      },
+      {
+        "from": "metadata.json",
+        "to": "metadata.json"
+      },
+      {
+        "from": "README.md",
+        "to": "README.md"
+      },
+      {
+        "from": "CHANGELOG.md",
+        "to": "CHANGELOG.md"
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "roblox-gameplay",
+    "repo": "https://github.com/Intelfy-Co/virality-skills",
+    "commit": "d764dc56ad8bc406d8c5c975b74f4192ca5a74f4",
+    "license": "MIT",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": "skills/roblox-gameplay",
+        "to": "."
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "roblox-ui-packs",
+    "repo": "https://github.com/Intelfy-Co/virality-skills",
+    "commit": "d764dc56ad8bc406d8c5c975b74f4192ca5a74f4",
+    "license": "MIT",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": "skills/roblox-ui-packs",
+        "to": "."
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "roblox-thumbnails",
+    "repo": "https://github.com/Intelfy-Co/virality-skills",
+    "commit": "d764dc56ad8bc406d8c5c975b74f4192ca5a74f4",
+    "license": "MIT",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": "skills/roblox-thumbnails",
+        "to": "."
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "intelfy-vfx",
+    "repo": "https://github.com/Intelfy-Co/virality-skills",
+    "commit": "d764dc56ad8bc406d8c5c975b74f4192ca5a74f4",
+    "license": "MIT",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": "skills/intelfy-vfx",
+        "to": "."
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "roblox-v2-vault",
+    "repo": "https://github.com/lihfolk-cy/v2-vault",
+    "commit": "43ba05dbad93e9ff4e4b06633d10260ca59f0602",
+    "license": "CC-BY-4.0",
+    "kind": "pack",
+    "copy": [
+      {
+        "from": "LihFolk Vault V2",
+        "to": "LihFolk Vault V2"
+      },
+      {
+        "from": "skills",
+        "to": "skills"
+      },
+      {
+        "from": "README.md",
+        "to": "README.md"
+      },
+      {
+        "from": "AGENTS.md",
+        "to": "AGENTS.md"
+      }
+    ],
+    "extra": false,
+    "notes": "LihFolk Vault V2. Downloaded from the author; hooks, agents and commands are left out."
+  },
+  {
+    "name": "el4cteo-roblox-skills",
+    "repo": "https://github.com/EL4CTEO/roblox-skills",
+    "commit": "fce4e12378af6f16b20857d058deb07cf436ec24",
+    "license": "MIT",
+    "kind": "pack",
+    "copy": [
+      {
+        "from": "skills",
+        "to": "skills"
+      },
+      {
+        "from": "docs",
+        "to": "docs"
+      },
+      {
+        "from": "scripts/validate.py",
+        "to": "scripts/validate.py"
+      },
+      {
+        "from": "README.md",
+        "to": "README.md"
+      },
+      {
+        "from": "stylua.toml",
+        "to": "stylua.toml"
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "gamedev-skills-selected",
+    "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "2edd54a2af7234030770e862b155057df79988be",
+    "license": "Apache-2.0",
+    "kind": "pack",
+    "copy": [
+      {
+        "from": "skills/disciplines/camera-systems",
+        "to": "camera-systems"
+      },
+      {
+        "from": "skills/disciplines/game-feel",
+        "to": "game-feel"
+      },
+      {
+        "from": "skills/disciplines/input-systems",
+        "to": "input-systems"
+      },
+      {
+        "from": "skills/disciplines/level-design",
+        "to": "level-design"
+      },
+      {
+        "from": "skills/workflows/game-loop",
+        "to": "game-loop"
+      },
+      {
+        "from": "skills/other-engines/roblox-simulator-economy",
+        "to": "roblox-simulator-economy"
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "roblox-luau-lint",
+    "repo": "https://github.com/flxnsee/gamedev-toolkit",
+    "commit": "9046332bc30602ecbfc2fcf866958bdfa8f8e22e",
+    "license": "MIT",
+    "kind": "pack",
+    "copy": [
+      {
+        "from": "plugins/roblox/skills/roblox-luau-lint",
+        "to": "."
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "roblox-kitbash",
+    "repo": "https://github.com/IrisSwasgasher/Roblox-Claude-Code-Kitbash-Method",
+    "commit": "14b37db98d67745f65e8e5abb65cf0db154087dc",
+    "license": "MIT",
+    "kind": "pack",
+    "copy": [
+      {
+        "from": "skills/roblox-kitbash",
+        "to": "."
+      }
+    ],
+    "extra": false,
+    "notes": "overlays/roblox-kitbash/LOCAL-RULES.md is added on top."
+  },
+  {
+    "name": "obsidian-skills",
+    "repo": "https://github.com/kepano/obsidian-skills",
+    "commit": "253a2724e909a8d1945e50306c4ae3f48479646f",
+    "license": "MIT",
+    "kind": "pack",
+    "copy": [
+      {
+        "from": "plugins/obsidian/skills",
+        "to": "plugins/obsidian/skills"
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "blender-skills",
+    "repo": "https://github.com/arjun988/blender-skills",
+    "commit": "b834e80f66435c3f381c0ada4acea9ca9343c5ca",
+    "license": "MIT",
+    "kind": "pack",
+    "copy": [
+      {
+        "from": ".claude/skills",
+        "to": "."
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "grilling",
+    "repo": "https://github.com/mattpocock/skills",
+    "commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+    "license": "MIT",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": "skills/productivity/grilling",
+        "to": "."
+      }
+    ],
+    "extra": false,
+    "notes": ""
+  },
+  {
+    "name": "emil-design-eng",
+    "repo": "https://github.com/emilkowalski/skills",
+    "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
+    "license": "MIT",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": "skills/emil-design-eng",
+        "to": "."
+      }
+    ],
+    "extra": true,
+    "notes": ""
+  },
+  {
+    "name": "apple-design",
+    "repo": "https://github.com/emilkowalski/skills",
+    "commit": "afa942f602af8fdd8f3bb4cd7fc984847f3975d3",
+    "license": "MIT",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": "skills/apple-design",
+        "to": "."
+      }
+    ],
+    "extra": true,
+    "notes": ""
+  },
+  {
+    "name": "ui-research",
+    "repo": "https://github.com/emilkowalski/skills",
+    "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "license": "MIT",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": "skills/ui-research",
+        "to": "."
+      }
+    ],
+    "extra": true,
+    "notes": ""
+  },
+  {
+    "name": "impeccable",
+    "repo": "https://github.com/pbakaus/impeccable",
+    "commit": "e5dff61ece40654c2c8e7eb0b8149eab3c3b25f7",
+    "license": "Apache-2.0",
+    "kind": "skill",
+    "copy": [
+      {
+        "from": ".claude/skills/impeccable",
+        "to": "."
+      }
+    ],
+    "extra": true,
+    "notes": ""
+  }
+]

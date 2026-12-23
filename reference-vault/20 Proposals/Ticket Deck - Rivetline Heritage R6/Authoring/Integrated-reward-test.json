@@ -1,0 +1,1 @@
+{"elapsed_ms":15407,"failed":0,"passed":1,"results":[{"log":"R6 reward controls PASS\t504\ttier/view combinations\t53\tmin key width\t504\trepeat double-tap skips blocked\t504\tpost-delay skips\t252\ttry-on resize cycles\t56135\tvirtual frames\n","ms":15407,"passed":true,"seed":1,"test":"Integrated-tryon.luau"}]}

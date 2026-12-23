@@ -1,0 +1,460 @@
+{
+  "Desktop": {
+    "file": "Inventory I3 - Desktop Gameplay.mp4",
+    "size": 16102496,
+    "sha256": "a71ca52e6dc9deaa42793cf3ce2bac02971fb5e251b242efc323aabef64361f0",
+    "frames": 1575,
+    "decoded": 1575,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 26.25,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        1.833
+      ],
+      [
+        138,
+        2.056
+      ],
+      [
+        542,
+        2.036
+      ],
+      [
+        1075,
+        1.446
+      ],
+      [
+        1091,
+        1.447
+      ],
+      [
+        1185,
+        1.439
+      ],
+      [
+        1279,
+        1.457
+      ],
+      [
+        1295,
+        1.422
+      ],
+      [
+        1425,
+        1.989
+      ],
+      [
+        1431,
+        1.991
+      ],
+      [
+        1567,
+        1.978
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "D",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 1.6,
+        "sourceEnd": 19.65,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4.0,
+        "fromFrame": 0,
+        "endFrame": 1083,
+        "verifiedSound": {
+          "peak": 0.36108,
+          "rms": 0.0168,
+          "signalTenths": 24,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "inventory, filter chooser, unobtainables, price sort, item actions, locked sale, equip and amount"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 47.9,
+        "sourceEnd": 51.3,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4.0,
+        "fromFrame": 1083,
+        "endFrame": 1287,
+        "verifiedSound": {
+          "peak": 9e-05,
+          "rms": 1e-06,
+          "signalTenths": 0,
+          "audible": false,
+          "sourceEnvelopeCorrelation": null,
+          "offsetMs": null,
+          "limitation": "quiet source cut retained; no new audio"
+        },
+        "intendedCoverage": "typed desktop quantity 2 and updated 55,000 quote"
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 65.9,
+        "sourceEnd": 70.7,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4.0,
+        "fromFrame": 1287,
+        "endFrame": 1575,
+        "verifiedSound": {
+          "peak": 0.43607,
+          "rms": 0.020211,
+          "signalTenths": 4,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "confirmation opt-out and sold feedback"
+      }
+    ],
+    "sourceFileSha256": "9361f438836cd713776c898fc3a95e7396c1f09d5fe0364ba2959fdd5564ac1f"
+  },
+  "Mobile": {
+    "file": "Inventory I3 - Mobile Gameplay.mp4",
+    "size": 15953857,
+    "sha256": "00f41bba5adb4909dfa7d2a86d667f9d8f7be5a01713e4212a12af52bb1b031a",
+    "frames": 2097,
+    "decoded": 2097,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 34.95,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        3.511
+      ],
+      [
+        110,
+        3.051
+      ],
+      [
+        211,
+        2.934
+      ],
+      [
+        227,
+        2.962
+      ],
+      [
+        357,
+        2.882
+      ],
+      [
+        372,
+        2.885
+      ],
+      [
+        517,
+        1.919
+      ],
+      [
+        533,
+        1.948
+      ],
+      [
+        607,
+        1.935
+      ],
+      [
+        682,
+        1.602
+      ],
+      [
+        698,
+        1.592
+      ],
+      [
+        813,
+        1.574
+      ],
+      [
+        928,
+        1.886
+      ],
+      [
+        944,
+        1.932
+      ],
+      [
+        1066,
+        2.825
+      ],
+      [
+        1189,
+        2.84
+      ],
+      [
+        1205,
+        1.302
+      ],
+      [
+        1335,
+        1.26
+      ],
+      [
+        1392,
+        0.886
+      ],
+      [
+        1579,
+        0.91
+      ],
+      [
+        1595,
+        0.911
+      ],
+      [
+        1698,
+        1.383
+      ],
+      [
+        1801,
+        1.394
+      ],
+      [
+        1817,
+        1.393
+      ],
+      [
+        1947,
+        1.378
+      ],
+      [
+        1953,
+        1.377
+      ],
+      [
+        2089,
+        1.383
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "P",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 183.65,
+        "sourceEnd": 187.3,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4.0,
+        "fromFrame": 0,
+        "endFrame": 219,
+        "verifiedSound": {
+          "peak": 0.31677,
+          "rms": 0.008722,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Gale Crown contextual overlay and mobile lock"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 203.9,
+        "sourceEnd": 209.0,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4.0,
+        "fromFrame": 219,
+        "endFrame": 525,
+        "verifiedSound": {
+          "peak": 0.33218,
+          "rms": 0.016671,
+          "signalTenths": 7,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "locked overlay to Drift Visor amount selection"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 226.9,
+        "sourceEnd": 229.65,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4.0,
+        "fromFrame": 525,
+        "endFrame": 690,
+        "verifiedSound": {
+          "peak": 0.32013,
+          "rms": 0.013455,
+          "signalTenths": 4,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "mobile + control and live 2,050 quote"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 232.6,
+        "sourceEnd": 236.7,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4.0,
+        "fromFrame": 690,
+        "endFrame": 936,
+        "verifiedSound": {
+          "peak": 0.0094,
+          "rms": 0.00039,
+          "signalTenths": 0,
+          "audible": false,
+          "sourceEnvelopeCorrelation": null,
+          "offsetMs": null,
+          "limitation": "quiet source cut retained; no new audio"
+        },
+        "intendedCoverage": "mobile keyboard and typed 3 with 3,075 quote"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 261.15,
+        "sourceEnd": 265.5,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4.0,
+        "fromFrame": 936,
+        "endFrame": 1197,
+        "verifiedSound": {
+          "peak": 0.43704,
+          "rms": 0.019683,
+          "signalTenths": 3,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "committed 3-item sale and SOLD feedback"
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 399.8,
+        "sourceEnd": 406.3,
+        "crop": [
+          621,
+          512,
+          2314,
+          1132
+        ],
+        "gain": 4.0,
+        "fromFrame": 1197,
+        "endFrame": 1587,
+        "verifiedSound": {
+          "peak": 0.32068,
+          "rms": 0.009252,
+          "signalTenths": 3,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "landscape item actions and compact filter picker"
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 428.7,
+        "sourceEnd": 432.4,
+        "crop": [
+          621,
+          512,
+          2314,
+          1132
+        ],
+        "gain": 4.0,
+        "fromFrame": 1587,
+        "endFrame": 1809,
+        "verifiedSound": {
+          "peak": 0.32397,
+          "rms": 0.008968,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Locked filter results"
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 08-33-51.mov",
+        "sourceStart": 449.9,
+        "sourceEnd": 454.7,
+        "crop": [
+          621,
+          512,
+          2314,
+          1132
+        ],
+        "gain": 4.0,
+        "fromFrame": 1809,
+        "endFrame": 2097,
+        "verifiedSound": {
+          "peak": 0.50443,
+          "rms": 0.101539,
+          "signalTenths": 36,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "landscape reduced-motion check"
+      }
+    ],
+    "sourceFileSha256": "9361f438836cd713776c898fc3a95e7396c1f09d5fe0364ba2959fdd5564ac1f"
+  }
+}

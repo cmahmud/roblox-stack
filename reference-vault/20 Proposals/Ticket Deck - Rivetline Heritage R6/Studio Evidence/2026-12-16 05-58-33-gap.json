@@ -1,0 +1,2359 @@
+{
+ "file": "2026-12-16 05-58-33.mov",
+ "epoch": 1797418713775,
+ "expected_pitch": 248,
+ "crop": [
+  794,
+  912,
+  1748,
+  186
+ ],
+ "summary": [
+  {
+   "tier": "Common",
+   "samples": 36,
+   "flagged": 0,
+   "max_gap": 106,
+   "first": null,
+   "last": null
+  },
+  {
+   "tier": "Epic",
+   "samples": 41,
+   "flagged": 0,
+   "max_gap": 106,
+   "first": null,
+   "last": null
+  },
+  {
+   "tier": "Legendary",
+   "samples": 41,
+   "flagged": 0,
+   "max_gap": 104,
+   "first": null,
+   "last": null
+  },
+  {
+   "tier": "Mythical",
+   "samples": 44,
+   "flagged": 0,
+   "max_gap": 104,
+   "first": null,
+   "last": null
+  },
+  {
+   "tier": "Rare",
+   "samples": 41,
+   "flagged": 0,
+   "max_gap": 110,
+   "first": null,
+   "last": null
+  },
+  {
+   "tier": "Ultimate",
+   "samples": 45,
+   "flagged": 0,
+   "max_gap": 106,
+   "first": null,
+   "last": null
+  },
+  {
+   "tier": "Uncommon",
+   "samples": 38,
+   "flagged": 0,
+   "max_gap": 106,
+   "first": null,
+   "last": null
+  }
+ ],
+ "samples": [
+  {
+   "tier": "Common",
+   "frame": 298,
+   "time": 4.967,
+   "max_gap": 106,
+   "from_x": 192,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 300,
+   "time": 5.0,
+   "max_gap": 106,
+   "from_x": 72,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 302,
+   "time": 5.033,
+   "max_gap": 94,
+   "from_x": 174,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 304,
+   "time": 5.067,
+   "max_gap": 94,
+   "from_x": 56,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 306,
+   "time": 5.1,
+   "max_gap": 72,
+   "from_x": 462,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 308,
+   "time": 5.133,
+   "max_gap": 72,
+   "from_x": 352,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 310,
+   "time": 5.167,
+   "max_gap": 72,
+   "from_x": 244,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 312,
+   "time": 5.2,
+   "max_gap": 72,
+   "from_x": 138,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 314,
+   "time": 5.233,
+   "max_gap": 72,
+   "from_x": 42,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 316,
+   "time": 5.267,
+   "max_gap": 70,
+   "from_x": 1680,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 318,
+   "time": 5.3,
+   "max_gap": 78,
+   "from_x": 1584,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 320,
+   "time": 5.333,
+   "max_gap": 78,
+   "from_x": 1494,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 322,
+   "time": 5.367,
+   "max_gap": 78,
+   "from_x": 1408,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 324,
+   "time": 5.4,
+   "max_gap": 78,
+   "from_x": 1326,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 326,
+   "time": 5.433,
+   "max_gap": 78,
+   "from_x": 1244,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 328,
+   "time": 5.467,
+   "max_gap": 78,
+   "from_x": 1126,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 330,
+   "time": 5.5,
+   "max_gap": 78,
+   "from_x": 1054,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 332,
+   "time": 5.533,
+   "max_gap": 78,
+   "from_x": 1024,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 334,
+   "time": 5.567,
+   "max_gap": 78,
+   "from_x": 956,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 336,
+   "time": 5.6,
+   "max_gap": 78,
+   "from_x": 856,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 338,
+   "time": 5.633,
+   "max_gap": 78,
+   "from_x": 796,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 340,
+   "time": 5.667,
+   "max_gap": 78,
+   "from_x": 772,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 342,
+   "time": 5.7,
+   "max_gap": 78,
+   "from_x": 716,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 344,
+   "time": 5.733,
+   "max_gap": 78,
+   "from_x": 638,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 346,
+   "time": 5.767,
+   "max_gap": 78,
+   "from_x": 590,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 348,
+   "time": 5.8,
+   "max_gap": 78,
+   "from_x": 570,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 350,
+   "time": 5.833,
+   "max_gap": 78,
+   "from_x": 528,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 352,
+   "time": 5.867,
+   "max_gap": 78,
+   "from_x": 466,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 354,
+   "time": 5.9,
+   "max_gap": 78,
+   "from_x": 432,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 356,
+   "time": 5.933,
+   "max_gap": 78,
+   "from_x": 416,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 358,
+   "time": 5.967,
+   "max_gap": 78,
+   "from_x": 384,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 360,
+   "time": 6.0,
+   "max_gap": 78,
+   "from_x": 356,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 362,
+   "time": 6.033,
+   "max_gap": 78,
+   "from_x": 330,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 364,
+   "time": 6.067,
+   "max_gap": 78,
+   "from_x": 306,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 366,
+   "time": 6.1,
+   "max_gap": 78,
+   "from_x": 286,
+   "flag": false
+  },
+  {
+   "tier": "Common",
+   "frame": 368,
+   "time": 6.133,
+   "max_gap": 78,
+   "from_x": 270,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 629,
+   "time": 10.483,
+   "max_gap": 106,
+   "from_x": 152,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 631,
+   "time": 10.517,
+   "max_gap": 106,
+   "from_x": 38,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 633,
+   "time": 10.55,
+   "max_gap": 94,
+   "from_x": 142,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 635,
+   "time": 10.583,
+   "max_gap": 94,
+   "from_x": 80,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 637,
+   "time": 10.617,
+   "max_gap": 74,
+   "from_x": 488,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 639,
+   "time": 10.65,
+   "max_gap": 74,
+   "from_x": 380,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 641,
+   "time": 10.683,
+   "max_gap": 74,
+   "from_x": 224,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 643,
+   "time": 10.717,
+   "max_gap": 74,
+   "from_x": 170,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 645,
+   "time": 10.75,
+   "max_gap": 74,
+   "from_x": 72,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 647,
+   "time": 10.783,
+   "max_gap": 66,
+   "from_x": 1216,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 649,
+   "time": 10.817,
+   "max_gap": 66,
+   "from_x": 1082,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 651,
+   "time": 10.85,
+   "max_gap": 66,
+   "from_x": 994,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 653,
+   "time": 10.883,
+   "max_gap": 66,
+   "from_x": 946,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 655,
+   "time": 10.917,
+   "max_gap": 106,
+   "from_x": 1572,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 657,
+   "time": 10.95,
+   "max_gap": 106,
+   "from_x": 1492,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 659,
+   "time": 10.983,
+   "max_gap": 106,
+   "from_x": 1418,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 661,
+   "time": 11.017,
+   "max_gap": 106,
+   "from_x": 1344,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 663,
+   "time": 11.05,
+   "max_gap": 106,
+   "from_x": 1308,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 665,
+   "time": 11.083,
+   "max_gap": 106,
+   "from_x": 1240,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 667,
+   "time": 11.117,
+   "max_gap": 104,
+   "from_x": 1176,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 669,
+   "time": 11.15,
+   "max_gap": 98,
+   "from_x": 1338,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 671,
+   "time": 11.183,
+   "max_gap": 98,
+   "from_x": 1278,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 673,
+   "time": 11.217,
+   "max_gap": 106,
+   "from_x": 998,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 675,
+   "time": 11.25,
+   "max_gap": 106,
+   "from_x": 976,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 677,
+   "time": 11.283,
+   "max_gap": 106,
+   "from_x": 898,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 679,
+   "time": 11.317,
+   "max_gap": 106,
+   "from_x": 852,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 681,
+   "time": 11.35,
+   "max_gap": 106,
+   "from_x": 806,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 683,
+   "time": 11.383,
+   "max_gap": 106,
+   "from_x": 766,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 685,
+   "time": 11.417,
+   "max_gap": 106,
+   "from_x": 728,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 687,
+   "time": 11.45,
+   "max_gap": 106,
+   "from_x": 694,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 689,
+   "time": 11.483,
+   "max_gap": 106,
+   "from_x": 658,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 691,
+   "time": 11.517,
+   "max_gap": 106,
+   "from_x": 630,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 693,
+   "time": 11.55,
+   "max_gap": 106,
+   "from_x": 602,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 695,
+   "time": 11.583,
+   "max_gap": 106,
+   "from_x": 578,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 697,
+   "time": 11.617,
+   "max_gap": 106,
+   "from_x": 546,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 699,
+   "time": 11.65,
+   "max_gap": 104,
+   "from_x": 526,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 701,
+   "time": 11.683,
+   "max_gap": 104,
+   "from_x": 510,
+   "flag": false
+  },
+  {
+   "tier": "Uncommon",
+   "frame": 703,
+   "time": 11.717,
+   "max_gap": 104,
+   "from_x": 498,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 987,
+   "time": 16.45,
+   "max_gap": 104,
+   "from_x": 368,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 989,
+   "time": 16.483,
+   "max_gap": 104,
+   "from_x": 180,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 991,
+   "time": 16.517,
+   "max_gap": 104,
+   "from_x": 62,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 993,
+   "time": 16.55,
+   "max_gap": 110,
+   "from_x": 2,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 995,
+   "time": 16.583,
+   "max_gap": 96,
+   "from_x": 60,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 997,
+   "time": 16.617,
+   "max_gap": 74,
+   "from_x": 468,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 999,
+   "time": 16.65,
+   "max_gap": 74,
+   "from_x": 314,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1001,
+   "time": 16.683,
+   "max_gap": 74,
+   "from_x": 212,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1003,
+   "time": 16.717,
+   "max_gap": 74,
+   "from_x": 162,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1005,
+   "time": 16.75,
+   "max_gap": 74,
+   "from_x": 64,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1007,
+   "time": 16.783,
+   "max_gap": 66,
+   "from_x": 1214,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1009,
+   "time": 16.817,
+   "max_gap": 66,
+   "from_x": 1122,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1011,
+   "time": 16.85,
+   "max_gap": 66,
+   "from_x": 998,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1013,
+   "time": 16.883,
+   "max_gap": 66,
+   "from_x": 952,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1015,
+   "time": 16.917,
+   "max_gap": 72,
+   "from_x": 1618,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1017,
+   "time": 16.95,
+   "max_gap": 72,
+   "from_x": 1536,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1019,
+   "time": 16.983,
+   "max_gap": 72,
+   "from_x": 1464,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1021,
+   "time": 17.017,
+   "max_gap": 72,
+   "from_x": 1390,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1023,
+   "time": 17.05,
+   "max_gap": 72,
+   "from_x": 1322,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1025,
+   "time": 17.083,
+   "max_gap": 72,
+   "from_x": 1254,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1027,
+   "time": 17.117,
+   "max_gap": 72,
+   "from_x": 1190,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1029,
+   "time": 17.15,
+   "max_gap": 72,
+   "from_x": 1130,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1031,
+   "time": 17.183,
+   "max_gap": 72,
+   "from_x": 1074,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1033,
+   "time": 17.217,
+   "max_gap": 70,
+   "from_x": 1018,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1035,
+   "time": 17.25,
+   "max_gap": 72,
+   "from_x": 966,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1037,
+   "time": 17.283,
+   "max_gap": 84,
+   "from_x": 1660,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1039,
+   "time": 17.317,
+   "max_gap": 84,
+   "from_x": 1614,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1041,
+   "time": 17.35,
+   "max_gap": 84,
+   "from_x": 1568,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1043,
+   "time": 17.383,
+   "max_gap": 84,
+   "from_x": 1530,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1045,
+   "time": 17.417,
+   "max_gap": 82,
+   "from_x": 1476,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1047,
+   "time": 17.45,
+   "max_gap": 82,
+   "from_x": 1476,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1049,
+   "time": 17.483,
+   "max_gap": 84,
+   "from_x": 1420,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1051,
+   "time": 17.517,
+   "max_gap": 84,
+   "from_x": 1390,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1053,
+   "time": 17.55,
+   "max_gap": 84,
+   "from_x": 1350,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1055,
+   "time": 17.583,
+   "max_gap": 84,
+   "from_x": 1324,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1057,
+   "time": 17.617,
+   "max_gap": 84,
+   "from_x": 1304,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1059,
+   "time": 17.65,
+   "max_gap": 84,
+   "from_x": 1292,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1061,
+   "time": 17.683,
+   "max_gap": 84,
+   "from_x": 1274,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1063,
+   "time": 17.717,
+   "max_gap": 84,
+   "from_x": 1266,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1065,
+   "time": 17.75,
+   "max_gap": 84,
+   "from_x": 1244,
+   "flag": false
+  },
+  {
+   "tier": "Rare",
+   "frame": 1067,
+   "time": 17.783,
+   "max_gap": 84,
+   "from_x": 1228,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1321,
+   "time": 22.017,
+   "max_gap": 104,
+   "from_x": 286,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1323,
+   "time": 22.05,
+   "max_gap": 104,
+   "from_x": 168,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1325,
+   "time": 22.083,
+   "max_gap": 106,
+   "from_x": 108,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1327,
+   "time": 22.117,
+   "max_gap": 94,
+   "from_x": 156,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1329,
+   "time": 22.15,
+   "max_gap": 94,
+   "from_x": 104,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1331,
+   "time": 22.183,
+   "max_gap": 74,
+   "from_x": 458,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1333,
+   "time": 22.217,
+   "max_gap": 74,
+   "from_x": 350,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1335,
+   "time": 22.25,
+   "max_gap": 74,
+   "from_x": 248,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1337,
+   "time": 22.283,
+   "max_gap": 74,
+   "from_x": 148,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1339,
+   "time": 22.317,
+   "max_gap": 74,
+   "from_x": 56,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1341,
+   "time": 22.35,
+   "max_gap": 62,
+   "from_x": 1204,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1343,
+   "time": 22.383,
+   "max_gap": 62,
+   "from_x": 1160,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1345,
+   "time": 22.417,
+   "max_gap": 62,
+   "from_x": 1026,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1347,
+   "time": 22.45,
+   "max_gap": 66,
+   "from_x": 944,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1349,
+   "time": 22.483,
+   "max_gap": 72,
+   "from_x": 1652,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1351,
+   "time": 22.517,
+   "max_gap": 72,
+   "from_x": 1530,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1353,
+   "time": 22.55,
+   "max_gap": 72,
+   "from_x": 1454,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1355,
+   "time": 22.583,
+   "max_gap": 72,
+   "from_x": 1384,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1357,
+   "time": 22.617,
+   "max_gap": 72,
+   "from_x": 1352,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1359,
+   "time": 22.65,
+   "max_gap": 72,
+   "from_x": 1282,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1361,
+   "time": 22.683,
+   "max_gap": 72,
+   "from_x": 1186,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1363,
+   "time": 22.717,
+   "max_gap": 72,
+   "from_x": 1096,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1365,
+   "time": 22.75,
+   "max_gap": 72,
+   "from_x": 1042,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1367,
+   "time": 22.783,
+   "max_gap": 72,
+   "from_x": 1012,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1369,
+   "time": 22.817,
+   "max_gap": 72,
+   "from_x": 960,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1371,
+   "time": 22.85,
+   "max_gap": 76,
+   "from_x": 1656,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1373,
+   "time": 22.883,
+   "max_gap": 76,
+   "from_x": 1608,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1375,
+   "time": 22.917,
+   "max_gap": 76,
+   "from_x": 1566,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1377,
+   "time": 22.95,
+   "max_gap": 76,
+   "from_x": 1524,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1379,
+   "time": 22.983,
+   "max_gap": 76,
+   "from_x": 1468,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1381,
+   "time": 23.017,
+   "max_gap": 76,
+   "from_x": 1434,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1383,
+   "time": 23.05,
+   "max_gap": 76,
+   "from_x": 1404,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1385,
+   "time": 23.083,
+   "max_gap": 76,
+   "from_x": 1386,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1387,
+   "time": 23.117,
+   "max_gap": 76,
+   "from_x": 1360,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1389,
+   "time": 23.15,
+   "max_gap": 76,
+   "from_x": 1334,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1391,
+   "time": 23.183,
+   "max_gap": 76,
+   "from_x": 1310,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1393,
+   "time": 23.217,
+   "max_gap": 76,
+   "from_x": 1290,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1395,
+   "time": 23.25,
+   "max_gap": 76,
+   "from_x": 1282,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1397,
+   "time": 23.283,
+   "max_gap": 74,
+   "from_x": 1256,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1399,
+   "time": 23.317,
+   "max_gap": 74,
+   "from_x": 1244,
+   "flag": false
+  },
+  {
+   "tier": "Epic",
+   "frame": 1401,
+   "time": 23.35,
+   "max_gap": 74,
+   "from_x": 1232,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1668,
+   "time": 27.8,
+   "max_gap": 104,
+   "from_x": 238,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1670,
+   "time": 27.833,
+   "max_gap": 104,
+   "from_x": 116,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1672,
+   "time": 27.867,
+   "max_gap": 100,
+   "from_x": 2,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1674,
+   "time": 27.9,
+   "max_gap": 94,
+   "from_x": 108,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1676,
+   "time": 27.933,
+   "max_gap": 86,
+   "from_x": 2,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1678,
+   "time": 27.967,
+   "max_gap": 74,
+   "from_x": 404,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1680,
+   "time": 28.0,
+   "max_gap": 74,
+   "from_x": 296,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1682,
+   "time": 28.033,
+   "max_gap": 74,
+   "from_x": 198,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1684,
+   "time": 28.067,
+   "max_gap": 74,
+   "from_x": 96,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1686,
+   "time": 28.1,
+   "max_gap": 72,
+   "from_x": 2,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1688,
+   "time": 28.133,
+   "max_gap": 66,
+   "from_x": 1150,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1690,
+   "time": 28.167,
+   "max_gap": 66,
+   "from_x": 1062,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1692,
+   "time": 28.2,
+   "max_gap": 66,
+   "from_x": 974,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1694,
+   "time": 28.233,
+   "max_gap": 72,
+   "from_x": 1590,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1696,
+   "time": 28.267,
+   "max_gap": 72,
+   "from_x": 1552,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1698,
+   "time": 28.3,
+   "max_gap": 72,
+   "from_x": 1436,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1700,
+   "time": 28.333,
+   "max_gap": 70,
+   "from_x": 1404,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1702,
+   "time": 28.367,
+   "max_gap": 70,
+   "from_x": 1332,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1704,
+   "time": 28.4,
+   "max_gap": 70,
+   "from_x": 1266,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1706,
+   "time": 28.433,
+   "max_gap": 70,
+   "from_x": 1228,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1708,
+   "time": 28.467,
+   "max_gap": 70,
+   "from_x": 1166,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1710,
+   "time": 28.5,
+   "max_gap": 70,
+   "from_x": 1078,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1712,
+   "time": 28.533,
+   "max_gap": 70,
+   "from_x": 1020,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1714,
+   "time": 28.567,
+   "max_gap": 70,
+   "from_x": 966,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1716,
+   "time": 28.6,
+   "max_gap": 84,
+   "from_x": 1658,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1718,
+   "time": 28.633,
+   "max_gap": 82,
+   "from_x": 1612,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1720,
+   "time": 28.667,
+   "max_gap": 84,
+   "from_x": 1566,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1722,
+   "time": 28.7,
+   "max_gap": 84,
+   "from_x": 1524,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1724,
+   "time": 28.733,
+   "max_gap": 84,
+   "from_x": 1486,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1726,
+   "time": 28.767,
+   "max_gap": 84,
+   "from_x": 1450,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1728,
+   "time": 28.8,
+   "max_gap": 84,
+   "from_x": 1416,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1730,
+   "time": 28.833,
+   "max_gap": 84,
+   "from_x": 1384,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1732,
+   "time": 28.867,
+   "max_gap": 84,
+   "from_x": 1356,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1734,
+   "time": 28.9,
+   "max_gap": 84,
+   "from_x": 1330,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1736,
+   "time": 28.933,
+   "max_gap": 84,
+   "from_x": 1318,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1738,
+   "time": 28.967,
+   "max_gap": 84,
+   "from_x": 1288,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1740,
+   "time": 29.0,
+   "max_gap": 84,
+   "from_x": 1268,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1742,
+   "time": 29.033,
+   "max_gap": 84,
+   "from_x": 1252,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1744,
+   "time": 29.067,
+   "max_gap": 84,
+   "from_x": 1240,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1746,
+   "time": 29.1,
+   "max_gap": 84,
+   "from_x": 1230,
+   "flag": false
+  },
+  {
+   "tier": "Legendary",
+   "frame": 1748,
+   "time": 29.133,
+   "max_gap": 84,
+   "from_x": 1220,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2037,
+   "time": 33.95,
+   "max_gap": 104,
+   "from_x": 296,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2039,
+   "time": 33.983,
+   "max_gap": 104,
+   "from_x": 180,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2041,
+   "time": 34.017,
+   "max_gap": 104,
+   "from_x": 64,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2043,
+   "time": 34.05,
+   "max_gap": 104,
+   "from_x": 12,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2045,
+   "time": 34.083,
+   "max_gap": 94,
+   "from_x": 68,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2047,
+   "time": 34.117,
+   "max_gap": 74,
+   "from_x": 484,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2049,
+   "time": 34.15,
+   "max_gap": 74,
+   "from_x": 376,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2051,
+   "time": 34.183,
+   "max_gap": 74,
+   "from_x": 332,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2053,
+   "time": 34.217,
+   "max_gap": 74,
+   "from_x": 182,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2055,
+   "time": 34.25,
+   "max_gap": 74,
+   "from_x": 136,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2057,
+   "time": 34.283,
+   "max_gap": 74,
+   "from_x": 44,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2059,
+   "time": 34.317,
+   "max_gap": 64,
+   "from_x": 1154,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2061,
+   "time": 34.35,
+   "max_gap": 64,
+   "from_x": 1066,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2063,
+   "time": 34.383,
+   "max_gap": 64,
+   "from_x": 984,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2065,
+   "time": 34.417,
+   "max_gap": 72,
+   "from_x": 1650,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2067,
+   "time": 34.45,
+   "max_gap": 72,
+   "from_x": 1574,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2069,
+   "time": 34.483,
+   "max_gap": 72,
+   "from_x": 1496,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2071,
+   "time": 34.517,
+   "max_gap": 72,
+   "from_x": 1428,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2073,
+   "time": 34.55,
+   "max_gap": 72,
+   "from_x": 1358,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2075,
+   "time": 34.583,
+   "max_gap": 72,
+   "from_x": 1290,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2077,
+   "time": 34.617,
+   "max_gap": 72,
+   "from_x": 1200,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2079,
+   "time": 34.65,
+   "max_gap": 72,
+   "from_x": 1170,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2081,
+   "time": 34.683,
+   "max_gap": 72,
+   "from_x": 1140,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2083,
+   "time": 34.717,
+   "max_gap": 72,
+   "from_x": 1082,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2085,
+   "time": 34.75,
+   "max_gap": 72,
+   "from_x": 1032,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2087,
+   "time": 34.783,
+   "max_gap": 72,
+   "from_x": 980,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2089,
+   "time": 34.817,
+   "max_gap": 76,
+   "from_x": 1674,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2091,
+   "time": 34.85,
+   "max_gap": 84,
+   "from_x": 1630,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2093,
+   "time": 34.883,
+   "max_gap": 84,
+   "from_x": 1586,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2095,
+   "time": 34.917,
+   "max_gap": 84,
+   "from_x": 1544,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2097,
+   "time": 34.95,
+   "max_gap": 84,
+   "from_x": 1506,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2099,
+   "time": 34.983,
+   "max_gap": 84,
+   "from_x": 1470,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2101,
+   "time": 35.017,
+   "max_gap": 84,
+   "from_x": 1438,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2103,
+   "time": 35.05,
+   "max_gap": 84,
+   "from_x": 1406,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2105,
+   "time": 35.083,
+   "max_gap": 84,
+   "from_x": 1378,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2107,
+   "time": 35.117,
+   "max_gap": 84,
+   "from_x": 1338,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2109,
+   "time": 35.15,
+   "max_gap": 84,
+   "from_x": 1328,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2111,
+   "time": 35.183,
+   "max_gap": 84,
+   "from_x": 1306,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2113,
+   "time": 35.217,
+   "max_gap": 84,
+   "from_x": 1286,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2115,
+   "time": 35.25,
+   "max_gap": 84,
+   "from_x": 1270,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2117,
+   "time": 35.283,
+   "max_gap": 84,
+   "from_x": 1254,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2119,
+   "time": 35.317,
+   "max_gap": 84,
+   "from_x": 1242,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2121,
+   "time": 35.35,
+   "max_gap": 84,
+   "from_x": 1232,
+   "flag": false
+  },
+  {
+   "tier": "Mythical",
+   "frame": 2123,
+   "time": 35.383,
+   "max_gap": 84,
+   "from_x": 1222,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2511,
+   "time": 41.85,
+   "max_gap": 106,
+   "from_x": 406,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2513,
+   "time": 41.883,
+   "max_gap": 106,
+   "from_x": 170,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2515,
+   "time": 41.917,
+   "max_gap": 106,
+   "from_x": 170,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2517,
+   "time": 41.95,
+   "max_gap": 94,
+   "from_x": 164,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2519,
+   "time": 41.983,
+   "max_gap": 94,
+   "from_x": 164,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2521,
+   "time": 42.017,
+   "max_gap": 94,
+   "from_x": 164,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2523,
+   "time": 42.05,
+   "max_gap": 74,
+   "from_x": 474,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2525,
+   "time": 42.083,
+   "max_gap": 74,
+   "from_x": 274,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2527,
+   "time": 42.117,
+   "max_gap": 74,
+   "from_x": 274,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2529,
+   "time": 42.15,
+   "max_gap": 74,
+   "from_x": 84,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2531,
+   "time": 42.183,
+   "max_gap": 72,
+   "from_x": 84,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2533,
+   "time": 42.217,
+   "max_gap": 66,
+   "from_x": 1146,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2535,
+   "time": 42.25,
+   "max_gap": 66,
+   "from_x": 1146,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2537,
+   "time": 42.283,
+   "max_gap": 66,
+   "from_x": 980,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2539,
+   "time": 42.317,
+   "max_gap": 66,
+   "from_x": 980,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2541,
+   "time": 42.35,
+   "max_gap": 72,
+   "from_x": 1564,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2543,
+   "time": 42.383,
+   "max_gap": 72,
+   "from_x": 1564,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2545,
+   "time": 42.417,
+   "max_gap": 72,
+   "from_x": 1420,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2547,
+   "time": 42.45,
+   "max_gap": 72,
+   "from_x": 1420,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2549,
+   "time": 42.483,
+   "max_gap": 76,
+   "from_x": 1566,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2551,
+   "time": 42.517,
+   "max_gap": 76,
+   "from_x": 1566,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2553,
+   "time": 42.55,
+   "max_gap": 80,
+   "from_x": 1632,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2555,
+   "time": 42.583,
+   "max_gap": 80,
+   "from_x": 1632,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2557,
+   "time": 42.617,
+   "max_gap": 80,
+   "from_x": 1522,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2559,
+   "time": 42.65,
+   "max_gap": 80,
+   "from_x": 1522,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2561,
+   "time": 42.683,
+   "max_gap": 80,
+   "from_x": 1422,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2563,
+   "time": 42.717,
+   "max_gap": 80,
+   "from_x": 1422,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2565,
+   "time": 42.75,
+   "max_gap": 84,
+   "from_x": 1602,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2567,
+   "time": 42.783,
+   "max_gap": 84,
+   "from_x": 1602,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2569,
+   "time": 42.817,
+   "max_gap": 84,
+   "from_x": 1522,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2571,
+   "time": 42.85,
+   "max_gap": 84,
+   "from_x": 1522,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2573,
+   "time": 42.883,
+   "max_gap": 84,
+   "from_x": 1522,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2575,
+   "time": 42.917,
+   "max_gap": 84,
+   "from_x": 1450,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2577,
+   "time": 42.95,
+   "max_gap": 84,
+   "from_x": 1450,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2579,
+   "time": 42.983,
+   "max_gap": 84,
+   "from_x": 1388,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2581,
+   "time": 43.017,
+   "max_gap": 84,
+   "from_x": 1338,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2583,
+   "time": 43.05,
+   "max_gap": 84,
+   "from_x": 1338,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2585,
+   "time": 43.083,
+   "max_gap": 84,
+   "from_x": 1294,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2587,
+   "time": 43.117,
+   "max_gap": 84,
+   "from_x": 1294,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2589,
+   "time": 43.15,
+   "max_gap": 84,
+   "from_x": 1260,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2591,
+   "time": 43.183,
+   "max_gap": 84,
+   "from_x": 1260,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2593,
+   "time": 43.217,
+   "max_gap": 84,
+   "from_x": 1260,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2595,
+   "time": 43.25,
+   "max_gap": 84,
+   "from_x": 1234,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2597,
+   "time": 43.283,
+   "max_gap": 84,
+   "from_x": 1218,
+   "flag": false
+  },
+  {
+   "tier": "Ultimate",
+   "frame": 2599,
+   "time": 43.317,
+   "max_gap": 84,
+   "from_x": 1218,
+   "flag": false
+  }
+ ]
+}

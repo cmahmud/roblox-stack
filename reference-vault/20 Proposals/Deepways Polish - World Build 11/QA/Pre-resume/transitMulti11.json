@@ -1,0 +1,48 @@
+{
+  "callOK": true,
+  "clean": true,
+  "completed": true,
+  "remaining": false,
+  "test": {
+    "clients": {
+      "seat": {
+        "air": 70,
+        "arrival": 0.2948150634765625,
+        "floor": "WoodPlanks",
+        "good": 70,
+        "maxXZ": 3.649993896484375,
+        "minY": 3.3299503326416016,
+        "ok": true,
+        "role": "seat",
+        "samples": 70,
+        "stage": "arrived",
+        "stagingMoves": 1
+      },
+      "stand": {
+        "air": 0,
+        "arrival": 0.010864414274692535,
+        "floor": "WoodPlanks",
+        "good": 70,
+        "maxXZ": 2.170116424560547,
+        "minY": 3.4445667266845703,
+        "ok": true,
+        "role": "stand",
+        "samples": 70,
+        "stage": "arrived",
+        "stagingMoves": 1
+      }
+    },
+    "elapsed": 37.49109466664959,
+    "exit": {
+      "seat": true,
+      "stand": true
+    },
+    "message": "both riders exited at destination",
+    "observed": 70,
+    "ok": true,
+    "origin": "B",
+    "phase": "validate exits",
+    "playerCount": 2,
+    "seen": 70
+  }
+}

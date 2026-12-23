@@ -1,0 +1,35 @@
+from valley_qa import *
+def phase(n):
+ return v('CLOCK',f'game.ReplicatedStorage:WaitForChild("CCWeather02"):SetAttribute("StudioPhaseSeconds",{n});return {{ok=true}}','Server')
+def read_weather(label):
+ f=Path('/tmp/cc-valley-weather/inspect-valley.client.luau')
+ if f.exists():return v(label,f.read_text())
+ return v(label,'local h=workspace:WaitForChild("CCLocalWeather02",6);return h:GetAttributes()')
+def run():
+ begin()
+ try:
+  phase(0)
+  time.sleep(5) # local native Terrain render mesh can trail server ray visibility
+  pos(3.2,3.83,13.6);time.sleep(.22)
+  aerial('03 - Signal Pier at player height',(7,7.2,16),(-11,9,-100),66)
+  aerial('03 - Mountain valley and central lake',(120,164,211),(64,21,-93),71)
+  aerial('03 - Looking up the lake',(76,34,101),(86,12,-146),67)
+  aerial('03 - Parasol Court and east ridgeline',(93,7.2,49),(166,12,66),65)
+  aerial('03 - Old Creek covered arcade',(64,6.7,54),(80,5.1,61),65)
+  aerial('03 - 2017-inspired tower and stepping stones',(58.5,7.8,54.6),(47.5,6.1,48.5),65)
+  aerial('03 - Waterwheel and valley crossing',(65,8.5,51),(74,4,60),65)
+  aerial('03 - Whitecap Falls player-scale view',(-84,24,-31),(-119,32,-111),69)
+  aerial('03 - Marten Lodge village player scale',(195.2,14,69.7),(235,18.5,70.5),62)
+  aerial('03 - Ridge lookout toward the village',(190.6,21,56),(241,15,65),69)
+  phase(86);aerial('03 - Rain across the valley',(76,34,101),(86,12,-146),67)
+  rain=read_weather('RAIN SHORE')
+  cam(76,5.7,60.5,83,4.4,60.5);time.sleep(.65)
+  shelter=read_weather('RAIN UNDER OLD CREEK ARCADE')
+  phase(221);aerial('03 - Lost Signal low shore',(82,7,-20),(91,18,-130),61)
+  fog1=read_weather('LAKE_FOG')
+  aerial('03 - Lost Signal above valley',(74,100,-11),(95,18,-122),58)
+  fog2=read_weather('RIDGE_FOG')
+  phase(347);aerial('03 - Aurora above the mountain rim',(84,16,52),(88,57,-115),73)
+  (D/'weather-valley-evidence.json').write_text(json.dumps({'lake':fog1,'ridge':fog2,'openRain':rain,'coveredBridge':shelter},indent=2))
+ finally:stop()
+if __name__=='__main__':run()

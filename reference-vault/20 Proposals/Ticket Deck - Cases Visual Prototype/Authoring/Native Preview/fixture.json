@@ -1,0 +1,1 @@
+{"elapsed_ms":5112,"failed":0,"passed":1,"results":[{"log":"PASSED\t66\tconfigurations\t132\tview paths\t330\tmock receipts\n","ms":5111,"passed":true,"seed":1,"test":"fixture.luau"}]}

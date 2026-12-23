@@ -1,0 +1,21 @@
+{
+  "elapsed_ms": 189,
+  "failed": 0,
+  "passed": 2,
+  "results": [
+    {
+      "log": "Failure recovery passed\t8\trequests\n",
+      "ms": 20,
+      "passed": true,
+      "seed": 1,
+      "test": "<audit-workspace>/src/examples/datastore.test.luau"
+    },
+    {
+      "log": "100\tindependent clients passed\n",
+      "ms": 189,
+      "passed": true,
+      "seed": 1,
+      "test": "<audit-workspace>/src/examples/multiplayer.test.luau"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "Native replay checks": {
+    "idleVisible": 0,
+    "idleAudio": 0,
+    "solid": 0,
+    "checks": {
+      "Avalanche": {
+        "audioAdvanced": 1,
+        "active": true,
+        "changed": 31,
+        "atSecond": 25,
+        "a": {
+          "visible": 25,
+          "parts": 32,
+          "audible": 2,
+          "fog": 5,
+          "sounds": {
+            "Weather bed": {
+              "gain": 420,
+              "loaded": true,
+              "length": 10000,
+              "offset": 249,
+              "playing": true
+            },
+            "Transient": {
+              "gain": 220,
+              "loaded": true,
+              "length": 2586,
+              "offset": 397,
+              "playing": true
+            }
+          },
+          "trails": 0,
+          "solid": 0,
+          "lit": 0
+        }
+      },
+      "Storm": {
+        "audioAdvanced": 2,
+        "active": true,
+        "changed": 12,
+        "atSecond": 12,
+        "a": {
+          "visible": 12,
+          "parts": 13,
+          "audible": 2,
+          "fog": 0,
+          "sounds": {
+            "Weather bed": {
+              "gain": 90,
+              "loaded": true,
+              "length": 10000,
+              "offset": 175,
+              "playing": true
+            },
+            "Transient": {
+              "gain": 270,
+              "loaded": true,
+              "length": 2586,
+              "offset": 227,
+              "playing": true
+            }
+          },
+          "trails": 0,
+          "solid": 0,
+          "lit": 1
+        }
+      },
+      "Geyser": {
+        "audioAdvanced": 1,
+        "active": true,
+        "changed": 27,
+        "atSecond": 25,
+        "a": {
+          "visible": 26,
+          "parts": 28,
+          "audible": 2,
+          "fog": 2,
+          "sounds": {
+            "Weather bed": {
+              "gain": 270,
+              "loaded": true,
+              "length": 10000,
+              "offset": 495,
+              "playing": true
+            },
+            "Transient": {
+              "gain": 260,
+              "loaded": true,
+              "length": 2377,
+              "offset": 320,
+              "playing": true
+            }
+          },
+          "trails": 20,
+          "solid": 0,
+          "lit": 0
+        }
+      },
+      "Eruption": {
+        "audioAdvanced": 2,
+        "active": true,
+        "changed": 30,
+        "atSecond": 29,
+        "a": {
+          "visible": 26,
+          "parts": 31,
+          "audible": 2,
+          "fog": 2,
+          "sounds": {
+            "Weather bed": {
+              "gain": 282,
+              "loaded": true,
+              "length": 10000,
+              "offset": 172,
+              "playing": true
+            },
+            "Transient": {
+              "gain": 310,
+              "loaded": true,
+              "length": 2586,
+              "offset": 219,
+              "playing": true
+            }
+          },
+          "trails": 32,
+          "solid": 0,
+          "lit": 1
+        }
+      }
+    },
+    "reducedVisible": 0,
+    "descendants": 300,
+    "populationDelta": 0,
+    "parts": 104
+  },
+  "Eruption": {
+    "visible": 26,
+    "voices": 2,
+    "animated": 25,
+    "active": true,
+    "phase": 5.949481010437012,
+    "ribbons": 29,
+    "eye": "-583, 351, -667",
+    "phaseAfter": 6.064490079879761
+  },
+  "Avalanche": {
+    "visible": 25,
+    "voices": 1,
+    "animated": 25,
+    "active": true,
+    "phase": 6.503269023895264,
+    "ribbons": 0,
+    "eye": "463, 381, -638",
+    "phaseAfter": 6.635793037414551
+  },
+  "Geyser": {
+    "visible": 26,
+    "voices": 2,
+    "animated": 26,
+    "active": true,
+    "phase": 4.550448036193847,
+    "ribbons": 19,
+    "eye": "-395, 165, -615",
+    "phaseAfter": 4.666956996917724
+  },
+  "Storm": {
+    "visible": 12,
+    "voices": 2,
+    "animated": 0,
+    "active": true,
+    "phase": 0.56,
+    "ribbons": 0,
+    "eye": "-212, 245, -349",
+    "phaseAfter": 0.56
+  }
+}

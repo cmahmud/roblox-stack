@@ -1,0 +1,114 @@
+[
+  {
+    "file": "2026-12-17 16-11-29.mov",
+    "crop": [
+      1148,
+      778,
+      1284,
+      610
+    ],
+    "start": 33,
+    "end": 165,
+    "mode": "L",
+    "note": "iPhone 17 Pro landscape: unobstructed dock gear opens Settings",
+    "outputFrame": 0
+  },
+  {
+    "file": "2026-12-17 16-11-29.mov",
+    "crop": [
+      1148,
+      778,
+      1284,
+      610
+    ],
+    "start": 657,
+    "end": 768,
+    "mode": "L",
+    "note": "Landscape: switch tabs with original interaction cues",
+    "outputFrame": 132
+  },
+  {
+    "file": "2026-12-17 16-11-29.mov",
+    "crop": [
+      1148,
+      778,
+      1284,
+      610
+    ],
+    "start": 1147,
+    "end": 1180,
+    "mode": "L",
+    "note": "Landscape Interface before native rotation",
+    "outputFrame": 243
+  },
+  {
+    "file": "2026-12-17 16-11-29.mov",
+    "crop": [
+      1472,
+      526,
+      616,
+      1147
+    ],
+    "start": 1218,
+    "end": 1326,
+    "mode": "P",
+    "note": "Portrait after rotation retains Interface, with all four tabs and dock separate",
+    "outputFrame": 276
+  },
+  {
+    "file": "2026-12-17 16-11-29.mov",
+    "crop": [
+      1472,
+      526,
+      616,
+      1147
+    ],
+    "start": 1995,
+    "end": 2136,
+    "mode": "P",
+    "note": "Portrait scale control and Audio navigation",
+    "outputFrame": 384
+  },
+  {
+    "file": "2026-12-17 16-11-29.mov",
+    "crop": [
+      1472,
+      526,
+      616,
+      1147
+    ],
+    "start": 3255,
+    "end": 3456,
+    "mode": "P",
+    "note": "Portrait master slider adjustment to 67%",
+    "outputFrame": 525
+  },
+  {
+    "file": "2026-12-17 16-11-29.mov",
+    "crop": [
+      1472,
+      526,
+      616,
+      1147
+    ],
+    "start": 4611,
+    "end": 4746,
+    "mode": "P",
+    "note": "Restore defaults opens a separate portrait confirmation",
+    "outputFrame": 726
+  },
+  {
+    "file": "2026-12-17 16-11-29.mov",
+    "crop": [
+      1472,
+      526,
+      616,
+      1147
+    ],
+    "start": 5562,
+    "end": 5880,
+    "mode": "P",
+    "note": "Cancel then confirm defaults; return to General and reopen using the gear",
+    "outputFrame": 861
+  }
+]

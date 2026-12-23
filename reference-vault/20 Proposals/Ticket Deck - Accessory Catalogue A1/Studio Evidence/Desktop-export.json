@@ -1,0 +1,147 @@
+{
+  "expectedFrames" : 2472,
+  "expectedSeconds" : 41.200000000000003,
+  "file" : "Accessory Catalogue A1 - Desktop Gameplay.mp4",
+  "trimmedParts" : [
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 0,
+      "frames" : 252,
+      "note" : "Inventory, Catalogue, Marshlight R6",
+      "seconds" : 4.2000000000000002,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 0.20000000000000001
+    },
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 252,
+      "frames" : 213,
+      "note" : "Switch to Marshlight R15 local fixture",
+      "seconds" : 3.5499999999999998,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 13.6
+    },
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 465,
+      "frames" : 216,
+      "note" : "Paginate through catalogue tiers",
+      "seconds" : 3.6000000000000001,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 25.100000000000001
+    },
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 681,
+      "frames" : 288,
+      "note" : "Blackglass search and mock gear; crop\/badge caveat",
+      "seconds" : 4.7999999999999998,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 38.799999999999997
+    },
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 969,
+      "frames" : 162,
+      "note" : "Cases register all seven tier buttons",
+      "seconds" : 2.7000000000000002,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 52.100000000000001
+    },
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 1131,
+      "frames" : 162,
+      "note" : "75 Case-Bux quantity confirmation",
+      "seconds" : 2.7000000000000002,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 62.5
+    },
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 1293,
+      "frames" : 486,
+      "note" : "Complete normal unlock\/reel\/reward with SFX",
+      "seconds" : 8.0999999999999996,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 74.299999999999997
+    },
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 1779,
+      "frames" : 219,
+      "note" : "Mock Equip\/Keep then Settings",
+      "seconds" : 3.6499999999999999,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 85.799999999999997
+    },
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 1998,
+      "frames" : 144,
+      "note" : "Auto-Sell preview-only safeguard",
+      "seconds" : 2.3999999999999999,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 155.30000000000001
+    },
+    {
+      "crop" : [
+        574,
+        500,
+        2442,
+        1170
+      ],
+      "firstFrame" : 2142,
+      "frames" : 330,
+      "note" : "Auto-Sell replay: would sell on match; protections verified",
+      "seconds" : 5.5,
+      "source" : "\/private\/tmp\/caseclicker-catalogue-a1\/capture\/2026-12-17 20-53-30.mov",
+      "start" : 166.69999999999999
+    }
+  ]
+}

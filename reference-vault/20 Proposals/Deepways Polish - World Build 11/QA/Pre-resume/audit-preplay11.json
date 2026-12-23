@@ -1,0 +1,31 @@
+{
+  "audit": {
+    "emptyMeshParts": 0,
+    "meshes": 358,
+    "parts": 19895,
+    "placeholderColliders": 0,
+    "probeObjects": 0,
+    "routes": 10
+  },
+  "build": 11,
+  "game": 0,
+  "groups": {
+    "1": "CCWorld04LowerVillage",
+    "10": "CC07 Wildlight",
+    "11": "CC08 Deepwild",
+    "12": "CC09 Highwild",
+    "13": "CC10 Deepways",
+    "14": "Terrain11",
+    "15": "CC11 Joinery",
+    "16": "Rillgate11",
+    "2": "CCWorld04Mill",
+    "3": "CC04Land",
+    "4": "CCWorld04Gallery",
+    "5": "CCWorld04BankPlanting",
+    "6": "CCWorld04EastHall",
+    "7": "CC05 Expansion",
+    "8": "CC06 Twilight",
+    "9": "CC061 Polish"
+  },
+  "place": 0
+}

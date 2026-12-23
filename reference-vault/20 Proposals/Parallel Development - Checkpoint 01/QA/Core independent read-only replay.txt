@@ -1,0 +1,4 @@
+2026-12-14 UTC, parent Dot replay in isolated source directory.
+python3.12 -B -m unittest -q test_core_model.py: Ran 19 tests, OK.
+python3.12 -B economy.py: reproduced exact synthetic probabilities. Equal expected-value distributions with high and low variance funded twenty consecutive opens at 46.11% and 100.00% respectively under the same no-top-up assumptions.
+No Studio, production state, persistence, network or live economic guarantees.

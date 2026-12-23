@@ -1,0 +1,112 @@
+[
+  {
+    "mode": "D",
+    "description": "Gear entry; Skip is blocked without ownership; immediate 90\u2013115% HUD scale",
+    "sourceStartSec": 0.55,
+    "outputStartSec": 0.0,
+    "originalPeakdB": -19.138017654418945,
+    "exportPeakdB": -19.170862197875977,
+    "audioEnvelopeCorr": 0.9999566541671433,
+    "audioBlocksAbove45dBRMS": 19
+  },
+  {
+    "mode": "D",
+    "description": "Transparency, overhead RAP, docked wallet and category reset",
+    "sourceStartSec": 29.5,
+    "outputStartSec": 6.6,
+    "originalPeakdB": -19.124792098999023,
+    "exportPeakdB": -19.000307083129883,
+    "audioEnvelopeCorr": 0.99995669571985,
+    "audioBlocksAbove45dBRMS": 39
+  },
+  {
+    "mode": "D",
+    "description": "SFX, world, and radio in-game samples at full master volume",
+    "sourceStartSec": 37.8,
+    "outputStartSec": 12.5,
+    "originalPeakdB": -18.044660568237305,
+    "exportPeakdB": -17.625850677490234,
+    "audioEnvelopeCorr": 0.9999156607282432,
+    "audioBlocksAbove45dBRMS": 73
+  },
+  {
+    "mode": "D",
+    "description": "Master 0 silences samples, then restoring Master 100 makes them audible again",
+    "sourceStartSec": 53.55,
+    "outputStartSec": 16.8,
+    "originalPeakdB": -17.923049926757812,
+    "exportPeakdB": -17.561065673828125,
+    "audioEnvelopeCorr": 0.9999323271493905,
+    "audioBlocksAbove45dBRMS": 71
+  },
+  {
+    "mode": "D",
+    "description": "SFX 0 blocks only its sample; other channels still play; restore SFX",
+    "sourceStartSec": 122.3,
+    "outputStartSec": 29.85,
+    "originalPeakdB": -16.020231246948242,
+    "exportPeakdB": -16.08475685119629,
+    "audioEnvelopeCorr": 0.9996744172450719,
+    "audioBlocksAbove45dBRMS": 399
+  },
+  {
+    "mode": "D",
+    "description": "Type 100 as the maximum per-copy RAP",
+    "sourceStartSec": 214.5,
+    "outputStartSec": 36.5,
+    "originalPeakdB": -20.4927921295166,
+    "exportPeakdB": -20.700414657592773,
+    "audioEnvelopeCorr": 0.998808791548962,
+    "audioBlocksAbove45dBRMS": 189
+  },
+  {
+    "mode": "D",
+    "description": "Allow Common; explicit no-sales Auto-Sell preview consent",
+    "sourceStartSec": 227.15,
+    "outputStartSec": 39.65,
+    "originalPeakdB": -17.666357040405273,
+    "exportPeakdB": -17.586467742919922,
+    "audioEnvelopeCorr": 0.9996410640022528,
+    "audioBlocksAbove45dBRMS": 210
+  },
+  {
+    "mode": "D",
+    "description": "Sample matches exact cap AND rarity; locked/protected/over-cap/unlisted are kept and wallet unchanged",
+    "sourceStartSec": 253.45,
+    "outputStartSec": 43.15,
+    "originalPeakdB": -17.205345153808594,
+    "exportPeakdB": -17.39994239807129,
+    "audioEnvelopeCorr": 0.9994515261885338,
+    "audioBlocksAbove45dBRMS": 336
+  },
+  {
+    "mode": "D",
+    "description": "Cancel and confirm Restore Defaults; previews return to default; Performance tab",
+    "sourceStartSec": 280.1,
+    "outputStartSec": 48.75,
+    "originalPeakdB": -15.915456771850586,
+    "exportPeakdB": -15.885285377502441,
+    "audioEnvelopeCorr": 0.9995719773664459,
+    "audioBlocksAbove45dBRMS": 294
+  },
+  {
+    "mode": "D",
+    "description": "Performance Low preset switches off decorative effects",
+    "sourceStartSec": 299.95,
+    "outputStartSec": 53.65,
+    "originalPeakdB": -18.00088119506836,
+    "exportPeakdB": -17.964340209960938,
+    "audioEnvelopeCorr": 0.9995966427294983,
+    "audioBlocksAbove45dBRMS": 192
+  },
+  {
+    "mode": "D",
+    "description": "Mock Shop no-charge Preview ownership and Settings Skip activation",
+    "sourceStartSec": 358.0,
+    "outputStartSec": 56.85,
+    "originalPeakdB": -17.11162567138672,
+    "exportPeakdB": -17.04464340209961,
+    "audioEnvelopeCorr": 0.9995196581958766,
+    "audioBlocksAbove45dBRMS": 390
+  }
+]

@@ -1,0 +1,1 @@
+{"elapsed_ms":66,"failed":0,"passed":1,"results":[{"log":"PASS\t138\tHUD geometries\t1104\tdock hitboxes, symbol and caption rectangles\t2208\tamount formatting conditions. Offline only; no text glyph or touch proof.\n","ms":64,"passed":true,"seed":1,"test":"hud-check.luau"}]}

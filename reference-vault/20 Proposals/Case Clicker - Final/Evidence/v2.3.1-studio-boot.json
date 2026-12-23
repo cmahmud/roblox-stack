@@ -1,0 +1,16 @@
+{
+  "source": "0.751.0.7511598",
+  "errors": [],
+  "placeId": 0,
+  "screen": "880, 425",
+  "acrossServerEnabled": false,
+  "isStudio": true,
+  "nativeBoards": {
+    "rap": true,
+    "tix": true,
+    "rebirths": true,
+    "cash": true
+  },
+  "deck": true,
+  "gameId": 0
+}

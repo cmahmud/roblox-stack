@@ -1,0 +1,42 @@
+{
+  "approach": {
+    "after": {
+      "closestAABBgap": 0.27093,
+      "overlapCandidates": 0
+    },
+    "before": {
+      "closestAABBgap": -0.54794,
+      "overlapCandidates": 4502
+    },
+    "frames": 262500
+  },
+  "departure": {
+    "after": {
+      "closestAABBgap": 0.27093,
+      "overlapCandidates": 0
+    },
+    "before": {
+      "closestAABBgap": -0.54794,
+      "overlapCandidates": 6966
+    },
+    "frames": 262500
+  },
+  "dropStuds": 0.82,
+  "method": "4th tail segment and both fins as enclosing oriented boxes projected to world axes vs neighboring flue cap at the cottage. f is flight progress. Uniform independent time and intervals intentionally break correlation; not a live playback or full wing/terrain test. Candidate intersections in broad-phase are not definitive rendered overlap.",
+  "perched": {
+    "after": {
+      "closestAABBgap": 0.2709,
+      "overlapCandidates": 0
+    },
+    "before": {
+      "closestAABBgap": -0.54884,
+      "overlapCandidates": 8660
+    },
+    "frames": 21000
+  },
+  "staticLocation": [
+    76.85,
+    28.85,
+    266.5
+  ]
+}

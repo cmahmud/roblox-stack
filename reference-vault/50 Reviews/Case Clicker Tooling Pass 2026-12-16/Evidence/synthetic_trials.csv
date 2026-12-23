@@ -1,0 +1,12 @@
+strategy,run_id,game_event,seconds
+baseline,a,start,0
+baseline,b,start,0
+baseline,a,first,10
+baseline,b,first,11
+baseline,a,second,20
+alternative,a,start,0
+alternative,b,start,0
+alternative,a,first,8
+alternative,b,first,9
+alternative,a,second,18
+alternative,b,second,19

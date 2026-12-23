@@ -1,0 +1,38 @@
+{
+  "positive": {
+    "input_sha256": "0337c4dc5aca9c607fc71be87162e1df97b2532e5db28efa02a6a567b088b5ef",
+    "fixture_sha256": "4aa6c4c50b091cbaf6366d5f0ce47a1aa20e5ef23e85d5d55b9f6068211ea301",
+    "headless": {
+      "elapsed_ms": 484,
+      "failed": 0,
+      "passed": 1,
+      "results": [
+        {
+          "log": "PASS\t14\tcold starts\t567\trepeats\t29.399999999999928\tseconds real-reference cadence simulated\t595\treceipts\n",
+          "ms": 483,
+          "passed": true,
+          "seed": 1,
+          "test": "/tmp/rivetline-r8/skip-positive.luau"
+        }
+      ]
+    }
+  },
+  "negative": {
+    "input_sha256": "0337c4dc5aca9c607fc71be87162e1df97b2532e5db28efa02a6a567b088b5ef",
+    "fixture_sha256": "ff55703a36302c0811e73fa1e8d547934d1fdf12af2ed3731b29d4923dc32ac5",
+    "headless": {
+      "elapsed_ms": 28,
+      "failed": 1,
+      "passed": 0,
+      "results": [
+        {
+          "log": "exit status: 2\nruntime error: /tmp/rivetline-r8/skip-negative.luau:2673: MockQuantity expected 2 got 1\n/tmp/rivetline-r8/skip-negative.luau:2667 function expect\n/tmp/rivetline-r8/skip-negative.luau:2673 function attr\n/tmp/rivetline-r8/skip-negative.luau:2742 function replay\n/tmp/rivetline-r8/skip-negative.luau:2784\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+          "ms": 28,
+          "passed": false,
+          "seed": 1,
+          "test": "/tmp/rivetline-r8/skip-negative.luau"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+from world02_qa import *
+def srv(code):return v('SERVER FIXTURE',code,'Server')
+B=Q.B
+prefix='local w=workspace["CC Expansion"];'
+snap=lambda n,c:v(n,B+c)
+def run():
+ begin()
+ try:
+  srv('game.ReplicatedStorage:WaitForChild("CCWeather02"):SetAttribute("StudioPhaseSeconds",0);return {clear=true}')
+  aerial('02 - World archipelago aerial',(90,151,179),(82,0,-57),73)
+  aerial('02 - Signal Pier cascade and bluff',(-46,8.8,-76),(-45.5,8.2,-91),58)
+  aerial('02 - Signal Pier expanded district aerial',(-56,88,5),(-18,5,-79))
+  aerial('02 - Crossing Timbers expansion aerial',(245,75,-35),(168,7,-100),70)
+  aerial('02 - Crossing Timbers upper walk',(205,19,-100.5),(126,16,-100.5),65)
+  pos(74.7,3.8,-15);time.sleep(.35)
+  srv(prefix+'w:SetAttribute("CCTravelTestTime",13);w:SetAttribute("CCCloseCrossing",true);return {closed=true}')
+  time.sleep(.36)
+  srv(prefix+'w:SetAttribute("CCTravelTestTime",14);return {phase=true}')
+  time.sleep(.4)
+  closed=snap('CLOSED BOARD', '''local t=travel("state");local board=workspace["CC Expansion"].TidalLine.EastSteps;local texts={};for _,p in board:GetDescendants() do if p:IsA("TextLabel") and p.Name=="Departure" then table.insert(texts,p.Text);assert(p.Text=="CLOSED") end end;assert(t.regular.phase=="closed" and not t.regular.available and not t.regular.ticket and #texts==2);return {status=t.regular.phase,brow=board.Brow.Transparency,labels=texts}''')
+  assert closed['brow']==1
+  srv(prefix+'w:SetAttribute("CCCloseCrossing",nil);w:SetAttribute("CCTravelTestTime",15);return {open=true}')
+  time.sleep(.4)
+  seated=snap('BOARD AFTER REOPEN','local a=travel("state").regular;assert(a.ticket and a.available);local o=travel("board",{service="regular",ticket=a.ticket,dest="crossing"});assert(o.ok,o.error);return {ok=true}')
+  srv(prefix+'w:SetAttribute("CCTravelTestTime",29);return {sailing=true}')
+  time.sleep(.45)
+  Q.camera((-13,6,-14),(6,1,0))
+  hud=snap('HUD NONOVERLAP','''local g=LP.PlayerGui.SignalPierGame.ConceptA.HUD;local a,b=g.Status,g.Wallet;local h=LP.Character:FindFirstChildOfClass("Humanoid");local w=gameAction("state").state;assert(h.SeatPart and LP:GetAttribute("CCFerryUnderway") and a.Text:find("Sailing to Crossing",1,true) and a.AbsolutePosition.X>=b.AbsolutePosition.X+b.AbsoluteSize.X+6);return {walletRight=b.AbsolutePosition.X+b.AbsoluteSize.X,statusLeft=a.AbsolutePosition.X,status=a.Text,cash=w.bux,tix=w.tix,copies=#w.inventory,seat=h.SeatPart.Name}''')
+  Q.audit_vis('02 - Greenfinch final HUD and crossing')
+  srv(prefix+'w:SetAttribute("CCTravelTestTime",36);return {disembark=true}')
+  time.sleep(.36)
+  landed=snap('FINAL LANDING','''local a=travel("state");local h=LP.Character:FindFirstChildOfClass("Humanoid");local w=gameAction("state").state;assert(a.location=="crossing" and h.FloorMaterial.Name=="Wood" and not h.SeatPart and w.bux==1000 and w.tix==7 and #w.inventory==12);return {place=a.location,ground=h.FloorMaterial.Name,cash=w.bux,tix=w.tix,copies=#w.inventory}''')
+  srv(prefix+'w:SetAttribute("CCTravelTestTime",nil);game.ReplicatedStorage.CCWeather02:SetAttribute("StudioPhaseSeconds",nil);return {fixturesCleared=true}')
+  (D/'final-saved-play-evidence.json').write_text(json.dumps({'closed':closed,'hud':hud,'landing':landed},indent=2))
+ finally:stop()
+run()

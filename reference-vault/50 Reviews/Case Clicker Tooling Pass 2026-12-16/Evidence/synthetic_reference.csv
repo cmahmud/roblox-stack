@@ -1,0 +1,4 @@
+video_seconds,event,item,evidence,segment
+0,start,Start,Invented test fixture,1
+10,milestone,First click upgrade,Invented target,1
+20,milestone,Second click upgrade,Invented target,1

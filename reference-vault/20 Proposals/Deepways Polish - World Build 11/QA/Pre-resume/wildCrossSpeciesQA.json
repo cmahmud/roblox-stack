@@ -1,0 +1,106 @@
+{
+  "centerCandidatesUnderOneStud": [
+    {
+      "a": "Lantern bell 1",
+      "b": "Glass loach 4",
+      "midpoint": [
+        134.35,
+        -18.4,
+        134.8
+      ],
+      "minCenterStuds": 0.9225,
+      "nearTimeFromWorldEpochSec": 901.75,
+      "sampleCountBelow1": 7
+    },
+    {
+      "a": "Lantern bell 1",
+      "b": "Glass loach 5",
+      "midpoint": [
+        134.58,
+        -18.36,
+        134.64
+      ],
+      "minCenterStuds": 0.7543,
+      "nearTimeFromWorldEpochSec": 821.5,
+      "sampleCountBelow1": 55
+    },
+    {
+      "a": "Lantern bell 4",
+      "b": "Gold loach 1",
+      "midpoint": [
+        145.78,
+        -19.67,
+        176.84
+      ],
+      "minCenterStuds": 0.7035,
+      "nearTimeFromWorldEpochSec": 131.9,
+      "sampleCountBelow1": 25
+    },
+    {
+      "a": "Lantern bell 4",
+      "b": "Gold loach 2",
+      "midpoint": [
+        145.69,
+        -19.56,
+        176.81
+      ],
+      "minCenterStuds": 0.4551,
+      "nearTimeFromWorldEpochSec": 293.9,
+      "sampleCountBelow1": 107
+    },
+    {
+      "a": "Lantern bell 4",
+      "b": "Gold loach 3",
+      "midpoint": [
+        145.52,
+        -19.18,
+        177.11
+      ],
+      "minCenterStuds": 0.3889,
+      "nearTimeFromWorldEpochSec": 1175.4,
+      "sampleCountBelow1": 177
+    },
+    {
+      "a": "Lantern bell 4",
+      "b": "Gold loach 4",
+      "midpoint": [
+        145.07,
+        -18.97,
+        177.54
+      ],
+      "minCenterStuds": 0.165,
+      "nearTimeFromWorldEpochSec": 1318.95,
+      "sampleCountBelow1": 178
+    },
+    {
+      "a": "Lantern bell 4",
+      "b": "Gold loach 5",
+      "midpoint": [
+        145.5,
+        -19.26,
+        177.12
+      ],
+      "minCenterStuds": 0.2673,
+      "nearTimeFromWorldEpochSec": 725.45,
+      "sampleCountBelow1": 176
+    },
+    {
+      "a": "Lantern bell 5",
+      "b": "Moon ray 2",
+      "midpoint": [
+        152.26,
+        -22.23,
+        185.34
+      ],
+      "minCenterStuds": 0.1068,
+      "nearTimeFromWorldEpochSec": 741.25,
+      "sampleCountBelow1": 123
+    }
+  ],
+  "next": "Optional future local spot polish: stagger bell 1/4 side lobes clear of shoals and separate bell 5 vertically from Moon ray 2. Verify occupied native water around complete swept bell and tendril volume, plus ray and fish paths, before any edits. Re-test a near camera and reduced motion.",
+  "openIssue": "Probable rare visual overlaps among legacy jellyfish, rays and shoals. No additional patch applied after edit gate. Does not invalidate within-shoal pair separation.",
+  "pairs": 78,
+  "samplesPerPair": 26400,
+  "scope": "Offline center distances from CC08SoundingCaves and CC10 Living parameters in saved XML. Normal swim, zero accumulated alarm, 22 minutes every 0.05 s. Actors are cosmetic and noncolliding. No mesh intersection, terrain or live encounter timing inferred.",
+  "source": "Case Clicker - Deepways Polish World Build 11.rbxlx"
+}

@@ -1,0 +1,130 @@
+{
+  "confirmed": 20,
+  "done": true,
+  "elapsed": 66.12838758336147,
+  "failures": 0,
+  "lanes": {
+    "BoatA": {
+      "board": 118,
+      "closed": 413,
+      "seconds": 2.099104708293453,
+      "warning": 36
+    },
+    "BoatB": {
+      "board": 82,
+      "closed": 451,
+      "seconds": 1.9838415833655745,
+      "warning": 34
+    },
+    "CableA": {
+      "board": 59,
+      "closed": 490,
+      "seconds": 2.1000556666986085,
+      "warning": 18
+    },
+    "CableB": {
+      "board": 119,
+      "closed": 414,
+      "seconds": 1.983526666648686,
+      "warning": 34
+    },
+    "CalderaA": {
+      "board": 59,
+      "closed": 490,
+      "seconds": 2.0992414166685194,
+      "warning": 18
+    },
+    "CalderaB": {
+      "board": 59,
+      "closed": 491,
+      "seconds": 1.9827882916433737,
+      "warning": 17
+    },
+    "CastleA": {
+      "board": 60,
+      "closed": 490,
+      "seconds": 1.9671888333396055,
+      "warning": 17
+    },
+    "CastleB": {
+      "board": 90,
+      "closed": 460,
+      "seconds": 1.9833689999650232,
+      "warning": 17
+    },
+    "LiftA": {
+      "board": 118,
+      "closed": 415,
+      "seconds": 1.9838288750033826,
+      "warning": 34
+    },
+    "LiftB": {
+      "board": 120,
+      "closed": 412,
+      "seconds": 1.983277374994941,
+      "warning": 35
+    },
+    "MineA": {
+      "board": 119,
+      "closed": 413,
+      "seconds": 1.9847131667193025,
+      "warning": 35
+    },
+    "MineB": {
+      "board": 107,
+      "closed": 430,
+      "seconds": 1.9829706250457093,
+      "warning": 30
+    },
+    "PassA": {
+      "board": 59,
+      "closed": 491,
+      "seconds": 1.9832719583064318,
+      "warning": 17
+    },
+    "PassB": {
+      "board": 120,
+      "closed": 413,
+      "seconds": 1.9831072500091977,
+      "warning": 34
+    },
+    "ScenicA": {
+      "board": 60,
+      "closed": 490,
+      "seconds": 1.9831475000246428,
+      "warning": 17
+    },
+    "ScenicB": {
+      "board": 120,
+      "closed": 421,
+      "seconds": 1.9829775833059102,
+      "warning": 26
+    },
+    "SummitA": {
+      "board": 60,
+      "closed": 490,
+      "seconds": 1.983304749999661,
+      "warning": 17
+    },
+    "SummitB": {
+      "board": 59,
+      "closed": 490,
+      "seconds": 2.0996395833208226,
+      "warning": 18
+    },
+    "UndercroftA": {
+      "board": 72,
+      "closed": 478,
+      "seconds": 1.984181375009939,
+      "warning": 17
+    },
+    "UndercroftB": {
+      "board": 72,
+      "closed": 478,
+      "seconds": 1.9832550417049788,
+      "warning": 17
+    }
+  },
+  "ok": true,
+  "samples": 11340
+}

@@ -1,0 +1,55 @@
+{
+  "base": "d6a4337528809ae8598ed54438b5ee1a2f68bbcd15245769e082a836919e8930",
+  "sha": "48a87113727decd9e1aa3aa5a7fc3be8b975e0dbe1bd4437ac099f0c3ecebad6",
+  "scripts": 92,
+  "changed": [
+    "ServerScriptService/Config/LootRng",
+    "ServerScriptService/Config/PoolRegistry",
+    "ServerScriptService/Services/Bootstrap",
+    "ServerScriptService/Services/EconomyService",
+    "ServerScriptService/Services/GlobalRankService",
+    "ServerScriptService/Services/NetRouter",
+    "ServerScriptService/Services/PlayerDataService",
+    "StarterPlayer/StarterPlayerScripts/TicketDeckV4"
+  ],
+  "transforms": [
+    {
+      "patch": "brands.py",
+      "changed": [
+        "ServerScriptService/Config/LootRng",
+        "ServerScriptService/Config/PoolRegistry",
+        "ServerScriptService/Services/EconomyService"
+      ]
+    },
+    {
+      "patch": "v231_actions.py",
+      "changed": [
+        "ServerScriptService/Services/Bootstrap",
+        "ServerScriptService/Services/NetRouter",
+        "ServerScriptService/Services/PlayerDataService",
+        "StarterPlayer/StarterPlayerScripts/TicketDeckV4"
+      ]
+    },
+    {
+      "patch": "apply_art.py",
+      "changed": [
+        "ServerScriptService/Services/Bootstrap",
+        "StarterPlayer/StarterPlayerScripts/TicketDeckV4"
+      ]
+    },
+    {
+      "patch": "v231_gap.py",
+      "changed": [
+        "StarterPlayer/StarterPlayerScripts/TicketDeckV4"
+      ]
+    },
+    {
+      "patch": "v231_ranks.py",
+      "changed": [
+        "ServerScriptService/Services/Bootstrap",
+        "ServerScriptService/Services/GlobalRankService",
+        "ServerScriptService/Services/PlayerDataService"
+      ]
+    }
+  ]
+}

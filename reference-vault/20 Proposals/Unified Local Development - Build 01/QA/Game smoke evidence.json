@@ -1,0 +1,83 @@
+{
+  "seven": {
+    "Legendary": 207,
+    "Rare": 257,
+    "Mythical": 261,
+    "Epic": 254,
+    "Common": 221,
+    "Uncommon": 247,
+    "Ultimate": 450
+  },
+  "economy": {
+    "checks": {
+      "22": "Rebirth retained locked worn, reset Bux and retained unused Tix plus mock award",
+      "21": "Same-amount rebirth preview epoch refused after copy changes",
+      "20": "Missing rebirth revision refused",
+      "19": "Stale rebirth preview refused",
+      "18": "Self trade rejected",
+      "9": "Equipped the selected copy",
+      "1": "Fresh QA fixture 1000 / 7 / 12",
+      "15": "Own eligible copy listed",
+      "3": "Common -25 exact, extra copy once",
+      "2": "Seven case rows",
+      "5": "Changed payload refused",
+      "4": "Exact replay preserves 975 / 13",
+      "7": "Exact quicksell at 100% RAP: +80, no fee",
+      "6": "Locked sibling payout refused",
+      "14": "Manual double exactly two distinct receipts",
+      "8": "Quicksell replay invariant",
+      "16": "Own listing purchase refused",
+      "17": "Unlist releases copy",
+      "13": "Manual multi uses Tix",
+      "12": "Click awards new power",
+      "11": "Click power increased with Case-Bux",
+      "10": "Locked the equipped copy"
+    },
+    "ending": {
+      "tix": 10,
+      "copies": 2,
+      "rebirths": 1,
+      "bux": 0
+    }
+  },
+  "transport": {
+    "1": {
+      "pass": "Hub state",
+      "detail": "pier"
+    },
+    "3": {
+      "pass": "Crossing arrived on actual map",
+      "detail": {
+        "1": 122.19999694824219,
+        "3": -21.100000381469727,
+        "2": 3.8399999141693115
+      }
+    },
+    "2": {
+      "pass": "No uninvited trip",
+      "detail": "Review the disclosed destination and confirm boarding."
+    },
+    "5": {
+      "pass": "Parasol arrived on actual map",
+      "detail": {
+        "1": 106.5,
+        "3": 50.150001525878906,
+        "2": 3.799999713897705
+      }
+    },
+    "4": {
+      "pass": "Free crossing return to pier",
+      "detail": {
+        "1": 1,
+        "3": 15,
+        "2": 3.799999713897705
+      }
+    },
+    "7": {
+      "pass": "Travel does not touch balances or copy count"
+    },
+    "6": {
+      "pass": "Free independent return"
+    }
+  }
+}

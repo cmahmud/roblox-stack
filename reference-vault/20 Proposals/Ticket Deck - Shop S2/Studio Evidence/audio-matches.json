@@ -1,0 +1,314 @@
+{
+  "D": [
+    {
+      "file": "Shop S2 - Desktop Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 33.15,
+      "matches": [
+        {
+          "timeSec": 0.0931,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99911
+        },
+        {
+          "timeSec": 0.9024,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.9998
+        },
+        {
+          "timeSec": 3.729,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99927
+        },
+        {
+          "timeSec": 5.1628,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99826
+        },
+        {
+          "timeSec": 6.321,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99977
+        },
+        {
+          "timeSec": 8.4863,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99877
+        },
+        {
+          "timeSec": 9.4996,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99965
+        },
+        {
+          "timeSec": 10.7476,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99961
+        },
+        {
+          "timeSec": 11.6161,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99889
+        },
+        {
+          "timeSec": 12.3903,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99888
+        },
+        {
+          "timeSec": 13.2481,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99909
+        },
+        {
+          "timeSec": 14.0587,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99891
+        },
+        {
+          "timeSec": 14.9503,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99941
+        },
+        {
+          "timeSec": 15.6543,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99966
+        },
+        {
+          "timeSec": 16.7423,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99949
+        },
+        {
+          "timeSec": 17.5787,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99893
+        },
+        {
+          "timeSec": 18.4169,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99888
+        },
+        {
+          "timeSec": 19.3814,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99937
+        },
+        {
+          "timeSec": 20.3583,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99983
+        },
+        {
+          "timeSec": 22.0983,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99911
+        },
+        {
+          "timeSec": 23.0036,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99928
+        },
+        {
+          "timeSec": 24.7849,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99931
+        },
+        {
+          "timeSec": 26.0222,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99974
+        },
+        {
+          "timeSec": 26.9076,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99973
+        },
+        {
+          "timeSec": 27.8589,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.74,
+          "correlation": 0.99959
+        },
+        {
+          "timeSec": 28.8062,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99885
+        },
+        {
+          "timeSec": 29.6427,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99957
+        },
+        {
+          "timeSec": 30.8242,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.74,
+          "correlation": 0.99949
+        },
+        {
+          "timeSec": 31.7076,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99984
+        }
+      ]
+    },
+    {
+      "file": "Shop S2 - Desktop Gameplay.mp4",
+      "fromSec": 33.15,
+      "toSec": 46.7,
+      "matches": [
+        {
+          "timeSec": 33.3623,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.9993
+        },
+        {
+          "timeSec": 35.9091,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.5,
+          "correlation": 0.97449
+        },
+        {
+          "timeSec": 38.5857,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.94811
+        },
+        {
+          "timeSec": 42.9168,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.665,
+          "correlation": 0.97541
+        },
+        {
+          "timeSec": 43.5563,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.94914
+        },
+        {
+          "timeSec": 44.2178,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.875,
+          "correlation": 0.96799
+        },
+        {
+          "timeSec": 44.8576,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.94902
+        }
+      ]
+    }
+  ],
+  "P": [
+    {
+      "file": "Shop S2 - Mobile Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 8.8,
+      "matches": [
+        {
+          "timeSec": 3.3011,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.0,
+          "correlation": 0.97581
+        },
+        {
+          "timeSec": 5.5281,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 2.0,
+          "correlation": 0.94924
+        }
+      ]
+    },
+    {
+      "file": "Shop S2 - Mobile Gameplay.mp4",
+      "fromSec": 8.8,
+      "toSec": 13.7,
+      "matches": [
+        {
+          "timeSec": 10.4154,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99985
+        },
+        {
+          "timeSec": 11.1499,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99918
+        },
+        {
+          "timeSec": 11.8859,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99939
+        }
+      ]
+    },
+    {
+      "file": "Shop S2 - Mobile Gameplay.mp4",
+      "fromSec": 13.7,
+      "toSec": 16.9,
+      "matches": [
+        {
+          "timeSec": 15.8306,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99926
+        }
+      ]
+    }
+  ],
+  "L": [
+    {
+      "file": "Shop S2 - Mobile Gameplay.mp4",
+      "fromSec": 16.9,
+      "toSec": 23.35,
+      "matches": [
+        {
+          "timeSec": 18.5857,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99879
+        },
+        {
+          "timeSec": 20.7937,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 1.1,
+          "correlation": 0.99977
+        }
+      ]
+    }
+  ]
+}

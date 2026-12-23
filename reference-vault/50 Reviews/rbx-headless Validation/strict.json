@@ -1,0 +1,48 @@
+{
+  "elapsed_ms": 315,
+  "failed": 0,
+  "passed": 1,
+  "results": [
+    {
+      "log": "Simulation\t{\"analytics\":0,\"clientScripts\":[\"1/ReplicatedFirst.Early\",\"1/Players.Player1.PlayerScripts.Client\",\"1/Players.Player1.PlayerGui.Hud.Load\",\"1/Workspace.Player1.Spawn\",\"2/ReplicatedFirst.Early\",\"2/Players.Player2.PlayerScripts.Client\",\"2/Players.Player2.PlayerGui.Hud.Load\",\"2/Workspace.Player2.Spawn\"],\"limits\":{},\"messages\":2,\"missingAssets\":{},\"physics\":{\"hits\":0,\"parts\":33,\"paths\":0,\"rays\":0,\"routes\":0,\"spheres\":0,\"steps\":1196},\"players\":2,\"scripts\":[\"ServerScriptService.Server\"],\"seed\":1,\"time\":10,\"waiting\":{},\"warmup\":0,\"warnings\":0}\n",
+      "ms": 305,
+      "passed": true,
+      "seed": 1,
+      "simulation": {
+        "analytics": 0,
+        "clientScripts": [
+          "1/ReplicatedFirst.Early",
+          "1/Players.Player1.PlayerScripts.Client",
+          "1/Players.Player1.PlayerGui.Hud.Load",
+          "1/Workspace.Player1.Spawn",
+          "2/ReplicatedFirst.Early",
+          "2/Players.Player2.PlayerScripts.Client",
+          "2/Players.Player2.PlayerGui.Hud.Load",
+          "2/Workspace.Player2.Spawn"
+        ],
+        "limits": {},
+        "messages": 2,
+        "missingAssets": {},
+        "physics": {
+          "hits": 0,
+          "parts": 33,
+          "paths": 0,
+          "rays": 0,
+          "routes": 0,
+          "spheres": 0,
+          "steps": 1196
+        },
+        "players": 2,
+        "scripts": [
+          "ServerScriptService.Server"
+        ],
+        "seed": 1,
+        "time": 10,
+        "waiting": {},
+        "warmup": 0,
+        "warnings": 0
+      },
+      "test": "<play>"
+    }
+  ]
+}

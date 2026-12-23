@@ -1,0 +1,119 @@
+[
+  {
+    "tier": "Common",
+    "construction": "Skid Tote",
+    "objects": 36,
+    "triangles": 2016,
+    "open_edges": 0,
+    "materials": [
+      "Blue",
+      "Brightblue",
+      "Graphite",
+      "Latte",
+      "Navy",
+      "Pewter",
+      "Slate",
+      "Steel",
+      "Wood"
+    ]
+  },
+  {
+    "tier": "Uncommon",
+    "construction": "Stack Tower",
+    "objects": 26,
+    "triangles": 1448,
+    "open_edges": 0,
+    "materials": [
+      "Graphite",
+      "Green",
+      "Mint",
+      "Pewter",
+      "Pine",
+      "Slate",
+      "Steel"
+    ]
+  },
+  {
+    "tier": "Rare",
+    "construction": "Rescue Wedge",
+    "objects": 25,
+    "triangles": 1516,
+    "open_edges": 0,
+    "materials": [
+      "Coral",
+      "Graphite",
+      "Pewter",
+      "Red",
+      "Slate",
+      "Steel",
+      "Wine"
+    ]
+  },
+  {
+    "tier": "Epic",
+    "construction": "Arc Carrier",
+    "objects": 21,
+    "triangles": 1324,
+    "open_edges": 0,
+    "materials": [
+      "Bronze",
+      "Graphite",
+      "Honey",
+      "Ochre",
+      "Steel",
+      "Yellow"
+    ]
+  },
+  {
+    "tier": "Legendary",
+    "construction": "Bullion Safe",
+    "objects": 19,
+    "triangles": 1460,
+    "open_edges": 0,
+    "materials": [
+      "Black",
+      "Bronze",
+      "Gold",
+      "Graphite",
+      "Latte",
+      "Pewter",
+      "Smoke",
+      "Steel"
+    ]
+  },
+  {
+    "tier": "Mythical",
+    "construction": "Octant Canister",
+    "objects": 15,
+    "triangles": 996,
+    "open_edges": 0,
+    "materials": [
+      "Gold",
+      "Graphite",
+      "Latte",
+      "Lilac",
+      "Pewter",
+      "Plum",
+      "Slate",
+      "Violet"
+    ]
+  },
+  {
+    "tier": "Ultimate",
+    "construction": "Signal Strongbox",
+    "objects": 27,
+    "triangles": 1908,
+    "open_edges": 0,
+    "materials": [
+      "Bronze",
+      "Gold",
+      "Graphite",
+      "Latte",
+      "Orange",
+      "Pewter",
+      "Rust",
+      "Slate",
+      "Sun"
+    ]
+  }
+]

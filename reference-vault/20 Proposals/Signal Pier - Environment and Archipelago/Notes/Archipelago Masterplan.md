@@ -1,0 +1,17 @@
+# Archipelago masterplan · proposed, unimplemented
+**CC-SIGNAL-20261214-03.** Signal Pier is the town square, not a waiting lobby. Keep all essential gameplay accessible at the main island when that gameplay is separately approved. The design adds places to recognize and stories to discover without moving required loops away from the quay.
+
+| Zone | Proposed position and recognizable character | Owner gate |
+|---|---|---|
+| Signal Pier | Central permanent island. South arrival plaza to the one green/red collector stall, blue beacon on west foreshore; west berth and clear seaward approach. Reserve undeveloped quay shoulder at the east and off the main sightline. | Only this separate small art proof, not live gameplay. |
+| Brick Exchange | Northwest skyline: terra-cotta and cream frontage, one readable green-awning canal opening. Optional social visit, no monopoly on trade, market, catalogue or better prices. | Preserve prior concept. No destination built. |
+| Breakwater Yard | Northeast: blue-slate shed, one secondary crane and amber workbench light. An industrial collector-history story rather than labor/tycoon gameplay. | Keep as alternate proposed destination. |
+| Heritage line | West: one well-documented 2017–19 bridge and bluff vignette first; later an evidence-backed social plaza or Mall exhibit. Use dated notes for variants too small or ambiguous to build independently. | Do not claim exact historical reconstructions. No islands or restored sources authorized. |
+| Visiting berth | Far northeast off the main approach; one seasonal/mystery visiting-route concept, not a permanent additional hub on day one. | Future, expiry/access rules separate. |
+
+[Proposed map](../Archipelago%20-%20Masterplan.jpg) is an adjacency plan, not a build. Suggested safe envelope after approval: initial 72×56-ish social court, 8–12 studs of uninterrupted circulation, ~14×30 berth approach water before dock-edge refinements. The present art proof is one continuous pier; the surrounding water/landmark scenery is neither an activity nor additional island. No real geography, travel itineraries or destination positions in the current build.
+
+Historical echoes for later: open square timber rail spacing and shifting deck elevations seen in 2017–19; a tiny original dinghy relief recalling a fountain boat recorded in 2020; a few checkerboard paving stones and an optional parasol seating nook recalling documented social courts; eventually a display frontage interpreted from the actual 2021 Mall clip, not a replica. No reuse of historic mesh, textures, scripts, title decals or identified Roblox accessory art. Attach the optical reference to each sketch and record scene uncertainty.
+
+### Heritage Journal (proposal)
+At the existing physical-catalogue destination in R1, propose a short then-and-now caption with a date/source and one stable landmark stamp. Check three distinct ordinary discoveries for an optional journal-cover cosmetic, never currency, RAP, tradeable loot or market benefit. Ordinary direct travel and archive retain every entry. Seasonal interpretations can come back annually; no early-player exclusive and no stamp depending on a rare vessel. R1 storage, rebirth/reset, catalogue, accessibility, cosmetic policy and authentication have separate gates. No Journal, triggers or save system in this art test. First review one evidence-backed historical vignette before extending to a series.

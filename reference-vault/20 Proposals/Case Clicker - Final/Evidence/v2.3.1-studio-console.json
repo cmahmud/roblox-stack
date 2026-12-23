@@ -1,0 +1,1 @@
+"[PlayerData] event=studio_memory_fallback notice=Saving is off in this test session\n[PlayerData] event=load_new saveSeq=1 schemaVersion=1\n[PlayerData] event=save_ok bytes=2453 releaseLock=false saveSeq=2\n[PlayerData] event=save_ok bytes=2527 releaseLock=false saveSeq=3"

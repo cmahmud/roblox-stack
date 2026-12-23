@@ -1,0 +1,20 @@
+{
+  "sale_sha256": "151901ac7e6580fba65074b1c990938eb6344c7e92636f67fc1f5edb121f910a",
+  "model_sha256": "a08b0d4a8f8f490e2529126345e5b0333ec5f252828d839d73e700e7940e4caf",
+  "fixture_sha256": "8ca2d5d3e001584f3c9bf58998c371068fd383dcdade78bc3bc21b11fcd62efd",
+  "negative_control": false,
+  "result": {
+    "elapsed_ms": 830,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "PASS\tbad inputs\t24\tlayouts\t78\ttouch targets\t336\tversion/lock/opt-out/rotation/bulk/mixed/replay/keyboard/12-digit/1.8QD\n",
+        "ms": 830,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/caseclicker-i2/sale/full.luau"
+      }
+    ]
+  }
+}

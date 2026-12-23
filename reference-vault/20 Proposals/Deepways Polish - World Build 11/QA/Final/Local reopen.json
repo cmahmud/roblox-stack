@@ -1,0 +1,7 @@
+{
+  "isLocal": true,
+  "readiness": true,
+  "reopenVerification": "The Studio save receipt matched a new binding on local reopen. The settled edit-state check passed; the native ridge material and occupancy signatures, wet grid, transit, scripts and UI matched. The reopened place was compared with the verified pre-resume file and the release bytes were checked against both receipts.",
+  "reopenedSHA256": "403609ba4f88b240feaad3ff42c3c1a6d73ffa20046e459e8cca6d6db120b173",
+  "savedSHA256": "403609ba4f88b240feaad3ff42c3c1a6d73ffa20046e459e8cca6d6db120b173"
+}

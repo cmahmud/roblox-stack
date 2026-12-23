@@ -1,0 +1,97 @@
+{
+  "method": "Geometric projections: authored local vertices at 121 poses per tier and 4 viewport pairs. Not rendered captures. Bounding-box fit checked at all samples.",
+  "views": 3388,
+  "tiers": [
+    {
+      "tier": "Common",
+      "desktopMeanWidthGainPct": 26.6,
+      "desktopInitialPixels": [
+        254,
+        200
+      ],
+      "desktopOpenPixels": [
+        162,
+        214
+      ],
+      "smallestRelativeSizeAcrossAllPosesAndViewportPairs": 1.173
+    },
+    {
+      "tier": "Uncommon",
+      "desktopMeanWidthGainPct": 26.4,
+      "desktopInitialPixels": [
+        229,
+        187
+      ],
+      "desktopOpenPixels": [
+        174,
+        196
+      ],
+      "smallestRelativeSizeAcrossAllPosesAndViewportPairs": 1.176
+    },
+    {
+      "tier": "Rare",
+      "desktopMeanWidthGainPct": 25.6,
+      "desktopInitialPixels": [
+        355,
+        184
+      ],
+      "desktopOpenPixels": [
+        208,
+        202
+      ],
+      "smallestRelativeSizeAcrossAllPosesAndViewportPairs": 1.134
+    },
+    {
+      "tier": "Epic",
+      "desktopMeanWidthGainPct": 27.1,
+      "desktopInitialPixels": [
+        213,
+        204
+      ],
+      "desktopOpenPixels": [
+        149,
+        213
+      ],
+      "smallestRelativeSizeAcrossAllPosesAndViewportPairs": 1.178
+    },
+    {
+      "tier": "Legendary",
+      "desktopMeanWidthGainPct": 25.7,
+      "desktopInitialPixels": [
+        257,
+        190
+      ],
+      "desktopOpenPixels": [
+        191,
+        200
+      ],
+      "smallestRelativeSizeAcrossAllPosesAndViewportPairs": 1.169
+    },
+    {
+      "tier": "Mythical",
+      "desktopMeanWidthGainPct": 26.4,
+      "desktopInitialPixels": [
+        270,
+        197
+      ],
+      "desktopOpenPixels": [
+        183,
+        215
+      ],
+      "smallestRelativeSizeAcrossAllPosesAndViewportPairs": 1.173
+    },
+    {
+      "tier": "Ultimate",
+      "desktopMeanWidthGainPct": 26.0,
+      "desktopInitialPixels": [
+        268,
+        186
+      ],
+      "desktopOpenPixels": [
+        179,
+        205
+      ],
+      "smallestRelativeSizeAcrossAllPosesAndViewportPairs": 1.171
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+PASS asset_check_test.luau (seed 1, 43 ms)
+Empyreus	21070012	7	23763878	6,7	true
+Astra	162067148	7	25066656	6,7	true
+Ban Hammer	10468797	no reward registry row	-		false
+Aureus	138932314	7	13701289	6,7	true
+1/1 passed in 43 ms

@@ -1,0 +1,106 @@
+{
+  "Across the old valley": {
+    "wind": 0.6381677876342794,
+    "inMotion": {
+      "wings": 9,
+      "leaves": 0,
+      "foam": 0,
+      "birds": 9
+    },
+    "season": "Summer",
+    "geese": 9,
+    "foam": 22,
+    "deerHead": "-0.8587930798530579, -0.49119141697883606, -0.14562198519706726",
+    "weather": "Graze",
+    "badCollision": 0,
+    "rocks": 26,
+    "snag": 11,
+    "fullCount": 9,
+    "sedge": 57,
+    "inkcapDelta": 4.81151819229126,
+    "parts": 618,
+    "fir": 79,
+    "sampleSeconds": 0.677950041666918,
+    "shelter": 0.12963877504764557,
+    "snowcapDelta": 14.037702560424805
+  },
+  "Inkcap chase": {
+    "ready": true,
+    "lead": "-72.01444244384766, 152.035888671875, 279.7791748046875"
+  },
+  "Stags Leap": {
+    "wind": 0.08075829403893191,
+    "inMotion": {
+      "wings": 4,
+      "leaves": 54,
+      "foam": 22,
+      "birds": 4
+    },
+    "season": "Summer",
+    "geese": 4,
+    "foam": 22,
+    "deerHead": "-0.4829699397087097, -0.8463742733001709, -0.224479541182518",
+    "weather": "Graze",
+    "badCollision": 0,
+    "rocks": 26,
+    "snag": 11,
+    "fullCount": 9,
+    "sedge": 57,
+    "inkcapDelta": 5.672491550445557,
+    "parts": 583,
+    "fir": 79,
+    "sampleSeconds": 0.6799442083320173,
+    "shelter": 0.027992415843667334,
+    "snowcapDelta": 11.037188529968262
+  },
+  "Larches on the pass": {
+    "wind": 0.17614466504732662,
+    "inMotion": {
+      "wings": 4,
+      "leaves": 55,
+      "foam": 22,
+      "birds": 4
+    },
+    "season": "Summer",
+    "geese": 4,
+    "foam": 22,
+    "deerHead": "-0.4829699397087097, -0.8463742733001709, -0.224479541182518",
+    "weather": "Graze",
+    "badCollision": 0,
+    "rocks": 26,
+    "snag": 11,
+    "fullCount": 9,
+    "sedge": 57,
+    "inkcapDelta": 17.202741622924805,
+    "parts": 583,
+    "fir": 79,
+    "sampleSeconds": 0.6771302916640707,
+    "shelter": 0.0045095045941102516,
+    "snowcapDelta": 27.561634063720703
+  },
+  "Rainshadow reaction": {
+    "wind": 0.8120054915308174,
+    "inMotion": {
+      "wings": 5,
+      "leaves": 0,
+      "foam": 0,
+      "birds": 5
+    },
+    "season": "Spring",
+    "geese": 5,
+    "foam": 22,
+    "deerHead": "-0.6994585990905762, 0.13047842681407928, -0.7026616334915161",
+    "weather": "Brace",
+    "badCollision": 0,
+    "rocks": 26,
+    "snag": 11,
+    "fullCount": 9,
+    "sedge": 57,
+    "inkcapDelta": 19.308940887451172,
+    "parts": 590,
+    "fir": 79,
+    "sampleSeconds": 0.6807636666671897,
+    "shelter": 0.8675138582011458,
+    "snowcapDelta": 15.325302124023438
+  }
+}

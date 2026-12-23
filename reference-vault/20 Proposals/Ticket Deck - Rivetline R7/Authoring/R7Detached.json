@@ -1,0 +1,18 @@
+{
+  "source_sha256": "6a1504ef861e55a320722110d95874e2172eca2286b05733423d6f84a1426a40",
+  "fixture_sha256": "d0bf68f26aa5fa1472663e510d55d663c1fbc78a5825d5d89e6e6627338ebc9e",
+  "headless": {
+    "elapsed_ms": 9520,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "WLT\t720p\t574\t7\t130\t33\t708\t8\t72\t30\t134\t580\nGEO\t720p\t158,122,89,164,1100,110\t393,76,492,256,393,158,492,122,578,158,122,122\nWLT\t1080p\t894\t7\t130\t33\t1028\t8\t72\t30\t454\t940\nGEO\t1080p\t286,142,319,293,1280,128\t692,201,534,278,692,287,534,141,889,286.5,141,141\nWLT\t1440p\t1214\t7\t130\t33\t1348\t8\t72\t30\t774\t1300\nGEO\t1440p\t423,142,639,430,1280,128\t1012,338,534,278,1012,424,534,141,1209,423.5,141,141\nWLT\t4K\t1853\t7\t130\t33\t1987\t8\t72\t30\t1413\t2020\nGEO\t4K\t697,142,1278,704,1280,128\t1651,612,534,278,1651,698,534,141,1848,697.5,141,141\nWLT\tultrawide\t1655\t7\t130\t33\t1789\t8\t72\t30\t1215\t1299\nGEO\tultrawide\t423,142,1080,430,1280,128\t1453,338,534,278,1453,424,534,141,1650,423.5,141,141\nWLT\ttablet-P\t332\t4\t103\t26\t439\t5\t55\t23\t121\t551\nGEO\ttablet-P\t284,100,8,289,750,90\t168,212,430,224,168,284,430,100,333,284,100,100\nWLT\ttablet-L\t460\t4\t103\t26\t567\t5\t55\t23\t119\t368\nGEO\ttablet-L\t194,86,210,198,602,78\t296,115,430,224,296,187,430,100,461,187,100,100\nWLT\tphone-P\t143\t4\t103\t26\t250\t5\t55\t23\t13\t357\nGEO\tphone-P\t195,80,8,199,372,72\t8,133,372,194,8,195,372,80,154,195,80,80\nWLT\tphone-L\t323\t4\t103\t26\t430\t5\t55\t23\t107\t111\nGEO\tphone-L\t155,78,106,159,536,70\t159,72,430,224,159,144,430,100,324,144,100,100\nWLT\tcompact-P\t73\t4\t103\t26\t180\t5\t55\t23\t13\t111\nGEO\tcompact-P\t131,72,8,135,302,64\t8,72,302,183,8,131,302,72,123,131,72,72\nWLT\tcompact-L\t141\t4\t103\t26\t248\t5\t55\t23\t27\t41\nGEO\tcompact-L\t127,66,106,130,260,60\t106,65,260,183,106,124,260,72,200,124,72,72\nWLT\tstudio-regular\t482\t7\t130\t33\t616\t8\t72\t30\t42\t477\nGEO\tstudio-regular\t130,100,97,135,900,90\t332,58,430,224,332,130,430,100,497,130,100,100\nWLT\tstudio-short\t495\t4\t103\t26\t602\t5\t55\t23\t155\t176\nGEO\tstudio-short\t144,100,106,149,882,90\t332,72,430,224,332,144,430,100,497,144,100,100\nPASS\t78\tsize-scale-wallet sets\t78\ttimed hero reveals\t7749\tsplit marker samples\t0\tmarker edge crossings\t78\tpremature confirmations blocked\t156\tstale confirmations held\t78\tsales\t234\tskips\t78\tmotion switches\t78\tequips\t312\treflows\t78\tOpen Again\t78\tearly cancellations\t78\tdelayed keep-callback suppressions\t468\tmock receipts\t16121\tvirtual frames\nFIT\t1326\tthin checks\t9\t9\tmax border\t0.5\tmax winning X error\n",
+        "ms": 9520,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/ticketcases-r7/qa/R7Detached.luau"
+      }
+    ]
+  }
+}

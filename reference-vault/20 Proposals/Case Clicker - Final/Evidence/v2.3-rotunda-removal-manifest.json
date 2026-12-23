@@ -1,0 +1,1610 @@
+{
+  "base_sha": "de4b555ac47b73382dbc75e7e923ba55ecee989d4337c7761d523eda6b4d6ecd",
+  "model": "RBXd24eaf084594404f8a6580a0a0ad1d20",
+  "removed_aabb": [
+    [
+      41.9700012,
+      1.0299999695,
+      19.0
+    ],
+    [
+      61.5000019,
+      15.929999719113416,
+      37.0
+    ]
+  ],
+  "remove": [
+    {
+      "referent": "RBX67177551607046d1b57e10bd40a8240f",
+      "class": "Part",
+      "name": "Dry raised hall interior",
+      "position": [
+        52.0,
+        1.28999996,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX6e3f9057fa7c4b1186f716e1fcf79796",
+      "class": "Part",
+      "name": "Threshold riser",
+      "position": [
+        42.7200012,
+        1.21599996,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXe3047700d1714042bdc3a5cfd748edee",
+      "class": "Part",
+      "name": "Interior cream landing",
+      "position": [
+        46.2099991,
+        1.55999994,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX6b60669bf6814a7bbfe24a74d62f2ac3",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        44.8499985,
+        1.56099999,
+        21.5
+      ]
+    },
+    {
+      "referent": "RBX4566b90ed0ac4694b3dbb2f66b8e0bf5",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        44.8499985,
+        1.56099999,
+        24.75
+      ]
+    },
+    {
+      "referent": "RBX28f92a7e0fb34eed9b74367ec427de57",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        44.8499985,
+        1.56099999,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX8664018494ac45b9adcf62e06a617a5d",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        44.8499985,
+        1.56099999,
+        31.25
+      ]
+    },
+    {
+      "referent": "RBX9fbdb592df03465eac6431bc3dcf73a2",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        44.8499985,
+        1.56099999,
+        34.5
+      ]
+    },
+    {
+      "referent": "RBXf2eceed6c0694e4ab4a20479772ec90a",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        48.0999985,
+        1.56099999,
+        21.5
+      ]
+    },
+    {
+      "referent": "RBXb23dce3be1f84542962df33a7ffedd83",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        48.0999985,
+        1.56099999,
+        24.75
+      ]
+    },
+    {
+      "referent": "RBXf705d942c7684a80b88897b114eaccc4",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        48.0999985,
+        1.56099999,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX691627a3c4ab4d609a03f2a67d4cba01",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        48.0999985,
+        1.56099999,
+        31.25
+      ]
+    },
+    {
+      "referent": "RBX4a75fd9cfab24e0c9f1eed71507e6467",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        48.0999985,
+        1.56099999,
+        34.5
+      ]
+    },
+    {
+      "referent": "RBX8043b188b7974fce900c410766fc6e52",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        51.3499985,
+        1.56099999,
+        21.5
+      ]
+    },
+    {
+      "referent": "RBX8d8f4e37cf3c4e29930182d98f77db8b",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        51.3499985,
+        1.56099999,
+        24.75
+      ]
+    },
+    {
+      "referent": "RBX6106b3f4e2aa45e6b75c8d146f8367c1",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        51.3499985,
+        1.56099999,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX1da2e89e009f43299bed47f8f0b10005",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        51.3499985,
+        1.56099999,
+        31.25
+      ]
+    },
+    {
+      "referent": "RBX2090b530693943a6a6ad07da4b1491f4",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        51.3499985,
+        1.56099999,
+        34.5
+      ]
+    },
+    {
+      "referent": "RBX18c5286fe3ee4b04a0690ce5383e0723",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        54.5999985,
+        1.56099999,
+        21.5
+      ]
+    },
+    {
+      "referent": "RBXab720b35e21d4022b741679d6d3a7644",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        54.5999985,
+        1.56099999,
+        24.75
+      ]
+    },
+    {
+      "referent": "RBX037bcac441244142a0b268160a51d632",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        54.5999985,
+        1.56099999,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXed032d7b113b45d0a52c92ca1fa6861b",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        54.5999985,
+        1.56099999,
+        31.25
+      ]
+    },
+    {
+      "referent": "RBXbea226f307e24dea87d86dfab83b60d2",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        54.5999985,
+        1.56099999,
+        34.5
+      ]
+    },
+    {
+      "referent": "RBX4ea677c73f7f4675bb3d930cd3fa2e17",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        57.8499985,
+        1.56099999,
+        21.5
+      ]
+    },
+    {
+      "referent": "RBX8b0a05552a3c468db11e9946aee33f93",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        57.8499985,
+        1.56099999,
+        24.75
+      ]
+    },
+    {
+      "referent": "RBX80c4e05c468240b2876339b5e2a796c0",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        57.8499985,
+        1.56099999,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX0f7b629b7cf34d4bb50bf538abf62527",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        57.8499985,
+        1.56099999,
+        31.25
+      ]
+    },
+    {
+      "referent": "RBXf1e0d4aab4944edc8e12067f99bcb247",
+      "class": "Part",
+      "name": "Interior laid ashlar",
+      "position": [
+        57.8499985,
+        1.56099999,
+        34.5
+      ]
+    },
+    {
+      "referent": "RBX01056476c8164250996dc9eea56d9b5e",
+      "class": "Part",
+      "name": "Ochre lateral wall",
+      "position": [
+        53.0,
+        5.94000006,
+        20.1000004
+      ]
+    },
+    {
+      "referent": "RBX9857f5251ead4e9cb64387a2af3d71f6",
+      "class": "Part",
+      "name": "Pale cut plinth",
+      "position": [
+        52.9000015,
+        1.83000004,
+        20.1000004
+      ]
+    },
+    {
+      "referent": "RBX1ed128b195374313b5313c3761eb5ee1",
+      "class": "Part",
+      "name": "Wood cornice",
+      "position": [
+        52.9000015,
+        10.1700001,
+        20.1000004
+      ]
+    },
+    {
+      "referent": "RBX2d36a476ed18472bb32637dfaa088dfa",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        47.5,
+        6.46000004,
+        19.6299992
+      ]
+    },
+    {
+      "referent": "RBX3120c27cb0ad4e628ff1019a661c939f",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        47.5,
+        6.46000004,
+        19.5300007
+      ]
+    },
+    {
+      "referent": "RBXc069f0d065064c139803758cc7651c4f",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        47.5,
+        6.46000004,
+        19.5300007
+      ]
+    },
+    {
+      "referent": "RBX8795fb1606864919868d520581dec1c5",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        47.5,
+        5.07999992,
+        19.5499992
+      ]
+    },
+    {
+      "referent": "RBX6c9a8b59f42d4c2e892a05a3d63aa93b",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        47.5,
+        6.46000004,
+        20.5699997
+      ]
+    },
+    {
+      "referent": "RBX17dbd5b4f584404b933cf806b8696331",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        47.5,
+        6.46000004,
+        20.6700001
+      ]
+    },
+    {
+      "referent": "RBX2c83f110e1874c4d847e541c2aa1f876",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        47.5,
+        6.46000004,
+        20.6700001
+      ]
+    },
+    {
+      "referent": "RBXf68c37dce54c419abdcd123ffef310ac",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        47.5,
+        5.07999992,
+        20.6499996
+      ]
+    },
+    {
+      "referent": "RBXe14fb2e8f39c4cabb0dcebf844f396a5",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        51.4399986,
+        6.46000004,
+        19.6299992
+      ]
+    },
+    {
+      "referent": "RBXe365103973b048eb950e07e2459f6284",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        51.4399986,
+        6.46000004,
+        19.5300007
+      ]
+    },
+    {
+      "referent": "RBX02b83c594f0749fab539b19bbcebeacb",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        51.4399986,
+        6.46000004,
+        19.5300007
+      ]
+    },
+    {
+      "referent": "RBX7f8b19ae89cd432b8bea155920359b8b",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        51.4399986,
+        5.07999992,
+        19.5499992
+      ]
+    },
+    {
+      "referent": "RBX8a4fadaea6b142a8a984a05b578e4782",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        51.4399986,
+        6.46000004,
+        20.5699997
+      ]
+    },
+    {
+      "referent": "RBXe35df72ee0584a579b93711430696d01",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        51.4399986,
+        6.46000004,
+        20.6700001
+      ]
+    },
+    {
+      "referent": "RBXf4f09c43e9af4c07a782034f6249c16a",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        51.4399986,
+        6.46000004,
+        20.6700001
+      ]
+    },
+    {
+      "referent": "RBX18f12bf4914f43c3931c02bc1af33744",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        51.4399986,
+        5.07999992,
+        20.6499996
+      ]
+    },
+    {
+      "referent": "RBXa39d6714703f47079c5d6f67a46c3d7d",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        55.3800011,
+        6.46000004,
+        19.6299992
+      ]
+    },
+    {
+      "referent": "RBX9ea47c120db44fd79b15b7e9c39f3e15",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        55.3800011,
+        6.46000004,
+        19.5300007
+      ]
+    },
+    {
+      "referent": "RBX12471aba8de34baba5368a6a756da87f",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        55.3800011,
+        6.46000004,
+        19.5300007
+      ]
+    },
+    {
+      "referent": "RBXe8d8829c47014077b943598825fb43d9",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        55.3800011,
+        5.07999992,
+        19.5499992
+      ]
+    },
+    {
+      "referent": "RBX430b758be14843b9b480d5ab0a9da68a",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        55.3800011,
+        6.46000004,
+        20.5699997
+      ]
+    },
+    {
+      "referent": "RBX5b143ff29c8b4ecbb96cdaf183d651cb",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        55.3800011,
+        6.46000004,
+        20.6700001
+      ]
+    },
+    {
+      "referent": "RBXca24600e56e042638910b0aff0978cf1",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        55.3800011,
+        6.46000004,
+        20.6700001
+      ]
+    },
+    {
+      "referent": "RBX8a13dab0f15b43feb78e01c2a057924d",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        55.3800011,
+        5.07999992,
+        20.6499996
+      ]
+    },
+    {
+      "referent": "RBX49d95adba1a342eaa542fb4be13268a3",
+      "class": "Part",
+      "name": "Ochre lateral wall",
+      "position": [
+        53.0,
+        5.94000006,
+        35.9000015
+      ]
+    },
+    {
+      "referent": "RBX25f62330a7af4a24a61da51854365ea4",
+      "class": "Part",
+      "name": "Pale cut plinth",
+      "position": [
+        52.9000015,
+        1.83000004,
+        35.9000015
+      ]
+    },
+    {
+      "referent": "RBXfabe42a28e32456d8c15f8d5cc329676",
+      "class": "Part",
+      "name": "Wood cornice",
+      "position": [
+        52.9000015,
+        10.1700001,
+        35.9000015
+      ]
+    },
+    {
+      "referent": "RBXaf515b8ce0524b69b0d6df2b0ff0126f",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        47.5,
+        6.46000004,
+        35.4300003
+      ]
+    },
+    {
+      "referent": "RBXd599d20436004b4e85526bcd19516a07",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        47.5,
+        6.46000004,
+        35.3300018
+      ]
+    },
+    {
+      "referent": "RBX8061d480dc1c4120acc9a418852ee41c",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        47.5,
+        6.46000004,
+        35.3300018
+      ]
+    },
+    {
+      "referent": "RBX398aedb197574bc099d6e1e5f46d0edd",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        47.5,
+        5.07999992,
+        35.3499985
+      ]
+    },
+    {
+      "referent": "RBX38a00105151c489a95dd1be6d8a0c284",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        47.5,
+        6.46000004,
+        36.3699989
+      ]
+    },
+    {
+      "referent": "RBXb5018675e258451fbc7a4da924dc051d",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        47.5,
+        6.46000004,
+        36.4700012
+      ]
+    },
+    {
+      "referent": "RBX642bf96b6e2d4c02b828be07b73ea11b",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        47.5,
+        6.46000004,
+        36.4700012
+      ]
+    },
+    {
+      "referent": "RBXa24081c1983e4735b098fedc9ccc4774",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        47.5,
+        5.07999992,
+        36.4500008
+      ]
+    },
+    {
+      "referent": "RBXdb58aeb2dce84ca5b42133745bc4070a",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        51.4399986,
+        6.46000004,
+        35.4300003
+      ]
+    },
+    {
+      "referent": "RBXccc11ec402a2436f8b194542359845bf",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        51.4399986,
+        6.46000004,
+        35.3300018
+      ]
+    },
+    {
+      "referent": "RBXb98547eab02144a0bcc840b9b20044de",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        51.4399986,
+        6.46000004,
+        35.3300018
+      ]
+    },
+    {
+      "referent": "RBXfa2accaee9774e268a6623de2ef92680",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        51.4399986,
+        5.07999992,
+        35.3499985
+      ]
+    },
+    {
+      "referent": "RBXe0328acb960448f4bb1576f44e62eeb1",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        51.4399986,
+        6.46000004,
+        36.3699989
+      ]
+    },
+    {
+      "referent": "RBXa357566966f34e10a21d659cd514e8a6",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        51.4399986,
+        6.46000004,
+        36.4700012
+      ]
+    },
+    {
+      "referent": "RBX9c1547176f304675a4b23de7e4168d74",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        51.4399986,
+        6.46000004,
+        36.4700012
+      ]
+    },
+    {
+      "referent": "RBX6d2741da213049d3a4b75da1f796d805",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        51.4399986,
+        5.07999992,
+        36.4500008
+      ]
+    },
+    {
+      "referent": "RBX4a12eecb1a6940609a0adeb2efed0aaf",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        55.3800011,
+        6.46000004,
+        35.4300003
+      ]
+    },
+    {
+      "referent": "RBXd085b092625d449baa46b4aa23277206",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        55.3800011,
+        6.46000004,
+        35.3300018
+      ]
+    },
+    {
+      "referent": "RBXac5f812c34024b2a9533f69323892955",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        55.3800011,
+        6.46000004,
+        35.3300018
+      ]
+    },
+    {
+      "referent": "RBXc1d1005c92544bbfaa470db13844270c",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        55.3800011,
+        5.07999992,
+        35.3499985
+      ]
+    },
+    {
+      "referent": "RBX7af6d565222445b8b6195ea168033c95",
+      "class": "Part",
+      "name": "Quartered glazed window",
+      "position": [
+        55.3800011,
+        6.46000004,
+        36.3699989
+      ]
+    },
+    {
+      "referent": "RBXe8eda38c9a0b46d7b2a29aef59054208",
+      "class": "Part",
+      "name": "Window vertical muntin",
+      "position": [
+        55.3800011,
+        6.46000004,
+        36.4700012
+      ]
+    },
+    {
+      "referent": "RBXbc3e2ec13bd64d6ca97813248a778067",
+      "class": "Part",
+      "name": "Window horizontal muntin",
+      "position": [
+        55.3800011,
+        6.46000004,
+        36.4700012
+      ]
+    },
+    {
+      "referent": "RBXf2dd73c255534640b742722abeb4f3bd",
+      "class": "Part",
+      "name": "Stone window sill",
+      "position": [
+        55.3800011,
+        5.07999992,
+        36.4500008
+      ]
+    },
+    {
+      "referent": "RBXfd889a85da5d424795414c5d6c7098fb",
+      "class": "Part",
+      "name": "Eastern hall rear wall",
+      "position": [
+        60.5499992,
+        5.90999985,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX3b2f6e423671490ebad2bdfbcbfdcdf9",
+      "class": "Part",
+      "name": "Solid hall ceiling",
+      "position": [
+        52.0,
+        10.4300003,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXac44e2b30a9f4fe78b761096bd06a4e7",
+      "class": "Part",
+      "name": "Porch stone shaft",
+      "position": [
+        43.0499992,
+        4.9000001,
+        20.7999992
+      ]
+    },
+    {
+      "referent": "RBX61b9e038903d4979b053d384a3633513",
+      "class": "Part",
+      "name": "White column shoe",
+      "position": [
+        43.0499992,
+        1.79999995,
+        20.7999992
+      ]
+    },
+    {
+      "referent": "RBX9672f4cdbff14f2f993223dba4b4eded",
+      "class": "Part",
+      "name": "Upper carved capital",
+      "position": [
+        43.0499992,
+        8.09000015,
+        20.7999992
+      ]
+    },
+    {
+      "referent": "RBX02f38aaeba5e4a46a9b3a842218d7240",
+      "class": "Part",
+      "name": "Porch stone shaft",
+      "position": [
+        43.0499992,
+        4.9000001,
+        24.2000008
+      ]
+    },
+    {
+      "referent": "RBXf6d4d2ef6829446996233f0d003cbffe",
+      "class": "Part",
+      "name": "White column shoe",
+      "position": [
+        43.0499992,
+        1.79999995,
+        24.2000008
+      ]
+    },
+    {
+      "referent": "RBX3d4303fb0cda415dbd312fd00f1eadd2",
+      "class": "Part",
+      "name": "Upper carved capital",
+      "position": [
+        43.125,
+        8.09000015,
+        24.2000008
+      ]
+    },
+    {
+      "referent": "RBX033b39f3103f4a02ac2dccfe587a16ef",
+      "class": "Part",
+      "name": "Porch stone shaft",
+      "position": [
+        43.0499992,
+        4.9000001,
+        31.7999992
+      ]
+    },
+    {
+      "referent": "RBX11ff0f4f5b644a8da0de0f7d331ed93c",
+      "class": "Part",
+      "name": "White column shoe",
+      "position": [
+        43.0499992,
+        1.79999995,
+        31.7999992
+      ]
+    },
+    {
+      "referent": "RBX9dd1c8128e41417ea7de29a461baf55d",
+      "class": "Part",
+      "name": "Upper carved capital",
+      "position": [
+        43.125,
+        8.09000015,
+        31.7999992
+      ]
+    },
+    {
+      "referent": "RBX483b25ec7d3e46d388b60947aedc4844",
+      "class": "Part",
+      "name": "Porch stone shaft",
+      "position": [
+        43.0499992,
+        4.9000001,
+        35.2000008
+      ]
+    },
+    {
+      "referent": "RBX035b57fcf63d42c298d1a9b120abeb29",
+      "class": "Part",
+      "name": "White column shoe",
+      "position": [
+        43.0499992,
+        1.79999995,
+        35.2000008
+      ]
+    },
+    {
+      "referent": "RBX25ba73f8fd4c4df9a59bae0f97b0aa6c",
+      "class": "Part",
+      "name": "Upper carved capital",
+      "position": [
+        43.0499992,
+        8.09000015,
+        35.2000008
+      ]
+    },
+    {
+      "referent": "RBXf6e8b575535a4b95a3c9838bfc985115",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        7.46752071,
+        31.4885674
+      ]
+    },
+    {
+      "referent": "RBX4b02c9a4a0884b26b688dcef5db15e48",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        8.06468964,
+        31.2858238
+      ]
+    },
+    {
+      "referent": "RBX824df029da3a4335a2a750c72a4eb9a5",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        8.60928154,
+        30.8921204
+      ]
+    },
+    {
+      "referent": "RBXff3d7f2e421a4f109d35ec5a38e8e782",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        9.06964684,
+        30.3303394
+      ]
+    },
+    {
+      "referent": "RBXedc14a6581bd44618e163374254d525a",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        9.41903019,
+        29.6331253
+      ]
+    },
+    {
+      "referent": "RBXebe444e5779e4cb19d3ef19ffbcc779d",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        9.63712692,
+        28.8409996
+      ]
+    },
+    {
+      "referent": "RBXbdbcc318ab7c4fb78726ed74e185df00",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        9.71126175,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX2117ee48ec494dba98d40286dbec66ff",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        9.63712692,
+        27.1590004
+      ]
+    },
+    {
+      "referent": "RBX3a2b091062b8409f996448e2025a6b93",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        9.41903019,
+        26.3668747
+      ]
+    },
+    {
+      "referent": "RBX4d7716ba9d8242e8a98acbc1fbc7e73a",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        9.06964684,
+        25.6696606
+      ]
+    },
+    {
+      "referent": "RBX36a78a7fd4ae480992aa0842067ef20d",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        8.60928154,
+        25.1078796
+      ]
+    },
+    {
+      "referent": "RBX841397b5ac804e7ab2b2fd91ef77bad5",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        8.06468964,
+        24.7141762
+      ]
+    },
+    {
+      "referent": "RBX74e498a97507481dbdd95554d03756e1",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        43.0499992,
+        7.46752071,
+        24.5114326
+      ]
+    },
+    {
+      "referent": "RBX124d450aedad4f509a0a57e2a77266d2",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        7.46752071,
+        31.4885674
+      ]
+    },
+    {
+      "referent": "RBXc182ee1112224d098ec9721a99be0a59",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        8.06468964,
+        31.2858238
+      ]
+    },
+    {
+      "referent": "RBX4b29823bcef4479f9f4a71a572a12ce8",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        8.60928154,
+        30.8921204
+      ]
+    },
+    {
+      "referent": "RBXc53961044c3d47b3afe9ce64f6cdc641",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        9.06964684,
+        30.3303394
+      ]
+    },
+    {
+      "referent": "RBXe84be96a47a347b4a17ab46753abf50a",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        9.41903019,
+        29.6331253
+      ]
+    },
+    {
+      "referent": "RBX77a6b14e56cb475aace4283687306b71",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        9.63712692,
+        28.8409996
+      ]
+    },
+    {
+      "referent": "RBXbd40e25d64fe4a2dafd0adc194dc545e",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        9.71126175,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX0b5247bd571b4ef78496397199001223",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        9.63712692,
+        27.1590004
+      ]
+    },
+    {
+      "referent": "RBX6d429064a54b453497dabf8debc0e7c0",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        9.41903019,
+        26.3668747
+      ]
+    },
+    {
+      "referent": "RBXa9888cbfa6fa4aba89561f6ac3ce22c7",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        9.06964684,
+        25.6696606
+      ]
+    },
+    {
+      "referent": "RBXe3419139dae84609b98d1d70b700631b",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        8.60928154,
+        25.1078796
+      ]
+    },
+    {
+      "referent": "RBX0a28d471850a47cfa32e96da2acac0b1",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        8.06468964,
+        24.7141762
+      ]
+    },
+    {
+      "referent": "RBX736b1789d035475eb18044d51e1299d1",
+      "class": "Part",
+      "name": "Warm ring stones in entry arch",
+      "position": [
+        44.1599998,
+        7.46752071,
+        24.5114326
+      ]
+    },
+    {
+      "referent": "RBXb3d61ba8452241d898079fa4c73cd2f2",
+      "class": "Part",
+      "name": "Portico painted wood frieze",
+      "position": [
+        42.6399994,
+        10.3199997,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXf017d06e70f94144bd696901faa400ed",
+      "class": "Part",
+      "name": "Red stepped hall dome",
+      "position": [
+        52.0499992,
+        10.4499998,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXc43eee4d03854b92a1e3c9d05bd0d289",
+      "class": "Part",
+      "name": "Red stepped hall dome",
+      "position": [
+        52.0499992,
+        11.0,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX74d5b0e4ad284ca5990ef7b47197069f",
+      "class": "Part",
+      "name": "Red stepped hall dome",
+      "position": [
+        52.0499992,
+        11.5500002,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX3107f54cd92f4ab3b74101feda58041a",
+      "class": "Part",
+      "name": "Red stepped hall dome",
+      "position": [
+        52.0499992,
+        12.1000004,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXfcdfc74b05754612a8d08d726c03d5e1",
+      "class": "Part",
+      "name": "Red stepped hall dome",
+      "position": [
+        52.0499992,
+        12.6499996,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXd224ed068c6d442ea5bfa781762e9ddd",
+      "class": "Part",
+      "name": "Red stepped hall dome",
+      "position": [
+        52.0499992,
+        13.1999998,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX135eea01c2bd402591987af8e00196be",
+      "class": "Part",
+      "name": "Red stepped hall dome",
+      "position": [
+        52.0499992,
+        13.75,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXfd2069495a294b14ac4e2baffa987e8b",
+      "class": "Part",
+      "name": "Red stepped hall dome",
+      "position": [
+        52.0499992,
+        14.3000002,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXcbca395a883d4507923b3d748188dcd4",
+      "class": "Part",
+      "name": "Red stepped hall dome",
+      "position": [
+        52.0499992,
+        14.8500004,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBXd359da09c77a466f8afe4cac57cca906",
+      "class": "Part",
+      "name": "Roof patina finial",
+      "position": [
+        52.0499992,
+        15.5299997,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX47b1db155e47475cbb4c9f09d09dee47",
+      "class": "Part",
+      "name": "Tall indoor lamp staff",
+      "position": [
+        49.0,
+        3.72000003,
+        21.6000004
+      ]
+    },
+    {
+      "referent": "RBX7c9225638cbb4244bc1dfd39b98cf64c",
+      "class": "Part",
+      "name": "Warm glass chamber lantern",
+      "position": [
+        49.0,
+        6.09000015,
+        21.6000004
+      ]
+    },
+    {
+      "referent": "RBX339cac785bce4eccab09a142c7cf6f48",
+      "class": "PointLight",
+      "name": "PointLight",
+      "position": [
+        49.0,
+        6.09000015,
+        21.6000004
+      ]
+    },
+    {
+      "referent": "RBX29d1bfe3ca0c4fae999a274dab1ee7ba",
+      "class": "Part",
+      "name": "Tall indoor lamp staff",
+      "position": [
+        49.0,
+        3.72000003,
+        34.4000015
+      ]
+    },
+    {
+      "referent": "RBXb31379e36aae464c81995714b1210d8d",
+      "class": "Part",
+      "name": "Warm glass chamber lantern",
+      "position": [
+        49.0,
+        6.09000015,
+        34.4000015
+      ]
+    },
+    {
+      "referent": "RBXbcc3d69cb3ab4e1582b4d8ea67b1ffbf",
+      "class": "PointLight",
+      "name": "PointLight",
+      "position": [
+        49.0,
+        6.09000015,
+        34.4000015
+      ]
+    }
+  ],
+  "preserve": [
+    {
+      "referent": "RBX9c33bf8587c54328ad50eb9d4c20f992",
+      "class": "Part",
+      "name": "Peach-shaped public forecourt",
+      "position": [
+        39.2000008,
+        0.967999995,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX5622fe9e6a9040cc977646ce085be1dc",
+      "class": "Part",
+      "name": "Cobbled order inside the forecourt",
+      "position": [
+        39.2000008,
+        1.08700001,
+        28.0
+      ]
+    },
+    {
+      "referent": "RBX2fce6d98ef4f416586fe2f9b1a43d74d",
+      "class": "Part",
+      "name": "Raked dark planter soil",
+      "position": [
+        38.0999985,
+        1.34000003,
+        18.9099998
+      ]
+    },
+    {
+      "referent": "RBXd957c7dac8874e38a04ae4d7636c5041",
+      "class": "Part",
+      "name": "Crisp garden edge",
+      "position": [
+        38.0999985,
+        1.38999999,
+        20.0400009
+      ]
+    },
+    {
+      "referent": "RBXffb85b1350814bceb25e08422cf47a51",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        35.7000008,
+        1.83000004,
+        18.9099998
+      ]
+    },
+    {
+      "referent": "RBXe06e16f3041a458187b2ba96ef777b7a",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        36.4900017,
+        1.83000004,
+        18.9870472
+      ]
+    },
+    {
+      "referent": "RBXaaa43e8b1cc44acd9a7c93e0b5adfb2d",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        37.2799988,
+        1.83000004,
+        18.7648087
+      ]
+    },
+    {
+      "referent": "RBX4b600dfce5ee412d89bf8c150b1b5b81",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        38.0699997,
+        1.83000004,
+        19.1065578
+      ]
+    },
+    {
+      "referent": "RBX40ec47dab6fc4e3c8e6c38edb7f73656",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        38.8600006,
+        1.83000004,
+        18.6847897
+      ]
+    },
+    {
+      "referent": "RBX117158fbbb3d43428e3c850d667ed194",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        39.6500015,
+        1.83000004,
+        19.1378403
+      ]
+    },
+    {
+      "referent": "RBX6790295f64424a7ea8fe09f169722998",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        40.4399986,
+        1.83000004,
+        18.7058601
+      ]
+    },
+    {
+      "referent": "RBX5afb272cafa34bb2808de1d005aca1a3",
+      "class": "Part",
+      "name": "Raked dark planter soil",
+      "position": [
+        38.0999985,
+        1.34000003,
+        37.0999985
+      ]
+    },
+    {
+      "referent": "RBXf46501d201c84168934e05459dd0f280",
+      "class": "Part",
+      "name": "Crisp garden edge",
+      "position": [
+        38.0999985,
+        1.38999999,
+        38.2299995
+      ]
+    },
+    {
+      "referent": "RBXf7a891e4af68441dbf1a938191c90fb6",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        35.7000008,
+        1.83000004,
+        37.0999985
+      ]
+    },
+    {
+      "referent": "RBX2bf7b817246e432a9495819c9ee4cecc",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        36.4900017,
+        1.83000004,
+        37.1770477
+      ]
+    },
+    {
+      "referent": "RBXa91bc228220149779bbb53275a525afd",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        37.2799988,
+        1.83000004,
+        36.9548073
+      ]
+    },
+    {
+      "referent": "RBXf7da168765544cfe8b2da7583d7d38d9",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        38.0699997,
+        1.83000004,
+        37.2965584
+      ]
+    },
+    {
+      "referent": "RBX87ffb9cd11a849fb97414922a0a41279",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        38.8600006,
+        1.83000004,
+        36.8747902
+      ]
+    },
+    {
+      "referent": "RBXdb6be1fdadf54dd0af69b1ab6d7e03bd",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        39.6500015,
+        1.83000004,
+        37.3278389
+      ]
+    },
+    {
+      "referent": "RBXd0ff5106e21c474e8076357b9143195f",
+      "class": "Part",
+      "name": "Clipped low greenery",
+      "position": [
+        40.4399986,
+        1.83000004,
+        36.8958588
+      ]
+    }
+  ]
+}

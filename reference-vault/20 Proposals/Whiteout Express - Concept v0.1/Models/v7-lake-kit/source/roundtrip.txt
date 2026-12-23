@@ -1,0 +1,21 @@
+Boathouse              | meshes= 4 | tris=11896 | mats=7 | imgs=['Exterior'] | span=42.66x46.22x30.78 | OK
+Buoy                   | meshes= 3 | tris=  328 | mats=3 | imgs=['Exterior'] | span=6.01x5.92x10.58 | OK
+FishRack               | meshes= 1 | tris=  716 | mats=1 | imgs=['Exterior'] | span=10.61x5.05x8.00 | OK
+FishingHut_A           | meshes= 4 | tris= 5448 | mats=7 | imgs=['Exterior'] | span=18.08x19.83x16.57 | OK
+FishingHut_B           | meshes= 3 | tris= 4152 | mats=7 | imgs=['Exterior'] | span=17.34x18.93x14.54 | OK
+FishingHut_C           | meshes= 3 | tris= 4048 | mats=7 | imgs=['Exterior'] | span=16.62x19.53x16.78 | OK
+IceHole                | meshes= 1 | tris=  684 | mats=3 | imgs=['Exterior'] | span=10.05x8.92x4.57 | OK
+IceSlab_A              | meshes= 1 | tris=  108 | mats=2 | imgs=['Exterior'] | span=14.82x14.45x2.60 | OK
+IceSlab_B              | meshes= 1 | tris=  136 | mats=2 | imgs=['Exterior'] | span=20.76x19.60x2.89 | OK
+IceWarningSign         | meshes= 1 | tris=  266 | mats=1 | imgs=['Exterior'] | span=4.80x3.60x9.80 | OK
+IslandCabin            | meshes= 5 | tris= 5336 | mats=6 | imgs=['Exterior'] | span=27.87x31.22x24.17 | OK
+LakeSignalTower        | meshes= 2 | tris= 2716 | mats=3 | imgs=['Exterior'] | span=15.14x15.50x43.33 | OK
+LakeStationCamp        | meshes= 5 | tris= 9692 | mats=6 | imgs=['Exterior'] | span=63.80x35.73x29.20 | OK
+Pier_End               | meshes= 2 | tris= 1252 | mats=3 | imgs=['Exterior'] | span=14.00x14.20x8.60 | OK
+Pier_Straight          | meshes= 1 | tris=  752 | mats=2 | imgs=['Exterior'] | span=16.00x11.50x4.88 | OK
+PressureRidge          | meshes= 1 | tris=  304 | mats=2 | imgs=['Exterior'] | span=20.44x11.25x11.94 | OK
+ReedClump              | meshes= 1 | tris=  352 | mats=2 | imgs=['Exterior'] | span=4.70x4.70x6.08 | OK
+RowBoat                | meshes= 1 | tris=  792 | mats=1 | imgs=['Exterior'] | span=5.16x13.41x2.70 | OK
+WreckedTrain_Car       | meshes= 3 | tris= 7680 | mats=6 | imgs=['Exterior'] | span=39.31x22.00x19.15 | OK
+WreckedTrain_Engine    | meshes= 3 | tris= 5108 | mats=4 | imgs=['Exterior'] | span=38.12x19.90x18.34 | OK
+TOTAL GLBs: 20 | FAIL: 0

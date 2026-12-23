@@ -1,0 +1,22 @@
+{
+  "attrs": {
+    "InventoryLastSkippedLocks": 0,
+    "SettingsSkipAnimation": false,
+    "CaseArtReceiptId": 2,
+    "SettingsSkipOwned": false,
+    "CaseArtWaitMs": 12030,
+    "SkipAnimation": false,
+    "CaseArtRevealState": "ready",
+    "CaseArtRevealMode": "normal",
+    "CaseArtPreloadState": "timeout"
+  },
+  "placeId": 0,
+  "thumbnails": {
+    "1": {
+      "loaded": true,
+      "image": "rbxthumb://type=Asset&id=833771102&w=150&h=150",
+      "path": "Players.p1lr.PlayerGui.TicketDeckV4.SafeCanvas.CaseStudio.CasePanel.TicketRibbon.Reel.Ribbon.Preview98.Art.CopyArtwork.NativeCopyThumbnail"
+    }
+  },
+  "gameId": 0
+}

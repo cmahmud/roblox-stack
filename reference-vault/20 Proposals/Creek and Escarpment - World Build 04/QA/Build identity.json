@@ -1,0 +1,12 @@
+{
+  "sha256": "ef7a4a34bc99ada4f66e29a8aa9ad57e31f6ac0430986778cd4331871c27d7bd",
+  "frozenPreviewSHA256": "dc7db8b76567dfef25a28d1a7c897bf23771a1e06f75d6d3bc25c02ebc7cf8e3",
+  "preserved03SHA256": "1c8bf21927df5ec23f974fd5ce75670fa6fe984cfe665e50fbb66c135764dde4",
+  "meshpartsInPlace": 0,
+  "groups": {
+    "CCWorld04EastHall": 1,
+    "CCWorld04Gallery": 1,
+    "CCWorld04Mill": 1,
+    "CCWorld04LowerVillage": 1
+  }
+}

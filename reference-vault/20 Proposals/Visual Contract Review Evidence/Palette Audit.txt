@@ -1,0 +1,12 @@
+Token audit: contrast ratios calculated for opaque sRGB swatches only.
+ink #292C30 / off-white #F4F2EC: 12.53
+primary #F1F1ED / charcoal #292C30: 12.39
+secondary #B6BEC6 / charcoal #292C30: 7.46
+Accent | white text on accent | dark ink on accent | accent as text on off-white
+blue | 4.13 | 3.00 | 4.17
+green | 3.32 | 3.73 | 3.36
+red | 4.80 | 2.58 | 4.86
+yellow | 1.64 | 7.56 | 1.66
+gold | 2.17 | 5.70 | 2.20
+purple | 5.46 | 2.27 | 5.52
+orange | 2.54 | 4.88 | 2.57

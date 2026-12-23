@@ -1,0 +1,376 @@
+{
+  "candidate_sha256": "5b9a938456ded237fb7754637944a1a28811349ed58e30171ab79b8110781c30",
+  "client_sha256": "bf56e09695b84ef1bb8cb49dec55a4eab4efe5df2b5e8c6fbdb28c294eb14e9f",
+  "sha_backup": "940676091095fc6bfe8aa0a9eb858fa97a4857b92bf9e5ee1abb678b391d48c1",
+  "backup_distinct_inode": true,
+  "unchanged_xml_except_client": true,
+  "rbx_headless_sha256": "6df6188b15e269656d604f0889f57cdd155c52dd3ad795702a5453837d1175c5",
+  "tests": [
+    {
+      "name": "compile",
+      "fixture_sha256": "5b9a938456ded237fb7754637944a1a28811349ed58e30171ab79b8110781c30",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--check",
+        "--project",
+        "/private/tmp/caseclicker-settings-s1/qa/tmprgx7rhrg/Settings S1 - compile only.rbxlx",
+        "--heap-mib",
+        "256"
+      ],
+      "wall_ms": 3598.3,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 3439,
+        "failed": 0,
+        "passed": 1,
+        "results": [
+          {
+            "log": "Compiled 45 scripts\n",
+            "ms": 3439,
+            "passed": true,
+            "seed": 1,
+            "test": "<check>"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "settings-model",
+      "fixture_sha256": "8c4f15869890ae666579e549ed3a6068bc9b04e643fde5caadb9edb6f609bd1f",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-settings-s1/qa/tmpd13b41fy/settings-model.luau"
+      ],
+      "wall_ms": 76.8,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 65,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=45947 auto_sell_vectors=11520 resets=4+global\n",
+            "ms": 65,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmpd13b41fy/settings-model.luau"
+          },
+          {
+            "log": "PASS: checks=45947 auto_sell_vectors=11520 resets=4+global\n",
+            "ms": 65,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmpd13b41fy/settings-model.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-or-filter",
+      "fixture_sha256": "87e859cdc5a6d24ab6b898619b24068f0d41c79e7d681b4f29a08315abb5fce1",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-settings-s1/qa/tmp78d5r01t/bad-or-filter.luau"
+      ],
+      "wall_ms": 45.4,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 33,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-settings-s1/qa/tmp78d5r01t/bad-or-filter.luau:194: AND rarity, RAP cutoff and protection: expected false; got true\n/private/tmp/caseclicker-settings-s1/qa/tmp78d5r01t/bad-or-filter.luau:194 function eq\n/private/tmp/caseclicker-settings-s1/qa/tmp78d5r01t/bad-or-filter.luau:263\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 33,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmp78d5r01t/bad-or-filter.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-no-lock",
+      "fixture_sha256": "b355a4a0ca718eddbf827cae450c27cab1a3a725a7b3fe1e51b7e7f86652761a",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-settings-s1/qa/tmp_wt6wo44/bad-no-lock.luau"
+      ],
+      "wall_ms": 45.0,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 33,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-settings-s1/qa/tmp_wt6wo44/bad-no-lock.luau:194: AND rarity, RAP cutoff and protection: expected false; got true\n/private/tmp/caseclicker-settings-s1/qa/tmp_wt6wo44/bad-no-lock.luau:194 function eq\n/private/tmp/caseclicker-settings-s1/qa/tmp_wt6wo44/bad-no-lock.luau:263\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 33,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmp_wt6wo44/bad-no-lock.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-skip-ownership",
+      "fixture_sha256": "3ffb1ee72ae9f0de4df36255e06d3467db9a247b76f2bc71562e1a3c96174f5c",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-settings-s1/qa/tmp09bv6p7d/bad-skip-ownership.luau"
+      ],
+      "wall_ms": 40.4,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 25,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-settings-s1/qa/tmp09bv6p7d/bad-skip-ownership.luau:194: no owned skip seed: expected false; got true\n/private/tmp/caseclicker-settings-s1/qa/tmp09bv6p7d/bad-skip-ownership.luau:194 function eq\n/private/tmp/caseclicker-settings-s1/qa/tmp09bv6p7d/bad-skip-ownership.luau:202\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 25,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmp09bv6p7d/bad-skip-ownership.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "settings-view",
+      "fixture_sha256": "1805e18a9fe6d48b66f8db81e6f6c76150097a1d439da2d77787fa961384b362",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-settings-s1/qa/tmpp9bnk5ek/settings-view.luau"
+      ],
+      "wall_ms": 292.3,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 282,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=3743 simulated layouts=22 hit checks=154 min_fixed_controls=46x44 resets=44\n",
+            "ms": 278,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmpp9bnk5ek/settings-view.luau"
+          },
+          {
+            "log": "PASS: checks=3743 simulated layouts=22 hit checks=154 min_fixed_controls=46x44 resets=44\n",
+            "ms": 281,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmpp9bnk5ek/settings-view.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "settings-assembled-wiring",
+      "fixture_sha256": "53a1adf1c3c8efc7bea69f59f525ed782b3a95a4536d2467ddef281beb4afa09",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-settings-s1/qa/tmpetpebax8/settings-assembled-wiring.luau"
+      ],
+      "wall_ms": 72.8,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 63,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=499 assembled settings scale cases=42 with UI/audio/environment host\n",
+            "ms": 61,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmpetpebax8/settings-assembled-wiring.luau"
+          },
+          {
+            "log": "PASS: checks=499 assembled settings scale cases=42 with UI/audio/environment host\n",
+            "ms": 63,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmpetpebax8/settings-assembled-wiring.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "bad-audio-master",
+      "fixture_sha256": "61c57758d5cfa14a159720e0e168730c2b7239a18e78119c960402aaefaa38ca",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "1",
+        "/private/tmp/caseclicker-settings-s1/qa/tmptxtgu561/bad-audio-master.luau"
+      ],
+      "wall_ms": 69.6,
+      "exit": 1,
+      "report": {
+        "elapsed_ms": 60,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-settings-s1/qa/tmptxtgu561/bad-audio-master.luau:5: UI master multiplier expected 0.48, got 0.75\n/private/tmp/caseclicker-settings-s1/qa/tmptxtgu561/bad-audio-master.luau:5 function eq\n/private/tmp/caseclicker-settings-s1/qa/tmptxtgu561/bad-audio-master.luau:1766\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 60,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmptxtgu561/bad-audio-master.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "settings-live-case-hooks",
+      "fixture_sha256": "5830e776cbfea2f1a47b5fc65c96af1b800ed93bea83cf6f3db0c9ba20e0194d",
+      "budget": [
+        "--json",
+        "--jobs",
+        "2",
+        "--timeout",
+        "15",
+        "--empty",
+        "--strict",
+        "--fail-on-warn",
+        "--heap-mib",
+        "64",
+        "--seed",
+        "117",
+        "--repeat",
+        "2",
+        "/private/tmp/caseclicker-settings-s1/qa/tmppcag6tcq/settings-live-case-hooks.luau"
+      ],
+      "wall_ms": 43.4,
+      "exit": 0,
+      "report": {
+        "elapsed_ms": 31,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=1830 actual mock openings=84 manual sales=84 after dry-run only\n",
+            "ms": 31,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmppcag6tcq/settings-live-case-hooks.luau"
+          },
+          {
+            "log": "PASS: checks=1830 actual mock openings=84 manual sales=84 after dry-run only\n",
+            "ms": 31,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-settings-s1/qa/tmppcag6tcq/settings-live-case-hooks.luau"
+          }
+        ]
+      },
+      "stderr": ""
+    }
+  ],
+  "shop_byte_exact": false
+}

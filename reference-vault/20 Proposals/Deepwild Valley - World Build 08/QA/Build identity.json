@@ -1,0 +1,23 @@
+{
+  "sha256": "7ed0b83b9ce875ab4a53e71a42909bd15cd0bb5c554345f5bf6daeea4dfc1630",
+  "bytes": 46754589,
+  "baseSha256": "30a1c58b56595628a19b0a367d131294b049751a54bf317a2c231d8d92375ea7",
+  "build": 8,
+  "localOnly": true,
+  "modules": [
+    "aquatic08",
+    "forest",
+    "temple",
+    "transit",
+    "elder"
+  ],
+  "runtimeScripts": [
+    "CC08Elders",
+    "CC08Lanternfold",
+    "CC08Seasons",
+    "CC08SoundingCaves",
+    "CC08TempleClient",
+    "CC08TempleServer",
+    "Transit08"
+  ]
+}

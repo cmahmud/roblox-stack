@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<polygon points="18.00,543.00 377.00,543.00 377.00,589.00 372.00,594.00 13.00,594.00 13.00,548.00" fill="#09141F" fill-opacity="0.28"/>
+<rect x="20.00" y="591.00" width="350.00" height="2.00" fill="#93A7B1" fill-opacity="0.48"/>
+<polygon points="18.00,601.00 377.00,601.00 377.00,647.00 372.00,652.00 13.00,652.00 13.00,606.00" fill="#09141F" fill-opacity="0.28"/>
+<rect x="20.00" y="649.00" width="350.00" height="2.00" fill="#93A7B1" fill-opacity="0.48"/>
+<polygon points="25.00,545.00 101.75,545.00 101.75,588.00 95.75,594.00 19.00,594.00 19.00,551.00" fill="#095836" fill-opacity="1"/>
+<polygon points="25.00,541.00 101.75,541.00 101.75,581.00 95.75,587.00 19.00,587.00 19.00,547.00" fill="#27D984" fill-opacity="1"/>
+<rect x="26.00" y="544.00" width="68.75" height="1.00" fill="#CEFFE1" fill-opacity="0.72"/>
+<polygon points="52.12,552.25 66.38,550.00 68.62,559.75 54.38,562.00" fill="#071611" fill-opacity="1"/>
+<polygon points="57.38,555.25 60.38,552.25 64.12,555.25 61.12,558.25" fill="#27D984" fill-opacity="1"/>
+<polygon points="52.88,550.00 62.62,547.75 63.38,548.50 53.62,550.75" fill="#071611" fill-opacity="1"/>
+<text x="60.38" y="576.00" fill="#071611" font-family="DIN Alternate,sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">CLICK FOR BUX</text>
+<polygon points="140.12,547.00 164.12,547.00 164.12,567.00 160.12,571.00 136.12,571.00 136.12,551.00" fill="#795c15" fill-opacity="1"/>
+<polygon points="140.12,544.00 164.12,544.00 164.12,563.00 160.12,567.00 136.12,567.00 136.12,548.00" fill="#F8BC2C" fill-opacity="1"/>
+<polygon points="143.04,552.67 147.29,552.67 147.29,549.12 152.96,549.12 152.96,552.67 157.21,552.67 156.50,562.58 143.75,562.58" fill="#071611" fill-opacity="1"/>
+<polygon points="147.29,550.54 152.96,550.54 152.96,552.67 147.29,552.67" fill="#F8BC2C" fill-opacity="1"/>
+<rect x="145.88" y="556.21" width="8.50" height="2.83" fill="#F8BC2C" fill-opacity="1"/>
+<polygon points="114.75,573.00 188.50,573.00 188.50,590.00 185.50,593.00 111.75,593.00 111.75,576.00" fill="#09141F" fill-opacity="0.78"/>
+<text x="150.12" y="583.00" fill="#FCFAF5" font-family="DIN Alternate,sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">INVENTORY</text>
+<polygon points="229.88,547.00 253.88,547.00 253.88,567.00 249.88,571.00 225.88,571.00 225.88,551.00" fill="#7c3329" fill-opacity="1"/>
+<polygon points="229.88,544.00 253.88,544.00 253.88,563.00 249.88,567.00 225.88,567.00 225.88,548.00" fill="#FF6954" fill-opacity="1"/>
+<polygon points="232.79,551.25 244.12,551.25 246.96,553.38 246.96,561.17 232.79,561.17" fill="#071611" fill-opacity="1"/>
+<polygon points="234.21,554.08 245.54,554.08 245.54,555.50 234.21,555.50" fill="#FF6954" fill-opacity="1"/>
+<rect x="235.62" y="552.67" width="1.42" height="4.96" fill="#FF6954" fill-opacity="1"/>
+<rect x="242.71" y="552.67" width="1.42" height="4.96" fill="#FF6954" fill-opacity="1"/>
+<polygon points="204.50,573.00 278.25,573.00 278.25,590.00 275.25,593.00 201.50,593.00 201.50,576.00" fill="#09141F" fill-opacity="0.78"/>
+<text x="239.88" y="583.00" fill="#FCFAF5" font-family="DIN Alternate,sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">CASES</text>
+<rect x="231.88" y="593.00" width="16.00" height="2.00" fill="#FF6954" fill-opacity="1"/>
+<polygon points="319.62,547.00 343.62,547.00 343.62,567.00 339.62,571.00 315.62,571.00 315.62,551.00" fill="#215c7c" fill-opacity="1"/>
+<polygon points="319.62,544.00 343.62,544.00 343.62,563.00 339.62,567.00 315.62,567.00 315.62,548.00" fill="#44BCFF" fill-opacity="1"/>
+<polygon points="321.83,551.96 331.04,551.96 331.04,549.12 337.42,553.38 331.04,556.92 331.04,554.08 321.83,554.08" fill="#071611" fill-opacity="1"/>
+<polygon points="337.42,559.04 328.21,559.04 328.21,561.88 321.83,557.62 328.21,554.08 328.21,556.92 337.42,556.92" fill="#071611" fill-opacity="1"/>
+<polygon points="294.25,573.00 368.00,573.00 368.00,590.00 365.00,593.00 291.25,593.00 291.25,576.00" fill="#09141F" fill-opacity="0.78"/>
+<text x="329.62" y="583.00" fill="#FCFAF5" font-family="DIN Alternate,sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">TRADE</text>
+<polygon points="50.38,605.00 74.38,605.00 74.38,625.00 70.38,629.00 46.38,629.00 46.38,609.00" fill="#496c22" fill-opacity="1"/>
+<polygon points="50.38,602.00 74.38,602.00 74.38,621.00 70.38,625.00 46.38,625.00 46.38,606.00" fill="#97DE46" fill-opacity="1"/>
+<polygon points="53.29,611.38 55.42,607.12 65.33,607.12 67.46,611.38 66.75,613.50 64.62,612.79 62.50,614.21 60.38,612.79 58.25,614.21 56.12,612.79 53.29,614.21" fill="#071611" fill-opacity="1"/>
+<rect x="54.71" y="614.92" width="11.33" height="4.96" fill="#071611" fill-opacity="1"/>
+<rect x="58.96" y="615.62" width="2.83" height="4.25" fill="#97DE46" fill-opacity="1"/>
+<polygon points="25.00,631.00 98.75,631.00 98.75,648.00 95.75,651.00 22.00,651.00 22.00,634.00" fill="#09141F" fill-opacity="0.78"/>
+<text x="60.38" y="641.00" fill="#FCFAF5" font-family="DIN Alternate,sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">SHOP</text>
+<polygon points="140.12,605.00 164.12,605.00 164.12,625.00 160.12,629.00 136.12,629.00 136.12,609.00" fill="#7a3159" fill-opacity="1"/>
+<polygon points="140.12,602.00 164.12,602.00 164.12,621.00 160.12,625.00 136.12,625.00 136.12,606.00" fill="#FB64B6" fill-opacity="1"/>
+<polygon points="143.04,612.08 150.12,606.42 157.21,612.08 155.08,614.21 150.12,609.96 145.17,614.21" fill="#071611" fill-opacity="1"/>
+<polygon points="143.04,618.46 150.12,612.79 157.21,618.46 155.08,620.58 150.12,616.33 145.17,620.58" fill="#071611" fill-opacity="1"/>
+<polygon points="114.75,631.00 188.50,631.00 188.50,648.00 185.50,651.00 111.75,651.00 111.75,634.00" fill="#09141F" fill-opacity="0.78"/>
+<text x="150.12" y="641.00" fill="#FCFAF5" font-family="DIN Alternate,sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">UPGRADES</text>
+<polygon points="229.88,605.00 253.88,605.00 253.88,625.00 249.88,629.00 225.88,629.00 225.88,609.00" fill="#5e457c" fill-opacity="1"/>
+<polygon points="229.88,602.00 253.88,602.00 253.88,621.00 249.88,625.00 225.88,625.00 225.88,606.00" fill="#C18DFF" fill-opacity="1"/>
+<polygon points="232.79,612.08 239.17,606.42 246.96,606.42 246.96,613.50 239.88,620.58 232.79,613.50" fill="#071611" fill-opacity="1"/>
+<polygon points="242.00,608.54 244.83,608.54 244.83,611.38 242.00,611.38" fill="#C18DFF" fill-opacity="1"/>
+<rect x="236.33" y="613.50" width="4.25" height="1.42" fill="#C18DFF" fill-opacity="1"/>
+<polygon points="204.50,631.00 278.25,631.00 278.25,648.00 275.25,651.00 201.50,651.00 201.50,634.00" fill="#09141F" fill-opacity="0.78"/>
+<text x="239.88" y="641.00" fill="#FCFAF5" font-family="DIN Alternate,sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">MARKET</text>
+<polygon points="319.62,605.00 343.62,605.00 343.62,625.00 339.62,629.00 315.62,629.00 315.62,609.00" fill="#1b6c63" fill-opacity="1"/>
+<polygon points="319.62,602.00 343.62,602.00 343.62,621.00 339.62,625.00 315.62,625.00 315.62,606.00" fill="#39DECC" fill-opacity="1"/>
+<polygon points="335.29,609.96 336.71,607.83 336.71,613.50 331.75,613.50 333.17,611.38 330.33,609.25 326.79,609.96 324.67,612.79 325.38,616.33 328.21,618.46 332.46,617.75 334.58,615.62 336.71,617.04 333.17,620.58 328.21,621.29 324.67,619.17 322.54,616.33 322.54,612.08 325.38,608.54 330.33,607.12" fill="#071611" fill-opacity="1"/>
+<polygon points="328.92,610.67 331.04,613.50 333.88,613.50 331.75,615.62 332.46,618.46 329.62,617.04 326.79,618.46 327.50,615.62 325.38,613.50 328.21,613.50" fill="#071611" fill-opacity="1"/>
+<polygon points="294.25,631.00 368.00,631.00 368.00,648.00 365.00,651.00 291.25,651.00 291.25,634.00" fill="#09141F" fill-opacity="0.78"/>
+<text x="329.62" y="641.00" fill="#FCFAF5" font-family="DIN Alternate,sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">REBIRTH</text>
+<polygon points="17.00,84.00 120.00,84.00 120.00,122.00 116.00,126.00 13.00,126.00 13.00,88.00" fill="#09141F" fill-opacity="0.28"/>
+<polygon points="37.00,87.00 119.00,87.00 119.00,120.00 116.00,123.00 34.00,123.00 34.00,90.00" fill="#09141F" fill-opacity="0.84"/>
+<polygon points="18.62,102.38 30.50,100.50 32.38,108.62 20.50,110.50" fill="#75F2AC" fill-opacity="1"/>
+<polygon points="23.00,104.88 25.50,102.38 28.62,104.88 26.12,107.38" fill="#09141F" fill-opacity="1"/>
+<polygon points="19.25,100.50 27.38,98.62 28.00,99.25 19.88,101.12" fill="#75F2AC" fill-opacity="1"/>
+<text x="40.00" y="96.00" fill="#75F2AC" font-family="Avenir Next Condensed,sans-serif" font-size="10" font-weight="bold" text-anchor="start" dominant-baseline="central">CASE-BUX</text>
+<text x="114.00" y="112.00" fill="#FCFAF5" font-family="Menlo,sans-serif" font-size="15" font-weight="bold" text-anchor="end" dominant-baseline="central">10,000</text>
+<polygon points="127.00,84.00 221.00,84.00 221.00,122.00 217.00,126.00 123.00,126.00 123.00,88.00" fill="#09141F" fill-opacity="0.28"/>
+<polygon points="147.00,87.00 220.00,87.00 220.00,120.00 217.00,123.00 144.00,123.00 144.00,90.00" fill="#09141F" fill-opacity="0.84"/>
+<rect x="128.00" y="105.00" width="3.00" height="7.00" fill="#FFCF62" fill-opacity="1"/>
+<rect x="133.00" y="100.00" width="3.00" height="12.00" fill="#FFCF62" fill-opacity="1"/>
+<rect x="138.00" y="94.00" width="3.00" height="18.00" fill="#FFCF62" fill-opacity="1"/>
+<text x="150.00" y="96.00" fill="#FFCF62" font-family="Avenir Next Condensed,sans-serif" font-size="10" font-weight="bold" text-anchor="start" dominant-baseline="central">RAP VALUE</text>
+<text x="215.00" y="112.00" fill="#FCFAF5" font-family="Menlo,sans-serif" font-size="15" font-weight="bold" text-anchor="end" dominant-baseline="central">24,680</text>
+<polygon points="228.00,84.00 290.00,84.00 290.00,122.00 286.00,126.00 224.00,126.00 224.00,88.00" fill="#09141F" fill-opacity="0.28"/>
+<polygon points="248.00,87.00 289.00,87.00 289.00,120.00 286.00,123.00 245.00,123.00 245.00,90.00" fill="#09141F" fill-opacity="0.84"/>
+<polygon points="229.00,96.00 244.00,96.00 244.00,100.00 241.00,103.00 244.00,106.00 244.00,110.00 229.00,110.00 229.00,106.00 232.00,103.00 229.00,100.00" fill="#70D8FF" fill-opacity="1"/>
+<text x="251.00" y="96.00" fill="#70D8FF" font-family="Avenir Next Condensed,sans-serif" font-size="10" font-weight="bold" text-anchor="start" dominant-baseline="central">TIX</text>
+<text x="284.00" y="112.00" fill="#FCFAF5" font-family="Menlo,sans-serif" font-size="15" font-weight="bold" text-anchor="end" dominant-baseline="central">36</text>
+</svg>

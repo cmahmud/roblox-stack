@@ -1,0 +1,24 @@
+{
+  "inputs": {
+    "placeSha256": "7ed090bf64a3ac18cbf317d6c56cb5884ea5054942f735f15b42c24fe79c0c31",
+    "tableSha256": "0e96fde1c502890f516d492f85e0e3001f2f54d9e3c8e4486f02b89eeb699edc",
+    "placePath": "/private/tmp/r2b_w3/place.rbxlx"
+  },
+  "freshCount": 48,
+  "freshSeeds": [
+    905000,
+    905047
+  ],
+  "holdoutSeeds": [
+    784100,
+    784147
+  ],
+  "configs": 32,
+  "totalTrials": 1536,
+  "timingsSeconds": {
+    "part_a": 2.198,
+    "part_b": 0.438,
+    "holdout": 0.83,
+    "total": 3.467
+  }
+}

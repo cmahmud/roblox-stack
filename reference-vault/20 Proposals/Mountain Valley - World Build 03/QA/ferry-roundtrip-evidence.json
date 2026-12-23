@@ -1,0 +1,102 @@
+{
+  "mode": "Studio one actual player, natural authoritative clock, non-production",
+  "actualInput": [
+    "native wharf input, then visible boarding and confirm clicks",
+    "native wharf input, then visible boarding and confirm clicks"
+  ],
+  "depart": {
+    "p": {
+      "y": 3.65994930267334,
+      "x": 80.61000061035156,
+      "z": -19.240001678466797
+    },
+    "k": {
+      "x": 83.19999694824219,
+      "z": -15.000000953674316
+    },
+    "loc": "pier",
+    "ride": "crossing",
+    "seat": "Seat1",
+    "floor": "Air",
+    "phase": "full",
+    "target": "crossing"
+  },
+  "crossing": {
+    "p": {
+      "y": 3.7998063564300537,
+      "x": 115.30000305175781,
+      "z": -22.649999618530273
+    },
+    "k": {
+      "x": 105,
+      "z": -21.000003814697266
+    },
+    "loc": "crossing",
+    "seat": "none",
+    "floor": "Wood",
+    "phase": "boarding",
+    "target": "pier"
+  },
+  "return": {
+    "p": {
+      "y": 3.799999713897705,
+      "x": 74.69999694824219,
+      "z": -16.649999618530273
+    },
+    "k": {
+      "x": 83.19999694824219,
+      "z": -15.00001049041748
+    },
+    "loc": "pier",
+    "seat": "none",
+    "floor": "Wood",
+    "phase": "boarding",
+    "target": "crossing"
+  },
+  "midpointOutbound": {
+    "p": {
+      "y": 3.65994930267334,
+      "x": 80.61000061035156,
+      "z": -32.624778747558594
+    },
+    "k": {
+      "x": 83.19999694824219,
+      "z": -28.384780883789062
+    },
+    "loc": "pier",
+    "ride": "crossing",
+    "underway": true,
+    "seat": "Seat1",
+    "floor": "Air",
+    "phase": "sailing",
+    "target": "crossing"
+  },
+  "midpointInbound": {
+    "p": {
+      "y": 3.65994930267334,
+      "x": 107.58999633789062,
+      "z": -24.40761375427246
+    },
+    "k": {
+      "x": 105,
+      "z": -28.647613525390625
+    },
+    "loc": "crossing",
+    "ride": "pier",
+    "underway": true,
+    "seat": "Seat1",
+    "floor": "Air",
+    "phase": "sailing",
+    "target": "pier"
+  },
+  "walletBefore": {
+    "copies": 12,
+    "bux": 1000,
+    "tix": 7
+  },
+  "walletAfter": {
+    "copies": 12,
+    "bux": 1000,
+    "tix": 7
+  }
+}

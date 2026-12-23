@@ -1,0 +1,18 @@
+{
+  "source_sha256": "0337c4dc5aca9c607fc71be87162e1df97b2532e5db28efa02a6a567b088b5ef",
+  "fixture_sha256": "823e6fb0767936aa862025a6d7702333423340f76e218d6fb8912d69bce22892",
+  "headless": {
+    "elapsed_ms": 35,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "nominal\tCases\t08141e\t6bc0ed\t9.17\nnominal\tInventory\t08141e\t869fed\t7.26\nnominal\tTrade\t08141e\t72dced\t11.71\nnominal\tShop\t08141e\ted8a7e\t7.55\nnominal\tUpgrades\t08141e\tceb899\t9.71\nnominal\tMarketplace\t08141e\teda064\t8.69\nnominal\tRebirth\t08141e\tbc95ed\t7.66\nnominal\tCaseBux\t10382d\te0e0e0\t9.82\nnominal\tTix\t64390a\td6d6d6\t6.79\nnominal\tOpenAgain\t08141e\t7ebeff\t9.47\nnominal\tOpenAgain hover\t08141e\t93c8ff\t10.61\nnominal\tOpenAgain pressed\t08141e\t74b0ec\t8.08\nnominal\tQuicksell\t08141e\tff8c86\t8.28\nnominal\tQuicksell hover\t08141e\tff9e99\t9.42\nnominal\tQuicksell pressed\t08141e\tea827d\t7.07\nnominal\tEquip\t08141e\t92d29d\t10.56\nnominal\tEquip hover\t08141e\ta3d9ad\t11.61\nnominal\tEquip pressed\t08141e\t86c292\t8.98\nnominal\tKeep\t08141e\tcfbbf6\t10.71\nnominal\tKeep hover\t08141e\td7c6f7\t11.77\nnominal\tKeep pressed\t08141e\tbeade4\t9.1\nnominal\tCancelSale\t142e42\td1e0ec\t10.4\nnominal\tConfirmSale\t08141e\tff7977\t7.31\nPASS nominal sample capture, not rendered text proof. Min\t6.792023997715792\n",
+        "ms": 35,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/rivetline-r8/qa/R8Contrast.luau"
+      }
+    ]
+  }
+}

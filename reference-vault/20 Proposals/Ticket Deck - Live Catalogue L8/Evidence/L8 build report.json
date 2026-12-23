@@ -1,0 +1,88 @@
+{
+  "place": "Ticket Deck v4 - Live Catalogue L8 Thumbnail Release Review.rbxlx",
+  "sha256": "551bd6a01adc4b34ac3935195dc099b84504029ad5c510636977270ec960090c",
+  "baseline_sha256": "0fa5ab912534bc5b998c3c870635f17b00d65d72723bdf07a13d50e2fa5fd4df",
+  "master_sha256": "b72c45f3710ec2e82fc266fb8e841cdf11945ffcfbaf6307ef54687980d237df",
+  "verified_exact_inverse": true,
+  "runtime_rows": 2573,
+  "unchanged_data_shards": 9,
+  "script_count": 55,
+  "thumbnail_provider_survey_sha256": "af29b1aa31b0ed2d171d876a61e283afa1b99965636f0e78877a4d393950157a",
+  "thumbnail_provider_completed": 2572,
+  "thumbnail_provider_pending": 1,
+  "pending_id": "335133696",
+  "source_bytes": 54297,
+  "counts": {
+    "native_reference_eligible": 2509,
+    "provider_pending_at_audit": 1,
+    "known_partner_artwork_hold": 63,
+    "unresolved_excluded": 71
+  },
+  "counts_by_type": {
+    "Hat": {
+      "native_reference_eligible": 1688,
+      "known_partner_artwork_hold": 18
+    },
+    "Shoulder": {
+      "native_reference_eligible": 54,
+      "provider_pending_at_audit": 1,
+      "known_partner_artwork_hold": 2
+    },
+    "Face accessory": {
+      "native_reference_eligible": 170,
+      "known_partner_artwork_hold": 4
+    },
+    "Gear": {
+      "native_reference_eligible": 319
+    },
+    "Hair": {
+      "native_reference_eligible": 49
+    },
+    "Neck": {
+      "native_reference_eligible": 95,
+      "known_partner_artwork_hold": 5
+    },
+    "Back": {
+      "native_reference_eligible": 91,
+      "known_partner_artwork_hold": 30
+    },
+    "Classic Face": {
+      "native_reference_eligible": 2
+    },
+    "Front": {
+      "native_reference_eligible": 21,
+      "known_partner_artwork_hold": 3
+    },
+    "Waist": {
+      "native_reference_eligible": 15
+    },
+    "JacketAccessory": {
+      "native_reference_eligible": 2,
+      "known_partner_artwork_hold": 1
+    },
+    "DressSkirtAccessory": {
+      "native_reference_eligible": 2
+    },
+    "SweaterAccessory": {
+      "native_reference_eligible": 1
+    }
+  },
+  "known_partner_artwork_holds_by_named_context": {
+    "Gucci": 31,
+    "KSI": 3,
+    "Vans": 9,
+    "Ralph Lauren": 4,
+    "NFL": 2,
+    "McLaren Racing": 1,
+    "The Chainsmokers / Festival Tycoon": 1,
+    "TH Monogram": 2,
+    "Forever 21": 5,
+    "RIVALS": 3,
+    "Deddy Bear": 2
+  },
+  "uri": "rbxthumb://type=Asset&id=<exact verified decimal platform asset ID>&w=150&h=150",
+  "eligibility_does_not_verify_image_load": true,
+  "unresolved_market_class_does_not_change_image_identity": true,
+  "wear_allowlist_unchanged_count": 6,
+  "raw_models_exported_downloaded_or_loaded": 0
+}

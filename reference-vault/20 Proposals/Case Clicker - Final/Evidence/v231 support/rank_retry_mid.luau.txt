@@ -1,0 +1,144 @@
+	local function current(uid,e,job)
+		if outbox[uid]~=e or e.job~=job then return false end
+		local p=ctx.getProfile(uid)
+		return not p or (p.lockToken==job.token and p.lockGen==job.gen and not p.lockLost and not p.readOnly
+			and (p.saveSeq or 0)<=job.seq)
+	end
+	local function pause(e)
+		e.tries+=1
+		e.retryAt=clock()+math.min(60,2^math.min(6,e.tries))
+	end
+	local function statsRecord(value)
+		if type(value)~="table" or type(value.wallet)~="table" or type(value.rebirth)~="table" or type(value.inventory)~="table" then return nil end
+		local profile={loaded=true,wallet={balance=tonumber(value.wallet.balance),tickets=tonumber(value.wallet.tickets)},
+			rebirth={count=tonumber(value.rebirth.count)},inventory={}}
+		for id,row in pairs(value.inventory) do
+			if type(row)~="table" then return nil end
+			local entry=ctx.catalogue[tonumber(id) or id]
+			local unit=entry and (entry.unitValue or entry[3])
+			if unit==nil then
+				if row.v~=nil then unit=tonumber(row.v) else unit=0 end
+			end
+			profile.inventory[id]={value=unit,quantity=tonumber(row.q or row.quantity)}
+		end
+		return Ranks.stats(profile)
+	end
+	local function verify(uid,e,job)
+		if not current(uid,e,job) then return nil,"superseded" end
+		if budget(Enum.DataStoreRequestType.StandardRead)<3 then return nil,"budget" end
+		local ok,value,info=pcall(function() return profileStore:GetAsync(job.key,readOptions) end)
+		if not current(uid,e,job) then return nil,"superseded" end
+		if not ok or type(value)~="table" or not info or type(info.Version)~="string" then return nil,"read" end
+		if info.Version~=job.version or tonumber(value.saveSeq)~=job.seq then
+			if (tonumber(value.saveSeq) or 0)<job.seq or (type(info.UpdatedTime)=="number" and info.UpdatedTime<job.stamp) then return nil,"read" end
+			return nil,"superseded"
+		end
+		local lock=type(value.meta)=="table" and value.meta.sessionLock or nil
+		if job.released then
+			if lock~=nil then return nil,"superseded" end
+		elseif type(lock)~="table" or lock.token~=job.token or lock.gen~=job.gen then
+			return nil,"superseded"
+		end
+		local checked=statsRecord(value)
+		if not checked then return nil,"invalid" end
+		return checked
+	end
+	local function hasWork(values,sent)
+		for _,stat in ipairs(STATS) do if values[stat]~=sent[stat] then return true end end
+		return false
+	end
+	-- Serialize per-user projection before the durable-version read. An 8s local cutoff
+	-- leaves at least 67s between final transform approval and the lease's 75s expiry.
+	local function acquire(uid)
+		local token=http:GenerateGUID(false)
+		local start=clock()
+		local ok,held=pcall(function()
+			return publishLeases:UpdateAsync(tostring(uid),function(old)
+				if clock()>start+8 or (old~=nil and old~="") then return nil end
+				return token
+			end,75)
+		end)
+		if not ok or held~=token then return nil end
+		return {token=token,deadline=start+8}
+	end
+	local function release(uid,lease)
+		-- Never blindly RemoveAsync: a late return must not erase a successor's lease.
+		pcall(function()
+			publishLeases:UpdateAsync(tostring(uid),function(old)
+				if old==lease.token then return "" end
+				return nil
+			end,3)
+		end)
+	end
+	local function publishUnderLease(uid,e,job,lease)
+		if clock()>lease.deadline then return false end
+		local values,reason=verify(uid,e,job)
+		if not values then
+			if reason=="superseded" or reason=="invalid" then
+				if outbox[uid]==e and e.job==job then outbox[uid]=nil end
+			else pause(e) end
+			return
+		end
+		local function put(stat,key,value)
+			if not current(uid,e,job) or clock()>lease.deadline then return false end
+			local ok,written=pcall(function()
+				return stores[stat]:UpdateAsync(key,function()
+					return current(uid,e,job) and clock()<=lease.deadline and value or nil
+				end)
+			end)
+			return ok and written==value
+		end
+		Ranks.flush(uid,values,e.sent,put,budgetWrite)
+		if outbox[uid]~=e or e.job~=job then return end
+		if hasWork(values,e.sent) then pause(e) else
+			outbox[uid]=nil
+			-- Reuse already-published values only while this exact owned session remains on this server.
+			local p=ctx.getProfile(uid)
+			if not job.released and p and p.lockToken==job.token and p.lockGen==job.gen then
+				sentFor[uid]={token=job.token,gen=job.gen,values=e.sent,untilAt=clock()+240}
+			end
+		end
+	end
+	local function serviceEntry(uid,e)
+		local job=e.job
+		if not current(uid,e,job) then if outbox[uid]==e and e.job==job then outbox[uid]=nil end; return end
+		if not budgetWrite() or budget(Enum.DataStoreRequestType.StandardRead)<3 then pause(e); return end
+		local lease=acquire(uid)
+		if not lease then pause(e); return end
+		if current(uid,e,job) then
+			local ok,completed=pcall(publishUnderLease,uid,e,job,lease)
+			if (not ok or completed==false) and outbox[uid]==e and e.job==job then pause(e) end
+		end
+		release(uid,lease)
+	end
+	local lastWriter=0
+	local function serviceWrites()
+		local ids={}
+		for uid,e in pairs(outbox) do if e.retryAt<=clock() then table.insert(ids,uid) end end
+		table.sort(ids)
+		if #ids==0 then return end
+		local start=1
+		for i,uid in ipairs(ids) do if uid>lastWriter then start=i;break end end
+		for j=0,math.min(3,#ids)-1 do
+			local uid=ids[(start+j-1)%#ids+1]
+			lastWriter=uid
+			local e=outbox[uid]
+			if e then serviceEntry(uid,e) end
+		end
+	end
+	local function refreshPlayers()
+		local now=clock()
+		local seen={}
+		for _,plr in ipairs(ctx.players:GetPlayers()) do
+			local uid=plr.UserId
+			known[uid]={name=plr.Name,untilAt=now+1800}
+			if simulate then
+				local p=ctx.getProfile(uid)
+				localProfiles[uid]={name=plr.Name,s=Ranks.stats(p)}
+				seen[uid]=true
+			end
+		end
+		if simulate then for uid in pairs(localProfiles) do if not seen[uid] then localProfiles[uid]=nil end end end
+		for uid,entry in pairs(sentFor) do if entry.untilAt<=now then sentFor[uid]=nil end end
+	end
+

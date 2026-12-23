@@ -1,0 +1,6 @@
+CHAPTER 0.0 47.2 Desktop Play  /  Seven natural opens, replay, try-on, protected Sell
+FINAL 47.2 (1920.0, 1080.0) 60.000004 1
+CHAPTER 0.0 27.333333333333332 iPhone 13 portrait  /  Unlock to reward, replay, equip and sell
+CHAPTER 27.333333333333332 57.43333333333333 iPhone 13 landscape  /  Unlock to reward, replay and protected Sell
+FINAL 57.43333333333333 (1920.0, 1080.0) 60.0 1
+Both exports are 1920×1080 at 60 fps. Audio is captured Studio app audio only, with gain, no added SFX.

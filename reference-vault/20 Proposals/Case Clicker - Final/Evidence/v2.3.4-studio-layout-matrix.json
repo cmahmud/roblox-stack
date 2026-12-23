@@ -1,0 +1,320 @@
+{
+  "desktop-1920-skip": {
+    "batch": {
+      "offset": 420,
+      "childCount": 1,
+      "place": 0,
+      "width": 1390,
+      "childWidth": 550,
+      "universe": 0,
+      "summary": true,
+      "caption": "2 opened  \u00b7  2 rewards",
+      "viewport": "1919, 1079",
+      "paper": 1,
+      "qty": false,
+      "resolution": "1920, 1080"
+    },
+    "quantity": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "1919, 1079",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "1920, 1080"
+    },
+    "quantityRestored": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "1919, 1079",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "1920, 1080"
+    }
+  },
+  "desktop-1920-normal": {
+    "batch": {
+      "offset": 420,
+      "childCount": 1,
+      "place": 0,
+      "width": 1390,
+      "childWidth": 550,
+      "universe": 0,
+      "summary": true,
+      "caption": "2 opened  \u00b7  2 rewards",
+      "viewport": "1919, 1079",
+      "paper": 1,
+      "qty": false,
+      "resolution": "1920, 1080"
+    },
+    "quantity": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "1919, 1079",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "1920, 1080"
+    },
+    "quantityRestored": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "1919, 1079",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "1920, 1080"
+    }
+  },
+  "desktop-2560-skip": {
+    "batch": {
+      "offset": 420,
+      "childCount": 1,
+      "place": 0,
+      "width": 1390,
+      "childWidth": 550,
+      "universe": 0,
+      "summary": true,
+      "caption": "2 opened  \u00b7  2 rewards",
+      "viewport": "2559, 1440",
+      "paper": 1,
+      "qty": false,
+      "resolution": "2560, 1440"
+    },
+    "quantity": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "2559, 1440",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "2560, 1440"
+    },
+    "repeat": {
+      "offset": 420,
+      "childCount": 1,
+      "place": 0,
+      "width": 1390,
+      "childWidth": 550,
+      "universe": 0,
+      "summary": true,
+      "caption": "2 opened  \u00b7  2 rewards",
+      "viewport": "2559, 1440",
+      "paper": 1,
+      "qty": false,
+      "resolution": "2560, 1440"
+    },
+    "quantityRestored": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "2559, 1440",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "2560, 1440"
+    }
+  },
+  "desktop-2560-normal": {
+    "batch": {
+      "offset": 420,
+      "childCount": 1,
+      "place": 0,
+      "width": 1390,
+      "childWidth": 550,
+      "universe": 0,
+      "summary": true,
+      "caption": "2 opened  \u00b7  2 rewards",
+      "viewport": "2559, 1440",
+      "paper": 1,
+      "qty": false,
+      "resolution": "2560, 1440"
+    },
+    "quantity": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "2559, 1440",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "2560, 1440"
+    },
+    "quantityRestored": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "2559, 1440",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "2560, 1440"
+    }
+  },
+  "phone-portrait-skip": {
+    "quantity": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "401, 778",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "874, 402"
+    },
+    "batch": {
+      "offset": 0,
+      "childCount": 1,
+      "place": 0,
+      "width": 384,
+      "childWidth": 384,
+      "universe": 0,
+      "summary": true,
+      "caption": "2 opened  \u00b7  2 rewards",
+      "viewport": "401, 778",
+      "paper": 1,
+      "qty": false,
+      "resolution": "874, 402"
+    },
+    "quantityRestored": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "401, 778",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "874, 402"
+    }
+  },
+  "phone-landscape-skip": {
+    "quantity": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "750, 381",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "874, 402"
+    },
+    "batch": {
+      "offset": 0,
+      "childCount": 1,
+      "place": 0,
+      "width": 538,
+      "childWidth": 538,
+      "universe": 0,
+      "summary": true,
+      "caption": "2 opened  \u00b7  2 rewards",
+      "viewport": "750, 381",
+      "paper": 1,
+      "qty": false,
+      "resolution": "874, 402"
+    },
+    "quantityRestored": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "750, 381",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "874, 402"
+    }
+  },
+  "phone-portrait-normal": {
+    "quantity": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "401, 778",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "874, 402"
+    },
+    "batch": {
+      "offset": 0,
+      "childCount": 1,
+      "place": 0,
+      "width": 384,
+      "childWidth": 384,
+      "universe": 0,
+      "summary": true,
+      "caption": "2 opened  \u00b7  2 rewards",
+      "viewport": "401, 778",
+      "paper": 1,
+      "qty": false,
+      "resolution": "874, 402"
+    },
+    "quantityRestored": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "401, 778",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "874, 402"
+    }
+  },
+  "phone-landscape-normal": {
+    "quantity": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "750, 381",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "874, 402"
+    },
+    "batch": {
+      "offset": 0,
+      "childCount": 1,
+      "place": 0,
+      "width": 538,
+      "childWidth": 538,
+      "universe": 0,
+      "summary": true,
+      "caption": "2 opened  \u00b7  2 rewards",
+      "viewport": "750, 381",
+      "paper": 1,
+      "qty": false,
+      "resolution": "874, 402"
+    },
+    "quantityRestored": {
+      "childCount": 2,
+      "place": 0,
+      "width": 376,
+      "universe": 0,
+      "summary": false,
+      "viewport": "750, 381",
+      "qty": true,
+      "paper": 0.014999999664723873,
+      "resolution": "874, 402"
+    }
+  }
+}

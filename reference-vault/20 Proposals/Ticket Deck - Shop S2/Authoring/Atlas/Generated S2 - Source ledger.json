@@ -1,0 +1,266 @@
+{
+  "type": "native GPT Image",
+  "source_sheet": [
+    1254,
+    1254
+  ],
+  "alpha": "trimmed to connected silhouette + 2 edge pixels; area-resampled; RGB565 transfer then expanded to RGBA",
+  "sprites": [
+    {
+      "key": "skip",
+      "w": 180,
+      "h": 152,
+      "n": 60472,
+      "source": [
+        14,
+        47,
+        299,
+        286
+      ],
+      "connected": 49233,
+      "file": "skip.png",
+      "png_sha256": "a4722f5389825f770b3d7a73b417f0d421818c9b279261ab27e40ad0f89d89c5",
+      "rgba_sha256": "c3918b4d00dd9a989494fdc2b737e3dd2f895846abcfdfb561c4600cc8a37916"
+    },
+    {
+      "key": "unobtainables",
+      "w": 134,
+      "h": 132,
+      "n": 34510,
+      "source": [
+        333,
+        27,
+        608,
+        296
+      ],
+      "connected": 47032,
+      "file": "unobtainables.png",
+      "png_sha256": "1f163c02b2a77bd15902d5ef64f42ac24386a1c30053bf1d5a0357a763cd262b",
+      "rgba_sha256": "1cb697e80c7aeab19d9af3ca468ec277cc42e42b14a305c346d0d726188e1f08"
+    },
+    {
+      "key": "vip",
+      "w": 134,
+      "h": 115,
+      "n": 28252,
+      "source": [
+        635,
+        35,
+        933,
+        289
+      ],
+      "connected": 44030,
+      "file": "vip.png",
+      "png_sha256": "a4d161209a30a5cd02c12f4add5e1629e37a3212f0f132e86d3cab1aa068cf32",
+      "rgba_sha256": "cc608ea7783d5ff0f6b52428565234d7751834ac5356c046dbf42662e50db7fb"
+    },
+    {
+      "key": "double",
+      "w": 134,
+      "h": 120,
+      "n": 34119,
+      "source": [
+        959,
+        45,
+        1239,
+        295
+      ],
+      "connected": 48426,
+      "file": "double.png",
+      "png_sha256": "fd65af51da8fca53ca07d7fa768d9585377aa9b0d984b24e1515cd1805054d6a",
+      "rgba_sha256": "404d6d7f2fa6d2bea93e7a68459ecbff61d7c43d87d3812d6670bc9a1ba43b9c"
+    },
+    {
+      "key": "radio",
+      "w": 129,
+      "h": 134,
+      "n": 33078,
+      "source": [
+        18,
+        321,
+        293,
+        607
+      ],
+      "connected": 47931,
+      "file": "radio.png",
+      "png_sha256": "fa8855d23b1cea8b72266febcae3ca55d1796649ada9b0bad59e2247312d8693",
+      "rgba_sha256": "60e593ab28ac1f6e0f531f40fc5ce92e8af63297ec6fba9754e8beb387fcb79a"
+    },
+    {
+      "key": "tag",
+      "w": 134,
+      "h": 103,
+      "n": 26487,
+      "source": [
+        321,
+        373,
+        614,
+        597
+      ],
+      "connected": 40672,
+      "file": "tag.png",
+      "png_sha256": "b798b76b31d4bffbd77cad7c51f0ba775ed5784b92c9e10cd247fe652536d304",
+      "rgba_sha256": "92fbcb37089984bc57e839800c056d8357963c488a3b920688b9c2c0ebba0e51"
+    },
+    {
+      "key": "luck15",
+      "w": 111,
+      "h": 134,
+      "n": 30258,
+      "source": [
+        668,
+        326,
+        901,
+        608
+      ],
+      "connected": 42722,
+      "file": "luck15.png",
+      "png_sha256": "dbf68be8a54522725f0cb98ab88972534e8410c2f5ff2df7590d975efd796df2",
+      "rgba_sha256": "531a09123251bbea2580044507db67e120d5e4946eff64f8947da3138440d32a"
+    },
+    {
+      "key": "luck30",
+      "w": 124,
+      "h": 134,
+      "n": 34981,
+      "source": [
+        969,
+        318,
+        1237,
+        609
+      ],
+      "connected": 52536,
+      "file": "luck30.png",
+      "png_sha256": "3229070d976e9b8306c43e6197a7981c2e1c5e1998c6ec09c99b42abcdfa1413",
+      "rgba_sha256": "8c6c791c3dbe0f305cf599353af5fb6640de6600c4a4bcaba50fb25a6ab9facb"
+    },
+    {
+      "key": "bux19",
+      "w": 134,
+      "h": 122,
+      "n": 33188,
+      "source": [
+        18,
+        665,
+        274,
+        897
+      ],
+      "connected": 39162,
+      "file": "bux19.png",
+      "png_sha256": "770676203f9118e6037b398026822f92e56935c345fbd5967621ded37781ba7a",
+      "rgba_sha256": "e18e08385ecfcd60338544162789893f84668130ab55faa68e73fe3232b98152"
+    },
+    {
+      "key": "bux49",
+      "w": 134,
+      "h": 106,
+      "n": 29102,
+      "source": [
+        327,
+        663,
+        612,
+        887
+      ],
+      "connected": 42553,
+      "file": "bux49.png",
+      "png_sha256": "f855369bd0207cab3117050bee80547b871b5bb51224e565208b4becc3a54a7e",
+      "rgba_sha256": "70d3cf3d5e0da6a634f67e5512163713d19cb29304ada528939fa007395358fa"
+    },
+    {
+      "key": "bux99",
+      "w": 134,
+      "h": 132,
+      "n": 38447,
+      "source": [
+        646,
+        638,
+        918,
+        905
+      ],
+      "connected": 51389,
+      "file": "bux99.png",
+      "png_sha256": "d1b0b774128fa9fb042fce8cb35073ddc8603805e81c5dd075b8b2fedaa25b94",
+      "rgba_sha256": "e3b2a918e7a561173c07d0c5bc7937c165367db7e631c9a6105a4f7538680076"
+    },
+    {
+      "key": "bux249",
+      "w": 134,
+      "h": 124,
+      "n": 37126,
+      "source": [
+        958,
+        642,
+        1238,
+        901
+      ],
+      "connected": 52854,
+      "file": "bux249.png",
+      "png_sha256": "3ce11c63a6e30cf68f58e487c50c929b244f04432620c75357d892f5bbbf6be1",
+      "rgba_sha256": "7a0b8ca3e8428477d42e078aaad31df693ac9963b803c069954f28bcae6ce83a"
+    },
+    {
+      "key": "bux499",
+      "w": 134,
+      "h": 128,
+      "n": 42107,
+      "source": [
+        5,
+        944,
+        309,
+        1234
+      ],
+      "connected": 70821,
+      "file": "bux499.png",
+      "png_sha256": "ba2085b952f8e2ef6ec91741ecc5777ea16a7d28c942b15566845026aa93f047",
+      "rgba_sha256": "28c1d46e6bdd0d4b64ff821f5b3756a980febd5fac939cdac20f1969bd565cb1"
+    },
+    {
+      "key": "redeem",
+      "w": 134,
+      "h": 86,
+      "n": 30173,
+      "source": [
+        330,
+        1003,
+        608,
+        1181
+      ],
+      "connected": 42243,
+      "file": "redeem.png",
+      "png_sha256": "a9af842e25e88c31f526cef38643463a08fae86ed57cca81efcb7dc5e990ef5e",
+      "rgba_sha256": "3be979b32fed6ea799e188106fe0d1b83c6186223812641aee9ce33645cefb77"
+    },
+    {
+      "key": "gift",
+      "w": 134,
+      "h": 134,
+      "n": 41168,
+      "source": [
+        649,
+        951,
+        919,
+        1222
+      ],
+      "connected": 54713,
+      "file": "gift.png",
+      "png_sha256": "d95c6db2b2afd64ab2c130a086ea65e932102b2a15507663a5579ea07876ac7a",
+      "rgba_sha256": "184657bd446662a95748e70226da238b6307df49d0149c92bc8d4fe8bb48512a"
+    },
+    {
+      "key": "owned",
+      "w": 134,
+      "h": 134,
+      "n": 40601,
+      "source": [
+        966,
+        960,
+        1221,
+        1216
+      ],
+      "connected": 48267,
+      "file": "owned.png",
+      "png_sha256": "4db1b41d95e9b5358ec7188f024fb12c19b307d5283d198ed7a155b27b792bf0",
+      "rgba_sha256": "b5d8cfb04fdb3ecfb2239aba913fd005ddcaee7ff87f057a7c16d0d4fa0de000"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "place": "Case Clicker - Main Local Session Final Review.rbxlx",
+  "sha256": "7ac2c0d8a8ecc4934d554fcc881716366132db81bbdd41af1fbdbca9d1f47d55",
+  "baseline_sha256": "c83dd0b80328f57a98adbb7d3a4120862093c24acef304a84a49755f4d0ae1c7",
+  "expected_scripts": 56,
+  "source_bytes": 705061,
+  "bit_exact_rollback": true,
+  "changed_component": "TicketDeckV4 LocalScript only",
+  "zero_Case_Bux": true,
+  "zero_Tix": true,
+  "local_inventory_bootstrap_rows": 0,
+  "default_opening_seconds_all_7": 8,
+  "existing_accessibility_reduced_motion_seconds": 0.2,
+  "real_Skip_entitlement": "not configured; disabled",
+  "official_catalogue_reward_ids": 0,
+  "unchanged_wear_server_and_catalogue": true,
+  "persistence": false,
+  "shop_and_trade_and_market_live": false,
+  "autosell_available": false,
+  "luck_and_trading_slots_available": false,
+  "original_wear_available": false,
+  "post_review_fixes": [
+    "Keep and upgrade wording",
+    "Inventory sale uses real outer wallet locals, not Cases-scoped helpers"
+  ]
+}

@@ -1,0 +1,46 @@
+# Rivetline Heritage R6 · Independent QA
+
+Scope: Ticket Deck HUD and Cases presentation only. No production inventory, paid action, avatar change, item grant or payout. This is a design review, **not approval**.
+
+## Reference checks
+
+| Local source | What survives in R6 | Intentional change |
+|---|---|---|
+| [[01h Illustrated case grid - 6 - 04m08p000.png\|Video 6 · 04:08]] | Readable case miniatures, names in tier inks, compact colored navigation. | One selected 3D exhibit instead of seven equally prominent cards. |
+| [[01d Color icon dock - 8 - 09m04p500.png\|Video 8 · 09:04.500]] | Pale angular folds, green Open action, vivid color by tier, distinct pictograms. | The two-currency wallet belongs to the rail, not a new popup. Odds can be opened separately; the preview gets the main space. |
+| [[02f Late-run control - 9 - 00m12p000.png\|Video 9 · 00:12]] | Saturated uninterrupted run of accessory colors, fixed split gold marker and visible neighbors. | A real case unlock leads into the strip. The chosen ticket broadens and the same 3D viewport travels through the reveal. |
+| [[03i Icon-dock result - 7 - 04m45p407.png\|Video 7 · 04:45.407]] and [[03e Later four-action prize - 8 - 09m09p500.png\|Video 8 · 09:09.500]] | Compact faceted reward, bold centered item name, large prize and distinct action colors. | Mock RAP sits below instead of above the item. Close is the red X; four lower keys provide Open Again, Keep, Equip and Sell. Equip shows a temporary block fitting; it does not equip the player's avatar. |
+| [[03f Sold feedback - 8 - 09m21p000.png\|Video 8 · 09:21]] | A diagonal red SOLD impression over the winning item. | The shallower tilt keeps text large. A protected second step quotes the amount, puts Confirm away from Sell, and explains the unchanged mock balance. |
+
+## Independent model checks
+
+- Final local place SHA-256: `ab48b7d099850050f18fc1c892349f2e46cf97a9ce8c3ca44bc98acbf9d98f71`. Integrated R6 client source: `4c71b4d0aac677495212c83d7b82f015aff11f2d3bfe11ef42ba5e3859956da6`.
+- A detached empty simulator exercised the integrated UI logic with deterministic timing, fake geometry and input, no production services. **78 combinations** = 13 safe canvases × 90%, 100%, 115% × two wallets. Sizes span compact phones, full phones, tablets, two Studio desktop heights, 720p through 4K and ultrawide. Rates were distributed across 15/24/30/60/90/144 Hz, not tested as a full cross-product.
+- Across 16,121 virtual frames and 468 mock receipts: 78 natural reveals kept the same artwork instance through enlargement; the strip never reversed. No sampled gold index overlapped the title or footer beyond 1 px in 8,239 checks. Durations stayed 2.64–3.23 seconds. Checked 48 px minimum action keys, no action-key overlap and modeled movement/jump exclusions.
+- 78 Open Again attempts preserved the selected tier, guarded immediate Skip and issued one fresh receipt each. 234 accepted skips, 78 motion reductions, 78 equipped previews, 78 protected sales, 312 reflows, 78 early closes and 78 suppressed stale Keep returns passed. All 78 premature and 156 stale confirmations were blocked. No drift from 10,000 Case-Bux or 36 Tix.
+- This fixture is state and geometry evidence. It does **not** certify rendered typography, sound, physical touch, frame rate or mesh loading. Those require the dated Studio evidence below.
+
+## Issues caught in Studio
+
+- In the first desktop run the idle rail hovered across the avatar, then dropped when Cases opened. The short-window touch heuristic disagreed with the Cases breakpoint. The revised source uses one breakpoint; the fixture verifies a 21 px bottom gap at 1094 × 559 and no rail jump on entering Cases.
+- In the first portrait run Studio's virtual mouse hit Legendary when sent to Mythical. Its measured position was 47 px above target, matching the simulated phone notch. The failed run was excluded; this was an input-driver discrepancy, not a corrected tier in the product.
+- First desktop take, 05:49:51 local: independent 24-frame spot review of Mythical. The lock turns and lid rises by 33.381 s. Particles fan out around 33.601–33.724 s. The strip emerges over the still-visible shell at 33.821–33.891 s. The winner eases under the marker by 35.448–35.578 s and grows in place as neighbors separate through 36.068 s. No blank swap appeared in the inspected samples. Times here refer to the raw QA take, not the edited delivery.
+
+- The 05:53:34 desktop run exposed blank cells during sustained motion from Epic through Ultimate. The 3D models were present in the instance tree, so the mock tests alone could not have caught this rendering defect. The revised reel uses a shared local texture derived from the same accessory art for neighbors, explicitly culls hidden tickets, and preserves the winning live viewport. Where local editable images cannot be allocated, culled native previews remain the fallback. A separate buffer check with mocked image writes verified seven nonempty 80 × 80 cells, one decoded atlas for 168 non-winning stamps, and seven live winner instances in the test. That is content and reuse evidence, not a render test.
+- In the 05:54:35 portrait fit, a receipt number ran into the close button; serials now appear only for quotes and sales. In the 05:55:42 landscape opening, the native player list covered a corner of the X. The revised short landscape stage respects the register's 72 px top clearance at a safe height of 331.
+
+## Final Studio Play review
+
+Original Studio captures at 60 fps, Dec 16 local time. Timestamps below are relative to each **raw** take. The exported cuts trim setup time. These are real Studio renders, not simulated visual evidence. The device simulator is not physical phone or thumb testing.
+
+- **Desktop · 05:58:33 · safe canvas 1094 × 559.** I checked 47 frame samples across the run, 24 additional samples of the Mythical handoff, and the 33 recorded action markers over 46.147 seconds. The dock and wallet now sit low, clear of the avatar. Seven natural opens, both fitting demos, Rare dismissal, Mythical replay/Skip and the protected Ultimate sale worked. The mock balances remained 10,000 / 36. In Mythical the lock turns by 33.14 s, the lid lifts at 33.29 s, the widened strip grows over the case at 33.68–33.90 s, and the same wing-shaped prize expands under the pin at 35.58–35.97 s. The final SOLD and payout are visible by 46.67 s.
+- **Blank-ticket regression.** I checked every second captured frame during the fully extended portions of all seven natural reels. A flag means a continuous span over 260 physical pixels, longer than a 248 px ticket, lacking the fine vertical contrast expected of accessory art; it is a visual warning, not a count of missing items. The problematic 05:53:34 take had **163/286 flagged** and a longest empty span of 1,362 px. The 05:58:33 take had **0/286 flagged**, longest span 110 px. The sampled motion sequence and each tier's reel frames support the result. This does not guarantee performance on a different renderer or a device that cannot allocate the atlas.
+- **Portrait · 05:59:36 · safe canvas 389 × 704.** 46 visual samples. All seven choices fit the stacked register. Mythical opens to the winged mantle, repeats, skips and fits it by 09.5 s. The title clears the X. Ultimate shows the lantern, quote, cancellation, reconfirmation and SOLD +1,250 by 19.1 s. Common is kept at 25.1 s, then the compact HUD returns at 26.9 s. The actions sit above movement and jump controls.
+- **Landscape · 06:00:15 · safe canvas 749 × 331.** 55 visual samples. The narrower register scrolls; the selected Rare row moves into the middle with Uncommon and Epic on either side. Uncommon reveals Bayside Shades at 07.70 s, reopens, skips through the second reel and shows the fitting by 11.55 s. Rare's red flight case opens through the reel to Coral Headphones at 17.60 s. The first sale quote cancels back to the reward at 19.80 s. A second quote and confirmation show SOLD and +80 Case-Bux at 22.00 s. Uncommon is kept at 28.05 s. All eight dock buttons are back at 29.70 s. At 07.21 s the player list cleared the red close control by roughly 8 pixels in the raw capture. Both joystick and jump remain visible outside the keys.
+
+## Judgment
+
+The defining improvement over the earlier register is that the colored choice, physical case, strip and enlarged prize now read as one action in the same paper space. The strongest evidence is the Mythical handoff and the way the gold index stays aligned while the other tickets leave. The SOLD stamp directly echoes the historical footage without making the demo look like a real purchase. Keep the greater prominence of the 3D model and the explicit mock sale text even though these differ from the older games. The landscape selector shows only three tiers at a time; visible vertical scrolling is the tradeoff for preserving the action targets.
+
+I found no remaining release-blocking visual issue **for owner review of the mock prototype** in these samples. This is not a production, accessibility or physical-device signoff. Desktop has structured markers; phone observations are from the recorded visuals. This review does not isolate individual audio cues, certify all frames, or establish performance on low-memory clients.
+

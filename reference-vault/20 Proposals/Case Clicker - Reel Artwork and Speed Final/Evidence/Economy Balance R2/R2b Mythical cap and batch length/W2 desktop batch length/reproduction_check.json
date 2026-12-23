@@ -1,0 +1,34 @@
+{
+  "pass": true,
+  "itemTableSha256": "0e96fde1c502890f516d492f85e0e3001f2f54d9e3c8e4486f02b89eeb699edc",
+  "expectedItemTableSha256": "0e96fde1c502890f516d492f85e0e3001f2f54d9e3c8e4486f02b89eeb699edc",
+  "itemTableShaMatch": true,
+  "lever": "graded_earned_d18",
+  "leverSpec": {
+    "reserve": true,
+    "divisor": 18,
+    "discovery_only": true,
+    "earned_boost_taps": 44,
+    "graded_charge": true
+  },
+  "profiles": [
+    "desk_sell",
+    "desk_collect"
+  ],
+  "seedRange": [
+    784100,
+    784147
+  ],
+  "compared": 96,
+  "mismatchCount": 0,
+  "fields": [
+    "quoteSeconds",
+    "opens",
+    "boostTapsUsed",
+    "caseCounts",
+    "clickRank"
+  ],
+  "elapsedSeconds": 2.463,
+  "archivePath": "~/ROBLOX/Project Knowledge/20 Proposals/Case Clicker - Reel Artwork and Speed Final/Evidence/Economy Balance R2/Tier-graded holdout/economy-tuning-r2-trials.jsonl",
+  "mismatches": []
+}

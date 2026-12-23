@@ -1,0 +1,96 @@
+{
+ "D": {
+  "events": 33,
+  "sec": 46.147,
+  "actions": [
+   "BEGIN",
+   "SELECT",
+   "START",
+   "REWARD",
+   "Kept",
+   "SELECT",
+   "START",
+   "REWARD",
+   "Equipped",
+   "SELECT",
+   "START",
+   "REWARD",
+   "Closed",
+   "SELECT",
+   "START",
+   "REWARD",
+   "Kept",
+   "SELECT",
+   "START",
+   "REWARD",
+   "Equipped",
+   "SELECT",
+   "START",
+   "REWARD",
+   "START",
+   "REWARD",
+   "Kept",
+   "SELECT",
+   "START",
+   "REWARD",
+   "CANCEL",
+   "Sold",
+   "DONE"
+  ],
+  "last_wallet": [
+   "10000",
+   "36"
+  ],
+  "rewards": [
+   [
+    "Common",
+    "1",
+    "natural",
+    2567
+   ],
+   [
+    "Uncommon",
+    "2",
+    "natural",
+    2701
+   ],
+   [
+    "Rare",
+    "3",
+    "natural",
+    2699
+   ],
+   [
+    "Epic",
+    "4",
+    "natural",
+    2834
+   ],
+   [
+    "Legendary",
+    "5",
+    "natural",
+    2967
+   ],
+   [
+    "Mythical",
+    "6",
+    "natural",
+    2967
+   ],
+   [
+    "Mythical",
+    "7",
+    "skip",
+    882
+   ],
+   [
+    "Ultimate",
+    "8",
+    "natural",
+    3179
+   ]
+  ],
+  "facets": 7
+ }
+}

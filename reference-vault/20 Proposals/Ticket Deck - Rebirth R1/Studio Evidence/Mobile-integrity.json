@@ -1,0 +1,89 @@
+{
+  "file": "Rebirth R1 Final - Mobile Gameplay.mp4",
+  "size": 10881759,
+  "sha256": "953832aa21817a0dfd197bf02ca3828f2298501607eba42981b1ca242070fd55",
+  "frames": 649,
+  "decoded": 649,
+  "decodedCadence": "Every decoded PTS matched sequence 0..N-1 in 1/60s units",
+  "stream": {
+    "duration": 10.816666666666666,
+    "soun": {
+      "channels": 2,
+      "end": 10.816666666666666,
+      "format": "aac ",
+      "rate": 48000,
+      "samples": 64,
+      "start": 0,
+      "uniquePTS": 64
+    },
+    "vide": {
+      "end": 10.816666666666666,
+      "format": "avc1",
+      "fps": 60,
+      "height": 1080,
+      "maxStepErrorMs": 16.666666666666668,
+      "samples": 653,
+      "start": 0,
+      "uniquePTS": 651,
+      "width": 1920
+    }
+  },
+  "sourceVsExportFrameMAE": [
+    [
+      5,
+      0.817
+    ],
+    [
+      99,
+      0.779
+    ],
+    [
+      198,
+      0.767
+    ],
+    [
+      297,
+      0.653
+    ],
+    [
+      391,
+      0.658
+    ],
+    [
+      402,
+      0.534
+    ],
+    [
+      460,
+      0.525
+    ],
+    [
+      523,
+      0.545
+    ],
+    [
+      586,
+      0.705
+    ],
+    [
+      643,
+      0.712
+    ]
+  ],
+  "audioLevels": [
+    {
+      "mode": "P",
+      "fromSec": 0.0,
+      "toSec": 6.616666666666666,
+      "peakdB": -19.14,
+      "rmsdB": -44.45
+    },
+    {
+      "mode": "L",
+      "fromSec": 6.616666666666666,
+      "toSec": 10.816666666666666,
+      "peakdB": -68.83,
+      "rmsdB": -97.83
+    }
+  ]
+}

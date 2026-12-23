@@ -1,0 +1,72 @@
+{
+  "outboundInWater": {
+    "p": {
+      "y": 3.65994930267334,
+      "x": 94.51439666748047,
+      "z": -47.13444900512695
+    },
+    "floor": "Air",
+    "seat": "Seat1",
+    "ride": "crossing",
+    "k": {
+      "x": 91.13773345947266,
+      "z": -43.48975372314453
+    },
+    "loc": "pier",
+    "phase": "sailing",
+    "u": true,
+    "hasPass": false
+  },
+  "crossingArrival": {
+    "p": {
+      "y": 3.799999713897705,
+      "x": 115.30000305175781,
+      "z": -22.649999618530273
+    },
+    "k": {
+      "x": 105,
+      "z": -21
+    },
+    "loc": "crossing",
+    "phase": "boarding",
+    "seat": "none",
+    "floor": "Wood",
+    "hasPass": true
+  },
+  "inboundInWater": {
+    "p": {
+      "y": 3.65994930267334,
+      "x": 94.51439666748047,
+      "z": -47.13444900512695
+    },
+    "floor": "Air",
+    "seat": "Seat1",
+    "ride": "pier",
+    "k": {
+      "x": 91.13773345947266,
+      "z": -43.48975372314453
+    },
+    "loc": "crossing",
+    "phase": "sailing",
+    "u": true,
+    "hasPass": false
+  },
+  "pierArrival": {
+    "p": {
+      "y": 3.799999713897705,
+      "x": 74.69999694824219,
+      "z": -16.649999618530273
+    },
+    "k": {
+      "x": 83.19999694824219,
+      "z": -15
+    },
+    "loc": "pier",
+    "phase": "boarding",
+    "seat": "none",
+    "floor": "Wood",
+    "hasPass": true
+  },
+  "fullRealClock": false,
+  "clientPath": "Studio RemoteFunction, Studio-only test phase override"
+}

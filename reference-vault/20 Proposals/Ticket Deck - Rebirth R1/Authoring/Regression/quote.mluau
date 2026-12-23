@@ -1,0 +1,75 @@
+
+local B = 1000000000
+local M = 9007199254740991
+local checks, plus, below, big = 0,0,0,0
+local function decimal(v)
+    return type(v)=="number" and string.format("%.0f",v) or v
+end
+local function eq(got,want,where)
+    checks += 1
+    assert(got == want, where.." expected "..tostring(want).." got "..tostring(got))
+end
+for i, v in ipairs(vectors) do
+    local cash, rap, whole, fraction, eligible, shortfall, gainWhole, gainFraction, nextWhole, nextFraction, wealthText, balanceText, nextText, observed = unpack(v)
+    local quote, err=Model.quote(cash,rap,whole,fraction)
+    local label="vector "..i
+    eq(Model.exactTix(whole,fraction),balanceText,label.." exact before")
+    assert(quote, label.." quote rejected: "..tostring(err))
+    eq(quote.eligible,eligible,label.." eligibility")
+    eq(quote.shortfall,shortfall,label.." shortfall")
+    eq(quote.projectedWhole,gainWhole,label.." whole gain")
+    eq(quote.projectedFraction,gainFraction,label.." gain remainder")
+    eq(quote.nextWhole,nextWhole,label.." new whole")
+    eq(quote.nextFraction,nextFraction,label.." new remainder")
+    eq(quote.earnedWhole,observed,label.." new HUD whole")
+    eq(Model.exactTix(quote.nextWhole,quote.nextFraction),nextText,label.." exact after")
+    if eligible then plus+=1 else below+=1 end
+    if tonumber(wealthText)>M then big+=1 end
+    eq(decimal(quote.wealth),wealthText,label.." exact wealth")
+end
+for _,test in ipairs({
+    {-1,0,0,0},{0,-1,0,0},{0,0,-1,0},{0,0,0,-1},
+    {0/0,0,0,0},{0,0/0,0,0},{0,0,0/0,0},{0,0,0,0/0},
+    {math.huge,0,0,0},{0,math.huge,0,0},{0,0,math.huge,0},{0,0,0,math.huge},
+    {"1e9",0,0,0},{0,"-700",0,0},{0,0,"5.0",0},{0,0,5,"2.0"},
+    {1.01,0,0,0},{0,1.01,0,0},{0,0,0.1,0},{0,0,0,.1},
+    {M+1,0,0,0},{0,M+1,0,0},{0,0,M+1,0},{0,0,0,B},
+    {"",0,0,0},{0,"500\0002",0,0},{0,0,"5; print('bad')",0},{false,0,0,0},
+}) do
+    eq(Model.quote(unpack(test)),nil,"invalid type/value")
+end
+local one = assert(Model.quote(1500000000,0,0,0))
+local two = assert(Model.quote(1500000000,0,one.nextWhole,one.nextFraction))
+eq(one.nextWhole,1,"first 1.5B HUD floor")
+eq(Model.exactTix(one.nextWhole,one.nextFraction),"1.5","first exact balance")
+eq(two.nextWhole,3,"two 1.5B accumulate to three")
+eq(two.nextFraction,0,"half + half")
+eq(Model.exactTix(0,1),"0.000000001","single tick")
+eq(Model.exactTix(M,1),"9007199254740991.000000001","one-billionth survives near Luau limit")
+
+eq(Model.checkedSum(M,M),"18014398509481982","safe add carries into decimal")
+eq(Model.checkedProduct(M,1250),"11258999068426238750","safe product exact")
+eq(Model.checkedProduct("99999999999999999999999999999999999","999"),"99899999999999999999999999999999999001","digit carry exact")
+eq(Model.checkedProduct(1.25,4),nil,"reject fractional stack quantity")
+eq(Model.checkedSum(M+1,2),nil,"reject lossy numeric input")
+for i,v in ipairs(products) do
+    eq(Model.checkedProduct(v[1],v[2]),v[3],"large exact product "..i)
+    eq(Model.checkedSum(v[1],v[2]),v[4],"large exact sum "..i)
+end
+for _,x in ipairs({
+    {10,500000000,10,0},
+    {11,12345,10,1},
+    {M,999999999,10,M-10},
+    {"100000000000000000000000000002",999999999,2,"100000000000000000000000000000"}
+}) do
+    local w,f,p,e=unpack(x)
+    local z=assert(Model.spendTix(w,f,p))
+    eq(z.whole,e,"whole Tix debited")
+    eq(z.fraction,f,"fraction untouched by purchase")
+end
+eq(Model.spendTix(9,999999999,10),nil,"fraction cannot pay whole price")
+eq(Model.spendTix(9,500000000,1.5),nil,"whole-only price")
+eq(Model.spendTix(9,500000000,-3),nil,"invalid negative price")
+eq(Model.spendTix(9,1000000000,3),nil,"invalid fractional Tix")
+print("PASS: checks="..checks.." quotes="..#vectors.." eligible="..plus.." below="..below.." exact_above_SAFE_MAX="..big.." spends=8")
+

@@ -1,0 +1,113 @@
+{
+  "D": [
+    {
+      "file": "Shop S1 - Desktop Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 25.7,
+      "matches": [
+        {
+          "timeSec": 3.4437,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99865
+        },
+        {
+          "timeSec": 8.6383,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.9987
+        },
+        {
+          "timeSec": 10.505,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99814
+        },
+        {
+          "timeSec": 11.5076,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99877
+        },
+        {
+          "timeSec": 14.8356,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.9993
+        },
+        {
+          "timeSec": 16.5103,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99744
+        },
+        {
+          "timeSec": 19.7743,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99891
+        },
+        {
+          "timeSec": 23.3689,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99853
+        }
+      ]
+    }
+  ],
+  "P": [
+    {
+      "file": "Shop S1 - Mobile Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 3.1,
+      "matches": [
+        {
+          "timeSec": 0.7562,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99861
+        }
+      ]
+    },
+    {
+      "file": "Shop S1 - Mobile Gameplay.mp4",
+      "fromSec": 3.1,
+      "toSec": 4.7,
+      "matches": []
+    },
+    {
+      "file": "Shop S1 - Mobile Gameplay.mp4",
+      "fromSec": 4.7,
+      "toSec": 7.366666666666666,
+      "matches": [
+        {
+          "timeSec": 5.5801,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99954
+        }
+      ]
+    }
+  ],
+  "L": [
+    {
+      "file": "Shop S1 - Mobile Gameplay.mp4",
+      "fromSec": 7.366666666666666,
+      "toSec": 10.65,
+      "matches": []
+    },
+    {
+      "file": "Shop S1 - Mobile Gameplay.mp4",
+      "fromSec": 10.65,
+      "toSec": 13.333333333333334,
+      "matches": []
+    },
+    {
+      "file": "Shop S1 - Mobile Gameplay.mp4",
+      "fromSec": 13.333333333333334,
+      "toSec": 15.05,
+      "matches": []
+    }
+  ]
+}

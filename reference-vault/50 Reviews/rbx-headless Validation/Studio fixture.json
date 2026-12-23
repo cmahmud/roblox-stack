@@ -1,0 +1,22 @@
+{
+  "source": "Studio CreatorOutput observed from guarded Build 11 local working copy",
+  "mode": "Edit command bar, no place writes",
+  "signature": {
+    "sum": 320000,
+    "weighted": 5214000,
+    "applied": 18000,
+    "repeated": 6000,
+    "rejected": 0
+  },
+  "luau_body_samples_ms": [
+    2.2,
+    1.902,
+    1.286,
+    1.246,
+    1.25,
+    1.301,
+    1.308
+  ],
+  "luau_body_median_ms": 1.301,
+  "wall_or_studio_startup_ms": null
+}

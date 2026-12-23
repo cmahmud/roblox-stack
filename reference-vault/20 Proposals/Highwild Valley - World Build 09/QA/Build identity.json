@@ -1,0 +1,27 @@
+{
+  "sha256": "7b536e40ccfb1d098b81111544eb1f61854435bbf82ec41a7197f442390a7b28",
+  "bytes": 62487487,
+  "baseSha256": "7ed0b83b9ce875ab4a53e71a42909bd15cd0bb5c554345f5bf6daeea4dfc1630",
+  "build": 9,
+  "localOnly": true,
+  "modules": [
+    "ridge",
+    "nature",
+    "dragons",
+    "rail",
+    "settle",
+    "settle.edges",
+    "waystones",
+    "ridgeVent"
+  ],
+  "runtimeScripts": [
+    "CC08Elders",
+    "CC08Lanternfold",
+    "CC08Seasons",
+    "CC08SoundingCaves",
+    "CC08TempleClient",
+    "CC08TempleServer",
+    "CC09Climate",
+    "Transit08"
+  ]
+}

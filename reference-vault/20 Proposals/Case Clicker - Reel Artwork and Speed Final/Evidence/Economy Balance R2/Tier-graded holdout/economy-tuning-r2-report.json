@@ -1,0 +1,5194 @@
+{
+  "scope": "Detached simulation. Candidate gates provisional, not design approval. Fixed original case prices, configured values, odds, time and threshold.",
+  "actualBuild": {
+    "buildSha256": "10e2512e39ab5fb5e55ed2012da9b9a009fa6bcb194635bc22424dcf64b9cbe3",
+    "sourceSha256": "1dd08d7993725a2cf15b2aa0613fdd53471d253db073962b641fdbc3e7722f0e",
+    "tableSha256": "0e96fde1c502890f516d492f85e0e3001f2f54d9e3c8e4486f02b89eeb699edc",
+    "manifestRows": 1949,
+    "caseConfigurations": 7,
+    "characterThresholds": [
+      0,
+      20,
+      60,
+      120,
+      220,
+      400,
+      650,
+      950,
+      1400,
+      2000,
+      2800,
+      3500,
+      5000,
+      7500,
+      12000,
+      18000,
+      25000,
+      35000,
+      50000,
+      75000,
+      100000,
+      250000
+    ]
+  },
+  "parameters": {
+    "startBux": 10000,
+    "casePrices": [
+      25,
+      75,
+      150,
+      350,
+      750,
+      1500,
+      3500
+    ],
+    "durationAtRank0and50": [
+      8,
+      3
+    ],
+    "rebirth": 1000000000,
+    "upgrades": {
+      "clickCost": "500 \u00d7 next rank",
+      "speedCost": "1000 \u00d7 next rank",
+      "speedMaxRank": 50
+    },
+    "durationModel": "Normal motion plus assumed UI overhead; clicks and actions sequential.",
+    "overheadPerOpenSeconds": 1.8,
+    "overheadPerUpgradeSeconds": 1.0,
+    "quoteToResetSecondsAssumption": 2.0,
+    "maxSimulationHours": 48.0
+  },
+  "seeds": {
+    "training": [
+      429100,
+      429131
+    ],
+    "holdout": [
+      784100,
+      784147
+    ]
+  },
+  "candidateLevers": [
+    {
+      "name": "existing",
+      "reserve": false,
+      "click_gain": 5,
+      "divisor": 0,
+      "discovery_only": false,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "reserve_only",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 0,
+      "discovery_only": false,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "gain_plus_10",
+      "reserve": true,
+      "click_gain": 10,
+      "divisor": 0,
+      "discovery_only": false,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "ungated_post20_d18",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 18,
+      "discovery_only": false,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "discovery_post20_d36",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 36,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "discovery_post20_d24",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 24,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "discovery_post20_d18",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 18,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "discovery_post20_d12",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 12,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "discovery_post20_d8",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 8,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "sustained_unique_d12_cap6",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 12,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 6,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "sustained_unique_d18_cap6",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 18,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 6,
+      "weighted": false,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "sustained_weighted_d12_cap6",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 12,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 6,
+      "weighted": true,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "sustained_weighted_d18_cap8",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 18,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 8,
+      "weighted": true,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "sustained_weighted_d24_cap8",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 24,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 8,
+      "weighted": true,
+      "earned_boost_taps": 0,
+      "graded_charge": false
+    },
+    {
+      "name": "earned_clicks_d12_q44",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 12,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 44,
+      "graded_charge": false
+    },
+    {
+      "name": "earned_clicks_d18_q44",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 18,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 44,
+      "graded_charge": false
+    },
+    {
+      "name": "earned_clicks_d24_q44",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 24,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 44,
+      "graded_charge": false
+    },
+    {
+      "name": "graded_earned_d18",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 18,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 44,
+      "graded_charge": true
+    },
+    {
+      "name": "graded_earned_d24",
+      "reserve": true,
+      "click_gain": 5,
+      "divisor": 24,
+      "discovery_only": true,
+      "discoveries": 30,
+      "rarities": 4,
+      "accrual": 0,
+      "weighted": false,
+      "earned_boost_taps": 44,
+      "graded_charge": true
+    }
+  ],
+  "training": [
+    {
+      "lever": "existing",
+      "profile": "desk_sell",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 32,
+        "p50": 129550.23750001665,
+        "p90": 129742.56250001662
+      },
+      "resetSeconds": {
+        "n": 32,
+        "p50": 129552.23750001665,
+        "p90": 129744.56250001662
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 816.5,
+      "opens": 7479.0,
+      "paidTaps": 284179.5,
+      "clickRank": 1390.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000003891.0,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7476.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "existing",
+      "profile": "desk_collect",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 448.5,
+      "distinctDiscovered": 996.0,
+      "opens": 8009.0,
+      "paidTaps": 304347.0,
+      "clickRank": 3.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 6342679.5,
+      "cashPlusUnlocked": 297133.0,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        42.0,
+        2812.0,
+        5155.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 32.375,
+          "p90": 32.375
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 702.2000000000003,
+          "p90": 1435.7500000000018
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 637.4750000000001,
+          "p90": 680.6250000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "existing",
+      "profile": "touch_sell",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 823.5,
+      "opens": 8644.0,
+      "paidTaps": 224741.5,
+      "clickRank": 1404.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 578886827.0,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.5,
+        8634.5
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "existing",
+      "profile": "touch_collect",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 383.0,
+      "distinctDiscovered": 995.5,
+      "opens": 7157.0,
+      "paidTaps": 186071.0,
+      "clickRank": 3.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 3511497.0,
+      "cashPlusUnlocked": 309326.5,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        281.5,
+        4198.0,
+        2687.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 34.94444444444445,
+          "p90": 34.94444444444445
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 736.1333333333339,
+          "p90": 1146.5888888888899
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 711.9888888888894,
+          "p90": 736.1333333333339
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_sell",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 32,
+        "p50": 25746.48749999932,
+        "p90": 25810.82499999933
+      },
+      "resetSeconds": {
+        "n": 32,
+        "p50": 25748.48749999932,
+        "p90": 25812.82499999933
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 723.0,
+      "opens": 1379.0,
+      "paidTaps": 52370.5,
+      "clickRank": 1047.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 45467.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000025377.5,
+      "caseCounts": [
+        165.0,
+        2.0,
+        7.0,
+        11.5,
+        25.0,
+        45.5,
+        1122.5
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 652.4750000000001,
+          "p90": 675.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 32,
+        "p50": 26319.19999999933,
+        "p90": 26357.599999999322
+      },
+      "resetSeconds": {
+        "n": 32,
+        "p50": 26321.19999999933,
+        "p90": 26359.599999999322
+      },
+      "distinctLocked": 451.5,
+      "distinctDiscovered": 738.5,
+      "opens": 1405.0,
+      "paidTaps": 53364.0,
+      "clickRank": 1049.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 45543.0,
+      "lockedValue": 3511637.5,
+      "cashPlusUnlocked": 1000038761.0,
+      "caseCounts": [
+        191.5,
+        6.0,
+        5.0,
+        12.0,
+        24.0,
+        54.0,
+        1113.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 716.2000000000003,
+          "p90": 1460.8499999999992
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_sell",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 32,
+        "p50": 38102.03333333476,
+        "p90": 38245.08888889029
+      },
+      "resetSeconds": {
+        "n": 32,
+        "p50": 38104.03333333476,
+        "p90": 38247.08888889029
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 868.0,
+      "opens": 1774.0,
+      "paidTaps": 46114.0,
+      "clickRank": 1205.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 38493.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000021671.0,
+      "caseCounts": [
+        360.0,
+        4.5,
+        10.0,
+        21.0,
+        36.5,
+        54.0,
+        1288.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 723.9888888888894,
+          "p90": 771.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 32,
+        "p50": 38962.811111112664,
+        "p90": 39049.855555557086
+      },
+      "resetSeconds": {
+        "n": 32,
+        "p50": 38964.811111112664,
+        "p90": 39051.855555557086
+      },
+      "distinctLocked": 471.0,
+      "distinctDiscovered": 876.5,
+      "opens": 1810.0,
+      "paidTaps": 47048.0,
+      "clickRank": 1209.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 38771.0,
+      "lockedValue": 4048514.5,
+      "cashPlusUnlocked": 1000015181.0,
+      "caseCounts": [
+        393.5,
+        4.0,
+        6.5,
+        20.0,
+        40.5,
+        58.0,
+        1286.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 599.2666666666669,
+          "p90": 1184.7333333333343
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_sell",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 32,
+        "p50": 28980.8999999992,
+        "p90": 29057.537499999245
+      },
+      "resetSeconds": {
+        "n": 32,
+        "p50": 28982.8999999992,
+        "p90": 29059.537499999245
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 774.5,
+      "opens": 1550.0,
+      "paidTaps": 58886.0,
+      "clickRank": 1138.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 50701.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000038215.0,
+      "caseCounts": [
+        203.0,
+        2.0,
+        7.5,
+        13.0,
+        25.0,
+        52.0,
+        1246.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 652.4750000000001,
+          "p90": 675.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 32,
+        "p50": 29637.562499999236,
+        "p90": 29682.337499999277
+      },
+      "resetSeconds": {
+        "n": 32,
+        "p50": 29639.562499999236,
+        "p90": 29684.337499999277
+      },
+      "distinctLocked": 467.5,
+      "distinctDiscovered": 789.0,
+      "opens": 1581.0,
+      "paidTaps": 60066.0,
+      "clickRank": 1141.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 50733.0,
+      "lockedValue": 3885325.0,
+      "cashPlusUnlocked": 1000019250.5,
+      "caseCounts": [
+        234.5,
+        5.5,
+        7.0,
+        14.5,
+        22.0,
+        57.0,
+        1239.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 716.2000000000003,
+          "p90": 1460.8499999999992
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_sell",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 32,
+        "p50": 43430.88888889138,
+        "p90": 43556.27777778021
+      },
+      "resetSeconds": {
+        "n": 32,
+        "p50": 43432.88888889138,
+        "p90": 43558.27777778021
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 925.0,
+      "opens": 2024.5,
+      "paidTaps": 52630.0,
+      "clickRank": 1310.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 43692.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000026677.5,
+      "caseCounts": [
+        447.0,
+        4.0,
+        11.5,
+        23.0,
+        39.5,
+        64.0,
+        1436.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 723.9888888888894,
+          "p90": 771.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect",
+      "dataset": "training",
+      "seeds": 32,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 32,
+        "p50": 44381.04444444712,
+        "p90": 44510.50000000274
+      },
+      "resetSeconds": {
+        "n": 32,
+        "p50": 44383.04444444712,
+        "p90": 44512.50000000274
+      },
+      "distinctLocked": 487.0,
+      "distinctDiscovered": 933.0,
+      "opens": 2064.0,
+      "paidTaps": 53651.0,
+      "clickRank": 1315.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 44009.0,
+      "lockedValue": 4488662.5,
+      "cashPlusUnlocked": 1000059208.5,
+      "caseCounts": [
+        485.0,
+        4.0,
+        9.0,
+        19.0,
+        44.0,
+        75.0,
+        1427.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 32,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 32,
+          "p50": 599.2666666666669,
+          "p90": 1184.7333333333343
+        },
+        "firstEpicOrHigher": {
+          "n": 32,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 32,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    }
+  ],
+  "trainingGates": [
+    {
+      "lever": "existing",
+      "checks": {
+        "earlyRanksSameAsCurrent": true,
+        "deskTypical6To12h": false,
+        "touchTypicalAndP90Under24h": false,
+        "deskCollectorAtMost1_35": false,
+        "casePlayCompetitiveWithPureClick": false,
+        "collectorRetainsTrophies": true
+      },
+      "passesAll": false,
+      "deskCollectorToSeller": null
+    },
+    {
+      "lever": "graded_earned_d18",
+      "checks": {
+        "earlyRanksSameAsCurrent": true,
+        "deskTypical6To12h": true,
+        "touchTypicalAndP90Under24h": true,
+        "deskCollectorAtMost1_35": true,
+        "casePlayCompetitiveWithPureClick": true,
+        "collectorRetainsTrophies": true
+      },
+      "passesAll": true,
+      "deskCollectorToSeller": 1.022244296430728
+    },
+    {
+      "lever": "graded_earned_d24",
+      "checks": {
+        "earlyRanksSameAsCurrent": true,
+        "deskTypical6To12h": true,
+        "touchTypicalAndP90Under24h": true,
+        "deskCollectorAtMost1_35": true,
+        "casePlayCompetitiveWithPureClick": true,
+        "collectorRetainsTrophies": true
+      },
+      "passesAll": true,
+      "deskCollectorToSeller": 1.022658457811871
+    }
+  ],
+  "holdout": [
+    {
+      "lever": "existing",
+      "profile": "desk_sell",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 129634.22500001665,
+        "p90": 129798.83750001664
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 129636.22500001665,
+        "p90": 129800.83750001664
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 816.0,
+      "opens": 7483.0,
+      "paidTaps": 284324.5,
+      "clickRank": 1390.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000003382.5,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.5,
+        7476.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "existing",
+      "profile": "desk_collect",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 444.0,
+      "distinctDiscovered": 992.5,
+      "opens": 8009.0,
+      "paidTaps": 304347.0,
+      "clickRank": 3.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 6338491.5,
+      "cashPlusUnlocked": 297396.0,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        45.5,
+        2811.0,
+        5154.5,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 32.375,
+          "p90": 32.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 788.5000000000005,
+          "p90": 1586.7750000000021
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 637.4750000000001,
+          "p90": 680.6250000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "existing",
+      "profile": "touch_sell",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 823.0,
+      "opens": 8643.0,
+      "paidTaps": 224719.0,
+      "clickRank": 1404.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 578101560.0,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        15.0,
+        8629.5
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "existing",
+      "profile": "touch_collect",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 389.0,
+      "distinctDiscovered": 993.0,
+      "opens": 7157.0,
+      "paidTaps": 186071.0,
+      "clickRank": 3.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 3534542.5,
+      "cashPlusUnlocked": 308510.0,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        245.0,
+        4204.5,
+        2704.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 34.94444444444445,
+          "p90": 34.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 687.8444444444449,
+          "p90": 1267.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 736.1333333333339,
+          "p90": 760.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_sell",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 28998.349999999256,
+        "p90": 29062.237499999294
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 29000.349999999256,
+        "p90": 29064.237499999294
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 768.0,
+      "opens": 1551.0,
+      "paidTaps": 58919.5,
+      "clickRank": 1138.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 50682.5,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000032868.5,
+      "caseCounts": [
+        204.0,
+        2.5,
+        7.0,
+        14.0,
+        26.0,
+        52.5,
+        1245.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 652.4750000000001,
+          "p90": 674.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 29635.97499999926,
+        "p90": 29678.124999999236
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 29637.97499999926,
+        "p90": 29680.124999999236
+      },
+      "distinctLocked": 467.0,
+      "distinctDiscovered": 790.0,
+      "opens": 1581.0,
+      "paidTaps": 60069.5,
+      "clickRank": 1141.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 50712.0,
+      "lockedValue": 3890618.5,
+      "cashPlusUnlocked": 1000018251.5,
+      "caseCounts": [
+        234.0,
+        6.0,
+        7.0,
+        15.0,
+        22.0,
+        55.5,
+        1240.5
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_sell",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 43437.62222222465,
+        "p90": 43548.45555555802
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 43439.62222222465,
+        "p90": 43550.45555555802
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 925.0,
+      "opens": 2024.0,
+      "paidTaps": 52620.5,
+      "clickRank": 1310.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 43733.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000026361.0,
+      "caseCounts": [
+        447.0,
+        4.0,
+        11.0,
+        23.0,
+        39.0,
+        64.5,
+        1434.5
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 723.9888888888894,
+          "p90": 748.1333333333339
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 44403.888888891626,
+        "p90": 44480.43333333598
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 44405.888888891626,
+        "p90": 44482.43333333598
+      },
+      "distinctLocked": 488.0,
+      "distinctDiscovered": 937.5,
+      "opens": 2065.0,
+      "paidTaps": 53675.5,
+      "clickRank": 1315.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 43997.0,
+      "lockedValue": 4474220.0,
+      "cashPlusUnlocked": 1000059147.0,
+      "caseCounts": [
+        485.0,
+        4.0,
+        9.0,
+        19.0,
+        46.5,
+        73.0,
+        1427.5
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_sell",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 25759.224999999307,
+        "p90": 25835.962499999314
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 25761.224999999307,
+        "p90": 25837.962499999314
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 719.5,
+      "opens": 1380.0,
+      "paidTaps": 52410.0,
+      "clickRank": 1047.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 45487.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000030766.5,
+      "caseCounts": [
+        166.0,
+        2.0,
+        6.0,
+        14.0,
+        24.0,
+        45.0,
+        1123.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 652.4750000000001,
+          "p90": 674.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 26318.34999999933,
+        "p90": 26345.274999999332
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 26320.34999999933,
+        "p90": 26347.274999999332
+      },
+      "distinctLocked": 452.0,
+      "distinctDiscovered": 739.0,
+      "opens": 1405.0,
+      "paidTaps": 53364.0,
+      "clickRank": 1049.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 45528.0,
+      "lockedValue": 3500496.5,
+      "cashPlusUnlocked": 1000038030.0,
+      "caseCounts": [
+        191.0,
+        6.0,
+        5.0,
+        11.0,
+        23.0,
+        53.0,
+        1113.5
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_sell",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 38148.11111111246,
+        "p90": 38261.76666666808
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 38150.11111111246,
+        "p90": 38263.76666666808
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 866.5,
+      "opens": 1776.0,
+      "paidTaps": 46158.0,
+      "clickRank": 1205.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 38489.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000036436.0,
+      "caseCounts": [
+        360.5,
+        4.0,
+        11.0,
+        22.0,
+        37.0,
+        51.0,
+        1290.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 723.9888888888894,
+          "p90": 748.1333333333339
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect",
+      "dataset": "holdout",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 38999.21111111271,
+        "p90": 39063.344444446
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 39001.21111111271,
+        "p90": 39065.344444446
+      },
+      "distinctLocked": 473.0,
+      "distinctDiscovered": 880.5,
+      "opens": 1811.0,
+      "paidTaps": 47072.5,
+      "clickRank": 1209.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 38738.5,
+      "lockedValue": 4013335.5,
+      "cashPlusUnlocked": 1000014162.0,
+      "caseCounts": [
+        395.0,
+        4.0,
+        7.0,
+        20.0,
+        40.5,
+        57.5,
+        1286.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "existing",
+      "profile": "desk_collect_reduced",
+      "dataset": "holdout_accessibility",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 492.5,
+      "distinctDiscovered": 1053.0,
+      "opens": 12454.0,
+      "paidTaps": 473244.0,
+      "clickRank": 3.0,
+      "speedRank": 0.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 10073493.0,
+      "cashPlusUnlocked": 302073.5,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        45.0,
+        4224.0,
+        8187.5,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 15.875,
+          "p90": 15.875
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 460.875,
+          "p90": 849.375
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 405.375,
+          "p90": 433.125
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "existing",
+      "profile": "touch_collect_reduced",
+      "dataset": "holdout_accessibility",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 426.0,
+      "distinctDiscovered": 1037.5,
+      "opens": 10508.0,
+      "paidTaps": 273205.0,
+      "clickRank": 3.0,
+      "speedRank": 0.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 5353959.5,
+      "cashPlusUnlocked": 309557.0,
+      "caseCounts": [
+        0.0,
+        0.0,
+        0.0,
+        252.5,
+        6132.0,
+        4114.5,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 18.444444444444443,
+          "p90": 18.444444444444443
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 562.1111111111114,
+          "p90": 891.0000000000006
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 479.88888888888914,
+          "p90": 512.777777777778
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_reduced",
+      "dataset": "holdout_accessibility",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 22958.125,
+        "p90": 22986.1875
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 22960.125,
+        "p90": 22988.1875
+      },
+      "distinctLocked": 468.0,
+      "distinctDiscovered": 784.5,
+      "opens": 1573.0,
+      "paidTaps": 59748.0,
+      "clickRank": 1139.0,
+      "speedRank": 0.0,
+      "boostTapsUsed": 50615.5,
+      "lockedValue": 3891559.5,
+      "cashPlusUnlocked": 1000014089.0,
+      "caseCounts": [
+        226.0,
+        6.5,
+        8.0,
+        14.5,
+        22.0,
+        54.0,
+        1240.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 16.875,
+          "p90": 16.875
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 403.5,
+          "p90": 873.375
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 417.375,
+          "p90": 432.25
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_reduced",
+      "dataset": "holdout_accessibility",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 34994.222222223434,
+        "p90": 35044.777777778996
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 34996.222222223434,
+        "p90": 35046.777777778996
+      },
+      "distinctLocked": 489.0,
+      "distinctDiscovered": 920.5,
+      "opens": 2048.5,
+      "paidTaps": 53258.0,
+      "clickRank": 1315.0,
+      "speedRank": 0.0,
+      "boostTapsUsed": 44140.5,
+      "lockedValue": 4528095.5,
+      "cashPlusUnlocked": 1000058625.0,
+      "caseCounts": [
+        468.0,
+        5.0,
+        5.0,
+        17.0,
+        39.5,
+        70.0,
+        1444.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 19.444444444444443,
+          "p90": 19.444444444444443
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 472.4444444444447,
+          "p90": 907.0000000000006
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 506.3333333333336,
+          "p90": 522.777777777778
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_reduced",
+      "dataset": "holdout_accessibility",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 20458.5,
+        "p90": 20500.125
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 20460.5,
+        "p90": 20502.125
+      },
+      "distinctLocked": 451.0,
+      "distinctDiscovered": 734.0,
+      "opens": 1399.0,
+      "paidTaps": 53160.0,
+      "clickRank": 1048.0,
+      "speedRank": 0.0,
+      "boostTapsUsed": 45388.0,
+      "lockedValue": 3507156.0,
+      "cashPlusUnlocked": 1000038683.5,
+      "caseCounts": [
+        186.0,
+        7.0,
+        6.5,
+        13.5,
+        20.0,
+        45.0,
+        1121.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 16.875,
+          "p90": 16.875
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 403.5,
+          "p90": 873.375
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 417.375,
+          "p90": 432.25
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_reduced",
+      "dataset": "holdout_accessibility",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 30745.77777777879,
+        "p90": 30779.33333333435
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 30747.77777777879,
+        "p90": 30781.33333333435
+      },
+      "distinctLocked": 475.5,
+      "distinctDiscovered": 868.5,
+      "opens": 1797.0,
+      "paidTaps": 46698.5,
+      "clickRank": 1208.0,
+      "speedRank": 0.0,
+      "boostTapsUsed": 38909.0,
+      "lockedValue": 4040318.0,
+      "cashPlusUnlocked": 1000013601.0,
+      "caseCounts": [
+        380.0,
+        3.0,
+        5.5,
+        15.0,
+        42.0,
+        62.0,
+        1290.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 19.444444444444443,
+          "p90": 19.444444444444443
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 472.4444444444447,
+          "p90": 907.0000000000006
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 506.3333333333336,
+          "p90": 522.777777777778
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    }
+  ],
+  "holdoutGates": [
+    {
+      "lever": "existing",
+      "checks": {
+        "earlyRanksSameAsCurrent": true,
+        "deskTypical6To12h": false,
+        "touchTypicalAndP90Under24h": false,
+        "deskCollectorAtMost1_35": false,
+        "casePlayCompetitiveWithPureClick": false,
+        "collectorRetainsTrophies": true
+      },
+      "passesAll": false,
+      "deskCollectorToSeller": null
+    },
+    {
+      "lever": "graded_earned_d24",
+      "checks": {
+        "earlyRanksSameAsCurrent": true,
+        "deskTypical6To12h": true,
+        "touchTypicalAndP90Under24h": true,
+        "deskCollectorAtMost1_35": true,
+        "casePlayCompetitiveWithPureClick": true,
+        "collectorRetainsTrophies": true
+      },
+      "passesAll": true,
+      "deskCollectorToSeller": 1.0219883200251056
+    },
+    {
+      "lever": "graded_earned_d18",
+      "checks": {
+        "earlyRanksSameAsCurrent": true,
+        "deskTypical6To12h": true,
+        "touchTypicalAndP90Under24h": true,
+        "deskCollectorAtMost1_35": true,
+        "casePlayCompetitiveWithPureClick": true,
+        "collectorRetainsTrophies": true
+      },
+      "passesAll": true,
+      "deskCollectorToSeller": 1.0217058160717194
+    }
+  ],
+  "finalistsBeforeHoldout": [
+    "existing",
+    "graded_earned_d24",
+    "graded_earned_d18"
+  ],
+  "behaviorSensitivities": [
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_stop_30",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 89781.725,
+        "p90": 89789.2375
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 89783.725,
+        "p90": 89791.2375
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 30.0,
+      "opens": 30.5,
+      "paidTaps": 281915.0,
+      "clickRank": 1390.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 14.0,
+      "lockedValue": 5168.5,
+      "cashPlusUnlocked": 1000000786.0,
+      "caseCounts": [
+        18.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 24,
+          "p50": 430.72499999999985,
+          "p90": 627.9000000000001
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_stop_30",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 158292.24444444507,
+        "p90": 158296.27777777848
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 158294.24444444507,
+        "p90": 158298.27777777848
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 30.0,
+      "opens": 31.0,
+      "paidTaps": 281851.0,
+      "clickRank": 1401.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 4956.0,
+      "cashPlusUnlocked": 1000000769.0,
+      "caseCounts": [
+        21.0,
+        1.0,
+        2.0,
+        4.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 30,
+          "p50": 452.40000000000003,
+          "p90": 696.8444444444449
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_stop_100",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 90590.3,
+        "p90": 90626.25
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 90592.3,
+        "p90": 90628.25
+      },
+      "distinctLocked": 13.0,
+      "distinctDiscovered": 100.0,
+      "opens": 106.0,
+      "paidTaps": 282154.5,
+      "clickRank": 1390.0,
+      "speedRank": 3.0,
+      "boostTapsUsed": 644.0,
+      "lockedValue": 24123.5,
+      "cashPlusUnlocked": 1000001114.5,
+      "caseCounts": [
+        67.0,
+        4.0,
+        3.0,
+        4.0,
+        10.0,
+        14.0,
+        3.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_stop_100",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 159131.45555555608,
+        "p90": 159185.34444444499
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 159133.45555555608,
+        "p90": 159187.34444444499
+      },
+      "distinctLocked": 3.0,
+      "distinctDiscovered": 100.0,
+      "opens": 109.0,
+      "paidTaps": 282015.0,
+      "clickRank": 1401.0,
+      "speedRank": 2.0,
+      "boostTapsUsed": 244.0,
+      "lockedValue": 7473.5,
+      "cashPlusUnlocked": 1000001234.5,
+      "caseCounts": [
+        80.0,
+        1.0,
+        3.0,
+        6.0,
+        16.0,
+        2.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_stop_200",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 91686.85,
+        "p90": 91734.83750000001
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 91688.85,
+        "p90": 91736.83750000001
+      },
+      "distinctLocked": 37.0,
+      "distinctDiscovered": 200.0,
+      "opens": 228.0,
+      "paidTaps": 282070.0,
+      "clickRank": 1390.0,
+      "speedRank": 8.0,
+      "boostTapsUsed": 2294.0,
+      "lockedValue": 89724.0,
+      "cashPlusUnlocked": 1000001107.0,
+      "caseCounts": [
+        141.0,
+        5.0,
+        6.0,
+        12.0,
+        16.0,
+        31.0,
+        17.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_stop_200",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 160436.75555555586,
+        "p90": 160508.72222222257
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 160438.75555555586,
+        "p90": 160510.72222222257
+      },
+      "distinctLocked": 18.5,
+      "distinctDiscovered": 200.0,
+      "opens": 241.0,
+      "paidTaps": 282117.5,
+      "clickRank": 1401.0,
+      "speedRank": 6.0,
+      "boostTapsUsed": 1388.0,
+      "lockedValue": 32728.5,
+      "cashPlusUnlocked": 1000000972.5,
+      "caseCounts": [
+        178.0,
+        2.0,
+        5.0,
+        10.0,
+        23.0,
+        22.0,
+        2.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_stop_500",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 88381.86249999993,
+        "p90": 89009.23749999996
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 88383.86249999993,
+        "p90": 89011.23749999996
+      },
+      "distinctLocked": 244.0,
+      "distinctDiscovered": 500.0,
+      "opens": 650.0,
+      "paidTaps": 261594.0,
+      "clickRank": 1390.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 15417.0,
+      "lockedValue": 1025747.0,
+      "cashPlusUnlocked": 1000001219.0,
+      "caseCounts": [
+        234.0,
+        6.0,
+        7.0,
+        15.0,
+        22.0,
+        55.5,
+        310.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_stop_500",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 160178.45555555518,
+        "p90": 160537.4666666662
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 160180.45555555518,
+        "p90": 160539.4666666662
+      },
+      "distinctLocked": 147.0,
+      "distinctDiscovered": 500.0,
+      "opens": 739.5,
+      "paidTaps": 274046.0,
+      "clickRank": 1401.0,
+      "speedRank": 25.0,
+      "boostTapsUsed": 9516.0,
+      "lockedValue": 483975.0,
+      "cashPlusUnlocked": 1000000879.5,
+      "caseCounts": [
+        466.5,
+        4.0,
+        9.0,
+        18.0,
+        44.0,
+        68.0,
+        130.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_close_after_30",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 89779.6625,
+        "p90": 89781.5375
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 89781.6625,
+        "p90": 89783.5375
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 29.5,
+      "opens": 30.0,
+      "paidTaps": 281914.0,
+      "clickRank": 1391.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 14.0,
+      "lockedValue": 5168.5,
+      "cashPlusUnlocked": 1000000550.5,
+      "caseCounts": [
+        18.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 24,
+          "p50": 430.72499999999985,
+          "p90": 627.9000000000001
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 24,
+          "p50": 649.4750000000001,
+          "p90": 649.4750000000001
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_close_after_30",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 158273.76666666733,
+        "p90": 158273.87777777846
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 158275.76666666733,
+        "p90": 158275.87777777846
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 29.0,
+      "opens": 30.0,
+      "paidTaps": 281847.0,
+      "clickRank": 1400.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 4956.0,
+      "cashPlusUnlocked": 1000000736.5,
+      "caseCounts": [
+        21.0,
+        1.0,
+        2.0,
+        3.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 30,
+          "p50": 452.40000000000003,
+          "p90": 696.8444444444449
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 18,
+          "p50": 720.9888888888894,
+          "p90": 720.9888888888894
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_close_after_100",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 90526.5375,
+        "p90": 90531.7375
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 90528.5375,
+        "p90": 90533.7375
+      },
+      "distinctLocked": 12.0,
+      "distinctDiscovered": 95.0,
+      "opens": 100.0,
+      "paidTaps": 282140.5,
+      "clickRank": 1390.0,
+      "speedRank": 3.0,
+      "boostTapsUsed": 556.0,
+      "lockedValue": 22220.0,
+      "cashPlusUnlocked": 1000001009.0,
+      "caseCounts": [
+        63.0,
+        4.0,
+        3.0,
+        4.0,
+        10.0,
+        12.0,
+        3.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_close_after_100",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 159037.16666666724,
+        "p90": 159037.54444444503
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 159039.16666666724,
+        "p90": 159039.54444444503
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 92.0,
+      "opens": 100.0,
+      "paidTaps": 282000.0,
+      "clickRank": 1401.0,
+      "speedRank": 2.0,
+      "boostTapsUsed": 172.0,
+      "lockedValue": 5916.5,
+      "cashPlusUnlocked": 1000001251.5,
+      "caseCounts": [
+        73.0,
+        1.0,
+        3.0,
+        6.0,
+        15.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_close_after_200",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 91471.525,
+        "p90": 91475.05
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 91473.525,
+        "p90": 91477.05
+      },
+      "distinctLocked": 31.0,
+      "distinctDiscovered": 178.0,
+      "opens": 200.0,
+      "paidTaps": 282173.0,
+      "clickRank": 1389.0,
+      "speedRank": 7.0,
+      "boostTapsUsed": 1872.0,
+      "lockedValue": 69671.5,
+      "cashPlusUnlocked": 1000001249.0,
+      "caseCounts": [
+        125.0,
+        5.0,
+        5.0,
+        11.0,
+        14.0,
+        27.0,
+        12.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_close_after_200",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 160056.36666666708,
+        "p90": 160064.64444444483
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 160058.36666666708,
+        "p90": 160066.64444444483
+      },
+      "distinctLocked": 13.5,
+      "distinctDiscovered": 171.0,
+      "opens": 200.0,
+      "paidTaps": 282125.5,
+      "clickRank": 1401.0,
+      "speedRank": 5.0,
+      "boostTapsUsed": 1030.0,
+      "lockedValue": 23456.5,
+      "cashPlusUnlocked": 1000000910.5,
+      "caseCounts": [
+        148.0,
+        2.0,
+        4.0,
+        8.0,
+        20.0,
+        17.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_close_after_500",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 91584.28750000005,
+        "p90": 91651.11249999999
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 91586.28750000005,
+        "p90": 91653.11249999999
+      },
+      "distinctLocked": 158.0,
+      "distinctDiscovered": 404.0,
+      "opens": 500.0,
+      "paidTaps": 274423.0,
+      "clickRank": 1390.0,
+      "speedRank": 23.0,
+      "boostTapsUsed": 9728.0,
+      "lockedValue": 559116.5,
+      "cashPlusUnlocked": 1000001123.0,
+      "caseCounts": [
+        234.0,
+        6.0,
+        7.0,
+        15.0,
+        22.0,
+        55.5,
+        160.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_close_after_500",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 162036.58888888886,
+        "p90": 162095.5777777778
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 162038.58888888886,
+        "p90": 162097.5777777778
+      },
+      "distinctLocked": 60.0,
+      "distinctDiscovered": 360.0,
+      "opens": 500.0,
+      "paidTaps": 280846.0,
+      "clickRank": 1401.0,
+      "speedRank": 13.0,
+      "boostTapsUsed": 4340.0,
+      "lockedValue": 150776.5,
+      "cashPlusUnlocked": 1000001174.0,
+      "caseCounts": [
+        357.0,
+        3.0,
+        7.0,
+        16.0,
+        38.0,
+        48.0,
+        29.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_cheapest_only",
+      "dataset": "holdout_lowest_case_grind",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 128973.5250000164,
+        "p90": 128976.86250001658
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 128975.5250000164,
+        "p90": 128978.86250001658
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 599.0,
+      "opens": 7441.0,
+      "paidTaps": 282742.0,
+      "clickRank": 1387.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000002162.5,
+      "caseCounts": [
+        7441.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 432.72499999999985,
+          "p90": 805.5000000000005
+        },
+        "firstEpicOrHigher": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        },
+        "qualify": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "desk_collect_epic_or_lower",
+      "dataset": "holdout_lowest_case_grind",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 42987.83750000133,
+        "p90": 43043.312500001295
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 42989.83750000133,
+        "p90": 43045.312500001295
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 842.0,
+      "opens": 2319.0,
+      "paidTaps": 88091.0,
+      "clickRank": 1397.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 29279.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000023971.0,
+      "caseCounts": [
+        460.0,
+        4.0,
+        9.5,
+        1845.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 717.2000000000003,
+          "p90": 1244.2000000000003
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 651.4750000000001,
+          "p90": 695.6250000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_cheapest_only",
+      "dataset": "holdout_lowest_case_grind",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 616.0,
+      "opens": 8643.5,
+      "paidTaps": 224721.0,
+      "clickRank": 1401.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 593469047.0,
+      "caseCounts": [
+        8643.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 479.5444444444445,
+          "p90": 894.0000000000009
+        },
+        "firstEpicOrHigher": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        },
+        "qualify": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d24",
+      "profile": "touch_collect_epic_or_lower",
+      "dataset": "holdout_lowest_case_grind",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 60300.91111111724,
+        "p90": 60431.200000005905
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 60302.91111111724,
+        "p90": 60433.200000005905
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 931.5,
+      "opens": 2837.0,
+      "paidTaps": 73740.0,
+      "clickRank": 1494.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 29929.5,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000044465.5,
+      "caseCounts": [
+        933.0,
+        5.0,
+        12.0,
+        1886.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 649.5555555555559,
+          "p90": 1332.6000000000006
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 747.1333333333339,
+          "p90": 771.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_stop_30",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 89781.725,
+        "p90": 89789.2375
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 89783.725,
+        "p90": 89791.2375
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 30.0,
+      "opens": 30.5,
+      "paidTaps": 281915.0,
+      "clickRank": 1390.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 14.0,
+      "lockedValue": 5168.5,
+      "cashPlusUnlocked": 1000000786.0,
+      "caseCounts": [
+        18.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 24,
+          "p50": 430.72499999999985,
+          "p90": 627.9000000000001
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_stop_30",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 158292.24444444507,
+        "p90": 158296.27777777848
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 158294.24444444507,
+        "p90": 158298.27777777848
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 30.0,
+      "opens": 31.0,
+      "paidTaps": 281851.0,
+      "clickRank": 1401.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 4956.0,
+      "cashPlusUnlocked": 1000000769.0,
+      "caseCounts": [
+        21.0,
+        1.0,
+        2.0,
+        4.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 30,
+          "p50": 452.40000000000003,
+          "p90": 696.8444444444449
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_stop_100",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 90582.85,
+        "p90": 90636.05
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 90584.85,
+        "p90": 90638.05
+      },
+      "distinctLocked": 14.0,
+      "distinctDiscovered": 100.0,
+      "opens": 106.5,
+      "paidTaps": 282144.0,
+      "clickRank": 1390.0,
+      "speedRank": 3.0,
+      "boostTapsUsed": 672.0,
+      "lockedValue": 23441.5,
+      "cashPlusUnlocked": 1000000851.0,
+      "caseCounts": [
+        67.0,
+        5.0,
+        3.0,
+        4.0,
+        11.0,
+        15.0,
+        2.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_stop_100",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 159131.01111111164,
+        "p90": 159184.78888888945
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 159133.01111111164,
+        "p90": 159186.78888888945
+      },
+      "distinctLocked": 3.0,
+      "distinctDiscovered": 100.0,
+      "opens": 109.0,
+      "paidTaps": 282014.0,
+      "clickRank": 1401.0,
+      "speedRank": 2.0,
+      "boostTapsUsed": 244.0,
+      "lockedValue": 7548.5,
+      "cashPlusUnlocked": 1000001147.5,
+      "caseCounts": [
+        80.0,
+        1.0,
+        3.0,
+        6.0,
+        16.0,
+        2.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_stop_200",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 91599.21250000001,
+        "p90": 91660.02500000001
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 91601.21250000001,
+        "p90": 91662.02500000001
+      },
+      "distinctLocked": 39.0,
+      "distinctDiscovered": 200.0,
+      "opens": 228.0,
+      "paidTaps": 281817.5,
+      "clickRank": 1390.0,
+      "speedRank": 8.0,
+      "boostTapsUsed": 2466.0,
+      "lockedValue": 85194.0,
+      "cashPlusUnlocked": 1000000825.0,
+      "caseCounts": [
+        138.5,
+        6.0,
+        4.0,
+        9.0,
+        19.0,
+        38.0,
+        12.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_stop_200",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 160386.8555555559,
+        "p90": 160475.4000000003
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 160388.8555555559,
+        "p90": 160477.4000000003
+      },
+      "distinctLocked": 16.0,
+      "distinctDiscovered": 200.0,
+      "opens": 240.0,
+      "paidTaps": 282052.0,
+      "clickRank": 1401.0,
+      "speedRank": 6.0,
+      "boostTapsUsed": 1324.0,
+      "lockedValue": 29626.0,
+      "cashPlusUnlocked": 1000000830.0,
+      "caseCounts": [
+        176.5,
+        3.0,
+        4.0,
+        12.0,
+        23.5,
+        19.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_stop_500",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 84298.38749999985,
+        "p90": 85140.12499999988
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 84300.38749999985,
+        "p90": 85142.12499999988
+      },
+      "distinctLocked": 267.5,
+      "distinctDiscovered": 500.0,
+      "opens": 656.0,
+      "paidTaps": 249389.0,
+      "clickRank": 1390.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 17118.0,
+      "lockedValue": 1200104.0,
+      "cashPlusUnlocked": 1000001039.5,
+      "caseCounts": [
+        191.0,
+        6.0,
+        5.0,
+        11.0,
+        23.0,
+        53.0,
+        363.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_stop_500",
+      "dataset": "holdout_switch_to_optimal_click_only",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 157554.03333333295,
+        "p90": 158197.76666666626
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 157556.03333333295,
+        "p90": 158199.76666666626
+      },
+      "distinctLocked": 167.0,
+      "distinctDiscovered": 500.0,
+      "opens": 694.5,
+      "paidTaps": 270141.5,
+      "clickRank": 1401.0,
+      "speedRank": 26.0,
+      "boostTapsUsed": 9773.0,
+      "lockedValue": 593735.5,
+      "cashPlusUnlocked": 1000001080.0,
+      "caseCounts": [
+        395.0,
+        4.0,
+        7.0,
+        20.0,
+        40.5,
+        57.0,
+        169.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_close_after_30",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 89779.6625,
+        "p90": 89781.5375
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 89781.6625,
+        "p90": 89783.5375
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 29.5,
+      "opens": 30.0,
+      "paidTaps": 281914.0,
+      "clickRank": 1391.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 14.0,
+      "lockedValue": 5168.5,
+      "cashPlusUnlocked": 1000000550.5,
+      "caseCounts": [
+        18.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 24,
+          "p50": 430.72499999999985,
+          "p90": 627.9000000000001
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 24,
+          "p50": 649.4750000000001,
+          "p90": 649.4750000000001
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_close_after_30",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 158273.76666666733,
+        "p90": 158273.87777777846
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 158275.76666666733,
+        "p90": 158275.87777777846
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 29.0,
+      "opens": 30.0,
+      "paidTaps": 281847.0,
+      "clickRank": 1400.0,
+      "speedRank": 1.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 4956.0,
+      "cashPlusUnlocked": 1000000736.5,
+      "caseCounts": [
+        21.0,
+        1.0,
+        2.0,
+        3.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 30,
+          "p50": 452.40000000000003,
+          "p90": 696.8444444444449
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 18,
+          "p50": 720.9888888888894,
+          "p90": 720.9888888888894
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_close_after_100",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 90521.175,
+        "p90": 90521.6625
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 90523.175,
+        "p90": 90523.6625
+      },
+      "distinctLocked": 12.0,
+      "distinctDiscovered": 95.0,
+      "opens": 100.0,
+      "paidTaps": 282126.0,
+      "clickRank": 1390.0,
+      "speedRank": 3.0,
+      "boostTapsUsed": 628.0,
+      "lockedValue": 20695.0,
+      "cashPlusUnlocked": 1000000943.5,
+      "caseCounts": [
+        63.0,
+        4.0,
+        2.0,
+        4.0,
+        11.0,
+        15.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_close_after_100",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 159037.05555555614,
+        "p90": 159037.16666666727
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 159039.05555555614,
+        "p90": 159039.16666666727
+      },
+      "distinctLocked": 2.0,
+      "distinctDiscovered": 92.0,
+      "opens": 100.0,
+      "paidTaps": 282000.0,
+      "clickRank": 1401.0,
+      "speedRank": 2.0,
+      "boostTapsUsed": 172.0,
+      "lockedValue": 5916.5,
+      "cashPlusUnlocked": 1000000753.0,
+      "caseCounts": [
+        73.0,
+        1.0,
+        3.0,
+        6.0,
+        15.0,
+        1.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_close_after_200",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 91421.65000000001,
+        "p90": 91426.33750000001
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 91423.65000000001,
+        "p90": 91428.33750000001
+      },
+      "distinctLocked": 31.5,
+      "distinctDiscovered": 179.0,
+      "opens": 200.0,
+      "paidTaps": 282018.0,
+      "clickRank": 1390.0,
+      "speedRank": 6.0,
+      "boostTapsUsed": 1948.0,
+      "lockedValue": 67899.5,
+      "cashPlusUnlocked": 1000000962.5,
+      "caseCounts": [
+        123.0,
+        6.0,
+        4.0,
+        9.0,
+        17.0,
+        30.0,
+        9.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_close_after_200",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 160038.6333333337,
+        "p90": 160040.85555555596
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 160040.6333333337,
+        "p90": 160042.85555555596
+      },
+      "distinctLocked": 12.0,
+      "distinctDiscovered": 171.0,
+      "opens": 200.0,
+      "paidTaps": 282092.5,
+      "clickRank": 1401.0,
+      "speedRank": 5.0,
+      "boostTapsUsed": 988.0,
+      "lockedValue": 20503.0,
+      "cashPlusUnlocked": 1000001049.5,
+      "caseCounts": [
+        147.0,
+        2.0,
+        3.0,
+        10.0,
+        21.5,
+        15.0,
+        1.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_close_after_500",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 89494.64999999998,
+        "p90": 89550.91249999999
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 89496.64999999998,
+        "p90": 89552.91249999999
+      },
+      "distinctLocked": 189.0,
+      "distinctDiscovered": 407.0,
+      "opens": 500.0,
+      "paidTaps": 268337.5,
+      "clickRank": 1390.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 11216.0,
+      "lockedValue": 708257.0,
+      "cashPlusUnlocked": 1000000991.0,
+      "caseCounts": [
+        191.0,
+        6.0,
+        5.0,
+        11.0,
+        23.0,
+        53.0,
+        208.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 627.9000000000001,
+          "p90": 1416.8999999999994
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 649.4750000000001,
+          "p90": 672.0500000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_close_after_500",
+      "dataset": "holdout_disposition_burst_then_click",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 161340.78888888878,
+        "p90": 161442.54444444433
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 161342.78888888878,
+        "p90": 161444.54444444433
+      },
+      "distinctLocked": 68.0,
+      "distinctDiscovered": 366.0,
+      "opens": 500.0,
+      "paidTaps": 279602.5,
+      "clickRank": 1401.0,
+      "speedRank": 13.0,
+      "boostTapsUsed": 4808.0,
+      "lockedValue": 179237.0,
+      "cashPlusUnlocked": 1000001228.5,
+      "caseCounts": [
+        345.0,
+        3.0,
+        6.0,
+        19.0,
+        37.0,
+        49.0,
+        38.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 672.7000000000004,
+          "p90": 1282.3111111111118
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 745.1333333333339,
+          "p90": 770.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_cheapest_only",
+      "dataset": "holdout_lowest_case_grind",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 128973.5250000164,
+        "p90": 128976.86250001658
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 128975.5250000164,
+        "p90": 128978.86250001658
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 599.0,
+      "opens": 7441.0,
+      "paidTaps": 282742.0,
+      "clickRank": 1387.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000002162.5,
+      "caseCounts": [
+        7441.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 432.72499999999985,
+          "p90": 805.5000000000005
+        },
+        "firstEpicOrHigher": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        },
+        "qualify": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "desk_collect_epic_or_lower",
+      "dataset": "holdout_lowest_case_grind",
+      "seeds": 48,
+      "assumedTapRate": 3.2,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 37828.887500000266,
+        "p90": 37889.350000000246
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 37830.887500000266,
+        "p90": 37891.350000000246
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 792.0,
+      "opens": 2030.0,
+      "paidTaps": 77106.0,
+      "clickRank": 1292.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 26297.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000039015.5,
+      "caseCounts": [
+        359.0,
+        4.0,
+        8.0,
+        1659.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 33.375,
+          "p90": 33.375
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 717.2000000000003,
+          "p90": 1244.2000000000003
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 651.4750000000001,
+          "p90": 695.6250000000002
+        }
+      },
+      "pureClick": {
+        "taps": 281573,
+        "rank": 1390,
+        "seconds": 89381.5625,
+        "unitsPerClick": 6960
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_cheapest_only",
+      "dataset": "holdout_lowest_case_grind",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "resetSeconds": {
+        "n": 0,
+        "p50": null,
+        "p90": null
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 616.0,
+      "opens": 8643.5,
+      "paidTaps": 224721.0,
+      "clickRank": 1401.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 0.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 593469047.0,
+      "caseCounts": [
+        8643.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 479.5444444444445,
+          "p90": 894.0000000000009
+        },
+        "firstEpicOrHigher": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        },
+        "qualify": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    },
+    {
+      "lever": "graded_earned_d18",
+      "profile": "touch_collect_epic_or_lower",
+      "dataset": "holdout_lowest_case_grind",
+      "seeds": 48,
+      "assumedTapRate": 1.8,
+      "quoteSeconds": {
+        "n": 48,
+        "p50": 52155.15555555985,
+        "p90": 52278.066666671126
+      },
+      "resetSeconds": {
+        "n": 48,
+        "p50": 52157.15555555985,
+        "p90": 52280.066666671126
+      },
+      "distinctLocked": 0.0,
+      "distinctDiscovered": 887.0,
+      "opens": 2436.0,
+      "paidTaps": 63319.5,
+      "clickRank": 1382.0,
+      "speedRank": 50.0,
+      "boostTapsUsed": 26693.0,
+      "lockedValue": 0.0,
+      "cashPlusUnlocked": 1000056266.0,
+      "caseCounts": [
+        734.0,
+        6.0,
+        13.0,
+        1684.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "milestones": {
+        "open": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "repeat": {
+          "n": 48,
+          "p50": 35.94444444444445,
+          "p90": 35.94444444444445
+        },
+        "firstSale": {
+          "n": 48,
+          "p50": 649.5555555555559,
+          "p90": 1332.6000000000006
+        },
+        "firstEpicOrHigher": {
+          "n": 48,
+          "p50": 9.8,
+          "p90": 9.8
+        },
+        "qualify": {
+          "n": 48,
+          "p50": 747.1333333333339,
+          "p90": 771.2777777777784
+        }
+      },
+      "pureClick": {
+        "taps": 281544,
+        "rank": 1402,
+        "seconds": 157815.33333333334,
+        "unitsPerClick": 7020
+      }
+    }
+  ],
+  "shortcutAudit": [
+    {
+      "lever": "existing",
+      "nShortcutChecks": 0,
+      "shortcuts": [],
+      "candidatePassScopedShortcutAudit": false
+    },
+    {
+      "lever": "graded_earned_d24",
+      "nShortcutChecks": 20,
+      "shortcuts": [],
+      "candidatePassScopedShortcutAudit": true
+    },
+    {
+      "lever": "graded_earned_d18",
+      "nShortcutChecks": 20,
+      "shortcuts": [],
+      "candidatePassScopedShortcutAudit": true
+    }
+  ],
+  "nTrials": 3168
+}

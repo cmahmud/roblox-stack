@@ -1,0 +1,464 @@
+{
+  "sha": "ac8ce432e3ed10af915006f59a6ebcff042714c0",
+  "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/ac8ce432e3ed10af915006f59a6ebcff042714c0",
+  "tree": [
+    {
+      "path": ".claude-plugin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "58eafdee05dc2af5fe87dd3781eaf54a0f887446",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/58eafdee05dc2af5fe87dd3781eaf54a0f887446"
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b5eb0264bcceb289b4693f05a8440d6397ddb30",
+      "size": 431,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/7b5eb0264bcceb289b4693f05a8440d6397ddb30"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "165bc2f3f3a930bda63b2e144f8cf07fd519b825",
+      "size": 529,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/165bc2f3f3a930bda63b2e144f8cf07fd519b825"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11874f13d2c4711f7a5cb2f186bf640ffbb1b94f",
+      "size": 62,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/11874f13d2c4711f7a5cb2f186bf640ffbb1b94f"
+    },
+    {
+      "path": "API.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1af46ed6a7ba7400394dd40a358457060677f1a",
+      "size": 5444,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/e1af46ed6a7ba7400394dd40a358457060677f1a"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48a511511412ed575bcd08a66588dc20ce310d2c",
+      "size": 1064,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/48a511511412ed575bcd08a66588dc20ce310d2c"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e9555ad1ce31576ac7caf19af0b075c4c1dcb17",
+      "size": 9740,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/0e9555ad1ce31576ac7caf19af0b075c4c1dcb17"
+    },
+    {
+      "path": "skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "77c0ef23df01814cade019960ea4b242ef0ef8a9",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/77c0ef23df01814cade019960ea4b242ef0ef8a9"
+    },
+    {
+      "path": "skills/roblox-gameplay",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b1cc9def4d0e963b9de0ce0a7f1572da4bb6065d",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/b1cc9def4d0e963b9de0ce0a7f1572da4bb6065d"
+    },
+    {
+      "path": "skills/roblox-gameplay/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e32aa13e09fe5fc3f69bbe30f27ac25315b0123",
+      "size": 15076,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/0e32aa13e09fe5fc3f69bbe30f27ac25315b0123"
+    },
+    {
+      "path": "skills/roblox-gameplay/VERSION",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac39a106c48515b621e90c028ed94c6f71bc03fa",
+      "size": 6,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/ac39a106c48515b621e90c028ed94c6f71bc03fa"
+    },
+    {
+      "path": "skills/roblox-gameplay/agents",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "22d5499d56770b3a2ba52f2b76bc057cbbe085b9",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/22d5499d56770b3a2ba52f2b76bc057cbbe085b9"
+    },
+    {
+      "path": "skills/roblox-gameplay/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2531c62e7b518c83835752b83d0bbb64b905ef27",
+      "size": 330,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/2531c62e7b518c83835752b83d0bbb64b905ef27"
+    },
+    {
+      "path": "skills/roblox-gameplay/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c0faa393b1ddf21a8984d88e1b2420a67d8586b9",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/c0faa393b1ddf21a8984d88e1b2420a67d8586b9"
+    },
+    {
+      "path": "skills/roblox-gameplay/references/member.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9605f33876932f947349b3010a944a0249c09669",
+      "size": 4832,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/9605f33876932f947349b3010a944a0249c09669"
+    },
+    {
+      "path": "skills/roblox-gameplay/references/model.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "325ad9e21085a6b5e803a70fce0c955a2285a339",
+      "size": 4608,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/325ad9e21085a6b5e803a70fce0c955a2285a339"
+    },
+    {
+      "path": "skills/roblox-gameplay/references/playtest.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a03180a0a0ce205469d86026483f59b500ac856",
+      "size": 3819,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/0a03180a0a0ce205469d86026483f59b500ac856"
+    },
+    {
+      "path": "skills/roblox-gameplay/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d7256c2f99440a9b93a715db1693b761819c57bb",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/d7256c2f99440a9b93a715db1693b761819c57bb"
+    },
+    {
+      "path": "skills/roblox-gameplay/scripts/check_update.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "024a0424d5f1b638df685fc9a90c62385b1d7f0b",
+      "size": 1845,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/024a0424d5f1b638df685fc9a90c62385b1d7f0b"
+    },
+    {
+      "path": "skills/roblox-gameplay/scripts/contribute.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "248df19e3a773d48a74c03f1f758666c475c90eb",
+      "size": 6353,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/248df19e3a773d48a74c03f1f758666c475c90eb"
+    },
+    {
+      "path": "skills/roblox-gameplay/scripts/curve.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4d9d3b2cb798ae803edcc541abde85b523d383d",
+      "size": 6442,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/d4d9d3b2cb798ae803edcc541abde85b523d383d"
+    },
+    {
+      "path": "skills/roblox-gameplay/scripts/member.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fe3f5d0c09f9f00f53de02d8cfd7ed85475848a",
+      "size": 7308,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/0fe3f5d0c09f9f00f53de02d8cfd7ed85475848a"
+    },
+    {
+      "path": "skills/roblox-gameplay/scripts/model_csv.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97cd5aeaaa234c34d15f7f235dcd2e050b9be13a",
+      "size": 4671,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/97cd5aeaaa234c34d15f7f235dcd2e050b9be13a"
+    },
+    {
+      "path": "skills/roblox-gameplay/scripts/recorder.luau",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d638dceeca150e69add826047ae8c92512cf8a05",
+      "size": 628,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/d638dceeca150e69add826047ae8c92512cf8a05"
+    },
+    {
+      "path": "skills/roblox-thumbnails",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "051fb694c24f41dee5b2ca748d2c1c12ec8a888e",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/051fb694c24f41dee5b2ca748d2c1c12ec8a888e"
+    },
+    {
+      "path": "skills/roblox-thumbnails/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "428c63236fd8b5201dc697b4d7ba1712d6e2b5e7",
+      "size": 11906,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/428c63236fd8b5201dc697b4d7ba1712d6e2b5e7"
+    },
+    {
+      "path": "skills/roblox-thumbnails/VERSION",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac39a106c48515b621e90c028ed94c6f71bc03fa",
+      "size": 6,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/ac39a106c48515b621e90c028ed94c6f71bc03fa"
+    },
+    {
+      "path": "skills/roblox-thumbnails/reference",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a0f7976994ff1820b1a9b4f76b27f6a453669000",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/a0f7976994ff1820b1a9b4f76b27f6a453669000"
+    },
+    {
+      "path": "skills/roblox-thumbnails/reference/what-works.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48a431e067c0d710ff0bf8f1455c2649ebacc8ab",
+      "size": 4815,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/48a431e067c0d710ff0bf8f1455c2649ebacc8ab"
+    },
+    {
+      "path": "skills/roblox-thumbnails/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1edd6042842dcbafd8bb9f4cd5d3ccf21725ff06",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/1edd6042842dcbafd8bb9f4cd5d3ccf21725ff06"
+    },
+    {
+      "path": "skills/roblox-thumbnails/scripts/check_update.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "024a0424d5f1b638df685fc9a90c62385b1d7f0b",
+      "size": 1845,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/024a0424d5f1b638df685fc9a90c62385b1d7f0b"
+    },
+    {
+      "path": "skills/roblox-thumbnails/scripts/find_references.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "25472ad962f287b4c92f9d1fb66708a63f20ab29",
+      "size": 9188,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/25472ad962f287b4c92f9d1fb66708a63f20ab29"
+    },
+    {
+      "path": "skills/roblox-thumbnails/scripts/generate_images.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b8cba0e38aaa13653f497b5ff0c025555ed094fa",
+      "size": 9991,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/b8cba0e38aaa13653f497b5ff0c025555ed094fa"
+    },
+    {
+      "path": "skills/roblox-thumbnails/scripts/sheet.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6c4d6473816b85dc64b309cd3b1dd048133de562",
+      "size": 4151,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/6c4d6473816b85dc64b309cd3b1dd048133de562"
+    },
+    {
+      "path": "skills/roblox-ui-packs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "201b52c426d76adc2dacd15835e8e6319a79e62f",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/201b52c426d76adc2dacd15835e8e6319a79e62f"
+    },
+    {
+      "path": "skills/roblox-ui-packs/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cc5ea3933374da4ca6350f6bd8e310f21fe9bae",
+      "size": 14461,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/9cc5ea3933374da4ca6350f6bd8e310f21fe9bae"
+    },
+    {
+      "path": "skills/roblox-ui-packs/VERSION",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac39a106c48515b621e90c028ed94c6f71bc03fa",
+      "size": 6,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/ac39a106c48515b621e90c028ed94c6f71bc03fa"
+    },
+    {
+      "path": "skills/roblox-ui-packs/agents",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d24b4566a1d3dbd53ff0f843bc9fd22bcc7af0f7",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/d24b4566a1d3dbd53ff0f843bc9fd22bcc7af0f7"
+    },
+    {
+      "path": "skills/roblox-ui-packs/agents/openai.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de832e7525ea6c688058a2d941a7d448a57a3707",
+      "size": 207,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/de832e7525ea6c688058a2d941a7d448a57a3707"
+    },
+    {
+      "path": "skills/roblox-ui-packs/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fcb253779935eec9e9cf79f5e28e35040b30d1b1",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/fcb253779935eec9e9cf79f5e28e35040b30d1b1"
+    },
+    {
+      "path": "skills/roblox-ui-packs/assets/public-packs.zip",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12be580af7297d8eb1fc0a6f014f2b6ea59f88ec",
+      "size": 4745582,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/12be580af7297d8eb1fc0a6f014f2b6ea59f88ec"
+    },
+    {
+      "path": "skills/roblox-ui-packs/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5a68d53f9802dbff4747f372cb1b7aeced7c0d2c",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/5a68d53f9802dbff4747f372cb1b7aeced7c0d2c"
+    },
+    {
+      "path": "skills/roblox-ui-packs/scripts/check_update.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "024a0424d5f1b638df685fc9a90c62385b1d7f0b",
+      "size": 1845,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/024a0424d5f1b638df685fc9a90c62385b1d7f0b"
+    },
+    {
+      "path": "skills/roblox-ui-packs/scripts/games.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01dd5c839008eb37b626489a358479f53346e414",
+      "size": 10985,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/01dd5c839008eb37b626489a358479f53346e414"
+    },
+    {
+      "path": "skills/roblox-ui-packs/scripts/icons.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "857167a6001bd255f21be711eb21ecbd70c67629",
+      "size": 7210,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/857167a6001bd255f21be711eb21ecbd70c67629"
+    },
+    {
+      "path": "skills/roblox-ui-packs/scripts/packs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "058e0f22949e062e70f1b68ff0b2d37741761fc4",
+      "size": 9442,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/058e0f22949e062e70f1b68ff0b2d37741761fc4"
+    },
+    {
+      "path": "skills/roblox-ui-packs/scripts/remix.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ad104b93dfa1b174e0df3c465601cd3c887ccd5",
+      "size": 9743,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/1ad104b93dfa1b174e0df3c465601cd3c887ccd5"
+    },
+    {
+      "path": "skills/roblox-ui-packs/scripts/render.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c1a5e62c01c917dac02e6b3de998cfb15bd99ed",
+      "size": 4175,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/5c1a5e62c01c917dac02e6b3de998cfb15bd99ed"
+    },
+    {
+      "path": "skills/roblox-ui-packs/scripts/styles.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "869b2e5e0a85897f1d9afc7e922952a4d621625b",
+      "size": 8561,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/869b2e5e0a85897f1d9afc7e922952a4d621625b"
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3719aba46dc4d7d0a65a6b85bc84c8cd9aa600b3",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/3719aba46dc4d7d0a65a6b85bc84c8cd9aa600b3"
+    },
+    {
+      "path": "tests/test_gameplay.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2db47633753dce2727417441db13c96550b3a135",
+      "size": 10959,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/2db47633753dce2727417441db13c96550b3a135"
+    },
+    {
+      "path": "tests/test_ui_bundle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "866fb5b2d9e357f194595f322368c8d82f83f23e",
+      "size": 3464,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/866fb5b2d9e357f194595f322368c8d82f83f23e"
+    },
+    {
+      "path": "tests/test_ui_games.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fabfed31196d5cb1e8573f259a21944a44c44f5",
+      "size": 4632,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/6fabfed31196d5cb1e8573f259a21944a44c44f5"
+    },
+    {
+      "path": "tests/test_ui_icons.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d679a8d2f01ba0fe735715d226b5f4a7eb5a2294",
+      "size": 4208,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/d679a8d2f01ba0fe735715d226b5f4a7eb5a2294"
+    },
+    {
+      "path": "tests/test_ui_packs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f3ee907f4c81f600f05d7d9ed41cda28da8d182",
+      "size": 4738,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/6f3ee907f4c81f600f05d7d9ed41cda28da8d182"
+    },
+    {
+      "path": "tests/test_ui_styles.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e6926a6edc4526913d0fc578be2539991ea31bc",
+      "size": 4980,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/1e6926a6edc4526913d0fc578be2539991ea31bc"
+    },
+    {
+      "path": "tests/test_ui_updates.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb496b5f378917391428f54a9bd39e81aecf5be5",
+      "size": 2787,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/eb496b5f378917391428f54a9bd39e81aecf5be5"
+    },
+    {
+      "path": "tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a83d8ea2892ee64a5827df193e5e7d7ca55684bb",
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/trees/a83d8ea2892ee64a5827df193e5e7d7ca55684bb"
+    },
+    {
+      "path": "tools/bundle_ui.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5cf68ba25b17e04fdcb785c79d027dfb044a476",
+      "size": 2893,
+      "url": "https://api.github.com/repos/Intelfy-Co/virality-skills/git/blobs/c5cf68ba25b17e04fdcb785c79d027dfb044a476"
+    }
+  ],
+  "truncated": false
+}

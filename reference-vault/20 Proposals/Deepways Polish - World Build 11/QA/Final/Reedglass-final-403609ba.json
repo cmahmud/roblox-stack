@@ -1,0 +1,239 @@
+{
+  "bellEnvelope": {
+    "1": {
+      "revised": true,
+      "staticCandidates": [],
+      "wetCellChecks": 27
+    },
+    "2": {
+      "revised": true,
+      "staticCandidates": [],
+      "wetCellChecks": 27
+    },
+    "3": {
+      "revised": true,
+      "staticCandidates": [],
+      "wetCellChecks": 36
+    },
+    "4": {
+      "revised": true,
+      "staticCandidates": [],
+      "wetCellChecks": 27
+    },
+    "5": {
+      "revised": true,
+      "staticCandidates": [],
+      "wetCellChecks": 27
+    },
+    "6": {
+      "revised": false,
+      "staticCandidates": [],
+      "wetCellChecks": 60
+    }
+  },
+  "mode": "final",
+  "modelsRead": 19,
+  "originalZeroAlarm": {
+    "minByBell": {
+      "1": 0.7543,
+      "2": 1.9642,
+      "3": 8.0674,
+      "4": 0.165,
+      "5": 0.1068,
+      "6": 28.0882
+    },
+    "minimum": 0.1068,
+    "pairs": 78,
+    "pairsBelow1": 8,
+    "samplesBelow1": 848,
+    "tested": 2059200
+  },
+  "projectedPieceScreen": {
+    "closeSamples": 37853,
+    "closest": [
+      {
+        "bell": 4,
+        "close": 6348,
+        "minGap": 0.3699,
+        "other": "ray2",
+        "possible": 0,
+        "tt": 315.45
+      },
+      {
+        "bell": 1,
+        "close": 6751,
+        "minGap": 0.5182,
+        "other": "ray1",
+        "possible": 0,
+        "tt": 805.85
+      },
+      {
+        "bell": 2,
+        "close": 13252,
+        "minGap": 0.6971,
+        "other": "ray1",
+        "possible": 0,
+        "tt": 1101.2
+      },
+      {
+        "bell": 5,
+        "close": 3849,
+        "minGap": 0.9146,
+        "other": "ray2",
+        "possible": 0,
+        "tt": 784.5
+      }
+    ],
+    "possible": 0,
+    "scope": "Modeled conservative authored part boxes including tails, tips, and tendrils. Applies a center-based broad screen, then projected disjointness on one or more axes for every near pair sampled. Does not cover varying alarm or live frame timing."
+  },
+  "revised": {
+    "0": {
+      "minByBell": {
+        "1": 4.5341,
+        "2": 5.9262,
+        "3": 8.4602,
+        "4": 4.4436,
+        "5": 4.4536,
+        "6": 28.0882
+      },
+      "minimum": 4.4436,
+      "pairs": 78,
+      "pairsBelow1": 0,
+      "samplesBelow1": 0,
+      "tested": 2059200
+    },
+    "0.5": {
+      "minByBell": {
+        "1": 4.7465,
+        "2": 5.9262,
+        "3": 8.4602,
+        "4": 4.7248,
+        "5": 4.4536,
+        "6": 28.0882
+      },
+      "minimum": 4.4536,
+      "pairs": 78,
+      "pairsBelow1": 0,
+      "samplesBelow1": 0,
+      "tested": 2059200
+    },
+    "1": {
+      "minByBell": {
+        "1": 5.0291,
+        "2": 5.9262,
+        "3": 8.4602,
+        "4": 5.0427,
+        "5": 4.4536,
+        "6": 28.0882
+      },
+      "minimum": 4.4536,
+      "pairs": 78,
+      "pairsBelow1": 0,
+      "samplesBelow1": 0,
+      "tested": 2059200
+    }
+  },
+  "sceneryParts": 161,
+  "scope": "22 min at 0.05s. Center checks are NOT intersections. Constant alarm scenarios plus a separate variable alarm stress check: loach versus bell only, varying elapsed diver proximity at 30, 20, 14 Hz integration steps. Seed 72911. Not abrupt streaming or generalized proof of clearance. Padded orbit boxes use live 4-stud wet-cell mask, captured before model-only changes. No Terrain edits. Static check compares boxes of local scenery with centers in Reedglass, excluding animated actors and bubbles. Not a rendering, device or network test.",
+  "sha256": "403609ba4f88b240feaad3ff42c3c1a6d73ffa20046e459e8cca6d6db120b173",
+  "target": "Case Clicker - Deepways Polish World Build 11.rbxlx",
+  "variableAlarm": [
+    {
+      "checks": 2376000,
+      "close": 4545,
+      "closest": [
+        {
+          "bell": 4,
+          "close": 1455,
+          "minGap": 1.2703,
+          "other": "fish10 diver",
+          "possible": 0,
+          "tt": 98.1667
+        },
+        {
+          "bell": 4,
+          "close": 1161,
+          "minGap": 1.4058,
+          "other": "fish9 diver",
+          "possible": 0,
+          "tt": 294.7333
+        },
+        {
+          "bell": 1,
+          "close": 296,
+          "minGap": 1.5458,
+          "other": "fish5 diver",
+          "possible": 0,
+          "tt": 878.6667
+        }
+      ],
+      "dt": 0.03333333333333333,
+      "possible": 0
+    },
+    {
+      "checks": 1584000,
+      "close": 2943,
+      "closest": [
+        {
+          "bell": 4,
+          "close": 1045,
+          "minGap": 1.2967,
+          "other": "fish10 diver",
+          "possible": 0,
+          "tt": 1213.75
+        },
+        {
+          "bell": 4,
+          "close": 596,
+          "minGap": 1.3603,
+          "other": "fish9 diver",
+          "possible": 0,
+          "tt": 348.4
+        },
+        {
+          "bell": 4,
+          "close": 437,
+          "minGap": 1.4968,
+          "other": "fish8 diver",
+          "possible": 0,
+          "tt": 763.85
+        }
+      ],
+      "dt": 0.05,
+      "possible": 0
+    },
+    {
+      "checks": 1108800,
+      "close": 2238,
+      "closest": [
+        {
+          "bell": 4,
+          "close": 743,
+          "minGap": 1.1899,
+          "other": "fish10 diver",
+          "possible": 0,
+          "tt": 1141.7143
+        },
+        {
+          "bell": 4,
+          "close": 458,
+          "minGap": 1.4484,
+          "other": "fish9 diver",
+          "possible": 0,
+          "tt": 979.6429
+        },
+        {
+          "bell": 4,
+          "close": 363,
+          "minGap": 1.6777,
+          "other": "fish8 diver",
+          "possible": 0,
+          "tt": 97.7857
+        }
+      ],
+      "dt": 0.07142857142857142,
+      "possible": 0
+    }
+  ]
+}

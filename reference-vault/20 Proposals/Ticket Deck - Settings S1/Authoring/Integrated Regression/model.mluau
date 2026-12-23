@@ -1,0 +1,136 @@
+
+local count=0
+local function eq(actual,expected,context)
+    count+=1
+    assert(actual==expected,(context or "")..": expected "..tostring(expected).."; got "..tostring(actual))
+end
+local function sameMap(one,two,key)
+    for k,v in pairs(one) do eq(v,two[k],key or tostring(k)) end
+    for k,v in pairs(two) do eq(v,one[k],key or tostring(k)) end
+end
+local model=Settings.new({initial={autoSell=true,autoSellRarities={[1]=true},autoSellMaxRap=200,skipAnimation=true}})
+eq(model:get("autoSell"),false,"cannot seed safety")
+eq(model:get("skipAnimation"),false,"no owned skip seed")
+eq(model:get("saleConfirm"),true,"sale defaults")
+eq(model:get("tradeRequests"),true,"trade defaults")
+eq(model:get("uiScale"),100,"safe ui scale default")
+eq(model:get("overheadRap"),true,"overhead visible")
+eq(model:get("graphicsPreset"),"Auto","free GPU preference")
+eq(model:get("reducedMotion"),false,"preserve original motion")
+local ok,why=model:set("skipAnimation",true)
+eq(ok,false);eq(why,"gamepass-required")
+eq(model:get("skipAnimation"),false)
+eq(model:setSkipOwned(true),true)
+eq(model:set("skipAnimation",true),true)
+eq(model:get("skipAnimation"),true)
+eq(model:setSkipOwned(false),true)
+eq(model:get("skipAnimation"),false,"revoked skip entitlement disarms")
+eq(model:set("saleConfirm",false),true)
+eq(model:set("confirmRebirth",false),false,"mandatory Rebirth confirm not configurable")
+eq(model:set("rebirthConfirm",false),false)
+eq(model:get("rebirthConfirm"),nil)
+local r=Settings.new()
+local yes,msg=r:set("autoSell",true)
+eq(yes,false);eq(msg,"choose-max-rap")
+eq(r:set("autoSellMaxRap",100),true)
+yes,msg=r:set("autoSell",true)
+eq(yes,false);eq(msg,"choose-rarities")
+local external={[4]=true}
+eq(r:set("autoSellRarities",external),true)
+external[7]=true
+eq(r:get("autoSellRarities")[7],nil,"caller cannot widen active set")
+eq(table.isfrozen(r:get("autoSellRarities")),true)
+eq(table.isfrozen(r:snapshot()),true)
+for n=1,8 do
+    for j=0,200 do
+        for _,locked in ipairs({true,false}) do
+            for _,protected in ipairs({true,false}) do
+                local row={rarity=n,unitRap=j,locked=locked,protected=protected}
+                eq(r:shouldAutoSell(row),false,"disabled even with configured rules")
+            end
+        end
+    end
+end
+local setMasks={1,2,8,45,64,77,128,255}
+local rules=0
+for _,mask in ipairs(setMasks) do
+    local filter={}
+    for rarity=1,8 do if bit32.band(mask,2^(rarity-1))~=0 then filter[rarity]=true end end
+    for _,cutoff in ipairs({1,35,100,999999,9007199254740991}) do
+        eq(r:set("autoSellRarities",filter),true)
+        eq(r:set("autoSellMaxRap",cutoff),true)
+        eq(r:get("autoSell"),false,"changing filters disarms")
+        eq(r:set("autoSell",true),true)
+        eq(r:set("autoSellMaxRap",cutoff),true)
+        eq(r:get("autoSell"),true,"same threshold is not change")
+        local before=r:snapshot()
+        for rarity=1,8 do
+            for _,rap in ipairs({0,1,29,35,99,cutoff-1,cutoff,cutoff+1,9007199254740991}) do
+                for _,locked in ipairs({false,true}) do
+                    for _,protected in ipairs({false,true}) do
+                        local copy={rarity=rarity,unitRap=rap,locked=locked,protected=protected}
+                        local actual,reason=r:shouldAutoSell(copy)
+                        local want=filter[rarity]==true and rap<=cutoff and not locked and not protected
+                        eq(actual,want,"AND rarity, RAP cutoff and protection")
+                        if locked and rap<=9007199254740991 and filter[rarity] then
+                            eq(reason,"protected-accessory","locked never yields")
+                        end
+                        eq(copy.locked,locked,"preview cannot change the row")
+                        eq(copy.unitRap,rap)
+                        rules+=1
+                    end
+                end
+            end
+        end
+        sameMap(before,r:snapshot(),"preview cannot change prefs")
+        eq(r:set("autoSell",false),true)
+    end
+end
+local invalidValue={"","0x10"," 1","1A","١","1e3","-1","+12","9007199254740992","1.2","6,000",{},false,1.2,0/0,math.huge,-1}
+for _,x in ipairs(invalidValue) do
+    eq(Settings.parseRap(x),nil,"bad RAP input")
+    eq(r:set("autoSellMaxRap",x),false,"invalid threshold not applied")
+end
+eq(Settings.parseRap("000100"),100)
+eq(Settings.parseRap("0"),0)
+eq(Settings.parseRap("9007199254740991"),9007199254740991)
+for _,v in ipairs({0,89,116,1000,90.4,false,0/0,math.huge}) do eq(r:set("uiScale",v),false,"safe scale bound") end
+for _,v in ipairs({-1,61,100,800,61.5,false,math.huge}) do eq(r:set("hudTransparency",v),false,"safe opacity bound") end
+for _,v in ipairs({90,91,100,115}) do eq(r:set("uiScale",v),true) end
+for _,v in ipairs({0,10,30,60}) do eq(r:set("hudTransparency",v),true) end
+for _,c in ipairs({"masterVolume","ambienceVolume","uiVolume","radiosVolume"}) do
+    for k=0,100 do eq(r:set(c,k),true,"volume precision");eq(r:get(c),k) end
+    for _,bad in ipairs({-1,101,100.1,math.huge,0/0,"0",false}) do eq(r:set(c,bad),false,"volume range") end
+end
+local edits={General={skipAnimation=true,saleConfirm=false,tradeRequests=false,autoSellRarities={[1]=true},autoSellMaxRap=25},
+    Interface={uiScale=90,hudTransparency=60,overheadRap=false,walletPosition="Docked"},
+    Audio={masterVolume=0,ambienceVolume=10,uiVolume=20,radiosVolume=30},
+    Performance={graphicsPreset="Low",shadows=false,particles=false,environmentEffects=false,reducedMotion=true},
+}
+for _,category in ipairs({"General","Interface","Audio","Performance","All"}) do
+    local m=Settings.new({skipOwned=true})
+    for c,row in pairs(edits) do
+        for k,v in pairs(row) do eq(m:set(k,v),true,k) end
+    end
+    eq(m:set("autoSell",true),true)
+    local before=m:snapshot()
+    local ok,_,changed=m:reset(category)
+    eq(ok,true)
+    eq(m:get("skipOwned"),true)
+    for c,keys in pairs(Settings.categories) do
+        for _,k in ipairs(keys) do
+            eq(m:get(k),if c==category or category=="All" then Settings.defaults[k] else before[k],k.." reset partition")
+            eq(changed[k],(c==category or category=="All") and true or nil,k.." change partition")
+        end
+    end
+end
+-- Equivalence is by structural content, not object identity.
+eq(r:set("autoSellRarities",{[1]=true}),true)
+eq(r:set("autoSellMaxRap",120),true)
+eq(r:set("autoSell",true),true)
+eq(r:set("autoSellRarities",{[1]=true}),true)
+eq(r:get("autoSell"),true)
+eq(r:set("autoSellRarities",{[1]=true,[2]=true}),true)
+eq(r:get("autoSell"),false,"expanded rule needs new opt-in")
+print("PASS: checks="..count.." auto_sell_vectors="..rules.." resets=4+global")
+

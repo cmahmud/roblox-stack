@@ -1,0 +1,56 @@
+
+local priorFocusChecks=checks
+fresh(1,500,2500,true)
+entered();typeQty("27")
+UIS.TouchEnabled=true
+local field=qbox()
+local home=panel.Position.Y.Offset
+local originalReceipt=receipt
+UIS.OnScreenKeyboardVisible=true
+UIS.OnScreenKeyboardPosition={Y=290}
+field:CaptureFocus()
+eq(quantityDraft.focused,true,"text edit tracked")
+eq(field.CursorPosition,3,"initial cursor")
+eq(field.SelectionStart,1,"initial selection")
+expect(panel.Position.Y.Offset < home,"raised while covered")
+expect(panel.Position.Y.Offset+panel.Size.Y.Offset <= UIS.OnScreenKeyboardPosition.Y-root.AbsolutePosition.Y or panel.Position.Y.Offset==4,"avoid keyboard where height permits")
+local posA=panel.Position.Y.Offset
+UIS.OnScreenKeyboardPosition={Y=500}
+keyboardSignals.OnScreenKeyboardPosition.fn()
+expect(panel.Position.Y.Offset>posA,"measured keyboard updates panel")
+root.AbsoluteSize.X=568;root.AbsoluteSize.Y=268
+surface.reflow(true)
+eq(qbox(),field,"no field replacement during focus")
+eq(quantityDraft.reflowLater,true,"defer reflow until done editing")
+eq(field.Text,"27","preserve typed amount")
+eq(panel.Position.X.Offset,math.max(0,math.floor((root.AbsoluteSize.X-panel.Size.X.Offset)*.5)),"recenter without replacing edit")
+UIS.OnScreenKeyboardVisible=false
+keyboardSignals.OnScreenKeyboardVisible.fn()
+eq(panel.Position.Y.Offset,home,"restore position without keyboard")
+field:ReleaseFocus()
+eq(quantityDraft.focused~=true,true,"end edit")
+eq(qbox()~=field,true,"deferred layout now applied")
+eq(quantityDraft.reflowLater,nil,"consume deferred state")
+eq(qbox().Text,"27","amount survives edit + pose shift + reflow")
+eq(receipt,originalReceipt,"Done/focus lost never opens")
+eq(balance,2500,"Done/focus lost never debits")
+eq(sf.MockPickerCost,675,"recompute live total")
+local x=n("CloseQuantity")
+local input=qbox()
+local minus=n("CaseQuantityMinus")
+local plus=n("CaseQuantityPlus")
+local max=n("CaseQuantityMax")
+local total=n("QuantityTotal")
+local helpers=n("QuantityLimit")
+local status=n("QuantityStatus")
+local submit=n("ConfirmQuantity")
+expect(x.y+x.h<=input.y,"close/header separated from inputs")
+expect(minus.x+minus.w<=input.x and input.x+input.w<=plus.x and plus.x+plus.w<=max.x,"disjoint stepper controls")
+for _,ctl in ipairs({input,minus,plus,max,submit,x}) do
+    expect(ctl.h>=48 and ctl.w>=48,"all focused controls including textbox at least 48×48")
+end
+expect(total.y>=input.y+input.h and status.y>=total.y+total.h,"stacked input total and message without overlap")
+expect(status.y+status.h<=submit.y,"total's status doesn't overlap Open")
+expect(not helpers.Visible or (helpers.y>=input.y+input.h and helpers.y+helpers.h<=total.y),"optional helper uses separate lane")
+print("PASS: focus_checks="..(checks-priorFocusChecks).." measured keyboard reposition, draft survival, explicit commit, disjoint 48px hit lanes")
+

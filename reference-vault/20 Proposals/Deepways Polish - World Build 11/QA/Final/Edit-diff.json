@@ -1,0 +1,42 @@
+{
+  "addedClasses": {},
+  "anchorsMatched": 19896,
+  "changedCollisionOrNames": [],
+  "changedColors": [
+    "Workspace/CC06 Twilight/classic_faces/Stratum Â· grounded fracture",
+    "Workspace/Terrain11/Tor 184,457/Bedded spur",
+    "Workspace/CC06 Twilight/classic_faces/Stratum Â· grounded fracture",
+    "Workspace/CC06 Twilight/classic_faces/Stratum Â· grounded fracture",
+    "Workspace/CC06 Twilight/classic_faces/Stratum Â· higher split",
+    "Workspace/CC06 Twilight/classic_faces/Stratum Â· grounded fracture"
+  ],
+  "changedPartMaterials": [],
+  "changedScripts": [],
+  "guiPropertiesEqual": true,
+  "lostClasses": {},
+  "movedBells": 35,
+  "movedNonBells": [
+    "Workspace/CC05 Expansion/farshore/Sheeted stone flue",
+    "Workspace/CC05 Expansion/farshore/Flue cap"
+  ],
+  "movedSolidParts": [],
+  "new": {
+    "bytes": 82538615,
+    "parts": 19896,
+    "sha256": "403609ba4f88b240feaad3ff42c3c1a6d73ffa20046e459e8cca6d6db120b173",
+    "solidParts": 4685
+  },
+  "ok": true,
+  "old": {
+    "bytes": 82535666,
+    "parts": 19896,
+    "sha256": "c7a032d8f1f599c1f2b8daee32a3c67c603da1f294e7d384ed7ec314ad2bd42d",
+    "solidParts": 4685
+  },
+  "onlyExpectedFlueChanges": true,
+  "otherPoses": 0,
+  "sources": 30,
+  "starterGuiChildrenAndScreenGui": [],
+  "testObjects": [],
+  "unchangedScripts": true
+}

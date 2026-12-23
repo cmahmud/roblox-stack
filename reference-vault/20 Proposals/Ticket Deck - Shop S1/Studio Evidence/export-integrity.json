@@ -1,0 +1,303 @@
+{
+  "Desktop": {
+    "file": "Shop S1 - Desktop Gameplay.mp4",
+    "size": 15325921,
+    "sha256": "79d630f143ee647af87527145d8841428118df5c15d011119eea9792b901bd18",
+    "frames": 1542,
+    "decoded": 1542,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 25.7,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        1.969
+      ],
+      [
+        138,
+        1.197
+      ],
+      [
+        771,
+        1.285
+      ],
+      [
+        1534,
+        1.043
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "D",
+        "source": "2026-12-16 11-10-51.mov",
+        "sourceStart": 8.733333333333333,
+        "sourceEnd": 34.43333333333333,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 0,
+        "endFrame": 1542,
+        "verifiedSound": {
+          "peak": 0.4502,
+          "rms": 0.02844,
+          "signalTenths": 60,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Desktop: browse all six gamepasses, preview Skip Animation ownership, Custom Tag text and chroma (VIP prerequisite), extend 2\u00d7 Luck, mock Case-Bux packs, and invalid, successful, and already-tried code states"
+      }
+    ],
+    "sourceFileSha256": {
+      "2026-12-16 11-10-51.mov": "18d9a91b4b78f739b6462f63a87dfafcea192696f95ab5e1790284a7cbf6e5b9"
+    }
+  },
+  "Mobile": {
+    "file": "Shop S1 - Mobile Gameplay.mp4",
+    "size": 7976503,
+    "sha256": "76a992ffa0a6a392185037e17bff67d76cd6755b530ceee1f2e6c7be22c339b1",
+    "frames": 903,
+    "decoded": 903,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 15.05,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        1.886
+      ],
+      [
+        93,
+        1.867
+      ],
+      [
+        178,
+        1.809
+      ],
+      [
+        194,
+        1.804
+      ],
+      [
+        234,
+        1.624
+      ],
+      [
+        274,
+        1.617
+      ],
+      [
+        290,
+        1.596
+      ],
+      [
+        362,
+        1.722
+      ],
+      [
+        434,
+        1.704
+      ],
+      [
+        450,
+        0.542
+      ],
+      [
+        540,
+        0.567
+      ],
+      [
+        631,
+        0.57
+      ],
+      [
+        647,
+        0.568
+      ],
+      [
+        719,
+        0.534
+      ],
+      [
+        792,
+        0.526
+      ],
+      [
+        808,
+        0.555
+      ],
+      [
+        852,
+        0.677
+      ],
+      [
+        895,
+        0.673
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "P",
+        "source": "2026-12-16 11-11-49.mov",
+        "sourceStart": 0.55,
+        "sourceEnd": 3.65,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 0,
+        "endFrame": 186,
+        "verifiedSound": {
+          "peak": 0.44357,
+          "rms": 0.039437,
+          "signalTenths": 13,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Portrait: BLOOM cosmetic reward preview and switch through passes, all five currency packages and boosts"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 11-11-49.mov",
+        "sourceStart": 12.05,
+        "sourceEnd": 13.65,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 186,
+        "endFrame": 282,
+        "verifiedSound": {
+          "peak": 0.44138,
+          "rms": 0.027394,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Portrait: 15-minute boost review"
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 11-11-49.mov",
+        "sourceStart": 17.983333333333334,
+        "sourceEnd": 20.65,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 282,
+        "endFrame": 442,
+        "verifiedSound": {
+          "peak": 0.06299,
+          "rms": 0.004422,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Portrait: confirm the boost; time extends, 2\u00d7 multiplier stays unchanged"
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 11-12-24.mov",
+        "sourceStart": 0.9,
+        "sourceEnd": 4.183333333333334,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "fromFrame": 442,
+        "endFrame": 639,
+        "verifiedSound": {
+          "peak": 0.44092,
+          "rms": 0.019143,
+          "signalTenths": 3,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Landscape: 115% UI scale, accessible upper-left close, active boost and currency list"
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 11-12-24.mov",
+        "sourceStart": 6.95,
+        "sourceEnd": 9.633333333333333,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "fromFrame": 639,
+        "endFrame": 800,
+        "verifiedSound": {
+          "peak": 0.44153,
+          "rms": 0.021122,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Landscape: larger text/scroll layout and retained BLOOM cosmetic preview"
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 11-12-24.mov",
+        "sourceStart": 14.216666666666667,
+        "sourceEnd": 15.933333333333334,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "fromFrame": 800,
+        "endFrame": 903,
+        "verifiedSound": {
+          "peak": 0.43835,
+          "rms": 0.026434,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Landscape: close Shop and return to the HUD with balance unchanged"
+      }
+    ],
+    "sourceFileSha256": {
+      "2026-12-16 11-11-49.mov": "cc1c2f974b8ec45e09953fa000f4a8ddd7c4878e39920eb03e60e7a34caaaa26",
+      "2026-12-16 11-12-24.mov": "b8e0fd471587a7fa9677f2460a2c822e88023f66eff01101635c79e43983c32f"
+    }
+  }
+}

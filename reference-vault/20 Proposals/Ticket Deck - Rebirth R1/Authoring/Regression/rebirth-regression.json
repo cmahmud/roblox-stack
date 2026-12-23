@@ -1,0 +1,226 @@
+{
+  "place_sha256": "266623ac91a6898dcca15e6a2dceaefb444bf79ec6620a04548b0e3c89f9cb5c",
+  "client_sha256": "d1635c751de44e93aed06e422c7c5a8e5968083258ed36ad6996fc3c99013e31",
+  "xml_unchanged_except_ui_script": true,
+  "model_sha256": "f58400270e2252bac91876737c222defe94fe557d51e59660648968bfcdd63aa",
+  "compile": {
+    "elapsed_ms": 1878,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "Compiled 45 scripts\n",
+        "ms": 1878,
+        "passed": true,
+        "seed": 1,
+        "test": "<check>"
+      }
+    ]
+  },
+  "results": [
+    {
+      "runner": "pinned-rbx-headless-0.6.1",
+      "name": "quote",
+      "wall_ms": 46.7,
+      "fixture_sha256": "cb9eece87f798d36badf38b691b1cd87fcb8e77b985efe151045c335ab631653",
+      "generated_sha256": "cb9eece87f798d36badf38b691b1cd87fcb8e77b985efe151045c335ab631653",
+      "exit": 0,
+      "stdout": "{\"elapsed_ms\":41,\"failed\":0,\"passed\":2,\"results\":[{\"log\":\"PASS: checks=11471 quotes=1124 eligible=951 below=173 exact_above_SAFE_MAX=352 spends=8\\n\",\"ms\":40,\"passed\":true,\"seed\":117,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmp_qebhon5/quote.luau\"},{\"log\":\"PASS: checks=11471 quotes=1124 eligible=951 below=173 exact_above_SAFE_MAX=352 spends=8\\n\",\"ms\":40,\"passed\":true,\"seed\":118,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmp_qebhon5/quote.luau\"}]}\n",
+      "stderr": "",
+      "negative": null,
+      "report": {
+        "elapsed_ms": 41,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=11471 quotes=1124 eligible=951 below=173 exact_above_SAFE_MAX=352 spends=8\n",
+            "ms": 40,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmp_qebhon5/quote.luau"
+          },
+          {
+            "log": "PASS: checks=11471 quotes=1124 eligible=951 below=173 exact_above_SAFE_MAX=352 spends=8\n",
+            "ms": 40,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmp_qebhon5/quote.luau"
+          }
+        ]
+      }
+    },
+    {
+      "runner": "pinned-rbx-headless-0.6.1",
+      "name": "bad-eligibility",
+      "wall_ms": 22.0,
+      "fixture_sha256": "f02f35ee11de14753026888da6c54fa2ef57d68e30b5bd7094471945302fa0cf",
+      "generated_sha256": "f02f35ee11de14753026888da6c54fa2ef57d68e30b5bd7094471945302fa0cf",
+      "exit": 1,
+      "stdout": "{\"elapsed_ms\":16,\"failed\":1,\"passed\":0,\"results\":[{\"log\":\"exit status: 2\\nruntime error: /private/tmp/caseclicker-rebirth-r1/qa/tmp2292mi0h/bad-eligibility.luau:1383: vector 3 eligibility expected false got true\\n/private/tmp/caseclicker-rebirth-r1/qa/tmp2292mi0h/bad-eligibility.luau:1383 function eq\\n/private/tmp/caseclicker-rebirth-r1/qa/tmp2292mi0h/bad-eligibility.luau:1391\\nserver:437\\n\\nstack traceback:\\n\\t[C]: in ?\\n\\t[C]: in function 'error'\\n\\tscheduler:166: in function 'run'\\n\\tserver:426: in function <server:424>\\n\",\"ms\":16,\"passed\":false,\"seed\":117,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmp2292mi0h/bad-eligibility.luau\"}]}\n",
+      "stderr": "",
+      "negative": "eligibility",
+      "report": {
+        "elapsed_ms": 16,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-rebirth-r1/qa/tmp2292mi0h/bad-eligibility.luau:1383: vector 3 eligibility expected false got true\n/private/tmp/caseclicker-rebirth-r1/qa/tmp2292mi0h/bad-eligibility.luau:1383 function eq\n/private/tmp/caseclicker-rebirth-r1/qa/tmp2292mi0h/bad-eligibility.luau:1391\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 16,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmp2292mi0h/bad-eligibility.luau"
+          }
+        ]
+      }
+    },
+    {
+      "runner": "pinned-rbx-headless-0.6.1",
+      "name": "bad-remainder-carry",
+      "wall_ms": 21.6,
+      "fixture_sha256": "72c3fffb7450b3c6c835bc88cd4439cceab3800c5e7c8e6ed8dfa008d983178c",
+      "generated_sha256": "72c3fffb7450b3c6c835bc88cd4439cceab3800c5e7c8e6ed8dfa008d983178c",
+      "exit": 1,
+      "stdout": "{\"elapsed_ms\":16,\"failed\":1,\"passed\":0,\"results\":[{\"log\":\"exit status: 2\\nruntime error: /private/tmp/caseclicker-rebirth-r1/qa/tmp2oc_dviq/bad-remainder-carry.luau:1383: vector 12 new whole expected 3 got 2\\n/private/tmp/caseclicker-rebirth-r1/qa/tmp2oc_dviq/bad-remainder-carry.luau:1383 function eq\\n/private/tmp/caseclicker-rebirth-r1/qa/tmp2oc_dviq/bad-remainder-carry.luau:1395\\nserver:437\\n\\nstack traceback:\\n\\t[C]: in ?\\n\\t[C]: in function 'error'\\n\\tscheduler:166: in function 'run'\\n\\tserver:426: in function <server:424>\\n\",\"ms\":16,\"passed\":false,\"seed\":117,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmp2oc_dviq/bad-remainder-carry.luau\"}]}\n",
+      "stderr": "",
+      "negative": "new whole",
+      "report": {
+        "elapsed_ms": 16,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-rebirth-r1/qa/tmp2oc_dviq/bad-remainder-carry.luau:1383: vector 12 new whole expected 3 got 2\n/private/tmp/caseclicker-rebirth-r1/qa/tmp2oc_dviq/bad-remainder-carry.luau:1383 function eq\n/private/tmp/caseclicker-rebirth-r1/qa/tmp2oc_dviq/bad-remainder-carry.luau:1395\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 16,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmp2oc_dviq/bad-remainder-carry.luau"
+          }
+        ]
+      }
+    },
+    {
+      "runner": "pinned-rbx-headless-0.6.1",
+      "name": "inventory-rebirth",
+      "wall_ms": 23.2,
+      "fixture_sha256": "a884ed433033df074ff28d2bedf5ea0af6a68db402cbc0dd4bba052e128b7bb4",
+      "generated_sha256": "a884ed433033df074ff28d2bedf5ea0af6a68db402cbc0dd4bba052e128b7bb4",
+      "exit": 0,
+      "stdout": "{\"elapsed_ms\":17,\"failed\":0,\"passed\":2,\"results\":[{\"log\":\"PASS: checks=426 engaged_inventory_cycles=28\\n\",\"ms\":17,\"passed\":true,\"seed\":117,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmpk61khuzp/inventory-rebirth.luau\"},{\"log\":\"PASS: checks=426 engaged_inventory_cycles=28\\n\",\"ms\":17,\"passed\":true,\"seed\":118,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmpk61khuzp/inventory-rebirth.luau\"}]}\n",
+      "stderr": "",
+      "negative": null,
+      "report": {
+        "elapsed_ms": 17,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=426 engaged_inventory_cycles=28\n",
+            "ms": 17,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmpk61khuzp/inventory-rebirth.luau"
+          },
+          {
+            "log": "PASS: checks=426 engaged_inventory_cycles=28\n",
+            "ms": 17,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmpk61khuzp/inventory-rebirth.luau"
+          }
+        ]
+      }
+    },
+    {
+      "runner": "pinned-rbx-headless-0.6.1",
+      "name": "bad-locked-eligible",
+      "wall_ms": 18.7,
+      "fixture_sha256": "38ecdc2ac62ec804f9ba56a1bc5bc08caeffc17e67988c49517e323fb21baedb",
+      "generated_sha256": "38ecdc2ac62ec804f9ba56a1bc5bc08caeffc17e67988c49517e323fb21baedb",
+      "exit": 1,
+      "stdout": "{\"elapsed_ms\":13,\"failed\":1,\"passed\":0,\"results\":[{\"log\":\"exit status: 2\\nruntime error: /private/tmp/caseclicker-rebirth-r1/qa/tmpoot07awx/bad-locked-eligible.luau:531: eligible exact unlocked RAP: expected 1000000000 got 1001150000000\\n/private/tmp/caseclicker-rebirth-r1/qa/tmpoot07awx/bad-locked-eligible.luau:531 function eq\\n/private/tmp/caseclicker-rebirth-r1/qa/tmpoot07awx/bad-locked-eligible.luau:556\\nserver:437\\n\\nstack traceback:\\n\\t[C]: in ?\\n\\t[C]: in function 'error'\\n\\tscheduler:166: in function 'run'\\n\\tserver:426: in function <server:424>\\n\",\"ms\":12,\"passed\":false,\"seed\":117,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmpoot07awx/bad-locked-eligible.luau\"}]}\n",
+      "stderr": "",
+      "negative": "eligible exact unlocked RAP",
+      "report": {
+        "elapsed_ms": 13,
+        "failed": 1,
+        "passed": 0,
+        "results": [
+          {
+            "log": "exit status: 2\nruntime error: /private/tmp/caseclicker-rebirth-r1/qa/tmpoot07awx/bad-locked-eligible.luau:531: eligible exact unlocked RAP: expected 1000000000 got 1001150000000\n/private/tmp/caseclicker-rebirth-r1/qa/tmpoot07awx/bad-locked-eligible.luau:531 function eq\n/private/tmp/caseclicker-rebirth-r1/qa/tmpoot07awx/bad-locked-eligible.luau:556\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+            "ms": 12,
+            "passed": false,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmpoot07awx/bad-locked-eligible.luau"
+          }
+        ]
+      }
+    },
+    {
+      "runner": "pinned-rbx-headless-0.6.1",
+      "name": "transaction",
+      "wall_ms": 19.5,
+      "fixture_sha256": "27d4f15754efc53439d3e8ef782ac2527f743ae28384d278c1877c7d47291a06",
+      "generated_sha256": "27d4f15754efc53439d3e8ef782ac2527f743ae28384d278c1877c7d47291a06",
+      "exit": 0,
+      "stdout": "{\"elapsed_ms\":14,\"failed\":0,\"passed\":2,\"results\":[{\"log\":\"PASS: checks=1485 transactions=35; duplicate, count-invariant threshold, stale lock change, retained ownership\\n\",\"ms\":14,\"passed\":true,\"seed\":117,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmpqkssetys/transaction.luau\"},{\"log\":\"PASS: checks=1485 transactions=35; duplicate, count-invariant threshold, stale lock change, retained ownership\\n\",\"ms\":14,\"passed\":true,\"seed\":118,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmpqkssetys/transaction.luau\"}]}\n",
+      "stderr": "",
+      "negative": null,
+      "report": {
+        "elapsed_ms": 14,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=1485 transactions=35; duplicate, count-invariant threshold, stale lock change, retained ownership\n",
+            "ms": 14,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmpqkssetys/transaction.luau"
+          },
+          {
+            "log": "PASS: checks=1485 transactions=35; duplicate, count-invariant threshold, stale lock change, retained ownership\n",
+            "ms": 14,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmpqkssetys/transaction.luau"
+          }
+        ]
+      }
+    },
+    {
+      "runner": "pinned-rbx-headless-0.6.1",
+      "name": "view-transitions",
+      "wall_ms": 55.0,
+      "fixture_sha256": "d71eb1042f5a90b618704eb12445cdc89dfafc683bc76ba9d22d252dadb591f6",
+      "generated_sha256": "d71eb1042f5a90b618704eb12445cdc89dfafc683bc76ba9d22d252dadb591f6",
+      "exit": 0,
+      "stdout": "{\"elapsed_ms\":49,\"failed\":0,\"passed\":2,\"results\":[{\"log\":\"PASS: checks=6228 renders=306 transactions=102 stale_detected=102 min_touch=48x48\\n\",\"ms\":49,\"passed\":true,\"seed\":117,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmplan5t79p/view-transitions.luau\"},{\"log\":\"PASS: checks=6228 renders=306 transactions=102 stale_detected=102 min_touch=48x48\\n\",\"ms\":49,\"passed\":true,\"seed\":118,\"test\":\"/private/tmp/caseclicker-rebirth-r1/qa/tmplan5t79p/view-transitions.luau\"}]}\n",
+      "stderr": "",
+      "negative": null,
+      "report": {
+        "elapsed_ms": 49,
+        "failed": 0,
+        "passed": 2,
+        "results": [
+          {
+            "log": "PASS: checks=6228 renders=306 transactions=102 stale_detected=102 min_touch=48x48\n",
+            "ms": 49,
+            "passed": true,
+            "seed": 117,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmplan5t79p/view-transitions.luau"
+          },
+          {
+            "log": "PASS: checks=6228 renders=306 transactions=102 stale_detected=102 min_touch=48x48\n",
+            "ms": 49,
+            "passed": true,
+            "seed": 118,
+            "test": "/private/tmp/caseclicker-rebirth-r1/qa/tmplan5t79p/view-transitions.luau"
+          }
+        ]
+      }
+    }
+  ],
+  "unchanged_shop_model": true
+}

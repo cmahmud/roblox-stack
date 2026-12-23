@@ -1,0 +1,36 @@
+from pathlib import Path
+import hashlib,sys,zipfile,importlib.util,re,json
+base=Path('/tmp/rivetline-r8')
+input=Path.home()/'ROBLOX/Project Knowledge/20 Proposals/Ticket Deck - Rivetline R7/Backups/Ticket Deck - Before Rivetline R8.rbxlx'
+orig=input.read_bytes()
+sha=lambda b:hashlib.sha256(b).hexdigest()
+assert sha(orig)=='11ba0bc61adfa7a1bc32cd91180f00e0b4f0c1a9b2419f2ca1b633018a162864'
+marker=b'<Item class="LocalScript" referent="RBXTD31160AEB3714594B8B95419981104F0">'
+i=orig.index(b'<![CDATA[',orig.index(marker))+9;j=orig.index(b']]>',i)
+before=orig[i:j].decode();src=before
+active=sys.argv[1:] or ['palette','wallet','skip']
+patches={}
+for key in active:
+    p=base/(key+'.py')
+    spec=importlib.util.spec_from_file_location('patch_'+key,p)
+    m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+    next_=m.apply(src)
+    assert next_!=src,key
+    patches[key]=sha(p.read_bytes())
+    src=next_
+assert ']]>' not in src
+bad=r'DataStoreService|:FireServer\(|:InvokeServer\(|:PromptPurchase\(|HttpService:RequestAsync'
+assert not re.search(bad,src)
+data=src.encode()
+new=orig[:i]+data+orig[j:]
+assert new[:i]+orig[i:j]+new[i+len(data):]==orig
+out=base/'work';stem='Ticket Deck v4 - Rivetline R8'
+f=out/(stem+'.rbxlx')
+f.write_bytes(new)
+(out/'Rivetline.R8.client.luau').write_text(src)
+with zipfile.ZipFile(out/(stem+'.zip'),'w',zipfile.ZIP_DEFLATED,compresslevel=7) as z:z.write(f,f.name)
+with zipfile.ZipFile(out/(stem+'.zip')) as z:assert z.read(f.name)==new
+r=dict(backup=sha(orig),place=sha(new),zip=sha((out/(stem+'.zip')).read_bytes()),patches=patches,changed_xml_sources=1)
+(out/'assembly.json').write_text(json.dumps(r,indent=2))
+print(json.dumps(r,indent=2))
+

@@ -1,0 +1,180 @@
+{
+  "1": {
+    "baseTrue": [
+      632,
+      1124
+    ],
+    "baseFalse": [
+      776,
+      1420
+    ],
+    "lidFalse": [
+      304,
+      548
+    ],
+    "lidTrue": [
+      356,
+      656
+    ],
+    "latch1True": [
+      32,
+      56
+    ]
+  },
+  "2": {
+    "baseTrue": [
+      24,
+      36
+    ],
+    "baseFalse": [
+      680,
+      1260
+    ],
+    "lidTrue": [
+      164,
+      288
+    ],
+    "lidFalse": [
+      368,
+      680
+    ],
+    "latch1True": [
+      32,
+      56
+    ]
+  },
+  "3": {
+    "baseTrue": [
+      320,
+      576
+    ],
+    "baseFalse": [
+      504,
+      944
+    ],
+    "lidTrue": [
+      648,
+      1176
+    ],
+    "lidFalse": [
+      80,
+      148
+    ],
+    "latch1True": [
+      44,
+      80
+    ],
+    "latch1False": [
+      24,
+      44
+    ],
+    "latch2True": [
+      44,
+      80
+    ],
+    "latch2False": [
+      24,
+      44
+    ]
+  },
+  "4": {
+    "baseTrue": [
+      776,
+      1400
+    ],
+    "baseFalse": [
+      824,
+      1504
+    ],
+    "lidTrue": [
+      420,
+      768
+    ],
+    "lidFalse": [
+      320,
+      568
+    ],
+    "latch1False": [
+      16,
+      28
+    ],
+    "latch1True": [
+      32,
+      56
+    ]
+  },
+  "5": {
+    "baseTrue": [
+      768,
+      1412
+    ],
+    "baseFalse": [
+      448,
+      820
+    ],
+    "lidTrue": [
+      424,
+      772
+    ],
+    "lidFalse": [
+      80,
+      148
+    ],
+    "latch1True": [
+      48,
+      84
+    ]
+  },
+  "6": {
+    "baseTrue": [
+      396,
+      688
+    ],
+    "baseFalse": [
+      1240,
+      2272
+    ],
+    "lidFalse": [
+      512,
+      936
+    ],
+    "lidTrue": [
+      128,
+      224
+    ],
+    "latch1True": [
+      80,
+      140
+    ],
+    "latch1False": [
+      28,
+      52
+    ]
+  },
+  "7": {
+    "baseTrue": [
+      672,
+      1232
+    ],
+    "baseFalse": [
+      536,
+      1000
+    ],
+    "lidFalse": [
+      112,
+      212
+    ],
+    "lidTrue": [
+      376,
+      652
+    ],
+    "latch1True": [
+      48,
+      84
+    ],
+    "latch2True": [
+      48,
+      84
+    ]
+  }
+}

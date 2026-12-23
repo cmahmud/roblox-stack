@@ -1,0 +1,11 @@
+# Owner QA — hosted private test
+
+- Deployed only to Case Clicker (Private Test), universe 10791243107, place 133744165255328. Creator Dashboard shows published version 24; previous rollback is version 23.
+- Hosted file: `Case Clicker - Owner QA - PRIVATE TEST r2.rbxlx`, SHA-256 `ea2faebc28dd8f93167045d88c92d6725acacbeae71dc5b56cfb3f5b6307ddbe`.
+- Byte-verified release backup: `Backups/Final v2.2.1 - byte-verified before hosted QA.rbxlx`, SHA-256 `de4b555ac47b73382dbc75e7e923ba55ecee989d4337c7761d523eda6b4d6ecd`. Release canonical unchanged. Do not promote the QA file for public launch.
+- As p1lr, join Roblox, open **Settings → QA → Join QA server**. Open **Settings → QA** again in the reserved server to edit this session. Normal rejoin returns to the real save. For Skip, turn the simulated entitlement on in QA and then turn the normal Skip setting on.
+- Only the exact private-test place and creator can enable the panel. The actual player identity is checked again on the server. Regular servers expose only the teleport action for the owner; reserved owner QA uses a fresh memory adapter, denies other users before opening any profiles, and never calls the real DataStore. The simulation does not grant actual Roblox ownership or enable a sale.
+- Scope: wallet, Tix and fraction, upgrades, rebirths, Q3 charges, statistics, supported test item stacks, inventory reset, humanoid health/movement/respawn and four in-experience pass toggles.
+- Changes are limited to Bootstrap and TicketDeckV4 script sources. 90/90 compiled; 12/12 existing suites passed; hosted fixture verified unauthorized caller denial, owner wallet and Skip changes, six inactive deployment cases and zero real DataStore calls in the reserved path. Creator Dashboard confirmed version 24 and private audience was verified before publish; no audience or sales changes submitted. QA button directly observed in the Roblox client on p1lr. Individual live controls not re-verified in this deployment as the owner was using the client.
+- Roblox official [reserved server routing](https://create.roblox.com/docs/projects/teleport-private-servers).
+- This is a test tool, not a fix for rapid Open Again; the existing release gates still apply.

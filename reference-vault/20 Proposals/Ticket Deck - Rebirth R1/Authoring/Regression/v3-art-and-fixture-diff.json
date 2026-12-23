@@ -1,0 +1,8 @@
+{
+  "v2_place_sha256": "07dd6330592b9c4607bace4acb1beaa07b00f0c1628ebf3acd2495f21180bb95",
+  "v3_place_sha256": "266623ac91a6898dcca15e6a2dceaefb444bf79ec6620a04548b0e3c89f9cb5c",
+  "v3_qa_sha256": "66b3c8dd676a660a79ac543091020f09a921d90100befd3232640a317b391320",
+  "v2_to_v3_only_art_source_changed": true,
+  "qa_matches_release_except_fixture": true,
+  "untested": "Rendered pixel fidelity, actual Studio input and sound are not covered by this harness."
+}

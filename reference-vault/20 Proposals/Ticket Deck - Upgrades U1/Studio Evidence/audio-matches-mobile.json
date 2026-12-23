@@ -1,0 +1,63 @@
+{
+  "P": [
+    {
+      "file": "Upgrades U1 - Mobile Gameplay.mp4",
+      "fromSec": 0.0,
+      "toSec": 8.0,
+      "matches": [
+        {
+          "timeSec": 0.6203,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99992
+        },
+        {
+          "timeSec": 6.0176,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.82,
+          "correlation": 0.99971
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U1 - Mobile Gameplay.mp4",
+      "fromSec": 8.0,
+      "toSec": 16.2,
+      "matches": [
+        {
+          "timeSec": 14.1265,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99904
+        },
+        {
+          "timeSec": 14.4654,
+          "sample": "volume_slider.ogg",
+          "nearestPlaybackSpeed": 0.74,
+          "correlation": 0.99978
+        }
+      ]
+    }
+  ],
+  "L": [
+    {
+      "file": "Upgrades U1 - Mobile Gameplay.mp4",
+      "fromSec": 16.2,
+      "toSec": 20.2,
+      "matches": [
+        {
+          "timeSec": 17.7701,
+          "sample": "action_jump_land.mp3",
+          "nearestPlaybackSpeed": 1.3,
+          "correlation": 0.99912
+        }
+      ]
+    },
+    {
+      "file": "Upgrades U1 - Mobile Gameplay.mp4",
+      "fromSec": 20.2,
+      "toSec": 26.4,
+      "matches": []
+    }
+  ]
+}

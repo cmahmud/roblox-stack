@@ -1,0 +1,4 @@
+New globals: workspace
+Non-Roblox new globals: (none)
+New syntax errors: 0
+Standalone type warnings outside the gate remain; this is not a zero-diagnostic typecheck.

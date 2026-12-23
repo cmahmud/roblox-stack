@@ -1,0 +1,182 @@
+{
+  "client_sha256": "c3da9ffb060575b2bca428326e24b0eaa9947a3224418675451bbcbbb53a7eb1",
+  "checks": {
+    "Layout-1": {
+      "fixture": "43442dc40f360537e394876c732e0e440f12ca8dcb6a4d4bbc5a0e235879037d",
+      "ms": 2062,
+      "log": "GRID\t720p\t90\t10\t88\t40\t40\t361\nGRID\t720p\t100\t10\t98\t30\t30\t300\nGRID\t720p\t115\t10\t113\t30\t30\t347\nGRID\t4K\t90\t10\t150\t40\t40\t615\nGRID\t4K\t100\t10\t167\t40\t40\t686\nGRID\t4K\t115\t10\t192\t40\t40\t786\nGRID\ttablet-L\t90\t6\t89\t18\t18\t273\nGRID\ttablet-L\t100\t6\t91\t18\t18\t279\nGRID\ttablet-L\t115\t5\t107\t15\t15\t327\nGRID\tcompact-P\t90\t3\t87\t6\t6\t147\nGRID\tcompact-P\t100\t3\t90\t6\t6\t147\nGRID\tcompact-P\t115\t3\t90\t6\t6\t147\nGRID\tstudio-short\t90\t10\t88\t30\t30\t241\nGRID\tstudio-short\t100\t10\t98\t30\t30\t232\nGRID\tstudio-short\t115\t9\t107\t18\t18\t218\nBOUND\t30\t30\t105\t0.9867961849180347\t0.8905864694725876\t0.909845400610859\t87\t15\t13\t53\t30\t40\t10\t20\t0\nPASS\t30\tprofile variants\t105\tprojected silhouettes\t30\tpremature clicks blocked\n"
+    },
+    "Layout-2": {
+      "fixture": "9391c80642eb792b054c2f28f47567dc63a8db987a47835e33034ecaf5b5d98a",
+      "ms": 1671,
+      "log": "GRID\t1080p\t90\t10\t115\t40\t40\t472\nGRID\t1080p\t100\t10\t128\t40\t40\t524\nGRID\t1080p\t115\t10\t147\t40\t40\t603\nGRID\tultrawide\t90\t10\t150\t40\t40\t615\nGRID\tultrawide\t100\t10\t167\t40\t40\t686\nGRID\tultrawide\t115\t10\t192\t40\t40\t786\nGRID\tphone-P\t90\t4\t82\t20\t20\t422\nGRID\tphone-P\t100\t4\t84\t20\t20\t423\nGRID\tphone-P\t115\t3\t109\t12\t12\t423\nGRID\tcompact-L\t90\t2\t105\t2\t2\t105\nGRID\tcompact-L\t100\t2\t105\t2\t2\t105\nGRID\tcompact-L\t115\t2\t105\t2\t2\t105\nBOUND\t24\t24\t78\t0.822947118465919\t0.8870700486695559\t0.9089577465614832\t82\t15\t13\t48\t25\t40\t8\t16\t0\nPASS\t24\tprofile variants\t78\tprojected silhouettes\t24\tpremature clicks blocked\n"
+    },
+    "Layout-3": {
+      "fixture": "5be57c1f1476fb3b72555cf7bacab4f10f39af8ca50df1aeee6d17bfaf1975bc",
+      "ms": 1896,
+      "log": "GRID\t1440p\t90\t10\t150\t40\t40\t615\nGRID\t1440p\t100\t10\t167\t40\t40\t686\nGRID\t1440p\t115\t10\t192\t40\t40\t786\nGRID\ttablet-P\t90\t8\t84\t40\t40\t432\nGRID\ttablet-P\t100\t8\t87\t40\t40\t447\nGRID\ttablet-P\t115\t7\t100\t35\t35\t512\nGRID\tphone-L\t90\t6\t82\t12\t12\t150\nGRID\tphone-L\t100\t5\t96\t10\t10\t150\nGRID\tphone-L\t115\t5\t99\t10\t10\t150\nGRID\tstudio-regular\t90\t10\t88\t30\t30\t270\nGRID\tstudio-regular\t100\t10\t90\t30\t30\t276\nGRID\tstudio-regular\t115\t9\t111\t27\t27\t254\nBOUND\t24\t24\t88\t0.822947118465919\t0.8870700486695547\t0.9089577465614832\t82\t15\t13\t48\t25\t40\t8\t16\t0\nPASS\t24\tprofile variants\t88\tprojected silhouettes\t24\tpremature clicks blocked\n"
+    },
+    "Atypical": {
+      "fixture": "1ad10c178cb3b1bfd6674cc9bd8602ddea375f114d0e819ba46166cefa0201f8",
+      "ms": 1314,
+      "log": "PASS\tadvisory stress\t51\tconfigs, distinct concerns\t0\n"
+    },
+    "Scroll-1": {
+      "fixture": "45d2998ef7b0d4d407dcfae3abbdf12c96240e86f75903fed8b77880590525e0",
+      "ms": 165,
+      "log": "PASS\t720p\tdistinct\t336\tvisits\t24\tpeak active/pool\t40\t40\tmoving\t362\treduced\t126\toffscreen\t92\ttiers\t42,43,42,42,43,42,42,40\n"
+    },
+    "Scroll-8": {
+      "fixture": "a44fd2d533eed8325493d1436e325956c5560cdbad1007c3d51e69a5405799ec",
+      "ms": 127,
+      "log": "PASS\tphone-P\tdistinct\t336\tvisits\t30\tpeak active/pool\t24\t24\tmoving\t260\treduced\t84\toffscreen\t32\ttiers\t42,43,42,42,43,42,42,40\n"
+    },
+    "Scroll-9": {
+      "fixture": "cb7371cbd884090286ad7f001dc71a0441bf88011681dda94a60bf8c5fdbde36",
+      "ms": 103,
+      "log": "PASS\tphone-L\tdistinct\t336\tvisits\t60\tpeak active/pool\t15\t15\tmoving\t197\treduced\t36\toffscreen\t87\ttiers\t42,43,42,42,43,42,42,40\n"
+    },
+    "Scroll-4": {
+      "fixture": "c9434b44d90ec4bab33fbad88673d2897a6640fcf8707812eb02097850324f8c",
+      "ms": 185,
+      "log": "PASS\t4K\tdistinct\t336\tvisits\t21\tpeak active/pool\t50\t50\tmoving\t412\treduced\t156\toffscreen\t112\ttiers\t42,43,42,42,43,42,42,40\n"
+    },
+    "Scroll-6": {
+      "fixture": "07b663d2a5c82620f94ad7a34bc2c1bfd8b498369ee0ef3798c6a131dcd57980",
+      "ms": 171,
+      "log": "PASS\ttablet-P\tdistinct\t336\tvisits\t21\tpeak active/pool\t48\t48\tmoving\t424\treduced\t168\toffscreen\t64\ttiers\t42,43,42,42,43,42,42,40\n"
+    },
+    "Scroll-7": {
+      "fixture": "c0eaa5c556f368bfb319901a8961282861ea436582a49322406204026a228bb4",
+      "ms": 136,
+      "log": "PASS\ttablet-L\tdistinct\t336\tvisits\t32\tpeak active/pool\t24\t24\tmoving\t270\treduced\t78\toffscreen\t48\ttiers\t42,43,42,42,43,42,42,40\n"
+    },
+    "Sale-1": {
+      "fixture": "de27f1679c947393f9bcd70707f02e5577ad236a19d73eb97c32694664954cdb",
+      "ms": 137,
+      "log": "PASS\t720p\t17\tinvalid, replay, opt-out, typed, plus minus All, lock, mixed bulk omitted\t5\tand Settings restoration\n"
+    },
+    "Sale-8": {
+      "fixture": "6dadcecc39a9657403c28814b93172b1479bcb1aad66e67b0c50519b65c06760",
+      "ms": 97,
+      "log": "PASS\tphone-P\t17\tinvalid, replay, opt-out, typed, plus minus All, lock, mixed bulk omitted\t5\tand Settings restoration\n"
+    },
+    "Sale-9": {
+      "fixture": "4c57a542608e4885c4767e23804bb82bfbca18c696e3f06ff84bfb2d5450fce0",
+      "ms": 74,
+      "log": "PASS\tphone-L\t17\tinvalid, replay, opt-out, typed, plus minus All, lock, mixed bulk omitted\t5\tand Settings restoration\n"
+    },
+    "Large-1": {
+      "fixture": "057ea0124e87b8ba40fdb9ef2267f66ff1e24ee37551776bfe2bcb1fbd1649d7",
+      "ms": 74,
+      "log": "PASS\t720p\tstress\t987666440557\t1935684823151511\tlast 1 of 987654321098 retained, 1.8QD, all unlocked and final empty; protected\t21\n"
+    },
+    "Large-8": {
+      "fixture": "668a2fe02f03419da40dba76c782ec4f8dab9ad31d2d9ed1d9d86e11c98cdc29",
+      "ms": 53,
+      "log": "PASS\tphone-P\tstress\t987666440557\t1935684823151511\tlast 1 of 987654321098 retained, 1.8QD, all unlocked and final empty; protected\t21\n"
+    },
+    "Large-9": {
+      "fixture": "726e37b9a4b13209162fdc622052532f56c264fe5fad14fbc0b4d624b67dd491",
+      "ms": 45,
+      "log": "PASS\tphone-L\tstress\t987666440557\t1935684823151511\tlast 1 of 987654321098 retained, 1.8QD, all unlocked and final empty; protected\t21\n"
+    },
+    "Casepay": {
+      "fixture": "7b210c2d6155a28f04564c843adf1a0e3bd42aceed46ba77f7f67d5ae46a07b8",
+      "ms": 2590,
+      "log": "PASS\t78\tCases preference sets\t468\texpired quote and quicksell replays blocked\t78\tno-prompt sales after option\t78\treinstated prompts from Settings\n"
+    },
+    "Nav": {
+      "fixture": "0041f656cc91c0e8d06e1bfbe3a52eb88c7e2919872c186251e924f28d3ddb96",
+      "ms": 206,
+      "log": "WLT\t720p\t541\t1\t123\t33\t668\t2\t70\t30\t134\t580\nWLT\t1080p\t860\t1\t123\t33\t987\t2\t70\t30\t454\t940\nWLT\t1440p\t1180\t1\t123\t33\t1307\t2\t70\t30\t774\t1300\nWLT\t4K\t1820\t1\t123\t33\t1947\t2\t70\t30\t1413\t2020\nWLT\tultrawide\t1621\t1\t123\t33\t1748\t2\t70\t30\t1215\t1299\nWLT\ttablet-P\t306\t1\t97\t26\t407\t2\t53\t23\t121\t551\nWLT\ttablet-L\t434\t1\t97\t26\t535\t2\t53\t23\t119\t368\nWLT\tphone-P\t117\t1\t97\t26\t218\t2\t53\t23\t13\t357\nWLT\tphone-L\t297\t1\t97\t26\t398\t2\t53\t23\t107\t111\nWLT\tcompact-P\t84\t1\t89\t26\t177\t2\t58\t23\t13\t111\nWLT\tcompact-L\t159\t1\t97\t26\t260\t2\t53\t23\t27\t41\nWLT\tstudio-regular\t448\t1\t123\t33\t575\t2\t70\t30\t42\t477\nWLT\tstudio-short\t470\t1\t97\t26\t571\t2\t53\t23\t155\t176\nPASS\t78\tprofile sets\t624\tnavigation positions\t546\tsettings neighbors\t156\tsettings toggles\n"
+    },
+    "Format": {
+      "fixture": "36ed3ec78864a6594ab4ec1206857ef85417bd004e361423b8dd67932136f679",
+      "ms": 476,
+      "log": "amount\t0\t0\namount\t9\t9\namount\t100\t100\namount\t999\t999\namount\t1000\t1,000\namount\t9999\t9,999\namount\t10000\t10,000\namount\t99999\t99,999\namount\t100000\t100,000\namount\t999999\t999,999\namount\t1000000\t1M\namount\t1251000\t1.25M\namount\t999999999\t999.99M\namount\t1000000000\t1B\namount\t1000000000000\t1T\namount\t1000000000000000\t1QD\namount\t1000000000000000000\t1QN\namount\t1e+21\t1SX\namount\t1e+24\t1SP\namount\t1e+27\t1OC\namount\t1e+30\t1NO\namount\t1e+33\t1DC\namount\t9.999999e+23\t999.99SX\namount\t1e+99\t1e99\namount\t1e+303\t1e303\namount\t1e+308\t1e308\namount\t1.7976931348623157e+308\t1.79e308\nPASS\t2106\tamount layouts\t27\tfixed examples\t0.5\tmax horizontal error\t8\twidest glyph count\n"
+    },
+    "Overlay-1": {
+      "fixture": "dacb47b5ad0534771d01203cb772589930dc7a8b14bd182209a4a925c69beb1d",
+      "ms": 324,
+      "log": "PASS\t720p\toverlays\t20\tstale\t48\tmin edge\t47\tmax center offset\t8\n"
+    },
+    "Overlay-8": {
+      "fixture": "f746a4c24bf5a6458da3e7a5577c71d95477ab0d8371f2ed85898cd129d468d1",
+      "ms": 238,
+      "log": "PASS\tphone-P\toverlays\t21\tstale\t48\tmin edge\t48\tmax center offset\t8\n"
+    },
+    "Overlay-9": {
+      "fixture": "caa7e1ce9e6ede8b629f1570948b46cf1fb920ec60fbc769396b248e190a84c2",
+      "ms": 166,
+      "log": "PASS\tphone-L\toverlays\t21\tstale\t48\tmin edge\t48\tmax center offset\t8\n"
+    },
+    "Overlay-11": {
+      "fixture": "286ff435ecdb8b9e525551dd2639685d1b2b6a644a970a05d2676619e9cef2f8",
+      "ms": 143,
+      "log": "PASS\tcompact-L\toverlays\t21\tstale\t48\tmin edge\t48\tmax center offset\t8\n"
+    },
+    "Activation-1": {
+      "fixture": "ed8c0bd2a99242a77347ad7449b1d4fbf7e7edcb605bce3502259d64c233bb8d",
+      "ms": 2252,
+      "log": "PASS\t720p\ttile opens\t336\tlocked\t21\tquotes\t28\tquote max\t22\tmin target\t47\tmax offset\t0\tpool\t30\tpeak child\t31\n"
+    },
+    "Activation-8": {
+      "fixture": "bc061d1276f216282374e1f966d2daddde5cbc8276ca395cb33b35da81b7bc87",
+      "ms": 1745,
+      "log": "PASS\tphone-P\ttile opens\t336\tlocked\t21\tquotes\t28\tquote max\t22\tmin target\t48\tmax offset\t8\tpool\t24\tpeak child\t25\n"
+    },
+    "Activation-9": {
+      "fixture": "af0b5610fef5895e668203162b97bc6d5d4a513455e5421eb853968b8f43459b",
+      "ms": 1030,
+      "log": "PASS\tphone-L\ttile opens\t336\tlocked\t21\tquotes\t28\tquote max\t22\tmin target\t48\tmax offset\t2\tpool\t10\tpeak child\t11\n"
+    },
+    "Gesture": {
+      "fixture": "b648678dad8d76ad8e3bd2ea00a525af9ea45d6c334bcfd81bb1269bd8fd0a4c",
+      "ms": 604,
+      "log": "PASS\t15\tinput profiles\t150\tdrag/no-down attempts blocked\t60\tstale after 5px scroll\n"
+    },
+    "Viewport": {
+      "fixture": "5818e2da475b48c32ac3255d4bb5efbd6bb46764e861b88295c9cfe3c4e0bf2b",
+      "ms": 104,
+      "log": "PASS\t9\tresponses with compositing-safe shared gallery ancestry\t184\tlive-bound viewport objects\n"
+    }
+  },
+  "matching_grid_samples": 39,
+  "comparison": {
+    "source_sha256": "c3da9ffb060575b2bca428326e24b0eaa9947a3224418675451bbcbbb53a7eb1",
+    "baseline_sha256": "15c59495de6c09022e1d82f51211bda5476cf471772c00ab8170d36aad7d59e7",
+    "sections": {
+      "RarityBackdrop": {
+        "baseline": "988149064d1e99958c9a26217fdba73439f02ee4bb14c4e5b65a49affdf1ca32",
+        "candidate": "988149064d1e99958c9a26217fdba73439f02ee4bb14c4e5b65a49affdf1ca32",
+        "status": "identical excluding comments/blank lines"
+      },
+      "Preview art": {
+        "baseline": "0ab6d17c410ae81e2739e26291ae5499babe6a8f36ed44805d98a97df396f77f",
+        "candidate": "0ab6d17c410ae81e2739e26291ae5499babe6a8f36ed44805d98a97df396f77f",
+        "status": "identical excluding comments/blank lines"
+      },
+      "Geometry": {
+        "baseline": "2eb50b5e104a20154992838b264e98a2adb3dc23e00c615107d9490850633ffe",
+        "candidate": "6172d7377d5425df8dfea5103062afa5376205b3e14942e10ef698ffa2cb5ea9",
+        "status": "changed"
+      },
+      "Inventory model": {
+        "baseline": "ff438f1be5c1bc7253ec2d504175b0ee528f1068c83b7d01e74f27e2feafed80",
+        "candidate": "ff438f1be5c1bc7253ec2d504175b0ee528f1068c83b7d01e74f27e2feafed80",
+        "status": "identical excluding comments/blank lines"
+      },
+      "HUD prelude": {
+        "baseline": "7a042464c7369ee387efef5927940c270b6d23402be36b99e3f1f0e4e0bd950a",
+        "candidate": "7a042464c7369ee387efef5927940c270b6d23402be36b99e3f1f0e4e0bd950a",
+        "status": "identical excluding comments/blank lines"
+      },
+      "Cases": {
+        "baseline": "aaab9a169dfc81db4b6a8946f5c251dbbb06334066b6944635f3dc7c1b1de570",
+        "candidate": "aaab9a169dfc81db4b6a8946f5c251dbbb06334066b6944635f3dc7c1b1de570",
+        "status": "identical excluding comments/blank lines"
+      }
+    }
+  }
+}

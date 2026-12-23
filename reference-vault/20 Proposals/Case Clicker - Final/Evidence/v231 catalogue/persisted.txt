@@ -1,0 +1,3 @@
+PASS persisted_retired_test.luau (seed 1, 52 ms)
+PASS old-to-new saved-profile retired ID/name/value/quantity, lock and equip retention for 73 levels, no grants to fresh profile; memory only
+1/1 passed in 52 ms

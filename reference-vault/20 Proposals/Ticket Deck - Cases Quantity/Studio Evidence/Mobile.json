@@ -1,0 +1,72 @@
+[
+  {
+    "file": "2026-12-17 15-30-04.mov",
+    "crop": [
+      1472,
+      526,
+      616,
+      1147
+    ],
+    "start": 999,
+    "end": 1098,
+    "mode": "P",
+    "note": "Register \u2192 level-8-capped quantity picker in iPhone 17 Pro portrait",
+    "outputFrame": 0
+  },
+  {
+    "file": "2026-12-17 15-30-04.mov",
+    "crop": [
+      1472,
+      526,
+      616,
+      1147
+    ],
+    "start": 1530,
+    "end": 1719,
+    "mode": "P",
+    "note": "Quantity plus \u2192 instant Skip opening, one \u00d72 reward (110 combined RAP)",
+    "outputFrame": 99
+  },
+  {
+    "file": "2026-12-17 15-30-04.mov",
+    "crop": [
+      1472,
+      526,
+      616,
+      1147
+    ],
+    "start": 2052,
+    "end": 2328,
+    "mode": "P",
+    "note": "Whole-stack sale and repeated instant Open Again at \u00d72",
+    "outputFrame": 288
+  },
+  {
+    "file": "2026-12-17 15-30-04.mov",
+    "crop": [
+      1148,
+      778,
+      1284,
+      610
+    ],
+    "start": 2412,
+    "end": 2517,
+    "mode": "L",
+    "note": "Switch to landscape; same receipt remains",
+    "outputFrame": 564
+  },
+  {
+    "file": "2026-12-17 15-30-04.mov",
+    "crop": [
+      1148,
+      778,
+      1284,
+      610
+    ],
+    "start": 2868,
+    "end": 3081,
+    "mode": "L",
+    "note": "Landscape Open Again at \u00d72 and whole-stack sale",
+    "outputFrame": 669
+  }
+]

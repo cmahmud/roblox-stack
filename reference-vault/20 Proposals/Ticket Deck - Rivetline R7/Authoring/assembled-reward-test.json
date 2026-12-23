@@ -1,0 +1,98 @@
+[
+  {
+    "input_sha256": "6a1504ef861e55a320722110d95874e2172eca2286b05733423d6f84a1426a40",
+    "test_sha256": "55e537a1d200eba469f33a4c2d59b8868cea2535a6e20e058185f0c80f74194c",
+    "setup": "assembled",
+    "profiles": [
+      2,
+      7,
+      12
+    ],
+    "headless": {
+      "elapsed_ms": 6148,
+      "failed": 0,
+      "passed": 1,
+      "results": [
+        {
+          "log": "R7 assembled reward controls PASS\t126\ttier/view combinations\t49\tmin key width\t126\trepeat double-tap skips blocked\t126\tpost-delay skips\t63\ttry-on resize cycles\t16949\tvirtual frames\nmock SOLD coverage\t63\tfull + reduced, diagonal fit and exact quote\n",
+          "ms": 6141,
+          "passed": true,
+          "seed": 1,
+          "test": "/private/tmp/ticketcases-r7/reward/assembled-reward-test-0.luau"
+        }
+      ]
+    }
+  },
+  {
+    "input_sha256": "6a1504ef861e55a320722110d95874e2172eca2286b05733423d6f84a1426a40",
+    "test_sha256": "76a78806a25d0e69a789fddcdca0eb9df1e33a1f5e5b5929134e0d7aef05f4f7",
+    "setup": "assembled",
+    "profiles": [
+      4,
+      9,
+      11
+    ],
+    "headless": {
+      "elapsed_ms": 8882,
+      "failed": 0,
+      "passed": 1,
+      "results": [
+        {
+          "log": "R7 assembled reward controls PASS\t126\ttier/view combinations\t51\tmin key width\t126\trepeat double-tap skips blocked\t126\tpost-delay skips\t63\ttry-on resize cycles\t16949\tvirtual frames\nmock SOLD coverage\t63\tfull + reduced, diagonal fit and exact quote\n",
+          "ms": 8879,
+          "passed": true,
+          "seed": 1,
+          "test": "/private/tmp/ticketcases-r7/reward/assembled-reward-test-1.luau"
+        }
+      ]
+    }
+  },
+  {
+    "input_sha256": "6a1504ef861e55a320722110d95874e2172eca2286b05733423d6f84a1426a40",
+    "test_sha256": "ac26e020d60cd6569dd6026040a700b22946fac9323962a149f39b4ede5d6ae2",
+    "setup": "assembled",
+    "profiles": [
+      1,
+      6,
+      10
+    ],
+    "headless": {
+      "elapsed_ms": 8040,
+      "failed": 0,
+      "passed": 1,
+      "results": [
+        {
+          "log": "R7 assembled reward controls PASS\t126\ttier/view combinations\t58\tmin key width\t126\trepeat double-tap skips blocked\t126\tpost-delay skips\t63\ttry-on resize cycles\t16949\tvirtual frames\nmock SOLD coverage\t63\tfull + reduced, diagonal fit and exact quote\n",
+          "ms": 8004,
+          "passed": true,
+          "seed": 1,
+          "test": "/private/tmp/ticketcases-r7/reward/assembled-reward-test-2.luau"
+        }
+      ]
+    }
+  },
+  {
+    "input_sha256": "6a1504ef861e55a320722110d95874e2172eca2286b05733423d6f84a1426a40",
+    "test_sha256": "db4248042e5534d74161dc1170ee2e0febfcc093778ffeb83f3accfc1c2e4c51",
+    "setup": "assembled",
+    "profiles": [
+      3,
+      5,
+      8
+    ],
+    "headless": {
+      "elapsed_ms": 12924,
+      "failed": 0,
+      "passed": 1,
+      "results": [
+        {
+          "log": "R7 assembled reward controls PASS\t126\ttier/view combinations\t69\tmin key width\t126\trepeat double-tap skips blocked\t126\tpost-delay skips\t63\ttry-on resize cycles\t16949\tvirtual frames\nmock SOLD coverage\t63\tfull + reduced, diagonal fit and exact quote\n",
+          "ms": 12909,
+          "passed": true,
+          "seed": 1,
+          "test": "/private/tmp/ticketcases-r7/reward/assembled-reward-test-3.luau"
+        }
+      ]
+    }
+  }
+]

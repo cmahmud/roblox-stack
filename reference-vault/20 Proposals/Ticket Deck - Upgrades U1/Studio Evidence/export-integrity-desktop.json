@@ -1,0 +1,285 @@
+{
+  "Desktop": {
+    "file": "Upgrades U1 - Desktop Gameplay.mp4",
+    "size": 16319107,
+    "sha256": "f3337cedf5e84ae82cb9d82404de4bfa23b8fb696566a771005e7ca5fefe82a2",
+    "frames": 1785,
+    "decoded": 1785,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 29.75,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        1.987
+      ],
+      [
+        90,
+        1.525
+      ],
+      [
+        172,
+        1.502
+      ],
+      [
+        188,
+        1.499
+      ],
+      [
+        273,
+        1.465
+      ],
+      [
+        358,
+        1.404
+      ],
+      [
+        374,
+        1.407
+      ],
+      [
+        458,
+        1.396
+      ],
+      [
+        541,
+        1.35
+      ],
+      [
+        557,
+        1.412
+      ],
+      [
+        648,
+        1.365
+      ],
+      [
+        739,
+        1.368
+      ],
+      [
+        755,
+        1.39
+      ],
+      [
+        885,
+        1.367
+      ],
+      [
+        941,
+        1.341
+      ],
+      [
+        1126,
+        1.316
+      ],
+      [
+        1142,
+        1.289
+      ],
+      [
+        1270,
+        1.22
+      ],
+      [
+        1399,
+        1.199
+      ],
+      [
+        1415,
+        1.235
+      ],
+      [
+        1545,
+        1.246
+      ],
+      [
+        1596,
+        1.34
+      ],
+      [
+        1777,
+        1.336
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "D",
+        "source": "2026-12-16 12-15-39.mov",
+        "sourceStart": 21.55,
+        "sourceEnd": 24.55,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 0,
+        "endFrame": 180,
+        "verifiedSound": {
+          "peak": 0.36252,
+          "rms": 0.019039,
+          "signalTenths": 3,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Open the Upgrades register from the nine-button hotbar; all five illustrations and separate Case-Bux and Tix rows."
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 12-15-39.mov",
+        "sourceStart": 29.0,
+        "sourceEnd": 32.1,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 180,
+        "endFrame": 366,
+        "verifiedSound": {
+          "peak": 0.06461,
+          "rms": 0.004108,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Preview Click Power, 10 to 15 per click, for 500 mock Case-Bux."
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 12-15-39.mov",
+        "sourceStart": 36.35,
+        "sourceEnd": 39.4,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 366,
+        "endFrame": 549,
+        "verifiedSound": {
+          "peak": 0.06366,
+          "rms": 0.00414,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 0.9999,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Preview Case Luck, 0% to 1%, for 1,250 mock Case-Bux."
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 12-15-39.mov",
+        "sourceStart": 43.25,
+        "sourceEnd": 46.55,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 549,
+        "endFrame": 747,
+        "verifiedSound": {
+          "peak": 0.06317,
+          "rms": 0.003985,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Preview Case Opening Speed, 2.8 to 2.7 sec shown, for 1,000 mock Case-Bux."
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 12-16-57.mov",
+        "sourceStart": 3.2,
+        "sourceEnd": 9.65,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 747,
+        "endFrame": 1134,
+        "verifiedSound": {
+          "peak": 0.4371,
+          "rms": 0.017302,
+          "signalTenths": 9,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Trading Slots reaches the mock MAXED state; Multi-Open grows to three cases for 10 then 15 mock Tix, followed by explicit insufficient Tix feedback."
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 12-16-57.mov",
+        "sourceStart": 21.25,
+        "sourceEnd": 25.8,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 1134,
+        "endFrame": 1407,
+        "verifiedSound": {
+          "peak": 0.25269,
+          "rms": 0.010415,
+          "signalTenths": 5,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Enable Skip Animation in Cases and see the immediate Common reward at quantity three."
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 12-16-57.mov",
+        "sourceStart": 34.35,
+        "sourceEnd": 40.65,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "fromFrame": 1407,
+        "endFrame": 1785,
+        "verifiedSound": {
+          "peak": 0.36264,
+          "rms": 0.017052,
+          "signalTenths": 8,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Open Again twice, keep x3 in the same reward experience, then revisit the Speed row's no-benefit-with-Skip note."
+      }
+    ],
+    "sourceFileSha256": {
+      "2026-12-16 12-15-39.mov": "9e8d090972009eb05675be6e60cf11708debb80913b2e2440d7ded235912a024",
+      "2026-12-16 12-16-57.mov": "d1603b60d46845fc915f46caa5740ecd30caa5e58ca25efb5c1db2db24005b0b"
+    }
+  }
+}

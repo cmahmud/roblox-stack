@@ -1,0 +1,18 @@
+{
+  "source_sha256": "e688c5fb7e652493264696ea3a7e5f4c11f39bd3b45982e3b478dedf863c4452",
+  "fixture_sha256": "2f8856b4ecd00ed288e867ad3ce4b4a7b72df7177cc7ea73e07f7a7923265bb2",
+  "headless": {
+    "elapsed_ms": 57,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "STABLE\tQuantity\t137\t282\t129\t129\nSTABLE\tRAP\t137\t298\t129\t129\nPASS\tcompact-P\tpartial sale anchors after reordering, menu stable at\t151\tstale key inert, lock exclusion and true-empty hints\n",
+        "ms": 57,
+        "passed": true,
+        "seed": 1,
+        "test": "/private/tmp/caseclicker-i4/filters/extra/UpdatedEdge-10.luau"
+      }
+    ]
+  }
+}

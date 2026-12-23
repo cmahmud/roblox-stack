@@ -1,0 +1,1 @@
+Independent read-only Node replay: syntax OK and 156 assertions passed on eight offline layouts and transaction fixture checks. Native orientation changes, text fit, focus and touch remain unverified.

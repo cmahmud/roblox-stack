@@ -1,0 +1,3 @@
+PASS ./v231_receipt_gap_test.luau (seed 1, 45 ms)
+PASS lost acknowledgment followed by late server commit after timeout; production gap suppression, real snapshot/timeout path, paused FIFO survives short and long recovery, exact once, no unknown payout FX; drop control failed as expected
+1/1 passed in 45 ms

@@ -1,0 +1,25 @@
+{
+  "place": "Case Clicker - Main Local Game L9 Catalogue Integration Review.rbxlx",
+  "sha256": "c83dd0b80328f57a98adbb7d3a4120862093c24acef304a84a49755f4d0ae1c7",
+  "base_c1_sha256": "5b4b59821df960c95c19abfc43c288c7f54523a2be46b7a2e6169225e586ce90",
+  "source_l9_sha256": "ca65e621e47beb24783127f530fb617e94b5d662ca7d8536bd8342a842c4a448",
+  "workspace_sha256": "066601debcd9e996b958a68536398a29a64f14c38a8f0df9ecd634b81de1adb0",
+  "workspace_instances": 21731,
+  "all_nonbridge_unrelated_C1_bytes_unchanged": true,
+  "canonical_note": "C1 v2 is most recent located full HUD branch; L9 includes same world but replaces full mock/game HUD",
+  "source_rollback_bit_exact": true,
+  "wear_server_exact_c1": "60e4c3265cc395abdc80da300cfea1256360fa959358532702b5d0075c50cd1e",
+  "wear_allowlist_unchanged": [
+    10476359,
+    11884330
+  ],
+  "catalogue_shards_exact_l9": 9,
+  "script_count": 56,
+  "new_l9_script_bytes": 65512,
+  "legacy_script_bytes": 1248799,
+  "entry": "Inventory > List desktop / Inventory > Filter > Accessory catalogue narrow",
+  "legacy_catalogue_listener_removed": true,
+  "official_reward_eligibility": 0,
+  "marketplace_and_trading_implemented": false,
+  "studio_only_catalogue": true
+}

@@ -1,0 +1,181 @@
+{
+  "Mobile": {
+    "file": "Upgrades U1 - Mobile Gameplay.mp4",
+    "size": 17332633,
+    "sha256": "c7df647a4c3b3b3dde2eba3bb035c3070f3dc0a4847f38f54dac840c78a030c9",
+    "frames": 1584,
+    "decoded": 1584,
+    "fps": 60,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 26.4,
+    "sampleRate": 48000,
+    "channels": 2,
+    "sourceVsExportFrameMAE": [
+      [
+        8,
+        2.275
+      ],
+      [
+        138,
+        1.927
+      ],
+      [
+        240,
+        1.874
+      ],
+      [
+        472,
+        2.246
+      ],
+      [
+        488,
+        2.243
+      ],
+      [
+        618,
+        2.28
+      ],
+      [
+        726,
+        2.259
+      ],
+      [
+        964,
+        2.244
+      ],
+      [
+        980,
+        0.732
+      ],
+      [
+        1092,
+        0.742
+      ],
+      [
+        1204,
+        0.725
+      ],
+      [
+        1220,
+        0.718
+      ],
+      [
+        1350,
+        0.743
+      ],
+      [
+        1398,
+        0.714
+      ],
+      [
+        1576,
+        1.13
+      ]
+    ],
+    "chapters": [
+      {
+        "mode": "P",
+        "source": "2026-12-16 12-21-54.mov",
+        "sourceStart": 54.05,
+        "sourceEnd": 62.05,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 0,
+        "endFrame": 480,
+        "verifiedSound": {
+          "peak": 0.36707,
+          "rms": 0.023081,
+          "signalTenths": 9,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Phone emulator portrait: touch Settings from the gray ninth dock cell, select 90% and return to the Upgrades register."
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 12-21-54.mov",
+        "sourceStart": 74.2,
+        "sourceEnd": 82.4,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "fromFrame": 480,
+        "endFrame": 972,
+        "verifiedSound": {
+          "peak": 0.43604,
+          "rms": 0.015158,
+          "signalTenths": 6,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Scroll to the permanent row, preview two Multi-Open upgrades with Tix, reach x3 and show insufficient Tix without further spending."
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 12-25-36.mov",
+        "sourceStart": 6.05,
+        "sourceEnd": 10.05,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "fromFrame": 972,
+        "endFrame": 1212,
+        "verifiedSound": {
+          "peak": 0.06201,
+          "rms": 0.003607,
+          "signalTenths": 2,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Phone emulator landscape: Close has clearance from the Roblox player list; Click Power rises from 10 to 15 at a 500 mock Case-Bux cost."
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 12-25-36.mov",
+        "sourceStart": 38.4,
+        "sourceEnd": 44.6,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "fromFrame": 1212,
+        "endFrame": 1584,
+        "verifiedSound": {
+          "peak": 0.15604,
+          "rms": 0.005802,
+          "signalTenths": 11,
+          "audible": true,
+          "sourceEnvelopeCorrelation": 1.0,
+          "offsetMs": 0
+        },
+        "intendedCoverage": "Move through the world while the narrowed Upgrades register leaves space on both sides and both native movement zones remain unobstructed."
+      }
+    ],
+    "sourceFileSha256": {
+      "2026-12-16 12-21-54.mov": "899d2ea9783ef43da4642fea5b90b1f8f7a9a5b7096319fde2cba5abe83d1e0c",
+      "2026-12-16 12-25-36.mov": "a77af4fd18648fa21ab42d332b17c6d2596c62b4fa4bf7b7bf5f6eaa04965f28"
+    }
+  }
+}

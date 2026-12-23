@@ -1,0 +1,13 @@
+local GetNode=Node.__index
+local function pose(n)
+    return rawget(n,"CFrame") or CFrame.new(rawget(n,"Position") or Vector3.zero)
+end
+Node.__index=function(n,k)
+    if k=="WorldCFrame" and n.ClassName=="Attachment" then return pose(n.Parent)*pose(n) end
+    if k=="WorldPosition" and n.ClassName=="Attachment" then return (pose(n.Parent)*pose(n)).Position end
+    if k=="CFrame" and (n.ClassName=="Attachment" or n.ClassName=="Part") then return pose(n) end
+    return GetNode(n,k)
+end
+local origIsA=Node.IsA
+function Node:IsA(s) return s=="BasePart" and self.ClassName=="Part" or origIsA(self,s) end
+

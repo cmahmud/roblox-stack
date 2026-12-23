@@ -1,0 +1,164 @@
+{
+  "groups": {
+    "Desktop": [
+      {
+        "mode": "D",
+        "source": "2026-12-16 11-46-11.mov",
+        "start_ms": 1797439571717,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 7.9,
+        "end_sec": 41.05,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.11069,
+          "rms": 0.007224,
+          "signalTenths": 59,
+          "audible": true
+        },
+        "intendedCoverage": "Desktop, after save/reopen: all four Shop sections, generated pass/product art, Skip ownership preview, VIP prerequisite and Custom Tag color/Chroma/Prism, +30 minute extension with one 2x Luck timer outside Shop, Case-Bux pack, invalid/valid/repeat code previews."
+      },
+      {
+        "mode": "D",
+        "source": "2026-12-16 11-46-11.mov",
+        "start_ms": 1797439571717,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 41.05,
+        "end_sec": 54.6,
+        "crop": [
+          574,
+          460,
+          2442,
+          1230
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.09094,
+          "rms": 0.005393,
+          "signalTenths": 18,
+          "audible": true
+        },
+        "intendedCoverage": "Cases in the same Play session: enable Skip Animation, protected mock sale, hold SOLD with payout and disabled buttons past the old timeout, then immediately reopen and sell two fresh rewards. Wallet unchanged."
+      }
+    ],
+    "Mobile": [
+      {
+        "mode": "P",
+        "source": "2026-12-16 11-47-42.mov",
+        "start_ms": 1797439662201,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 1.2,
+        "end_sec": 10.0,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.08875,
+          "rms": 0.003617,
+          "signalTenths": 5,
+          "audible": true
+        },
+        "intendedCoverage": "Portrait: SOLD receipt retained, attempt to sell disabled receipt, instant Open Again and another sale, dismiss and see the 2x timer under wallet."
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 11-47-42.mov",
+        "start_ms": 1797439662201,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 14.3,
+        "end_sec": 19.2,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.11041,
+          "rms": 0.006665,
+          "signalTenths": 6,
+          "audible": true
+        },
+        "intendedCoverage": "Portrait: re-enter Shop, see reward status, pass illustrations and private Custom Tag preview."
+      },
+      {
+        "mode": "P",
+        "source": "2026-12-16 11-47-42.mov",
+        "start_ms": 1797439662201,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 23.65,
+        "end_sec": 26.85,
+        "crop": [
+          1506,
+          487,
+          575,
+          1170
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.11041,
+          "rms": 0.004838,
+          "signalTenths": 2,
+          "audible": true
+        },
+        "intendedCoverage": "Portrait: drag the live color field and toggle Chroma; nameplate and numeric RAP remain visible."
+      },
+      {
+        "mode": "L",
+        "source": "2026-12-16 11-48-39.mov",
+        "start_ms": 1797439719932,
+        "source_dimensions": [
+          3024,
+          1964
+        ],
+        "start_sec": 1.15,
+        "end_sec": 7.6,
+        "crop": [
+          621,
+          512,
+          2314,
+          1131
+        ],
+        "gain": 4,
+        "sourceAudio": {
+          "peak": 0.1105,
+          "rms": 0.004819,
+          "signalTenths": 5,
+          "audible": true
+        },
+        "intendedCoverage": "Landscape at 115%: live fitted Custom Tag nameplate, hue and Prism changes, then Case-Bux art and preview rows."
+      }
+    ]
+  },
+  "sourceSha256": {
+    "2026-12-16 11-46-11.mov": "6db7a9e531f97938daa5db8d7653d6ed393eae383026f8f64cf0b77eb5b158f9",
+    "2026-12-16 11-47-42.mov": "f19516f57f9af6dabf7252cb088e47deb17d3d4804bed8dceb98539f709e2185",
+    "2026-12-16 11-48-39.mov": "6e2ae1f03e1cd0f459f998d7a76ed108f521f1a26a0917c118f9de3667614d57"
+  },
+  "edlSha256": "6657b7ce49dcd59a6b08dce05c920ee64ca977da6eec5c7aecf47dbce4b3a65e"
+}

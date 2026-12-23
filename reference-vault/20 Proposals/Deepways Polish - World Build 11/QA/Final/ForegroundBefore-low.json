@@ -1,0 +1,84 @@
+{
+  "after": {
+    "menu": false,
+    "render": "Automatic",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "aim": "155, 55, 265",
+  "draws": 238,
+  "drift": 0,
+  "environmentEnd": {
+    "elderRest": false,
+    "event": "None",
+    "reduced": false,
+    "season": "Summer",
+    "time": 17.29972267150879
+  },
+  "environmentStart": {
+    "elderRest": false,
+    "event": "None",
+    "reduced": false,
+    "season": "Summer",
+    "time": 17.29972267150879
+  },
+  "eye": "-9, 261, 54",
+  "finish": {
+    "menu": false,
+    "render": "Level04",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "focusLoss": 0,
+  "fov": 68,
+  "fps": 60.0079863656736,
+  "frames": 361,
+  "framesOver33ms": 0,
+  "heartbeatMs": 0.8337906328961253,
+  "label": "ForegroundBeforelow",
+  "memoryEndMb": 5822.708984375,
+  "memoryMb": {
+    "GraphicsParts": 19.33287811279297,
+    "GraphicsTexture": 72.77366638183594,
+    "Instances": 108.47860717773438,
+    "LuaHeap": 1160.039306640625,
+    "Script": 257.3349914550781,
+    "TerrainVoxels": 42.314002990722656
+  },
+  "memoryStartMb": 5822.615234375,
+  "memoryTracking": true,
+  "menuSeen": false,
+  "mode": "sample",
+  "ok": true,
+  "original": {
+    "menu": false,
+    "render": "Automatic",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "p50ms": 16.66991598904133,
+  "p95ms": 19.345125183463097,
+  "p99ms": 20.673666149377823,
+  "physicsMs": 0.3253263421356678,
+  "qChanges": 0,
+  "reduced": false,
+  "renderCPUMs": 2.117500174790621,
+  "renderGPUMs": 2.530499827116728,
+  "renderSamples": 45,
+  "requestedRender": 4,
+  "restored": true,
+  "scene": "ridge",
+  "shadowDraws": 0,
+  "shadowTriangles": 0,
+  "stable": true,
+  "start": {
+    "menu": false,
+    "render": "Level04",
+    "saved": "Automatic",
+    "viewport": "1094, 617"
+  },
+  "suspectRender": false,
+  "triangles": 208795,
+  "wallFps": 60.00801464414231,
+  "wallSeconds": 6.015863083302975
+}

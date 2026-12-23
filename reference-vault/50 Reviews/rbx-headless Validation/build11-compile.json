@@ -1,0 +1,14 @@
+{
+  "elapsed_ms": 1844,
+  "failed": 0,
+  "passed": 1,
+  "results": [
+    {
+      "log": "Compiled 30 scripts\n",
+      "ms": 1843,
+      "passed": true,
+      "seed": 1,
+      "test": "<check>"
+    }
+  ]
+}

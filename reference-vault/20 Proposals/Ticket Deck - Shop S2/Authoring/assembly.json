@@ -1,0 +1,16 @@
+{
+  "backup": "60197f16eb1039d3d7ad56d1f501a6edc196b4ff0e89470304b19b0dc95f0c42",
+  "place": "af648a7326445bc9955aa7f30f1df3baf50888dc3da82b5bd8d61e7a32396378",
+  "zip": "bcb43de852d5c6954821cbc81177a885fe54f180eb110c35da8abe7e2d58ce71",
+  "client": "e8d3256993b4631660d3c4a271d9f66b30ea29f041f4edd9861f6a2ca17124d6",
+  "sources": {
+    "view": "d00b6cda8b1a60c72706716aac5e2d9ac7ef940085024f6508c392f6aaa1fcaa",
+    "tag": "59c02ea8d59b77ec6e7f318ae2edfd3d8ce5e849d35ddfbb88bcb93034e4da7f",
+    "art": "cecf21d47000b09960d4febc20ec9d1be95908300234795cb6850094bb0becce",
+    "cases": "b3d2a505596a465de75862fe03140c033853ce4f74fd328f81330519e873247f",
+    "hud": "4c96c2eb5659f75c7c31813d629a6d229500ff92fc0e9274480a53b581d40711"
+  },
+  "changed_xml_sources": 1,
+  "mock_only": true,
+  "provisional": false
+}

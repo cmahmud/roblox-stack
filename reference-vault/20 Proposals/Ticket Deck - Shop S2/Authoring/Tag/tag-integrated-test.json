@@ -1,0 +1,33 @@
+{
+  "sha256": "a166e69ef351ee6a15f20d2c9948b6b4d0a037b7cbb1999fc4f04c07acea0e7a",
+  "model_sha256": "463bd0aaac1eb038b23e46e53204d69bbe9685034f2bee2650bd134c904c94dd",
+  "note": "S2 view + S2 tag / S1 model. Isolated control/state & logical layout; no claim of rendered Studio or native touch tests.",
+  "result": {
+    "elapsed_ms": 4082,
+    "failed": 0,
+    "passed": 1,
+    "results": [
+      {
+        "log": "view checks\t286173\tactions\t3330\tlayouts\t3600\tdevices/scales\t45\theader rights\t4800\tscrolling devices\t15\n",
+        "ms": 4082,
+        "passed": true,
+        "seed": 1,
+        "test": "<fixture>/TestTag.luau"
+      }
+    ]
+  },
+  "negative_control": {
+    "elapsed_ms": 35,
+    "failed": 1,
+    "passed": 0,
+    "results": [
+      {
+        "log": "exit status: 2\nruntime error: <fixture>/TestTag.luau:1546: 1223x559@90 State expected Tag, got Preview\n<fixture>/TestTag.luau:1546 function verify\n<fixture>/TestTag.luau:1569 function checkattr\n<fixture>/TestTag.luau:1654\nserver:437\n\nstack traceback:\n\t[C]: in ?\n\t[C]: in function 'error'\n\tscheduler:166: in function 'run'\n\tserver:426: in function <server:424>\n",
+        "ms": 35,
+        "passed": false,
+        "seed": 1,
+        "test": "<fixture>/TestTag.luau"
+      }
+    ]
+  }
+}

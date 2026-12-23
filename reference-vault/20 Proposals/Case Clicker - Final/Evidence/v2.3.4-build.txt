@@ -1,0 +1,5 @@
+PASS existing lints + retired QA checks + exact PassConfig
+Base: c80e280d1ba5b772fad233771a32dd7ee647f23ae3e4d68f3e2428b308b1f9b7
+Candidate: e8fe9dcc56498a7645e9e5b8778028ec5309c0a32488977734f1551e954e5202
+Changed scripts: ['StarterPlayer/StarterPlayerScripts/TicketDeckV4']
+PASS: lints; exact reverse-patch parity; 92 sources

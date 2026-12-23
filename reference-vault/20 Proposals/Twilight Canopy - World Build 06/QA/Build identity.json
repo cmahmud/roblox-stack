@@ -1,0 +1,372 @@
+{
+  "sha256": "ccea85405dc722662ae700656dcb6e1af4e6049a58621203dbf2d73e5914c8bb",
+  "bytes": 32109667,
+  "backupSha256": "95d1debdaa7a7446014221ed565b99b8fd86d19cd7ba01c14ba2e572bf963363",
+  "studioAudit": {
+    "build": 6,
+    "novelTags": {
+      "CC06Rustle": 66,
+      "CC05Fall": 72,
+      "CC05Sway": 215,
+      "CC06Spore": 12,
+      "CC05Glow": 62,
+      "CC06Leaf": 38
+    },
+    "groups": {
+      "caverns": 586,
+      "lodge": 507,
+      "Grounded passages": 252,
+      "goats": 118,
+      "brook": 58,
+      "forest": 471,
+      "embed_tracks": 0,
+      "canopy": 593,
+      "classic_faces": 140,
+      "seams": 44,
+      "settling": 52
+    },
+    "scripts": {
+      "1": "CCWorld04Mill",
+      "3": "TwilightAmbient",
+      "2": "CC05WorldMotion",
+      "5": "Goatherd",
+      "4": "BluecapCurrent"
+    },
+    "terrain": {
+      "1": {
+        "y": 14.703155517578125,
+        "type": "Grass",
+        "x": -48,
+        "z": 344
+      },
+      "3": {
+        "y": 23.0048828125,
+        "type": "Grass",
+        "x": -117,
+        "z": 232
+      },
+      "2": {
+        "y": 14.703155517578125,
+        "type": "Grass",
+        "x": 48,
+        "z": 368
+      },
+      "5": {
+        "y": 0,
+        "type": "Water",
+        "x": 0,
+        "z": 0
+      },
+      "4": {
+        "y": 23.90625,
+        "type": "Grass",
+        "x": 150,
+        "z": 310
+      },
+      "7": {
+        "y": 193.95413208007812,
+        "type": "Mud",
+        "x": 365,
+        "z": 402
+      },
+      "6": {
+        "y": 17.223876953125,
+        "type": "Ground",
+        "x": 110,
+        "z": 418
+      },
+      "9": {
+        "y": 177.7898712158203,
+        "type": "Rock",
+        "x": 103,
+        "z": -226
+      },
+      "8": {
+        "y": 227.822265625,
+        "type": "Rock",
+        "x": -305,
+        "z": -222
+      }
+    },
+    "solar": 17.719722747802734,
+    "hidden": 0,
+    "parts": 8053
+  },
+  "liveTests": {
+    "Old shore to canopy": {
+      "legs": 6,
+      "passed": 6,
+      "distance": 143.0
+    },
+    "West hollow trunk": {
+      "legs": 13,
+      "passed": 13,
+      "distance": 179.7
+    },
+    "Suspended bridge": {
+      "legs": 7,
+      "passed": 7,
+      "distance": 49.9
+    },
+    "East treehouse to trunk": {
+      "legs": 13,
+      "passed": 13,
+      "distance": 209.7
+    },
+    "Lodge interior and ruins": {
+      "legs": 15,
+      "passed": 15,
+      "distance": 214.1
+    },
+    "Behind falls full cavern loop": {
+      "legs": 16,
+      "passed": 16,
+      "distance": 215.0
+    },
+    "Bluecap Saddle": {
+      "legs": 10,
+      "passed": 10,
+      "distance": 120.1
+    },
+    "Recorded bridge": {
+      "legs": 6,
+      "passed": 6,
+      "distance": 48.6
+    },
+    "Red Hart floorboard recheck": {
+      "legs": 10,
+      "passed": 10,
+      "distance": 142.0
+    },
+    "West hollow entry recheck": {
+      "legs": 5,
+      "passed": 5,
+      "distance": 72.6
+    },
+    "East hollow exit recheck": {
+      "legs": 4,
+      "passed": 4,
+      "distance": 75.0
+    },
+    "Sundial secret out and back": {
+      "legs": 10,
+      "passed": 10,
+      "distance": 88.8
+    },
+    "West walkable branch": {
+      "legs": 4,
+      "passed": 4,
+      "distance": 33.2
+    },
+    "East walkable branch": {
+      "legs": 4,
+      "passed": 4,
+      "distance": 33.2
+    }
+  },
+  "motion": {
+    "motion grove": {
+      "other": {
+        "leafMove": 20,
+        "clouds": 32,
+        "leafCount": 20,
+        "sporeCount": 18,
+        "cloudMove": 32,
+        "sporePulse": 6
+      },
+      "CC06Rustle": {
+        "changed": 36,
+        "bad": 0,
+        "total": 66
+      },
+      "CC06Brook": {
+        "changed": 0,
+        "bad": 0,
+        "total": 25
+      },
+      "CC05Sway": {
+        "changed": 81,
+        "bad": 0,
+        "total": 215
+      },
+      "CC06Spore": {
+        "changed": 2,
+        "bad": 0,
+        "total": 12
+      },
+      "CC05Glow": {
+        "changed": 8,
+        "bad": 0,
+        "total": 62
+      },
+      "CC05Fall": {
+        "changed": 0,
+        "bad": 0,
+        "total": 72
+      }
+    },
+    "motion canopy": {
+      "other": {
+        "leafMove": 20,
+        "clouds": 32,
+        "leafCount": 20,
+        "sporeCount": 18,
+        "cloudMove": 32,
+        "sporePulse": 0
+      },
+      "CC06Rustle": {
+        "changed": 23,
+        "bad": 0,
+        "total": 66
+      },
+      "CC06Brook": {
+        "changed": 0,
+        "bad": 0,
+        "total": 25
+      },
+      "CC05Sway": {
+        "changed": 91,
+        "bad": 0,
+        "total": 215
+      },
+      "CC06Spore": {
+        "changed": 0,
+        "bad": 0,
+        "total": 12
+      },
+      "CC05Glow": {
+        "changed": 8,
+        "bad": 0,
+        "total": 62
+      },
+      "CC05Fall": {
+        "changed": 0,
+        "bad": 0,
+        "total": 72
+      }
+    },
+    "motion cavern": {
+      "other": {
+        "leafMove": 0,
+        "clouds": 32,
+        "leafCount": 20,
+        "sporeCount": 18,
+        "cloudMove": 20,
+        "sporePulse": 0
+      },
+      "CC06Rustle": {
+        "changed": 0,
+        "bad": 0,
+        "total": 66
+      },
+      "CC06Brook": {
+        "changed": 0,
+        "bad": 0,
+        "total": 25
+      },
+      "CC05Sway": {
+        "changed": 59,
+        "bad": 0,
+        "total": 215
+      },
+      "CC06Spore": {
+        "changed": 0,
+        "bad": 0,
+        "total": 12
+      },
+      "CC05Glow": {
+        "changed": 34,
+        "bad": 0,
+        "total": 62
+      },
+      "CC05Fall": {
+        "changed": 72,
+        "bad": 0,
+        "total": 72
+      }
+    },
+    "motion lodge": {
+      "other": {
+        "leafMove": 6,
+        "clouds": 32,
+        "leafCount": 20,
+        "sporeCount": 18,
+        "cloudMove": 24,
+        "sporePulse": 0
+      },
+      "CC06Rustle": {
+        "changed": 0,
+        "bad": 0,
+        "total": 66
+      },
+      "CC06Brook": {
+        "changed": 0,
+        "bad": 0,
+        "total": 25
+      },
+      "CC05Sway": {
+        "changed": 87,
+        "bad": 0,
+        "total": 215
+      },
+      "CC06Spore": {
+        "changed": 0,
+        "bad": 0,
+        "total": 12
+      },
+      "CC05Glow": {
+        "changed": 17,
+        "bad": 0,
+        "total": 62
+      },
+      "CC05Fall": {
+        "changed": 0,
+        "bad": 0,
+        "total": 72
+      }
+    },
+    "motion brook": {
+      "other": {
+        "leafMove": 20,
+        "clouds": 32,
+        "leafCount": 20,
+        "sporeCount": 18,
+        "cloudMove": 24,
+        "sporePulse": 18
+      },
+      "CC06Rustle": {
+        "changed": 20,
+        "bad": 0,
+        "total": 66
+      },
+      "CC06Brook": {
+        "changed": 25,
+        "bad": 0,
+        "total": 25
+      },
+      "CC05Sway": {
+        "changed": 56,
+        "bad": 0,
+        "total": 215
+      },
+      "CC06Spore": {
+        "changed": 5,
+        "bad": 0,
+        "total": 12
+      },
+      "CC05Glow": {
+        "changed": 4,
+        "bad": 0,
+        "total": 62
+      },
+      "CC05Fall": {
+        "changed": 72,
+        "bad": 0,
+        "total": 72
+      }
+    }
+  },
+  "sessionLighting": {
+    "time": 17.719722747802734
+  }
+}
