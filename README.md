@@ -28,6 +28,7 @@ The student year renews as a paid plan, so set a reminder to cancel if you don't
 | Antigravity CLI (PowerShell on Windows) | `irm https://antigravity.google/cli/install.ps1 \| iex` | `curl -fsSL https://antigravity.google/cli/install.sh \| bash` |
 | [Rokit](https://github.com/rojo-rbx/rokit#installation) | see link | see link |
 | [Obsidian](https://obsidian.md/) | installer | installer |
+| [Blender 5.2](https://www.blender.org/download/) (for custom 3D models) | installer | installer |
 
 **2. Sign in.** Run `claude` and sign in with your Claude Pro account. Run `agy login` with the Google account that has the student plan. In both, leave extra paid usage and credits **off**.
 
